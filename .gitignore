@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Environments & secrets ---
+.venv/
+venv/
+env/
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Local run outputs (released runs go in data/synthetic/) ---
+outputs/
+Experiment_Results/
+# files the notebooks write next to themselves
+notebooks/**/test.csv
+notebooks/**/upa.csv
+
+# --- Editors / OS ---
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Private working notes (never publish) ---
+CLAUDE.md
+Claude outputs/
+Semester Reports/

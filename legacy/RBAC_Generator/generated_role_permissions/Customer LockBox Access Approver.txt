@@ -1,0 +1,2 @@
+Read all properties in Microsoft Entra entitlement management
+Create and manage Azure support tickets

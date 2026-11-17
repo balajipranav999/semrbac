@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use SemRBAC (code or data), please cite it as below."
+title: "SemRBAC: Semantically-Aware Role Mining and Role Generation"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/bits-hyd-semrbac/semrbac"
+abstract: >-
+  SemRBAC is a resource for semantically-aware role-based access control.
+  It releases an Azure RBAC dataset with permission descriptions, a semantic
+  role miner, and an LLM-based role generator with validation.
+keywords:
+  - RBAC
+  - role mining
+  - access control
+  - semantic similarity
+  - large language models
+authors:
+  - name: "The SemRBAC Authors"

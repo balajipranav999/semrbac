@@ -1,0 +1,26 @@
+SemRBAC data licence
+====================
+
+Unless a file or folder states otherwise, the datasets, annotations and saved
+model outputs in this repository (everything under `data/`) are licensed under the
+
+    Creative Commons Attribution 4.0 International licence (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+Suggested attribution:
+
+    SemRBAC dataset, The SemRBAC Authors (2026), CC BY 4.0.
+    https://github.com/bits-hyd-semrbac/semrbac
+
+Third-party material
+--------------------
+Some data is derived from third-party sources that carry their own terms
+(for example, role and permission text from Microsoft Learn, and the Microsoft
+Graph documentation PDF used as the retrieval source). Those terms continue to
+apply to that material. See THIRD_PARTY.md for the full list.
+
+Source code is licensed separately under Apache-2.0 (see LICENSE).

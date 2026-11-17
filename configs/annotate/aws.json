@@ -1,0 +1,8 @@
+{
+  "_comment": "20 AWS managed policies (treated as roles). There is no AWS user file, so no holder counts.",
+  "extends": "base.json",
+  "DATASET_NAME": "AWS",
+  "PERMISSIONS_FILE": "data/aws/AWS_Permission_Assignment.csv",
+  "ROLES_FILE": "data/aws/AWS_Role_Descriptions.csv",
+  "USERS_FILE": null
+}

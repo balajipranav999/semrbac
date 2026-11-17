@@ -1,0 +1,12 @@
+Read and write your organization's conditional access policies
+Read and write your organization's conditional access policies on behalf of the signed-in user
+Allows the app to read and write your organization's conditional access policies without a signed-in user
+Allows the app to read and write your organization's conditional access policies on behalf of the signed-in user
+Manage Conditional Access capabilities
+Read standard properties of conditional access policies such as PolicyId, AppId, and SessionDuration
+Create, update, and delete conditional access policies
+Assign conditional access policies to users or groups
+View and manage conditional access policy assignments
+Read and write your organization's device configuration policies on behalf of the signed-in user
+Allows the app to read and write your organization's device configuration policies without a signed-in user
+Read standard properties of device configuration policies such as PolicyId, DeviceType, and OsVersion

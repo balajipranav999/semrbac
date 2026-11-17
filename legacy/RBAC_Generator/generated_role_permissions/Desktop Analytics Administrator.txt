@@ -1,0 +1,4 @@
+Read and configure Microsoft Intune Online
+Create and manage groups in Microsoft Intune Online
+View reports and dashboard in the Microsoft Intune app
+Manage users and devices in order to associate policy in Microsoft Intune Online

@@ -1,0 +1,6 @@
+{
+  "_comment": "Same as notebooks/ModifiedMetrics/MM_sbert_experiments.ipynb: no coverage target, stops when the best role adds 1 pair or fewer. DELTA is not used.",
+  "extends": "base.json",
+  "METRIC": "modified_no_delta",
+  "EMBEDDING": "sbert"
+}

@@ -1,0 +1,3 @@
+Read all custom security attributes in the synchronization schema
+Read the attribute mappings for custom security attributes when provisioning in an application
+Read the provisioning and auditing logs for custom security attributes when provisioning in an application

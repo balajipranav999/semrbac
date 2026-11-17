@@ -1,0 +1,7 @@
+Update payment methods for all subscriptions
+Read standard properties of application policies
+Manage Azure support tickets
+Read all billing data for your company's tenant
+Read and write application billing configuration
+Read security alerts of customer with CSP relationship
+Read security alerts and update status of security alerts of customer with CSP relationship

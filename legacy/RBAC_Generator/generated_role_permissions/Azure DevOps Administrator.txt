@@ -1,0 +1,5 @@
+Read and configure all aspects of Azure DevOps policies and settings
+Manage all aspects of Azure DevOps Users
+Configure labels for the Azure Information Protection policy
+Manage protection templates
+Activate protection in the Azure Information Protection service

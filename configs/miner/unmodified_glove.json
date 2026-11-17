@@ -1,0 +1,6 @@
+{
+  "_comment": "Same as notebooks/UnmodifiedMetrics/UM_glove.ipynb.",
+  "extends": "base.json",
+  "METRIC": "unmodified",
+  "EMBEDDING": "glove"
+}

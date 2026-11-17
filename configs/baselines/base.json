@@ -1,0 +1,6 @@
+{
+  "_comment": "Shared settings for every baseline config. Keys match semrbac/baselines/config.py. Same data and same scoring as the miner.",
+  "USERS_FILE": "data/azure/Azure_User_Assignment.csv",
+  "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
+  "EMBEDDING": "sbert"
+}

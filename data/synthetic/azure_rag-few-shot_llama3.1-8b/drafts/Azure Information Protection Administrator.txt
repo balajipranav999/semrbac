@@ -1,0 +1,7 @@
+Manage all aspects of Azure Information Protection
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Read standard properties of authorization policy
+Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps
+Read all properties in Microsoft Entra entitlement management
+Read basic properties on all resources in the Microsoft 365 admin center

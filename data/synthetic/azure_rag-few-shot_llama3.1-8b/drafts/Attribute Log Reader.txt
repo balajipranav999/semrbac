@@ -1,0 +1,3 @@
+Read all properties of custom security attribute definitions
+Read audit logs for events that contain information about custom security attribute value changes
+Read audit logs for events that contain information about custom security attribute definition changes and assignments

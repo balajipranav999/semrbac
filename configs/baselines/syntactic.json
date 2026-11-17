@@ -1,0 +1,6 @@
+{
+  "_comment": "Syntactic baseline: the coverage-only delta_approx_rmp run once on the whole UPA. Coverage-only selection, no descriptions, no clusters.",
+  "extends": "base.json",
+  "BASELINE": "syntactic",
+  "DELTA": 0.1
+}

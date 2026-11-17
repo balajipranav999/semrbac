@@ -1,0 +1,3 @@
+Create and manage application registrations in Azure AD
+Read and write application properties, including configuration settings and credentials
+Impersonate application identities to perform actions on behalf of registered applications

@@ -1,0 +1,5 @@
+{
+  "_comment": "Quick check: cohesion measured with TF-IDF (new, no model download). Not a paper setting.",
+  "extends": "base.json",
+  "EMBEDDING": "tfidf"
+}

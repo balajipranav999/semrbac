@@ -1,0 +1,21 @@
+role,role_description
+AWSCloudFormationFullAccess,Provides full access to AWS CloudFormation.
+AWSCloudFormationReadOnlyAccess,Provides access to AWS CloudFormation via the AWS Management Console.
+AWSLambda_FullAccess,"Grants full access to AWS Lambda service, AWS Lambda console features, and other related AWS services."
+AWSLambda_ReadOnlyAccess,"Grants read-only access to AWS Lambda service, AWS Lambda console features, and other related AWS services."
+AmazonDynamoDBFullAccess,Provides full access to Amazon DynamoDB via the AWS Management Console.
+AmazonDynamoDBReadOnlyAccess,Provides read only access to Amazon DynamoDB via the AWS Management Console.
+AmazonEC2FullAccess,Provides full access to Amazon EC2 via the AWS Management Console.
+AmazonEC2ReadOnlyAccess,Provides read only access to Amazon EC2 via the AWS Management Console.
+AmazonRDSFullAccess,Provides full access to Amazon RDS via the AWS Management Console.
+AmazonRDSReadOnlyAccess,Provides read only access to Amazon RDS via the AWS Management Console.
+AmazonS3FullAccess,Provides full access to all buckets via the AWS Management Console.
+AmazonS3ReadOnlyAccess,Provides read only access to all buckets via the AWS Management Console.
+AmazonSNSFullAccess,Provides full access to Amazon SNS via the AWS Management Console.
+AmazonSNSReadOnlyAccess,Provides read only access to Amazon SNS via the AWS Management Console.
+AmazonSQSFullAccess,Provides full access to Amazon SQS via the AWS Management Console.
+AmazonSQSReadOnlyAccess,Provides read only access to Amazon SQS via the AWS Management Console.
+CloudWatchFullAccessV2,Provides full access to CloudWatch.
+CloudWatchReadOnlyAccess,Provides read only access to CloudWatch.
+IAMFullAccess,Provides full access to IAM via the AWS Management Console.
+IAMReadOnlyAccess,Provides read only access to IAM via the AWS Management Console.

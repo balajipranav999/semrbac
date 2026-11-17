@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semrbac"
+version = "1.0.0"
+description = "Semantically-aware role mining, role annotation and role generation for RBAC"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-DATA", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+authors = [{ name = "The SemRBAC Authors" }]
+keywords = ["RBAC", "role mining", "access control", "semantic similarity", "large language models"]
+
+# Exact versions, so every install gets the environment the tests were run with.
+# Core: enough for the Boolean and syntactic baselines, the annotator, the tests and install checks.
+dependencies = [
+    "numpy==2.5.5",
+    "pandas==3.1.1",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+]
+
+[project.optional-dependencies]
+# SBERT, GloVe, FastText and Word2Vec embeddings (miner, annotator, cohesion).
+embeddings = [
+    "sentence-transformers==6.0.1",
+    "torch==2.14.0",
+    "gensim==4.4.0",
+]
+# LLM and LLM-with-UPA baselines.
+llm = [
+    "ollama==0.6.3",
+    "openai==3.52.0",
+]
+# Role generator: Streamlit app, RAG, PDF reports, Gemini backend.
+generator = [
+    "semrbac[embeddings,llm]",
+    "google-genai==3.4.0",
+    "nltk==3.10.4",
+    "pymupdf==2.1",
+    "fpdf==1.7.2",
+    "matplotlib==3.11.2",
+    "streamlit==1.67.0",
+]
+# Hosted demo (demo/app.py).
+demo = [
+    "streamlit==1.67.0",
+]
+dev = [
+    "pytest==9.2.0",
+]
+all = ["semrbac[embeddings,llm,generator,demo,dev]"]
+
+[project.urls]
+Repository = "https://github.com/bits-hyd-semrbac/semrbac"
+
+[tool.setuptools.packages.find]
+include = ["semrbac*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

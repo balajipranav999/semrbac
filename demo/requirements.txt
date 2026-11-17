@@ -1,0 +1,7 @@
+# Hosted demo (Streamlit Community Cloud): main file demo/app.py.
+# Only what the demo needs; versions match pyproject.toml.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+streamlit==1.67.0

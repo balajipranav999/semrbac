@@ -1,0 +1,14 @@
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+torch>=2.0.0
+sentence-transformers>=2.2.2
+nltk>=3.8.1
+ollama>=0.1.6
+openai>=1.10.0
+google-genai>=0.1.0
+pymupdf>=1.23.0
+fpdf>=1.7.2
+streamlit>=1.30.0
+watchdog>=3.0.0  # Optional, better for Streamlit reloading

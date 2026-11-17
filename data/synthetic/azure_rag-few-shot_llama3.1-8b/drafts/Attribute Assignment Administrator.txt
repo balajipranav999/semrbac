@@ -1,0 +1,10 @@
+Assign custom security attribute keys and values to users
+Assign custom security attribute keys and values to service principals
+Assign custom security attribute keys and values to devices
+Read custom security attribute keys and values for users
+Read custom security attribute keys and values for service principals
+Read custom security attribute keys and values for devices
+Update custom security attribute values for Microsoft Entra managed identities
+Update custom security attribute values for devices
+Update custom security attribute values for service principals
+Assign or remove custom security attribute keys and values for supported Microsoft Entra objects

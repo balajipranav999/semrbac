@@ -1,0 +1,6 @@
+{
+  "_comment": "Settings for scoring a roles file with python -m semrbac.evaluate: the data files, and the embedding used to measure cohesion (SBERT, as in the MM_sbert / UM_sbert notebooks).",
+  "USERS_FILE": "data/azure/Azure_User_Assignment.csv",
+  "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
+  "EMBEDDING": "sbert"
+}

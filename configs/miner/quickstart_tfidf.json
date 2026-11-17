@@ -1,0 +1,6 @@
+{
+  "_comment": "Quick check that everything works: the modified-metric notebook code with TF-IDF instead of SBERT (new, no model download). Not a paper setting.",
+  "extends": "base.json",
+  "METRIC": "modified",
+  "EMBEDDING": "tfidf"
+}

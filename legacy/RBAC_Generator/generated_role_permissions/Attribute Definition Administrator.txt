@@ -1,0 +1,2 @@
+Update all properties of custom security attribute definitions
+Read all properties of custom security attribute definitions

@@ -1,0 +1,6 @@
+Read custom security attribute keys and values for devices
+Read custom security attribute keys and values for service principals
+Read custom security attribute keys and values for users
+Read all properties of attribute sets
+Read all properties of custom security attribute definitions
+Read custom security attribute values for Microsoft Entra managed identities

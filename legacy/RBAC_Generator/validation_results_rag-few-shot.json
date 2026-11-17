@@ -1,0 +1,1123 @@
+{
+    "summary_metrics": {
+        "avg_alignment_score": 0.5011805186669032,
+        "avg_precision": 0.876984126984127,
+        "avg_recall": 0.66187346928575
+    },
+    "advanced_metrics": {
+        "keyword_jaccard": 0.24,
+        "js_divergence": 0.35276527426884424,
+        "ground_truth_total_assignments": 342,
+        "ground_truth_unique_permissions": 222,
+        "ground_truth_reuse": 1.5405405405405406,
+        "generated_total_assignments": 112,
+        "generated_unique_permissions": 10,
+        "generated_reuse": 11.2
+    },
+    "detailed_results_by_role": {
+        "Conditional Access Administrator": {
+            "alignment_score": 0.3048785328865051,
+            "precision": 1.0,
+            "recall": 0.38461538461538464,
+            "Predicted Count": 5,
+            "Ground Truth Count": 13,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Update owners for Conditional Access policies",
+                    "similarity": 0.2686469554901123
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions",
+                    "similarity": 0.31644171476364136
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read Conditional Access for policies",
+                    "similarity": 0.2536983788013458
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties of custom rules that define network locations",
+                    "similarity": 0.4032880663871765
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read the owners of Conditional Access policies",
+                    "similarity": 0.2823173403739929
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Update basic properties for Conditional Access policies",
+                "Create Conditional Access policies",
+                "Delete Conditional Access policies",
+                "Read the \"applied to\" property for Conditional Access policies",
+                "Update the default tenant for Conditional Access policies",
+                "Update basic properties of custom rules that define network locations",
+                "Create custom rules that define network locations",
+                "Delete custom rules that define network locations"
+            ]
+        },
+        "Attack Payload Author": {
+            "alignment_score": 0.1869698017835617,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage attack payloads in Attack Simulator",
+                    "similarity": 0.2161490023136139
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read reports of attack simulation, responses, and associated training",
+                    "similarity": 0.15779060125350952
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Azure DevOps Administrator": {
+            "alignment_score": 0.6280497312545776,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "Predicted Count": 3,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure DevOps",
+                    "similarity": 0.6280497312545776
+                }
+            ],
+            "Unmatched Predictions": [
+                "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "Application Developer": {
+            "alignment_score": 0.1752619743347168,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 3,
+            "Ground Truth Count": 3,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create service principals, with creator as the first owner",
+                    "similarity": 0.2162189781665802
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Create all types of applications, and creator is added as the first owner",
+                    "similarity": 0.2233554720878601
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Create OAuth 2.0 permission grants, with creator as the first owner",
+                    "similarity": 0.0862114429473877
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Cloud Application Administrator": {
+            "alignment_score": 0.6685845255851746,
+            "precision": 1.0,
+            "recall": 0.11666666666666667,
+            "Predicted Count": 7,
+            "Ground Truth Count": 60,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Update notes of service principals",
+                    "similarity": 0.34880614280700684
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Read provisioning settings associated with the application object",
+                    "similarity": 0.4415505528450012
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.448477178812027
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 0.5184729099273682
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Manage admin consent request policies in Microsoft Entra ID",
+                "Read all properties of consent requests for applications registered with Microsoft Entra ID",
+                "Update standard properties of application policies",
+                "Create application policies",
+                "Delete application policies",
+                "Read owners on application policies",
+                "Update the owner property of application policies",
+                "Read application policies applied to objects list",
+                "Read standard properties of application policies",
+                "Update the appRoles property on all types of applications",
+                "Update the audience property for applications",
+                "Update authentication on all types of applications",
+                "Update basic properties for applications",
+                "Create all types of applications",
+                "Update application credentials",
+                "Delete all types of applications",
+                "Update extension properties on applications",
+                "Update notes of applications",
+                "Update owners of applications",
+                "Update exposed permissions and required permissions on all types of applications",
+                "Update policies of applications",
+                "Update tags of applications",
+                "Update applicationsverification property",
+                "Instantiate gallery applications from application templates",
+                "Read all properties on audit logs, excluding custom security attributes audit logs",
+                "Permanently delete applications, which can no longer be restored",
+                "Restore soft deleted applications to original state",
+                "Create and delete OAuth 2.0 permission grants, and read and update all properties",
+                "Read all properties of provisioning logs",
+                "Update service principal role assignments",
+                "Update audience properties on service principals",
+                "Update authentication properties on service principals",
+                "Update basic properties on service principals",
+                "Create service principals",
+                "Update credentials of service principals",
+                "Delete service principals",
+                "Disable service principals",
+                "Enable service principals",
+                "Manage password single-sign-on credentials on service principals",
+                "Read password single-sign-on credentials on service principals",
+                "Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph",
+                "Update owners of service principals",
+                "Update permissions of service principals",
+                "Update policies of service principals",
+                "Manage application provisioning secrets and credentials.",
+                "Start, restart, and pause application provisioning synchronization jobs.",
+                "Create and manage application provisioning synchronization jobs and schema.",
+                "Read provisioning settings associated with your service principal",
+                "Manage application provisioning secrets and credentials",
+                "Start, restart, and pause application provisioning synchronization jobs",
+                "Create and manage application provisioning synchronization jobs and schema",
+                "Update the tag property for service principals",
+                "Read all properties on sign-in reports, including privileged properties"
+            ]
+        },
+        "Cloud Device Administrator": {
+            "alignment_score": 0.5467962622642517,
+            "precision": 1.0,
+            "recall": 0.3684210526315789,
+            "Predicted Count": 7,
+            "Ground Truth Count": 19,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Update basic properties on mobile device management and mobile app management policies",
+                    "similarity": 0.3403800129890442
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password",
+                    "similarity": 0.3108302056789398
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Read all properties on sign-in reports, including privileged properties",
+                    "similarity": 0.3446143865585327
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read standard properties on mobile device management and mobile app management policies",
+                    "similarity": 0.47039440274238586
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read all properties on audit logs, excluding custom security attributes audit logs",
+                    "similarity": 0.361354798078537
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read standard properties of authorization policy",
+                "Read bitlocker metadata and key on devices",
+                "Permanently delete devices, which can no longer be restored",
+                "Restore soft deleted devices to original state",
+                "Update basic properties on device registration policies",
+                "Read standard properties on device registration policies",
+                "Delete devices from Microsoft Entra ID",
+                "Disable devices in Microsoft Entra ID",
+                "Enable devices in Microsoft Entra ID",
+                "Update the alternative name property on an IoT device",
+                "Read owners on Internet of Things (IoT) device templates",
+                "Update owners on Internet of Things (IoT) device templates"
+            ]
+        },
+        "Attribute Log Administrator": {
+            "alignment_score": 0.3301928639411926,
+            "precision": 1.0,
+            "recall": 0.5,
+            "Predicted Count": 1,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Configure all aspects of custom security attributes diagnostic settings",
+                    "similarity": 0.3301928639411926
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read audit logs related to custom secruity attributes"
+            ]
+        },
+        "Customer LockBox Access Approver": {
+            "alignment_score": 0.5915601253509521,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Manage all aspects of Customer Lockbox",
+                    "similarity": 0.18312029540538788
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Cloud App Security Administrator": {
+            "alignment_score": 1.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "Predicted Count": 1,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps"
+            ]
+        },
+        "Authentication Policy Administrator": {
+            "alignment_score": 0.3950304388999939,
+            "precision": 1.0,
+            "recall": 0.3684210526315789,
+            "Predicted Count": 7,
+            "Ground Truth Count": 19,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Read a verifiable credential contract",
+                    "similarity": 0.2374960482120514
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Create configuration required to create and manage verifiable credentials",
+                    "similarity": 0.32407206296920776
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227851629257202
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Update basic policies for users",
+                    "similarity": 0.200616255402565
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read configuration required to create and manage verifiable credentials",
+                    "similarity": 0.3054274320602417
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read standard properties of credential policies for users",
+                    "similarity": 0.4420457184314728
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read owners of credential policies for users",
+                    "similarity": 0.3327702283859253
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Manage all aspects of strong authentication properties of an organization",
+                "Create credential policies for users",
+                "Delete credential policies for users",
+                "Update owners of credential policies for users",
+                "Read policy.appliesTo navigation link",
+                "Update policy.isOrganizationDefault property",
+                "Update configuration required to create and manage verifiable credentials",
+                "Update a verifiable credential contract",
+                "Read a verifiable credential card",
+                "Revoke a verifiable credential card",
+                "Create a verifiable credential contract",
+                "Delete configuration required to create and manage verifiable credentials and delete all of its verifiable credentials"
+            ]
+        },
+        "Attribute Assignment Reader": {
+            "alignment_score": 0.514196515083313,
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "Predicted Count": 1,
+            "Ground Truth Count": 6,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read all properties of attribute sets",
+                    "similarity": 0.514196515083313
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read custom security attribute values for Microsoft Entra managed identities",
+                "Read all properties of custom security attribute definitions",
+                "Read custom security attribute values for devices",
+                "Read custom security attribute values for service principals",
+                "Read custom security attribute values for users"
+            ]
+        },
+        "Attribute Definition Administrator": {
+            "alignment_score": 0.2509152293205261,
+            "precision": 1.0,
+            "recall": 0.5,
+            "Predicted Count": 1,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Manage all aspects of custom security attribute definitions",
+                    "similarity": 0.2509152293205261
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Manage all aspects of attribute sets"
+            ]
+        },
+        "Authentication Administrator": {
+            "alignment_score": 0.490809828042984,
+            "precision": 1.0,
+            "recall": 0.15789473684210525,
+            "Predicted Count": 3,
+            "Ground Truth Count": 19,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.4554687738418579
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 0.4984876811504364
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 0.5184729695320129
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read and configure Azure Service Health",
+                "Create and manage Azure support tickets",
+                "Restore soft deleted users to original state",
+                "Update basic properties of authentication methods for users",
+                "Update authentication methods for users",
+                "Delete authentication methods for users",
+                "Read standard properties of authentication methods that do not include personally identifiable information for users",
+                "Update basic properties on users",
+                "Delete users",
+                "Disable users",
+                "Enable users",
+                "Force sign-out by invalidating user refresh tokens",
+                "Update manager for users",
+                "Reset passwords for all users",
+                "Restore deleted users",
+                "Update User Principal Name of users"
+            ]
+        },
+        "Attribute Provisioning Administrator": {
+            "alignment_score": 0.2974199056625366,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read all custom security attributes in the synchronization schema",
+                    "similarity": 0.37439942359924316
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Update custom security attribute mappings in the synchronization schema",
+                    "similarity": 0.22044040262699127
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Desktop Analytics Administrator": {
+            "alignment_score": 0.5540546774864197,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 4,
+            "Ground Truth Count": 4,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Read standard properties of authorization policy",
+                    "similarity": 0.18637260794639587
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Manage all aspects of Desktop Analytics",
+                    "similarity": 0.322751522064209
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 0.784309446811676
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Attribute Definition Reader": {
+            "alignment_score": 0.514196515083313,
+            "precision": 1.0,
+            "recall": 0.5,
+            "Predicted Count": 1,
+            "Ground Truth Count": 2,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read all properties of attribute sets",
+                    "similarity": 0.514196515083313
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read all properties of custom security attribute definitions"
+            ]
+        },
+        "Azure Information Protection Administrator": {
+            "alignment_score": 0.9742617011070251,
+            "precision": 1.0,
+            "recall": 0.42857142857142855,
+            "Predicted Count": 3,
+            "Ground Truth Count": 7,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Manage all aspects of Azure Information Protection",
+                "Read standard properties of authorization policy",
+                "Read and configure Service Health in the Microsoft 365 admin center",
+                "Create and manage Microsoft 365 service requests"
+            ]
+        },
+        "AI Administrator": {
+            "alignment_score": 0.7585487961769104,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 10,
+            "Ground Truth Count": 10,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Create and delete content, and read and update all properties in Microsoft Search",
+                    "similarity": 0.08080355823040009
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Create and manage all settings for Microsoft 365 Copilot",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227851629257202
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.448477178812027
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Read Office 365 usage reports",
+                    "similarity": 1.000000238418579
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "View usage reports, adoption insights, and organizational insight",
+                    "ground_truth": "Read all network performance properties in the Microsoft 365 admin center",
+                    "similarity": 0.13342130184173584
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Directory Readers": {
+            "alignment_score": 0.6273677349090576,
+            "precision": 1.0,
+            "recall": 0.018518518518518517,
+            "Predicted Count": 1,
+            "Ground Truth Count": 54,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on an organization",
+                    "similarity": 0.6273677349090576
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read members of administrative units",
+                "Read basic properties on administrative units",
+                "Read standard properties of application policies",
+                "Read owners of applications",
+                "Read policies of applications",
+                "Read standard properties of applications",
+                "Read the group membership for all contacts in Microsoft Entra ID",
+                "Read basic properties on contacts in Microsoft Entra ID",
+                "Read basic properties on partner contracts",
+                "Read device memberships",
+                "Read registered owners of devices",
+                "Read registered users of devices",
+                "Read basic properties on devices",
+                "Read the eligible members of Microsoft Entra roles",
+                "Read all members of Microsoft Entra roles",
+                "Read basic properties of Microsoft Entra roles",
+                "Read basic properties on domains",
+                "Read application role assignments of groups",
+                "Read the memberOf property on Security groups and Microsoft 365 groups, including role-assignable groups",
+                "Read members of Security groups and Microsoft 365 groups, including role-assignable groups",
+                "Read owners of Security groups and Microsoft 365 groups, including role-assignable groups",
+                "Read settings of groups",
+                "Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups",
+                "Read basic properties on group settings",
+                "Read basic properties on group setting templates",
+                "Read basic properties on OAuth 2.0 permission grants",
+                "Read trusted certificate authorities for passwordless authentication",
+                "Read basic properties on role assignments",
+                "Read basic properties on role definitions",
+                "Read service principal role assignments",
+                "Read role assignments assigned to service principals",
+                "Read the group memberships on service principals",
+                "Read delegated permission grants on service principals",
+                "Read owned objects of service principals",
+                "Read owners of service principals",
+                "Read policies of service principals",
+                "Read basic properties of service principals",
+                "Read basic properties on subscriptions",
+                "Read application role assignments for users",
+                "Read deviceForResourceAccount of users",
+                "Read the direct reports for users",
+                "Read the user that invited an external user to a tenant",
+                "Read license details of users",
+                "Read manager of users",
+                "Read the group memberships of users",
+                "Read delegated permission grants on users",
+                "Read owned devices of users",
+                "Read owned objects of users",
+                "Read photo of users",
+                "Read registered devices of users",
+                "Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit",
+                "Read sponsors of users",
+                "Read basic properties on users"
+            ]
+        },
+        "Authentication Extensibility Administrator": {
+            "alignment_score": 0.23019596934318542,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "Predicted Count": 3,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage custom authentication extensions",
+                    "similarity": 0.23019596934318542
+                }
+            ],
+            "Unmatched Predictions": [
+                "Create and manage all settings for Microsoft 365 Copilot",
+                "Read basic properties on all resources in the Microsoft 365 admin center"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "B2C IEF Keyset Administrator": {
+            "alignment_score": 0.5382330417633057,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "Predicted Count": 7,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure key sets in Azure Active Directory B2C",
+                    "similarity": 0.5382330417633057
+                }
+            ],
+            "Unmatched Predictions": [
+                "Approve and publish line-of-business copilot agents",
+                "Create and manage all settings for Microsoft 365 Copilot",
+                "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                "Read basic properties on all resources in the Microsoft 365 admin center",
+                "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                "View usage reports, adoption insights, and organizational insight"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "Attack Simulation Administrator": {
+            "alignment_score": 0.21701638400554657,
+            "precision": 1.0,
+            "recall": 1.0,
+            "Predicted Count": 3,
+            "Ground Truth Count": 3,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Create and manage attack payloads in Attack Simulator",
+                    "similarity": 0.19531098008155823
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Create and manage attack simulation templates in Attack Simulator",
+                    "similarity": 0.2131091058254242
+                },
+                {
+                    "predicted": "View usage reports, adoption insights, and organizational insight",
+                    "ground_truth": "Read reports of attack simulation, responses, and associated training",
+                    "similarity": 0.2426290214061737
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": []
+        },
+        "Application Administrator": {
+            "alignment_score": 0.6461391448974609,
+            "precision": 1.0,
+            "recall": 0.09722222222222222,
+            "Predicted Count": 7,
+            "Ground Truth Count": 72,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Update notes of service principals",
+                    "similarity": 0.34880614280700684
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Read provisioning settings associated with the application object",
+                    "similarity": 0.4415505528450012
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.44847720861434937
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0000001192092896
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read all properties on audit logs, excluding custom security attributes audit logs",
+                    "similarity": 0.36135488748550415
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read and configure Azure Service Health",
+                "Manage admin consent request policies in Microsoft Entra ID",
+                "Read all properties of consent requests for applications registered with Microsoft Entra ID",
+                "Update standard properties of application policies",
+                "Create application policies",
+                "Delete application policies",
+                "Read owners on application policies",
+                "Update the owner property of application policies",
+                "Read application policies applied to objects list",
+                "Read standard properties of application policies",
+                "Read all application proxy properties",
+                "Update all application proxy properties",
+                "Update authentication on all types of applications",
+                "Update SSL certificate settings for application proxy",
+                "Update URL settings for application proxy",
+                "Update the appRoles property on all types of applications",
+                "Update the audience property for applications",
+                "Update authentication on all types of applications",
+                "Update basic properties for applications",
+                "Create all types of applications",
+                "Update application credentials",
+                "Delete all types of applications",
+                "Update extension properties on applications",
+                "Update notes of applications",
+                "Update owners of applications",
+                "Update exposed permissions and required permissions on all types of applications",
+                "Update policies of applications",
+                "Update tags of applications",
+                "Update applicationsverification property",
+                "Instantiate gallery applications from application templates",
+                "Read all properties of application proxy connector groups",
+                "Update all properties of application proxy connector groups",
+                "Create application proxy connector groups",
+                "Delete application proxy connector groups",
+                "Read all properties of application proxy connectors",
+                "Create application proxy connectors",
+                "Create and manage custom authentication extensions",
+                "Permanently delete applications, which can no longer be restored",
+                "Restore soft deleted applications to original state",
+                "Create and delete OAuth 2.0 permission grants, and read and update all properties",
+                "Read all properties of provisioning logs",
+                "Update service principal role assignments",
+                "Update audience properties on service principals",
+                "Update authentication properties on service principals",
+                "Update basic properties on service principals",
+                "Create service principals",
+                "Update credentials of service principals",
+                "Delete service principals",
+                "Disable service principals",
+                "Enable service principals",
+                "Manage password single-sign-on credentials on service principals",
+                "Read password single-sign-on credentials on service principals",
+                "Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph",
+                "Update owners of service principals",
+                "Update permissions of service principals",
+                "Update policies of service principals",
+                "Manage application provisioning secrets and credentials.",
+                "Start, restart, and pause application provisioning synchronization jobs.",
+                "Create and manage application provisioning synchronization jobs and schema.",
+                "Read provisioning settings associated with your service principal",
+                "Manage application provisioning secrets and credentials",
+                "Start, restart, and pause application provisioning synchronization jobs",
+                "Create and manage application provisioning synchronization jobs and schema",
+                "Update the tag property for service principals",
+                "Read all properties on sign-in reports, including privileged properties"
+            ]
+        },
+        "Compliance Data Administrator": {
+            "alignment_score": 0.6513094902038574,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "Predicted Count": 7,
+            "Ground Truth Count": 9,
+            "Matched Pairs": [
+                {
+                    "predicted": "Approve and publish line-of-business copilot agents",
+                    "ground_truth": "Read standard properties of authorization policy",
+                    "similarity": 0.24098600447177887
+                },
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Manage all aspects of Office 365 Compliance Manager",
+                    "similarity": 0.4580373466014862
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.4188847243785858
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 0.5184730291366577
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Manage all aspects of Azure Information Protection",
+                "Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps"
+            ]
+        },
+        "Attribute Provisioning Reader": {
+            "alignment_score": 0.374399334192276,
+            "precision": 0.5,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read all custom security attributes in the synchronization schema",
+                    "similarity": 0.374399334192276
+                }
+            ],
+            "Unmatched Predictions": [
+                "Read and configure Azure Service Health"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "Attribute Assignment Administrator": {
+            "alignment_score": 0.35067838430404663,
+            "precision": 1.0,
+            "recall": 0.4,
+            "Predicted Count": 4,
+            "Ground Truth Count": 10,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Update custom security attribute values for Microsoft Entra managed identities",
+                    "similarity": 0.21201886236667633
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read custom security attribute values for service principals",
+                    "similarity": 0.34405753016471863
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read all properties of attribute sets",
+                    "similarity": 0.5141965746879578
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read custom security attribute values for Microsoft Entra managed identities",
+                    "similarity": 0.3324405550956726
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read all properties of custom security attribute definitions",
+                "Read custom security attribute values for devices",
+                "Update custom security attribute values for devices",
+                "Update custom security attribute values for service principals",
+                "Read custom security attribute values for users",
+                "Update custom security attribute values for users"
+            ]
+        },
+        "Attribute Log Reader": {
+            "alignment_score": 0.26800066232681274,
+            "precision": 0.5,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read audit logs related to custom secruity attributes",
+                    "similarity": 0.26800066232681274
+                }
+            ],
+            "Unmatched Predictions": [
+                "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "Compliance Administrator": {
+            "alignment_score": 0.6881628036499023,
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "Predicted Count": 6,
+            "Ground Truth Count": 7,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage all settings for Microsoft 365 Copilot",
+                    "ground_truth": "Manage all aspects of Office 365 Compliance Manager",
+                    "similarity": 0.45803743600845337
+                },
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Create and manage Microsoft 365 service requests",
+                    "similarity": 0.4188847243785858
+                },
+                {
+                    "predicted": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 1.000000238418579
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read all properties in Microsoft Entra entitlement management",
+                    "similarity": 0.3292694091796875
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Read and configure Azure Service Health"
+            ]
+        },
+        "B2C IEF Policy Administrator": {
+            "alignment_score": 0.4867209494113922,
+            "precision": 0.5,
+            "recall": 1.0,
+            "Predicted Count": 2,
+            "Ground Truth Count": 1,
+            "Matched Pairs": [
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure custom policies in Azure Active Directory B2C",
+                    "similarity": 0.4867209494113922
+                }
+            ],
+            "Unmatched Predictions": [
+                "Create and manage support tickets in Azure and the Microsoft 365 admin center"
+            ],
+            "Unmatched Ground Truth": []
+        },
+        "Billing Administrator": {
+            "alignment_score": 0.7754642367362976,
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "Predicted Count": 5,
+            "Ground Truth Count": 7,
+            "Matched Pairs": [
+                {
+                    "predicted": "Create and manage support tickets in Azure and the Microsoft 365 admin center",
+                    "ground_truth": "Create and manage Azure support tickets",
+                    "similarity": 0.9227850437164307
+                },
+                {
+                    "predicted": "Read Office 365 usage reports",
+                    "ground_truth": "Manage all aspects of Office 365 billing",
+                    "similarity": 0.4360632598400116
+                },
+                {
+                    "predicted": "Read and configure Azure Service Health",
+                    "ground_truth": "Read and configure Azure Service Health",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+                    "similarity": 1.0
+                },
+                {
+                    "predicted": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+                    "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+                    "similarity": 0.5184730291366577
+                }
+            ],
+            "Unmatched Predictions": [],
+            "Unmatched Ground Truth": [
+                "Update basic properties on organization",
+                "Create and manage Microsoft 365 service requests"
+            ]
+        }
+    }
+}

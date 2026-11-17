@@ -1,0 +1,5 @@
+{
+  "_comment": "LLM-with-UPA baseline with OpenAI gpt-4o-mini. Needs OPENAI_API_KEY in the environment.",
+  "extends": "llm_gpt-4o-mini.json",
+  "BASELINE": "llm_upa"
+}

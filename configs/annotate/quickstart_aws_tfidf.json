@@ -1,0 +1,6 @@
+{
+  "_comment": "Quick check on the AWS catalogue with TF-IDF (no model download).",
+  "extends": "aws.json",
+  "EMBEDDING_BACKEND": "tfidf",
+  "EMBEDDING_MODEL": null
+}
