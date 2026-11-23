@@ -1,53 +1,57 @@
 """
 ================================================================================
-config.py  -  miner settings
+config.py  -  miner settings and their defaults. The named runs of the paper are
+in configs/miner.json; each run changes only the settings it lists.
 
-The settings the notebooks set at the top of their first cell, read from a JSON
-file in configs/miner/ instead:
+    USERS_FILE, PERMISSIONS_FILE   the input data (users' permissions; Azure's roles)
+    EMBEDDING                      embedding model for the permission descriptions
+    METRIC                         scoring rule for candidate roles (see semrbac/miner/README.md)
+    NUM_CLUSTERS                   K-Means clusters the permissions are split into
+    DELTA                          stop once (1 - DELTA) of the assignments are covered
+    STRATEGIES                     standard (per cluster) and/or global (one search over all)
+    OUTPUT_DIR                     results go to OUTPUT_DIR/<run name>/
 
-    notebook                          setting here
-    pd.read_csv('Azure_..._Assignment.csv')  USERS_FILE, PERMISSIONS_FILE
-    CHOSEN_K = 5                      NUM_CLUSTERS
-    delta = 0.1                       DELTA
-    which notebook (MM_ / UM_ / ...)  METRIC
-    which notebook (_sbert / _glove)  EMBEDDING
-    the two runs in the last cell     STRATEGIES (standard, global)
+A run is a name plus the settings that differ from these defaults:
 
-Everything else (alpha = 0.5, K-Means random_state = 42, Jaccard bands 0.7 / 0.3,
-cohesion 1.0 for single-permission roles) is fixed inside the miner functions.
+    python -m semrbac.miner --list                  the runs in configs/miner.json
+    python -m semrbac.miner --run modified_sbert    one run
+    python -m semrbac.miner --run all               all of them
+
+To try another setting, add a run to configs/miner.json.
+
+Fixed inside the miner functions: alpha = 0.5, K-Means random_state = 42,
+Jaccard bands 0.7 / 0.3, cohesion 1.0 for single-permission roles.
 ================================================================================
 """
 
 import os
 
-from semrbac.data import AZURE_DIR, OUTPUT_ROOT, Settings, check_files_exist
+from semrbac.data import AZURE_DIR, OUTPUT_ROOT, Settings, check_files_exist, load_runs
 from semrbac.miner import METRICS, STRATEGIES
 from semrbac.miner.embeddings import EMBEDDINGS
 
 
 class Config(Settings):
-    """All miner settings. The values here are the notebook defaults; JSON configs override them."""
+    """All miner settings, with the values used in the paper."""
     COMPONENT = "miner"
 
     def __init__(self):
-        self.CONFIG_NAME = "defaults"
+        self.RUN_NAME = "defaults"
 
-        # --- Input data (the notebooks read these two files) ---
+        # --- Input data ---
         self.USERS_FILE = os.path.join(AZURE_DIR, "Azure_User_Assignment.csv")
         self.PERMISSIONS_FILE = os.path.join(AZURE_DIR, "Azure_Permission_Assignment.csv")
 
-        # --- Which notebook ---
+        # --- Method ---
         # EMBEDDING : sbert | glove | fasttext | word2vec   (tfidf = install checks only)
-        # METRIC    : modified          -> MM_* notebooks
-        #             modified_no_delta -> MM_sbert_experiments (DELTA is ignored)
-        #             unmodified        -> UM_* notebooks
+        # METRIC    : modified          coverage x semantic cohesion
+        #             modified_no_delta the same, run until full coverage (DELTA ignored)
+        #             unmodified        coverage only (the baseline; semrbac/baselines/unmodified.py)
         self.EMBEDDING = "sbert"
         self.METRIC = "modified"
-
-        # --- Notebook settings ---
-        self.NUM_CLUSTERS = 5          # CHOSEN_K
-        self.DELTA = 0.1               # delta: stop at (1 - DELTA) coverage
-        self.STRATEGIES = ["standard", "global"]   # semantic_role_miner / semantic_role_miner_global
+        self.NUM_CLUSTERS = 5
+        self.DELTA = 0.1
+        self.STRATEGIES = ["standard", "global"]
 
         # --- Output ---
         self.OUTPUT_DIR = os.path.join(OUTPUT_ROOT, "miner")
@@ -63,3 +67,8 @@ class Config(Settings):
         if not 0.0 <= float(self.DELTA) < 1.0:
             raise ValueError("DELTA must be between 0 and 1")
         check_files_exist(self.USERS_FILE, self.PERMISSIONS_FILE)
+
+
+# The named runs of the paper, from configs/miner.json.
+RUNS = load_runs("miner")
+DEFAULT_RUN = "modified_sbert"

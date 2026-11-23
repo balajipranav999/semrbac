@@ -1,0 +1,28 @@
+{
+  "_about": "Runs of the baselines: python -m semrbac.baselines --run <name>. unmodified_* runs need no model; llm and llm_with_upa need Ollama, or add --saved-answers <saved run folder> to score saved answers without a model. Every setting and its default is in semrbac/baselines/config.py; a run lists only the settings it changes. Results go to outputs/baselines/<name>/.",
+
+  "unmodified_sbert": {
+    "about": "Unmodified metric: the miner, but roles are picked by coverage only (cohesion not used). Embedding: Sentence-BERT (all-MiniLM-L6-v2), the paper's setting.",
+    "BASELINE": "unmodified", "EMBEDDING": "sbert"
+  },
+  "unmodified_glove": {
+    "about": "Unmodified metric: the miner, but roles are picked by coverage only (cohesion not used). Embedding: GloVe word vectors, for comparison.",
+    "BASELINE": "unmodified", "EMBEDDING": "glove"
+  },
+  "unmodified_fasttext": {
+    "about": "Unmodified metric: the miner, but roles are picked by coverage only (cohesion not used). Embedding: FastText word vectors, for comparison.",
+    "BASELINE": "unmodified", "EMBEDDING": "fasttext"
+  },
+  "unmodified_word2vec": {
+    "about": "Unmodified metric: the miner, but roles are picked by coverage only (cohesion not used). Embedding: Word2Vec word vectors, for comparison (downloads a 1.6 GB model on first run).",
+    "BASELINE": "unmodified", "EMBEDDING": "word2vec"
+  },
+  "llm": {
+    "about": "LLM baseline: llama3.1:8b (Ollama) groups the permissions into roles from their names and descriptions only.",
+    "BASELINE": "llm"
+  },
+  "llm_with_upa": {
+    "about": "LLM-with-UPA baseline: as llm, but the prompt also lists the UPA (user-permission assignment): the permission sets real users hold and the number of users holding each.",
+    "BASELINE": "llm_with_upa"
+  }
+}

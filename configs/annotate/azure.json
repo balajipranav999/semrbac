@@ -1,8 +1,0 @@
-{
-  "_comment": "115 Microsoft Entra built-in roles, with user counts from the Azure user file.",
-  "extends": "base.json",
-  "DATASET_NAME": "Azure",
-  "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
-  "ROLES_FILE": "data/azure/Azure_Roles_Description.csv",
-  "USERS_FILE": "data/azure/Azure_User_Assignment.csv"
-}

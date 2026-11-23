@@ -5,10 +5,6 @@
 *.ps1 text eol=crlf
 *.bat text eol=crlf
 
-# Strip notebook outputs on commit (run `nbstripout --install` once after cloning)
-*.ipynb filter=nbstripout
-*.ipynb diff=ipynb
-
 # Binary files
 *.pdf binary
 *.npy binary
@@ -21,7 +17,3 @@ data/** -text
 # The reference copies in legacy/ are kept byte-for-byte: no line-ending changes, no notebook stripping
 legacy/Semantic_RBAC_Project/** -text -filter
 legacy/RBAC_Generator/** -text -filter
-
-# The experiment notebooks in notebooks/ keep their outputs
-notebooks/ModifiedMetrics/*.ipynb -filter
-notebooks/UnmodifiedMetrics/*.ipynb -filter

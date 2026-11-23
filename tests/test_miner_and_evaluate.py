@@ -4,10 +4,10 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from semrbac.evaluate.checks import role_checks
-from semrbac.evaluate.coverage import assign_roles, reconstruction
-from semrbac.evaluate.report import evaluate_roles, user_permissions
-from semrbac.miner import embeddings, metric_module, modified, modified_no_delta, unmodified
+from semrbac.evaluate.checks import holder_counts, role_checks
+from semrbac.evaluate.report import evaluate_roles, ground_truth_roles, user_permissions
+from semrbac.baselines import unmodified
+from semrbac.miner import embeddings, metric_module, modified, modified_no_delta
 from semrbac.miner.common import (calculate_role_cohesion, cluster_permissions, create_reconstructed_upa,
                                   fast_miner, load_data, perform_jaccard_mapping)
 
@@ -119,18 +119,19 @@ def test_evaluate_roles_combines_paper_and_extra_numbers():
     assert numbers["coverage_pct"] == 100.0 and numbers["jaccard_mean"] == pytest.approx((1 + 1 + 0.5) / 3, abs=1e-4)
     assert numbers["extra"]["checks"]["single_permission_roles"] == 1
     assert numbers["extra"]["cohesion_mean_without_single_permission_roles"] < numbers["cohesion_mean"]
-    assert numbers["extra"]["reconstruction"]["false_positives"] == 0 and len(table) == len(scores) == 3
+    assert len(table) == len(scores) == 3
+    assert "reconstruction" not in numbers["extra"]
 
 
-def test_reconstruction_counts_added_access():
-    roles = [R("abcd")]
-    assignment = {"u1": [0]}                              # u1 holds only a, b
-    rec = reconstruction(UPA, roles, assignment)
-    assert rec["false_positives"] == 2 and rec["true_positives"] == 2
+def test_ground_truth_scores_itself_perfectly():
+    gt = ground_truth_roles(GROUND_TRUTH)
+    numbers, _, _ = evaluate_roles(UPA_DF, GROUND_TRUTH, gt, VECTORS)
+    assert sorted(map(sorted, gt)) == [["a", "b"], ["c", "d"]]
+    assert numbers["coverage_pct"] == 100.0 and numbers["jaccard_mean"] == 1.0
 
 
-def test_assignment_and_checks():
-    assert assign_roles(UPA, [R("ab")]) == {"u1": [0], "u2": [0], "u3": [0], "u4": []}
+def test_holders_and_checks():
+    assert holder_counts(UPA, [R("ab"), R("abc"), R("ae")]) == [3, 1, 0]
     checks = role_checks(UPA, [R("ab"), R("e")])
     assert checks["single_permission_roles"] == 1 and checks["roles_without_holders"] == 1
     assert user_permissions(UPA_DF) == UPA

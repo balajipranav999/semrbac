@@ -1,0 +1,9 @@
+Manage federation and encryption secrets in the Identity Experience Framework (IEF).
+Create federation configuration for domains.
+Read federation configuration for domains.
+Update basic federation configuration for domains.
+Delete federation configuration for domains.
+Create and manage Certificate Authorities configurations for IoT Device trust and authentication.
+Read and configure identity providers in Azure Active Directory B2C.
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+Manage application provisioning secrets and credentials.

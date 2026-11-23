@@ -1,2 +1,0 @@
-Create and delete all resources in Microsoft Defender for Cloud Apps
-Read and update standard properties in Microsoft Defender for Cloud Apps

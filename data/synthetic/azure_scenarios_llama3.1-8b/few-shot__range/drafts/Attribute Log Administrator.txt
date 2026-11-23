@@ -1,0 +1,12 @@
+Read audit logs in Azure Monitor
+Configure diagnostic settings for Azure Monitor
+Read custom security attributes in Azure Monitor
+Configure diagnostic settings for custom security attributes
+Read diagnostic logs for custom security attributes
+Configure retention policies for custom security attributes audit logs
+Read diagnostic settings for custom security attributes
+Configure data export for custom security attributes audit logs
+Read audit log retention policies for custom security attributes
+Configure data retention for custom security attributes audit logs
+Read diagnostic settings for Azure Monitor related to custom security attributes
+Configure data export for Azure Monitor related to custom security attributes audit logs

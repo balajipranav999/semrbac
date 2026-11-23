@@ -1,5 +1,0 @@
-{
-  "_comment": "Quick check: syntactic baseline, cohesion measured with TF-IDF (no model download).",
-  "extends": "syntactic.json",
-  "EMBEDDING": "tfidf"
-}

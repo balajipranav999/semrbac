@@ -1,0 +1,28 @@
+{
+  "_about": "Runs of the semantic role miner: python -m semrbac.miner --run <name>. Every setting and its default is in semrbac/miner/config.py; a run lists only the settings it changes. Results go to outputs/miner/<name>/. The unmodified-metric runs (the coverage-only baseline) are in baselines.json.",
+
+  "modified_sbert": {
+    "about": "Modified metric (proposed): picks roles by coverage and semantic cohesion together. Embedding: Sentence-BERT (all-MiniLM-L6-v2), the paper's setting.",
+    "METRIC": "modified", "EMBEDDING": "sbert"
+  },
+  "modified_glove": {
+    "about": "Modified metric (proposed): picks roles by coverage and semantic cohesion together. Embedding: GloVe word vectors, for comparison.",
+    "METRIC": "modified", "EMBEDDING": "glove"
+  },
+  "modified_fasttext": {
+    "about": "Modified metric (proposed): picks roles by coverage and semantic cohesion together. Embedding: FastText word vectors, for comparison.",
+    "METRIC": "modified", "EMBEDDING": "fasttext"
+  },
+  "modified_word2vec": {
+    "about": "Modified metric (proposed): picks roles by coverage and semantic cohesion together. Embedding: Word2Vec word vectors, for comparison (downloads a 1.6 GB model on first run).",
+    "METRIC": "modified", "EMBEDDING": "word2vec"
+  },
+  "modified_sbert_no_delta": {
+    "about": "Modified metric with no coverage target: mining stops when the best candidate role adds 1 user-permission pair or fewer (DELTA is ignored). Embedding: Sentence-BERT.",
+    "METRIC": "modified_no_delta", "EMBEDDING": "sbert"
+  },
+  "quickstart_tfidf": {
+    "about": "Install check, runs in seconds: the modified metric with TF-IDF word counts instead of Sentence-BERT, so no model is downloaded. Not a paper setting.",
+    "METRIC": "modified", "EMBEDDING": "tfidf"
+  }
+}

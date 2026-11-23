@@ -1,9 +1,0 @@
-{
-  "_comment": "Boolean baseline: Boolean matrix factorisation of the user-permission matrix.",
-  "extends": "base.json",
-  "BASELINE": "boolean",
-  "BOOLEAN_THRESHOLD": 0.8,
-  "BOOLEAN_BONUS": 1.0,
-  "BOOLEAN_PENALTY": 1.0,
-  "MAX_ROLES": 200
-}

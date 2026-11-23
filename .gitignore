@@ -26,9 +26,6 @@ secrets.toml
 # --- Local run outputs (released runs go in data/synthetic/) ---
 outputs/
 Experiment_Results/
-# files the notebooks write next to themselves
-notebooks/**/test.csv
-notebooks/**/upa.csv
 
 # --- Editors / OS ---
 .vs/
@@ -37,8 +34,3 @@ notebooks/**/upa.csv
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# --- Private working notes (never publish) ---
-CLAUDE.md
-Claude outputs/
-Semester Reports/

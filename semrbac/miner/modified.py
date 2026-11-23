@@ -2,7 +2,8 @@
 ================================================================================
 modified.py  -  the "modified metric" (semantic-aware role selection)
 
-The same code as notebooks/ModifiedMetrics/MM_sbert.ipynb. MM_glove,
+The same code as
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert.ipynb. MM_glove,
 MM_fasttext, MM_word2vec and MM_sbert_hierarchy use the same functions; only
 the embedding differs (see semrbac/miner/embeddings/).
 

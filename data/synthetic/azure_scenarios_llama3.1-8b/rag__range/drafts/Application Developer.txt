@@ -1,0 +1,10 @@
+Create application registrations.
+Create application policies.
+Create and manage application provisioning synchronization jobs and schema.
+Create all types of applications.
+Create application role assignments.
+Manage application provisioning secrets and credentials.
+Read policies of applications.
+Update policies of applications.
+Update application role assignments of users.
+Grant consent for any permission to any application.

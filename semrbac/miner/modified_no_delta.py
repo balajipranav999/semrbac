@@ -2,7 +2,8 @@
 ================================================================================
 modified_no_delta.py  -  the "modified metric" without a coverage target
 
-The same code as notebooks/ModifiedMetrics/MM_sbert_experiments.ipynb.
+The same code as
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert_experiments.ipynb.
 
 Same score as modified.py (alpha * new coverage + (1 - alpha) * cohesion), but
 there is no delta: selection goes on until the best candidate adds 1 pair or

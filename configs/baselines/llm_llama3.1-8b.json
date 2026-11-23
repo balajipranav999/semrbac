@@ -1,9 +1,0 @@
-{
-  "_comment": "LLM baseline with a local model (Ollama): roles from permission descriptions only. Run 'ollama pull llama3.1:8b' first.",
-  "extends": "base.json",
-  "BASELINE": "llm",
-  "LLM_BACKEND": "ollama",
-  "LLM_MODEL": "llama3.1:8b",
-  "LLM_TEMPERATURE": 0.0,
-  "LLM_SEED": 42
-}

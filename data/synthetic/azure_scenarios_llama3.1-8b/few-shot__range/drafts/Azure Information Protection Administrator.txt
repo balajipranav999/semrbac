@@ -1,0 +1,14 @@
+Configure Azure Information Protection policies
+Manage Azure Information Protection labels
+Configure Azure Information Protection templates
+Assign Azure Information Protection policies to users and groups
+Monitor Azure Information Protection usage and analytics
+Configure Azure Information Protection data loss prevention (DLP) policies
+Manage Azure Information Protection sensitive information types
+Configure Azure Information Protection protected data storage locations
+Read and configure Azure Information Protection settings in the Microsoft 365 admin center
+Manage Azure Information Protection user and group assignments
+Configure Azure Information Protection data classification policies
+Configure Azure Information Protection encryption settings
+Monitor Azure Information Protection audit logs
+Configure Azure Information Protection protected email settings

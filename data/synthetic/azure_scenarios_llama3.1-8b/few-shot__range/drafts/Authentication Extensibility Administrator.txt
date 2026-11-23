@@ -1,0 +1,15 @@
+Create custom authentication extensions
+Read and manage existing custom authentication extensions
+Update custom authentication extension properties
+Delete custom authentication extensions
+Configure custom authentication extension settings
+Manage custom authentication extension permissions
+Create and manage custom authentication extension policies
+Read and configure authentication extension settings in Azure Active Directory
+Update authentication extension settings in Azure Active Directory
+Delete authentication extension settings in Azure Active Directory
+Configure authentication extension settings for sign-in and sign-up experiences
+Read and manage authentication extension logs
+Update authentication extension logging settings
+Delete authentication extension logs
+Configure authentication extension security settings

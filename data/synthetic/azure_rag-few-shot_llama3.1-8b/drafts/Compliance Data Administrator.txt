@@ -1,9 +1,0 @@
-Create and manage compliance content in Microsoft Entra ID
-Read and update standard properties of authorization policy
-Manage all aspects of Office 365 Compliance Manager
-Read and configure Azure Service Health
-Create and manage Azure support tickets
-Read basic properties on all resources in the Microsoft 365 admin center
-Read analytics reports of content understanding in Microsoft 365 admin center
-Manage topic visibility of knowledge network in Microsoft 365 admin center
-Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps

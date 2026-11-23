@@ -6,9 +6,9 @@ SemRBAC demo (Streamlit). Needs no API key and no model download.
     streamlit run demo/app.py
 
 Three tabs:
-  1. Score a role catalogue  the annotator on Azure, AWS or your own CSV
-  2. Mine roles              semantic miner vs the syntactic and Boolean baselines (Azure)
-  3. Generated roles         browse the saved LLM generator run in data/synthetic/
+  1. Review a role catalogue  the annotator on Azure, AWS or your own CSV
+  2. Mine roles               modified vs unmodified metric, compared with Azure's own roles
+  3. Generated roles          browse the saved generator runs in data/synthetic/
 ================================================================================
 """
 
@@ -24,12 +24,11 @@ if REPO_ROOT not in sys.path:
     sys.path.insert(0, REPO_ROOT)
 
 from semrbac import annotate                                                  # noqa: E402
-from semrbac.baselines.boolean import mine_boolean                                    # noqa: E402
-from semrbac.baselines.syntactic import mine_syntactic                        # noqa: E402
 from semrbac.data import (DATA_DIR, PERMISSION_COLUMNS, load_permissions,     # noqa: E402
                           load_role_descriptions)
-from semrbac.evaluate.report import evaluate_roles, summary_row, user_permissions  # noqa: E402
-from semrbac.miner import embeddings, modified, unmodified                    # noqa: E402
+from semrbac.evaluate.report import evaluate_roles, summary_row               # noqa: E402
+from semrbac.baselines import unmodified                                       # noqa: E402
+from semrbac.miner import embeddings, modified                                 # noqa: E402
 from semrbac.miner.common import load_data                                    # noqa: E402
 
 DATASETS = {
@@ -43,9 +42,9 @@ st.set_page_config(page_title="SemRBAC demo", layout="wide")
 st.title("SemRBAC demo")
 st.caption("Semantically-aware role mining, role annotation and role generation. "
            "This demo uses TF-IDF vectors, so it runs anywhere without a model download; "
-           "the paper uses SBERT.")
+           "the full setting uses Sentence-BERT.")
 
-tab_annotate, tab_mine, tab_generated = st.tabs(["1. Score a role catalogue", "2. Mine roles", "3. Generated roles"])
+tab_annotate, tab_mine, tab_generated = st.tabs(["1. Review a role catalogue", "2. Mine roles", "3. Generated roles"])
 
 
 # =============================================================================
@@ -107,7 +106,7 @@ with tab_annotate:
 
 
 # =============================================================================
-# 2. MINER VS BASELINES
+# 2. MINER: MODIFIED VS UNMODIFIED METRIC, COMPARED WITH AZURE ROLES
 # =============================================================================
 
 @st.cache_data(show_spinner=False)
@@ -116,26 +115,28 @@ def compare_methods(k: int, delta: float) -> pd.DataFrame:
     perm_assign_df, PD, UPA = load_data(os.path.join(DATA_DIR, "azure", "Azure_Permission_Assignment.csv"),
                                         os.path.join(DATA_DIR, "azure", "Azure_User_Assignment.csv"))
     vectors = embeddings.generate_permission_vectors(PD)
-    user_perms = user_permissions(UPA)
     rows = []
-    for name, roles, assignment in [
+    for name, roles in [
         ("Semantic miner, modified metric (standard)",
-         modified.semantic_role_miner(UPA, PD, num_clusters=k, deltal=delta), None),
+         modified.semantic_role_miner(UPA, PD, num_clusters=k, deltal=delta)),
         ("Semantic miner, modified metric (global)",
-         modified.semantic_role_miner_global(UPA, PD, num_clusters=k, deltal=delta), None),
+         modified.semantic_role_miner_global(UPA, PD, num_clusters=k, deltal=delta)),
         ("Semantic miner, unmodified metric (standard)",
-         unmodified.semantic_role_miner(UPA, PD, num_clusters=k, deltal=delta), None),
-        ("Syntactic baseline", mine_syntactic(user_perms, delta), None),
-        ("Boolean baseline", *mine_boolean(user_perms)),
+         unmodified.semantic_role_miner(UPA, PD, num_clusters=k, deltal=delta)),
+        ("Semantic miner, unmodified metric (global)",
+         unmodified.semantic_role_miner_global(UPA, PD, num_clusters=k, deltal=delta)),
+        ("Azure roles (ground truth)",
+         perm_assign_df.groupby('Role')['Permission'].apply(frozenset).tolist()),
     ]:
-        numbers, _, _ = evaluate_roles(UPA, perm_assign_df, roles, vectors, assignment, name)
+        numbers, _, _ = evaluate_roles(UPA, perm_assign_df, roles, vectors, name)
         rows.append({"method": name, **summary_row(numbers)})
     return pd.DataFrame(rows)
 
 
 with tab_mine:
     st.write("Mines roles from the Azure user assignments (671 users) and "
-             "compares the semantic miner with two baselines that ignore what permissions mean. Higher cohesion = "
+             "compares the modified (semantic) metric with the unmodified (coverage-only) metric and with "
+             "Azure's own roles, as in the original experiments. Higher cohesion = "
              "roles whose permissions belong together. A single-permission role counts as cohesion 1.0; "
              "cohesion_mean_multi_perm leaves those roles out.")
     c1, c2 = st.columns(2)
@@ -144,7 +145,6 @@ with tab_mine:
     if st.button("Mine roles"):
         with st.spinner("Mining (this can take a few minutes)..."):
             st.dataframe(compare_methods(k, delta), width="stretch", hide_index=True)
-        st.caption("LLM baselines need an LLM and are not run here; see `python -m semrbac.baselines`.")
 
 
 # =============================================================================
@@ -153,7 +153,9 @@ with tab_mine:
 
 with tab_generated:
     synthetic = os.path.join(DATA_DIR, "synthetic")
-    runs = sorted(d for d in os.listdir(synthetic) if os.path.isdir(os.path.join(synthetic, d)))
+    runs = sorted(os.path.relpath(folder, synthetic).replace(os.sep, "/")
+                  for folder, _, files in os.walk(synthetic)
+                  if any(f.startswith("validation_results") and f.endswith(".json") for f in files))
     run = st.selectbox("Saved generator run", runs)
     run_dir = os.path.join(synthetic, run)
     results_file = next(f for f in os.listdir(run_dir) if f.startswith("validation_results") and f.endswith(".json"))

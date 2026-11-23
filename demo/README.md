@@ -7,13 +7,13 @@ pip install -r demo/requirements.txt
 streamlit run demo/app.py
 ```
 
-| Tab | What it does |
+| Tab | Purpose |
 |---|---|
-| 1. Score a role catalogue | Runs the annotator on Azure, AWS or an uploaded CSV and lists the roles to review |
-| 2. Mine roles | Semantic miner (standard and global) vs the syntactic and Boolean baselines on the Azure user data |
-| 3. Generated roles | Browses the saved LLM generator run in `data/synthetic/` |
+| 1. Review a role catalogue | Runs the role annotator on Azure, AWS or an uploaded CSV and lists the roles to review |
+| 2. Mine roles | Semantic miner (standard and global), modified vs unmodified metric, compared with Azure's own roles, on the Azure user data |
+| 3. Generated roles | Browses the saved generator runs in `data/synthetic/azure_scenarios_llama3.1-8b/` (one per prompting strategy) |
 
-To start in seconds, the demo uses a download-free vectoriser instead of Sentence-BERT. Its mining tab runs the semantic miner (`semrbac/miner/`) with the K and delta you choose. For the paper's setting, run `python -m semrbac.miner --config configs/miner/modified_sbert.json`.
+To start in seconds, the demo uses a download-free vectoriser instead of Sentence-BERT. Its mining tab runs the semantic miner (`semrbac/miner/`) with the K and delta you choose. For the full setting with Sentence-BERT, run `python -m semrbac.miner --run modified_sbert`.
 
 ## Hosted demos
 

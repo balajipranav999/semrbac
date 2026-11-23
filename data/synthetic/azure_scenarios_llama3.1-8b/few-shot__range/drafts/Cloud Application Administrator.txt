@@ -1,0 +1,13 @@
+Create and manage app registrations
+Create and manage enterprise apps
+Read and configure app permissions
+Read and configure API permissions
+Read and configure authentication methods
+Read and configure authorization policies
+Read and configure conditional access policies
+Read and configure enterprise app permissions
+Read and configure service principal permissions
+Create and manage API connections
+Create and manage API subscriptions
+Read and configure API subscriptions
+Read and configure API usage

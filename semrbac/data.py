@@ -4,11 +4,11 @@ data.py  -  shared helpers
 
 Small shared helpers:
 
-  1. Settings      JSON config files (configs/**.json) -> settings object
+  1. Settings      base class of every component's Config; named runs from configs/<component>.json
   2. CSV readers   role catalogues for the annotator (any platform: Azure, AWS, ...)
   3. embed_texts   description text -> vectors, for the annotator
 
-The miner, the baselines and the evaluation do NOT load data here: they use
+The miner and the evaluation do NOT load data here: they use
 semrbac.miner.common.load_data and generate_permission_vectors in
 semrbac.miner.embeddings.
 
@@ -30,6 +30,7 @@ import pandas as pd
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DATA_DIR = os.path.join(REPO_ROOT, "data")
 AZURE_DIR = os.path.join(DATA_DIR, "azure")
+CONFIG_DIR = os.path.join(REPO_ROOT, "configs")
 # Fresh runs write here (git-ignored).
 OUTPUT_ROOT = os.environ.get("SEMRBAC_OUTPUT_DIR", os.path.join(REPO_ROOT, "outputs"))
 
@@ -37,44 +38,42 @@ EMBEDDING_BACKENDS = ("sbert", "gensim", "tfidf")
 
 
 # =============================================================================
-# 1. SETTINGS FROM JSON CONFIG FILES
+# 1. SETTINGS AND NAMED RUNS
 # =============================================================================
 
 class Settings:
     """Base class for the settings of every component.
 
-    Subclasses set their defaults in __init__ (UPPERCASE attributes) and may
-    override validate(). A JSON file then overrides any default:
+    Each component has a Config class (UPPERCASE attributes = settings, with the
+    paper's values as defaults) and one JSON file of named runs,
+    configs/<component>.json. A run is a name, a one-line "about", and the
+    settings that differ from the defaults:
 
-      * keys are attribute names, e.g. "NUM_CLUSTERS"
-      * "extends": "base.json" loads another file first
-      * keys starting with "_" are comments
-      * relative paths in *_FILE / *_DIR keys are resolved from the repository root
-      * the run is named after the file (CONFIG_NAME)
+        "modified_glove": {"about": "...", "EMBEDDING": "glove"}
+
+    The command line takes run names (--run modified_glove); the results go to
+    OUTPUT_DIR/<run name>/, with every setting used saved as config.json.
     """
     COMPONENT = "settings"
 
-    def load_json(self, path):
-        path = path if os.path.isabs(path) else os.path.join(REPO_ROOT, path)
-        self._apply(path)
-        self.CONFIG_NAME = os.path.splitext(os.path.basename(path))[0]
-        self.validate()
+    def update(self, **values):
+        """Sets settings by name; a misspelt name stops with an error."""
+        for key, value in values.items():
+            if not hasattr(self, key):
+                raise KeyError(f"Unknown {self.COMPONENT} setting '{key}'")
+            setattr(self, key, value)
         return self
 
-    def _apply(self, path):
-        with open(path, encoding="utf-8") as f:
-            values = json.load(f)
-        parent = values.pop("extends", None)
-        if parent:
-            self._apply(os.path.join(os.path.dirname(path), parent))
-        for key, value in values.items():
-            if key.startswith("_"):
-                continue
-            if not hasattr(self, key):
-                raise KeyError(f"Unknown {self.COMPONENT} setting '{key}' in {path}")
-            if isinstance(value, str) and key.endswith(("_FILE", "_DIR")) and not os.path.isabs(value):
-                value = os.path.join(REPO_ROOT, value)
-            setattr(self, key, value)
+    @classmethod
+    def for_run(cls, runs, name):
+        """The settings of one named run, checked."""
+        if name not in runs:
+            raise KeyError(f"Unknown {cls.COMPONENT} run '{name}'; choose from: {', '.join(runs)}")
+        settings = {k: v for k, v in runs[name].items() if k != "about"}
+        config = cls().update(**settings)
+        config.RUN_NAME = name
+        config.validate()
+        return config
 
     def validate(self):
         """Fails early with a clear message instead of deep inside a run."""
@@ -82,6 +81,38 @@ class Settings:
     def to_dict(self):
         """All settings, for saving next to the results."""
         return {k: v for k, v in vars(self).items() if k.isupper()}
+
+
+def load_runs(component):
+    """The named runs in configs/<component>.json.
+
+    Keys starting with "_" are notes for the reader. Relative paths in *_FILE and
+    *_DIR settings are resolved from the repository root.
+    """
+    path = os.path.join(CONFIG_DIR, f"{component}.json")
+    with open(path, encoding="utf-8") as f:
+        raw = json.load(f)
+    runs = {}
+    for name, run in raw.items():
+        if name.startswith("_"):
+            continue
+        if not run.get("about"):
+            raise ValueError(f"Run '{name}' in {path} needs an \"about\" line")
+        runs[name] = {k: (os.path.join(REPO_ROOT, v)
+                          if isinstance(v, str) and k.endswith(("_FILE", "_DIR")) and not os.path.isabs(v) else v)
+                      for k, v in run.items()}
+    return runs
+
+
+def run_names(runs, requested):
+    """Expands ["all"] to every run name; keeps the given order otherwise."""
+    return list(runs) if requested == ["all"] else requested
+
+
+def list_runs(runs):
+    width = max(len(name) for name in runs)
+    for name, run in runs.items():
+        print(f"  {name:<{width}}  {run['about']}")
 
 
 def check_files_exist(*paths):

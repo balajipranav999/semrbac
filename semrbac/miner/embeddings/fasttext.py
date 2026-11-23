@@ -1,5 +1,6 @@
 """
-FastText embedding, as in notebooks/ModifiedMetrics/MM_fasttext.ipynb (same in
+FastText embedding, as in
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_fasttext.ipynb (same in
 UM_fasttext). As in the notebook, the model is loaded when this file is
 imported (first run downloads it).
 """

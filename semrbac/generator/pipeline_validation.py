@@ -1,299 +1,156 @@
 """
 ================================================================================
-pipeline_validation.py
+pipeline_validation.py  -  validation pipeline (the only step that reads the ground truth)
 
-Contains the ValidationPipeline class. This pipeline runs *after* the
-NamespacePipeline. Its job is to validate the final, standardized
-permission map against the ground truth.
+Compares a generated role map (JSON {role: [permissions]}) with the real
+role-permission file (GROUND_TRUTH_FILE). Works for the LLM output or any role
+map you bring.
 
-1.  Loads the ground truth role map.
-2.  Loads the final generated (standardized) role map.
-3.  Filters for roles common to both datasets.
-4.  Performs 1-to-1 semantic validation (Hungarian algorithm) for each role.
-5.  Calculates advanced statistical metrics (JSD, Jaccard, Reuse) on the
-    *entire dataset*.
-6.  Saves all results to the validation JSON file.
+  1. Keep the roles present in both files.
+  2. Per role: embed both permission lists with Sentence-BERT, compare every
+     pair by cosine similarity, and pick the one-to-one pairing with the highest
+     total similarity (Hungarian method).
+       alignment score = mean similarity of the pairs
+       precision       = pairs / generated permissions
+       recall          = pairs / real permissions
+     Precision and recall above only compare list lengths. The match scores
+     count a pair only if its similarity is at least MATCH_THRESHOLD:
+       match precision = good pairs / generated permissions
+       match recall    = good pairs / real permissions
+       match F1        = harmonic mean of the two (0 if no good pair)
+  3. Over all roles: keyword Jaccard (top TF-IDF words), Jensen-Shannon
+     divergence of the word distributions, and permission reuse
+     (assignments / distinct permissions).
 ================================================================================
 """
 
-import pandas as pd
 import numpy as np
-import json
+import pandas as pd
 from scipy.optimize import linear_sum_assignment
-from sentence_transformers import util
-from sklearn.feature_extraction.text import TfidfVectorizer, CountVectorizer
 from scipy.spatial.distance import jensenshannon
+from sentence_transformers import util
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, CountVectorizer, TfidfVectorizer
 
-# Import the data loading utilities
-from utils_data import load_ground_truth_roles, load_generated_roles
+from utils_data import load_role_map, load_role_permissions, save_json
+
+STOP_WORDS = sorted(ENGLISH_STOP_WORDS)
 
 
 class ValidationPipeline:
-    """
-    Runs the end-to-end validation process on the *final standardized output*.
-    """
 
-    def __init__(self, config, sbert_model):
+    def __init__(self, config, sbert_model, generated_file, results_file, label="generated", log=print):
         self.config = config
         self.sbert_model = sbert_model
-        self.ground_truth_roles = {}
-        self.generated_roles = {}
-        self.common_roles = {}  # Filtered map of {role: {gt: [], gen: []}}
-        self.detailed_results = {}
-        self.summary_metrics = {}
-        self.advanced_metrics = {}
-        print("ValidationPipeline initialized.")
+        self.generated_file = generated_file
+        self.results_file = results_file
+        self.label = label
+        self.log = log
 
-    def run(self):
-        """Executes the full validation pipeline."""
-        print(f"\n=== STARTING VALIDATION PIPELINE ===")
+    def run(self, ground_truth=None):
+        """-> results dict (also saved to results_file), or None if no role can be compared."""
+        self.log(f"--- Validating '{self.label}' against {self.config.GROUND_TRUTH_FILE} ---")
+        ground_truth = ground_truth or load_role_permissions(self.config.GROUND_TRUTH_FILE)
+        generated = load_role_map(self.generated_file)
 
-        # 1. Load both datasets
-        self.ground_truth_roles = load_ground_truth_roles(
-            self.config.ROLES_DESCRIPTION_FILE,
-            self.config.PERMISSION_ASSIGNMENT_FILE
-        )
-        self.generated_roles = load_generated_roles(
-            self.config.FINAL_ROLE_PERMISSION_MAP_FILE
-        )
-
-        if not self.ground_truth_roles or not self.generated_roles:
-            print("!! ERROR: Could not load ground truth or generated roles. Aborting validation.")
+        common = {}
+        for role, perms in generated.items():
+            gen = [str(p) for p in perms if p and pd.notna(p)]
+            real = ground_truth.get(role, [])
+            if gen and real:
+                common[role] = {"gen": gen, "gt": real}
+        missing = sorted(set(generated) - set(ground_truth))
+        if missing:
+            self.log(f"  -> {len(missing)} generated roles have no ground truth and are skipped: {missing[:5]}")
+        if not common:
+            self.log("!! No role appears in both the generated map and the ground truth.")
             return None
 
-        # 2. Filter to common roles
-        self._filter_common_roles()
-        if not self.common_roles:
-            print("!! ERROR: No roles are common to both ground truth and generated files. Aborting.")
-            return None
+        detailed = {}
+        for role, data in common.items():
+            res = self.match_role(data["gen"], data["gt"])
+            detailed[role] = {**res["metrics"],
+                              "Predicted Count": len(data["gen"]),
+                              "Ground Truth Count": len(data["gt"]),
+                              "Matched Pairs": res["matched_pairs"],
+                              "Unmatched Predictions": res["unmatched_predictions"],
+                              "Unmatched Ground Truth": res["unmatched_ground_truth"]}
 
-        print(f"  -> Found {len(self.common_roles)} roles common to both datasets for validation.")
-
-        # 3. Run detailed 1-to-1 validation for each common role
-        for role_name, data in self.common_roles.items():
-            print(f"  -> Validating role: {role_name}")
-            role_results = self._validate_role_one_to_one(
-                data['gen'],
-                data['gt']
-            )
-            self.detailed_results[role_name] = {
-                **role_results['metrics'],
-                "Predicted Count": len(data['gen']),
-                "Ground Truth Count": len(data['gt']),
-                "Matched Pairs": role_results['matched_pairs'],
-                "Unmatched Predictions": role_results['unmatched_predictions'],
-                "Unmatched Ground Truth": role_results['unmatched_ground_truth']
-            }
-
-        # 4. Calculate and print summary metrics (Averages)
-        self._calculate_summary_metrics()
-
-        # 5. Calculate advanced statistical metrics (JSD, Jaccard, Reuse)
-        self.advanced_metrics = self._calculate_advanced_metrics()
-
-        # 6. Save all results to a single JSON
-        final_output = {
-            "summary_metrics": self.summary_metrics,
-            "advanced_metrics": self.advanced_metrics,
-            "detailed_results_by_role": self.detailed_results
+        table = pd.DataFrame(detailed).T
+        summary = {
+            "roles_compared": len(common),
+            "roles_without_ground_truth": len(missing),
+            "avg_alignment_score": float(table["alignment_score"].mean()),
+            "avg_precision": float(table["precision"].mean()),
+            "avg_recall": float(table["recall"].mean()),
+            "match_threshold": self.config.MATCH_THRESHOLD,
+            "avg_match_precision": float(table["match_precision"].mean()),
+            "avg_match_recall": float(table["match_recall"].mean()),
+            "avg_match_f1": float(table["match_f1"].mean()),
+            "avg_predicted_count": float(table["Predicted Count"].mean()),
+            "avg_ground_truth_count": float(table["Ground Truth Count"].mean()),
         }
+        results = {"method": self.label,
+                   "generated_file": self.generated_file,
+                   "ground_truth_file": self.config.GROUND_TRUTH_FILE,
+                   "summary_metrics": summary,
+                   "advanced_metrics": self.corpus_metrics(common),
+                   "detailed_results_by_role": detailed}
+        save_json(self.results_file, results)
+        self.log(f"  -> alignment {summary['avg_alignment_score']:.4f}, precision {summary['avg_precision']:.2%}, "
+                 f"recall {summary['avg_recall']:.2%}, match F1 {summary['avg_match_f1']:.4f} over {len(common)} roles; "
+                 f"saved to {self.results_file}")
+        return results
 
-        with open(self.config.VALIDATION_RESULTS_JSON, 'w') as f:
-            json.dump(final_output, f, indent=4)
-        print(f"\n✅ Detailed validation and metrics saved to '{self.config.VALIDATION_RESULTS_JSON}'")
+    # -------------------------------------------------------------------------
 
-        print(f"\n=== VALIDATION PIPELINE COMPLETE ===")
-        return final_output
-
-    def _filter_common_roles(self):
-        """Finds intersection of roles and prepares a common data map."""
-        common_role_names = set(self.ground_truth_roles.keys()) & set(self.generated_roles.keys())
-
-        self.common_roles = {}
-        for name in common_role_names:
-            gt_perms = self.ground_truth_roles[name]['permissions']
-            gen_perms = self.generated_roles[name]
-
-            # Ensure lists are clean and contain only strings
-            gt_perms_clean = [str(p) for p in gt_perms if p and pd.notna(p)]
-            gen_perms_clean = [str(p) for p in gen_perms if p and pd.notna(p)]
-
-            if gt_perms_clean and gen_perms_clean:
-                self.common_roles[name] = {
-                    "gt": gt_perms_clean,
-                    "gen": gen_perms_clean
-                }
-
-    def _validate_role_one_to_one(self, predicted_perms, ground_truth_perms):
-        """Compares permissions using Optimal Assignment (Hungarian algorithm)."""
-        # Note: predicted_perms and ground_truth_perms are already filtered, non-empty lists
-
-        gt_embeddings = self.sbert_model.encode(ground_truth_perms, convert_to_tensor=True)
-        pred_embeddings = self.sbert_model.encode(predicted_perms, convert_to_tensor=True)
-
-        similarity_matrix = util.pytorch_cos_sim(pred_embeddings, gt_embeddings).cpu().numpy()
-
-        # We want to MAXIMIZE similarity, but linear_sum_assignment MINIMIZES cost.
-        # So, cost = 1 - similarity.
-        cost_matrix = 1 - similarity_matrix
-
-        row_ind, col_ind = linear_sum_assignment(cost_matrix)
-
-        num_pairs_found = len(row_ind)
-        matched_similarities = similarity_matrix[row_ind, col_ind]
-
-        # Alignment score is the average similarity of the optimal matches
-        alignment_score = float(matched_similarities.mean()) if num_pairs_found > 0 else 0.0
-
-        # Precision = (Matched Pairs) / (Total Predicted)
-        precision = float(num_pairs_found / len(predicted_perms))
-
-        # Recall = (Matched Pairs) / (Total Ground Truth)
-        recall = float(num_pairs_found / len(ground_truth_perms))
-
-        matched_pairs = []
-        unmatched_pred_indices = set(range(len(predicted_perms))) - set(row_ind)
-        unmatched_gt_indices = set(range(len(ground_truth_perms))) - set(col_ind)
-
-        for r, c in zip(row_ind, col_ind):
-            matched_pairs.append({
-                "predicted": predicted_perms[r],
-                "ground_truth": ground_truth_perms[c],
-                "similarity": float(similarity_matrix[r, c])
-            })
-
-        unmatched_predictions = [predicted_perms[i] for i in unmatched_pred_indices]
-        unmatched_ground_truth = [ground_truth_perms[i] for i in unmatched_gt_indices]
-
+    def match_role(self, predicted, real):
+        """One-to-one optimal matching (Hungarian method) on cosine similarity."""
+        sim = util.pytorch_cos_sim(self.sbert_model.encode(predicted, convert_to_tensor=True),
+                                   self.sbert_model.encode(real, convert_to_tensor=True)).cpu().numpy()
+        rows, cols = linear_sum_assignment(1 - sim)
+        pairs = [{"predicted": predicted[r], "ground_truth": real[c], "similarity": float(sim[r, c])}
+                 for r, c in zip(rows, cols)]
+        matched_rows, matched_cols = set(rows), set(cols)
+        good = int((sim[rows, cols] >= self.config.MATCH_THRESHOLD).sum()) if len(rows) else 0
+        match_p, match_r = good / len(predicted), good / len(real)
         return {
-            "metrics": {"alignment_score": alignment_score, "precision": precision, "recall": recall},
-            "matched_pairs": matched_pairs,
-            "unmatched_predictions": unmatched_predictions,
-            "unmatched_ground_truth": unmatched_ground_truth
+            "metrics": {"alignment_score": float(sim[rows, cols].mean()) if len(rows) else 0.0,
+                        "precision": len(rows) / len(predicted),
+                        "recall": len(rows) / len(real),
+                        "match_precision": match_p,
+                        "match_recall": match_r,
+                        "match_f1": 2 * match_p * match_r / (match_p + match_r) if good else 0.0},
+            "matched_pairs": pairs,
+            "unmatched_predictions": [p for i, p in enumerate(predicted) if i not in matched_rows],
+            "unmatched_ground_truth": [p for i, p in enumerate(real) if i not in matched_cols],
         }
 
-    def _calculate_summary_metrics(self):
-        """Calculates and prints average metrics from the detailed results."""
-        if not self.detailed_results:
-            print("  -> No detailed results to summarize.")
-            return
+    def corpus_metrics(self, common):
+        real_all = [p for d in common.values() for p in d["gt"]]
+        gen_all = [p for d in common.values() for p in d["gen"]]
 
-        summary_df = pd.DataFrame.from_records(
-            [{"Role Name": role, **res} for role, res in self.detailed_results.items()]
-        )
+        def keywords(texts):
+            vec = TfidfVectorizer(stop_words=STOP_WORDS, max_features=self.config.TOP_N_KEYWORDS)
+            vec.fit(texts)
+            return set(vec.get_feature_names_out())
 
-        self.summary_metrics = {
-            "avg_alignment_score": summary_df['alignment_score'].mean(),
-            "avg_precision": summary_df['precision'].mean(),
-            "avg_recall": summary_df['recall'].mean()
-        }
+        k_real, k_gen = keywords(real_all), keywords(gen_all)
+        keyword_jaccard = len(k_real & k_gen) / len(k_real | k_gen) if k_real | k_gen else 0.0
 
-        print("\n--- Averages Across All Roles (Detailed) ---")
-        print(f"Average Alignment Score: {self.summary_metrics['avg_alignment_score']:.4f}")
-        print(f"Average Precision: {self.summary_metrics['avg_precision']:.2%}")
-        print(f"Average Recall: {self.summary_metrics['avg_recall']:.2%}")
+        counts = CountVectorizer(stop_words=STOP_WORDS).fit(real_all + gen_all)
+        p = np.asarray(counts.transform(real_all).sum(axis=0)).ravel() + 1e-10
+        q = np.asarray(counts.transform(gen_all).sum(axis=0)).ravel() + 1e-10
+        js_divergence = float(jensenshannon(p / p.sum(), q / q.sum()) ** 2)
 
-    def _calculate_advanced_metrics(self):
-        """Calculates JSD, Jaccard, and Reuse metrics."""
-        print("\n--- Calculating Advanced Metrics ---")
+        def reuse(key):
+            total = sum(len(d[key]) for d in common.values())
+            unique = len({x for d in common.values() for x in d[key]})
+            return (total / unique if unique else 0.0), total, unique
 
-        # 1. Prepare flat lists of all permissions
-        all_gt_permissions = [perm for role in self.common_roles.values() for perm in role['gt']]
-        all_gen_permissions = [perm for role in self.common_roles.values() for perm in role['gen']]
-
-        if not all_gt_permissions or not all_gen_permissions:
-            print("!! ERROR: No valid permissions found. Skipping advanced metrics.")
-            return {}
-
-        # 2. Metric 1: Keyword Distribution (Jaccard)
-        gt_keywords = self._get_top_n_keywords(all_gt_permissions)
-        gen_keywords = self._get_top_n_keywords(all_gen_permissions)
-        keyword_jaccard = self._calculate_jaccard_index(gt_keywords, gen_keywords)
-        print(f"  -> Jaccard Index of Top Keywords: {keyword_jaccard:.4f}")
-
-        # 3. Metric 2: Jensen-Shannon Divergence (JSD)
-        jsd_score = self._calculate_js_divergence(all_gt_permissions, all_gen_permissions)
-        print(f"  -> Jensen-Shannon Divergence: {jsd_score:.4f}")
-
-        # 4. Metric 3: Permission Reuse Rate
-        gt_reuse_map = {role: data['gt'] for role, data in self.common_roles.items()}
-        gen_reuse_map = {role: data['gen'] for role, data in self.common_roles.items()}
-
-        gt_reuse, gt_total, gt_unique = self._calculate_permission_reuse(gt_reuse_map)
-        gen_reuse, gen_total, gen_unique = self._calculate_permission_reuse(gen_reuse_map)
-
-        print("  Ground Truth:")
-        print(f"    -> Total Assignments: {gt_total}")
-        print(f"    -> Unique Permissions: {gt_unique}")
-        print(f"    -> Reuse Rate: {gt_reuse:.4f}")
-        print("  Generated Dataset:")
-        print(f"    -> Total Assignments: {gen_total}")
-        print(f"    -> Unique Permissions: {gen_unique}")
-        print(f"    -> Reuse Rate: {gen_reuse:.4f}")
-
-        return {
-            "keyword_jaccard": keyword_jaccard,
-            "js_divergence": jsd_score,
-            "ground_truth_total_assignments": gt_total,
-            "ground_truth_unique_permissions": gt_unique,
-            "ground_truth_reuse": gt_reuse,
-            "generated_total_assignments": gen_total,
-            "generated_unique_permissions": gen_unique,
-            "generated_reuse": gen_reuse
-        }
-
-    # --- Advanced Metrics Helper Functions ---
-
-    def _get_top_n_keywords(self, permission_texts):
-        """Extracts top N TF-IDF keywords from a list of permission texts."""
-        vectorizer = TfidfVectorizer(
-            stop_words=self.config.STOP_WORDS,
-            max_features=self.config.TOP_N_KEYWORDS
-        )
-        vectorizer.fit(permission_texts)
-        return set(vectorizer.get_feature_names_out())
-
-    def _calculate_jaccard_index(self, set1, set2):
-        """Calculates the Jaccard Index between two sets."""
-        intersection = len(set1.intersection(set2))
-        union = len(set1.union(set2))
-        return intersection / union if union > 0 else 0
-
-    def _calculate_js_divergence(self, texts1, texts2):
-        """Calculates the Jensen-Shannon Divergence between word distributions."""
-        try:
-            all_texts = texts1 + texts2
-            vectorizer = CountVectorizer(stop_words=self.config.STOP_WORDS)
-            vectorizer.fit(all_texts)
-
-            counts1 = vectorizer.transform(texts1).sum(axis=0)
-            counts2 = vectorizer.transform(texts2).sum(axis=0)
-
-            p = np.array(counts1).flatten() + 1e-10  # Epsilon for stability
-            q = np.array(counts2).flatten() + 1e-10
-            p = p / p.sum()
-            q = q / q.sum()
-
-            jsd = jensenshannon(p, q)
-            return jsd ** 2  # Return divergence, not distance
-        except Exception as e:
-            print(f"  -> WARNING: Could not calculate JSD: {e}")
-            return 0.0
-
-    def _calculate_permission_reuse(self, role_permission_map):
-        """Calculates the permission reuse rate."""
-        all_assignments = []
-        unique_permissions = set()
-
-        for role, permissions in role_permission_map.items():
-            all_assignments.extend(permissions)
-            unique_permissions.update(permissions)
-
-        total_assignments = len(all_assignments)
-        num_unique_permissions = len(unique_permissions)
-
-        if num_unique_permissions == 0:
-            return 0, 0, 0  # Avoid division by zero
-
-        reuse_rate = total_assignments / num_unique_permissions
-        return reuse_rate, total_assignments, num_unique_permissions
+        gt_reuse, gt_total, gt_unique = reuse("gt")
+        gen_reuse, gen_total, gen_unique = reuse("gen")
+        return {"keyword_jaccard": keyword_jaccard, "js_divergence": js_divergence,
+                "ground_truth_total_assignments": gt_total, "ground_truth_unique_permissions": gt_unique,
+                "ground_truth_reuse": gt_reuse,
+                "generated_total_assignments": gen_total, "generated_unique_permissions": gen_unique,
+                "generated_reuse": gen_reuse}

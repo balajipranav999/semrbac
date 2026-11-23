@@ -1,0 +1,26 @@
+{
+  "config": "llm_with_upa",
+  "baseline": "llm_with_upa",
+  "roles": 49,
+  "original_assignments": 35505,
+  "covered_assignments": 14132,
+  "coverage_pct": 39.8,
+  "jaccard_mean": 0.2831,
+  "jaccard_bands": {
+    "Low": 32,
+    "Medium": 14,
+    "High": 3
+  },
+  "cohesion_mean": 0.5593,
+  "extra": {
+    "cohesion_mean_without_single_permission_roles": 0.4733,
+    "checks": {
+      "single_permission_roles": 8,
+      "roles_without_holders": 22,
+      "roles_with_one_holder": 5,
+      "mean_role_size": 20.0,
+      "mean_holders": 37.76
+    }
+  },
+  "seconds": 2439.43
+}

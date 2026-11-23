@@ -1,3 +1,0 @@
-Create and manage trust framework policies in Azure Active Directory B2C
-Read and configure custom policies in Azure Active Directory B2C
-Establish direct federation with external identity providers, change the directory schema, change all user-facing content (HTML, CSS, JavaScript), change the requirements to complete an authentication, create new users, send user data to external systems including full migrations, and edit all user information including sensitive fields like passwords and phone numbers in Azure Active Directory B2C

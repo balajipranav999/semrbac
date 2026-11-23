@@ -1,0 +1,15 @@
+Configure Conditional Access policies
+Read and manage Conditional Access reports
+Create and manage Conditional Access sessions
+Update the access packages property on Conditional Access policies
+Configure Conditional Access application exclusions
+Read and manage Conditional Access user sessions
+Configure Conditional Access authentication methods
+Update the session controls property on Conditional Access policies
+Configure Conditional Access access reviews
+Read and manage Conditional Access policy assignments
+Create and manage Conditional Access access packages
+Configure Conditional Access session controls
+Update the policy settings property on Conditional Access policies
+Read and manage Conditional Access access reviews
+Configure Conditional Access authentication flows

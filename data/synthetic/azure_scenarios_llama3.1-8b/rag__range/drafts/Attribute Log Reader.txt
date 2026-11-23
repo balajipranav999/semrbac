@@ -1,0 +1,9 @@
+Read audit logs related to custom security attributes
+Read all properties of custom security attribute definitions
+Read custom security attribute values for users
+Read all custom security attributes in the synchronization schema
+Read custom security attribute values for devices
+Read custom security attribute values for service principals
+Read custom security attribute values for Microsoft Entra managed identities
+Read all properties in the Security and Compliance centers
+Read all properties for Cloud app security

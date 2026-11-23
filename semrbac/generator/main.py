@@ -1,121 +1,123 @@
 """
 ================================================================================
-main.py
+main.py  -  command line for the role generator
 
-This is the main entry point for the entire pipeline.
+    python semrbac/generator/main.py              generate, then validate
+    python semrbac/generator/main.py generate     generation only (reads no real permissions)
+    python semrbac/generator/main.py validate     validate the saved role maps
+    python semrbac/generator/main.py validate --generated my_roles.json
+    python semrbac/generator/main.py build-kb     (re)build the knowledge base
 
-It orchestrates the new sequential workflow:
-1.  Initializes all shared components (Config, SBERT model, RAG data).
-2.  Runs the NamespacePipeline to build the canonical permission map.
-3.  Runs the ValidationPipeline to test the map against the ground truth.
-4.  Runs the ReportGenerator to create a PDF of the validation results.
+Settings are in config.py. Everything is written to outputs/generator/.
+The functions below are also used by app.py and test.py.
 ================================================================================
 """
 
-import numpy as np
-import torch
-import json
+import argparse
 import os
-from sentence_transformers import SentenceTransformer
 
-# Import all our custom modules
-from config import config  # Import the pre-initialized config object
-from utils_data import load_ground_truth_roles
-from llm_generator import LLMGenerator
-from pipeline_namespace import NamespacePipeline
-from pipeline_validation import ValidationPipeline
-from report_generator import ReportGenerator
-import knowledge_base_builder
+from config import config
+from utils_data import (ground_truth_counts, knowledge_base_exists, load_knowledge_base, load_role_counts,
+                        load_role_descriptions, load_role_permissions)
+
+
+def load_sbert(cfg, log=print):
+    from sentence_transformers import SentenceTransformer
+    log(f"Loading Sentence-BERT model '{cfg.SBERT_MODEL_NAME}'...")
+    return SentenceTransformer(cfg.SBERT_MODEL_NAME)
+
+
+def load_or_build_knowledge_base(cfg, sbert_model, log=print):
+    if not knowledge_base_exists(cfg):
+        import knowledge_base_builder
+        log("Knowledge base not found; building it.")
+        knowledge_base_builder.build(cfg, sbert_model, log)
+    entries, embeddings = load_knowledge_base(cfg.KNOWLEDGE_BASE_CHUNKS, cfg.KNOWLEDGE_BASE_EMBEDDINGS)
+    log(f"Knowledge base: {len(entries)} entries")
+    return entries, embeddings
+
+
+def permission_counts(cfg, log=print):
+    """{role: number of permissions} for PERMISSION_COUNT_MODE "per-role"; None for the other modes."""
+    if cfg.PERMISSION_COUNT_MODE != "per-role":
+        return None
+    if cfg.PERMISSION_COUNTS is not None:              # given directly (the web UI); the source is only recorded
+        return dict(cfg.PERMISSION_COUNTS)
+    if cfg.PERMISSION_COUNT_SOURCE == "ground-truth":
+        log("Counts per role: the number of real permissions in the ground truth (counts only).")
+        return ground_truth_counts(cfg.GROUND_TRUTH_FILE)
+    if cfg.PERMISSION_COUNT_SOURCE == "roles-file":
+        counts = load_role_counts(cfg.ROLES_FILE)
+        if not counts:
+            raise ValueError("PERMISSION_COUNT_SOURCE 'roles-file' needs a count column in ROLES_FILE "
+                             "(e.g. role,description,count).")
+        return counts
+    return {}
+
+
+def run_generation(cfg, sbert_model, roles=None, log=print, progress=None, api_key=None):
+    """Generation pipeline. api_key overrides the provider's environment variable.
+    -> {role: [permissions]}."""
+    from llm_generator import LLMGenerator
+    from pipeline_generation import GenerationPipeline
+
+    cfg.validate()
+    roles = roles or load_role_descriptions(cfg.ROLES_FILE)
+    counts = permission_counts(cfg, log)
+    if counts is not None:
+        cfg.PERMISSION_COUNTS = {r: counts[r] for r in roles if r in counts}   # recorded with the settings
+    examples = load_role_permissions(cfg.EXAMPLES_FILE) if cfg.uses_examples else None
+    kb_entries, kb_embeddings = (None, None)
+    if cfg.uses_knowledge_base:
+        kb_entries, kb_embeddings = load_or_build_knowledge_base(cfg, sbert_model, log)
+
+    generator = LLMGenerator(cfg, sbert_model, examples=examples, role_descriptions=roles,
+                             kb_entries=kb_entries, kb_embeddings=kb_embeddings, log=log, api_key=api_key,
+                             counts=counts)
+    generator.connect()
+    return GenerationPipeline(cfg, sbert_model, generator, roles, log).run(progress)
+
+
+def run_validation(cfg, sbert_model, generated_file=None, with_report=True, log=print):
+    """Validation pipeline for the generated role map (or generated_file). -> {label: results}."""
+    from pipeline_validation import ValidationPipeline
+    from report_generator import ReportGenerator
+
+    ground_truth = load_role_permissions(cfg.GROUND_TRUTH_FILE)
+    jobs = [(generated_file or cfg.FINAL_ROLE_PERMISSION_MAP_FILE, cfg.VALIDATION_RESULTS_JSON,
+             cfg.VALIDATION_REPORT_PDF, "llm" if not generated_file else os.path.basename(generated_file))]
+
+    all_results = {}
+    for role_map_file, results_file, report_file, label in jobs:
+        if not os.path.exists(role_map_file):
+            log(f"!! {role_map_file} not found; run the generation first.")
+            continue
+        results = ValidationPipeline(cfg, sbert_model, role_map_file, results_file, label, log).run(ground_truth)
+        if results:
+            all_results[label] = results
+            if with_report:
+                ReportGenerator(cfg, sbert_model, results_file, report_file, log).create_report()
+    return all_results
 
 
 def main():
-    """
-    Main execution function.
-    """
-    print("--- STARTING AZURE ROLE GENERATION PIPELINE ---")
+    parser = argparse.ArgumentParser(description="RBAC role generator")
+    parser.add_argument("step", nargs="?", default="all", choices=["all", "generate", "validate", "build-kb"])
+    parser.add_argument("--generated", help="validate this role map (JSON {role: [permissions]}) instead")
+    args = parser.parse_args()
 
-    # --- 1. Initialization ---
-
-    print(f"Loading SBERT model: {config.SBERT_MODEL_NAME}")
-    sbert_model = SentenceTransformer(config.SBERT_MODEL_NAME)
-
-    print("Loading all ground truth roles (for examples and validation)...")
-    all_roles_data = load_ground_truth_roles(
-        config.ROLES_DESCRIPTION_FILE,
-        config.PERMISSION_ASSIGNMENT_FILE
-    )
-    if not all_roles_data:
-        print("CRITICAL ERROR: Could not load ground truth data. Exiting.")
+    sbert_model = load_sbert(config)
+    if args.step == "build-kb":
+        import knowledge_base_builder
+        knowledge_base_builder.build(config, sbert_model)
         return
-
-    kb_chunks = None
-    kb_embeddings = None
-    if 'rag' in config.GENERATION_STRATEGY:
-        print("RAG strategy selected. Checking for Knowledge Base...")
-        kb_chunks_exist = os.path.exists(config.KNOWLEDGE_BASE_CHUNKS)
-        kb_embeds_exist = os.path.exists(config.KNOWLEDGE_BASE_EMBEDDINGS)
-
-        if not kb_chunks_exist or not kb_embeds_exist:
-            print("Knowledge base not found. Building it from PDF...")
-            try:
-                knowledge_base_builder.build()
-            except Exception as e:
-                print(f"!! FATAL ERROR: Failed to build knowledge base: {e}")
-                print("  Please check 'config.py' and your PDF file. Exiting.")
-                return
-        else:
-            print("  -> Found existing knowledge base files.")
-
-        # Now, load the files (either freshly built or pre-existing)
-        try:
-            with open(config.KNOWLEDGE_BASE_CHUNKS, "r", encoding='utf-8') as f:
-                kb_chunks = json.load(f)
-
-            model_device = sbert_model.device
-            print(f"  -> SBERT model is on device: {model_device}")
-
-            kb_embeddings_cpu = np.load(config.KNOWLEDGE_BASE_EMBEDDINGS)
-            kb_embeddings = torch.from_numpy(kb_embeddings_cpu).to(model_device)
-            print(f"-> Knowledge base loaded with {len(kb_chunks)} chunks.")
-
-        except Exception as e:
-            print(f"!! FATAL ERROR: Could not load knowledge base files: {e}")
-            print("  Exiting.")
-            return
-
-
-    # --- 2. Instantiate Core Components ---
-
-    # The LLM Generator is needed by the Namespace pipeline
-    generator = LLMGenerator(
-        config,
-        sbert_model=sbert_model,
-        all_roles_data=all_roles_data,
-        kb_chunks=kb_chunks,
-        kb_embeddings=kb_embeddings
-    )
-
-    # --- 3. Run Pipeline Step 1: Build Namespace ---
-
-    ns_pipeline = NamespacePipeline(config, sbert_model, generator, all_roles_data)
-    ns_pipeline.run()
-
-    # --- 4. Run Pipeline Step 2: Validate Output ---
-
-    # The validator only needs the config and sbert model.
-    # It loads its own data from the files generated by the ns_pipeline.
-    validator = ValidationPipeline(config, sbert_model)
-    validation_results = validator.run()
-
-    # --- 5. Run Pipeline Step 3: Generate Report ---
-
-    if validation_results:
-        reporter = ReportGenerator(config, sbert_model)
-        reporter.create_report()
-    else:
-        print("!! SKIPPING REPORT: Validation pipeline did not return results.")
-
-    print("\n--- PIPELINE FINISHED ---")
+    if args.step in ("all", "generate"):
+        run_generation(config, sbert_model)
+    if args.step in ("all", "validate"):
+        for label, results in run_validation(config, sbert_model, args.generated).items():
+            s = results["summary_metrics"]
+            print(f"{label:>20}: alignment {s['avg_alignment_score']:.4f}  precision {s['avg_precision']:.2%}  "
+                  f"recall {s['avg_recall']:.2%}  ({s['roles_compared']} roles)")
 
 
 if __name__ == "__main__":

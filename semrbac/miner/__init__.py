@@ -9,16 +9,15 @@ the command line:
                         clustering, FastMiner, coverage, Jaccard, cohesion
   modified.py           "modified metric" selection     (MM_sbert / MM_glove / MM_fasttext / MM_word2vec)
   modified_no_delta.py  modified metric, no coverage target (MM_sbert_experiments)
-  unmodified.py         "unmodified metric" selection   (UM_sbert / UM_glove / UM_fasttext / UM_word2vec)
+  (the "unmodified metric" baseline, UM_*, is in semrbac/baselines/unmodified.py)
   embeddings/           generate_permission_vectors() of each notebook (+ TF-IDF for install checks)
   __init__.py   this file: metric_module()
-  config.py     settings read from configs/miner/*.json
+  config.py     settings (Config) and the paper's named runs (RUNS)
   __main__.py   command line; saves results to outputs/miner/
 
-    python -m semrbac.miner --config configs/miner/modified_sbert.json
+    python -m semrbac.miner --run modified_sbert
 
-The notebooks themselves are in notebooks/ModifiedMetrics/ and
-notebooks/UnmodifiedMetrics/.
+The notebooks themselves are in legacy/Semantic_RBAC_Project/notebooks/.
 ================================================================================
 """
 
@@ -28,7 +27,7 @@ import importlib
 METRICS = {
     "modified": "semrbac.miner.modified",
     "modified_no_delta": "semrbac.miner.modified_no_delta",
-    "unmodified": "semrbac.miner.unmodified",
+    "unmodified": "semrbac.baselines.unmodified",     # the coverage-only baseline
 }
 STRATEGIES = ("standard", "global")
 

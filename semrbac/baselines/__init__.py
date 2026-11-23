@@ -1,22 +1,26 @@
 """
 ================================================================================
-semrbac.baselines  -  methods the semantic miner is compared against
+semrbac.baselines  -  the methods the semantic role miner is compared against
 
-All of them read the same data and are scored by the same semrbac.evaluate
-code as the miner.
+  unmodified     the miner with the original, coverage-only selection rule
+                 (no language model; one run per embedding)
+  llm            a language model groups the permissions into roles from their
+                 names and descriptions only
+  llm_with_upa   as llm, plus the UPA (user-permission assignment): the sets of
+                 permissions real users hold, and the number of users holding each
 
-  syntactic.py  coverage-only delta_approx_rmp on the whole UPA: roles picked
-                only by how many user-permission pairs they cover.
-                No descriptions, no clusters.
-  boolean.py    Boolean matrix factorisation. Roles may give users permissions
-                they did not have (false positives).
-  llm.py        an LLM groups the permissions into roles from their descriptions only.
-  llm_upa.py    the same, but the LLM also sees which permission sets users hold (the UPA).
-  config.py     all settings; JSON files in configs/baselines/ override them
-  __main__.py   command line
+All roles are scored exactly like the miner's roles, against the ground truth
+(Azure's own roles).
 
-    python -m semrbac.baselines --config configs/baselines/syntactic.json
+  unmodified.py  the unmodified-metric selection (delta_approx_rmp, semantic_role_miner(_global))
+  llm.py         prompt, LLM call, answer parsing
+  config.py      settings (Config) and the runs (RUNS)
+  __main__.py    command line
+
+    python -m semrbac.baselines --run unmodified_sbert
+    python -m semrbac.baselines --run llm llm_with_upa
 ================================================================================
 """
 
-BASELINES = ("syntactic", "boolean", "llm", "llm_upa")
+LLM_BASELINES = ("llm", "llm_with_upa")
+BASELINES = ("unmodified",) + LLM_BASELINES

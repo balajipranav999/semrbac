@@ -1,0 +1,161 @@
+You are an access-control expert for Microsoft Azure.
+
+Group the permissions below into roles, the way an administrator designs roles for job functions.
+- Every role should serve one job function and hold permissions that belong together.
+- A permission may appear in more than one role. Try to use every permission at least once.
+- Use only the permission IDs listed below.
+
+PERMISSIONS (ID: name - description):
+P1: microsoft.directory/crossTenantAccessPolicy/partners/crossCloudMeetings/update - Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+P2: microsoft.directory/crossTenantAccessPolicy/partners/delete - Delete cross-tenant access policy for partners
+P3: microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/basic/update - Update basic settings of cross-tenant sync policy
+P4: microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/create - Create cross-tenant sync policy for partners
+P5: microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/standard/read - Read basic properties of cross-tenant sync policy
+P6: microsoft.directory/crossTenantAccessPolicy/partners/standard/read - Read basic properties of cross-tenant access policy for partners
+P7: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/basic/update - Update cross tenant sync policy templates for multi-tenant organization
+P8: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/resetToDefaultSettings - Reset cross tenant sync policy template for multi-tenant organization to default settings
+P9: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/standard/read - Read basic properties of cross tenant sync policy templates for multi-tenant organization
+P10: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/basic/update - Update cross tenant access policy templates for multi-tenant organization
+P11: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/resetToDefaultSettings - Reset cross tenant access policy template for multi-tenant organization to default settings
+P12: microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/standard/read - Read basic properties of cross tenant access policy templates for multi-tenant organization
+P13: microsoft.directory/crossTenantAccessPolicy/partners/tenantRestrictions/update - Update tenant restrictions of cross-tenant access policy for partners
+P14: microsoft.directory/crossTenantAccessPolicy/standard/read - Read basic properties of cross-tenant access policy
+P15: microsoft.directory/customAuthenticationExtensions/allProperties/allTasks - Create and manage custom authentication extensions
+P16: microsoft.directory/customAuthenticationExtensions/allProperties/read - Read custom authentication extensions
+P17: microsoft.directory/customSecurityAttributeAuditLogs/allProperties/read - Read audit logs related to custom secruity attributes
+P18: microsoft.directory/customSecurityAttributeDefinitions/allProperties/allTasks - Manage all aspects of custom security attribute definitions
+P19: microsoft.directory/customSecurityAttributeDefinitions/allProperties/read - Read all properties of custom security attribute definitions
+P20: microsoft.directory/deletedItems.applications/delete - Permanently delete applications, which can no longer be restored
+P21: microsoft.directory/deletedItems.applications/restore - Restore soft deleted applications to original state
+P22: microsoft.directory/deletedItems.devices/delete - Permanently delete devices, which can no longer be restored
+P23: microsoft.directory/deletedItems.devices/restore - Restore soft deleted devices to original state
+P24: microsoft.directory/deletedItems.groups/delete - Permanently delete groups, which can no longer be restored
+P25: microsoft.directory/deletedItems.groups/restore - Restore soft deleted groups to original state
+P26: microsoft.directory/deletedItems.users/restore - Restore soft deleted users to original state
+P27: microsoft.directory/deletedItems/delete - Permanently delete objects, which can no longer be restored
+P28: microsoft.directory/deletedItems/restore - Restore soft deleted objects to original state
+P29: microsoft.directory/deviceLocalCredentials/password/read - Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
+P30: microsoft.directory/deviceLocalCredentials/standard/read - Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
+P31: microsoft.directory/deviceManagementPolicies/basic/update - Update basic properties on mobile device management and mobile app management policies
+P32: microsoft.directory/deviceManagementPolicies/standard/read - Read standard properties on mobile device management and mobile app management policies
+P33: microsoft.directory/deviceRegistrationPolicy/basic/update - Update basic properties on device registration policies
+P34: microsoft.directory/deviceRegistrationPolicy/standard/read - Read standard properties on device registration policies
+P35: microsoft.directory/deviceTemplates/create - Create Internet of Things (IoT) device templates
+P36: microsoft.directory/deviceTemplates/createDeviceFromTemplate - Create IoT Device from Internet of Things (IoT) device templates
+P37: microsoft.directory/deviceTemplates/delete - Delete Internet of Things (IoT) device templates
+P38: microsoft.directory/deviceTemplates/deviceInstances/read - Read device instances from Internet of Things (IoT) device links
+P39: microsoft.directory/deviceTemplates/owners/read - Read owners on Internet of Things (IoT) device templates
+P40: microsoft.directory/deviceTemplates/owners/update - Update owners on Internet of Things (IoT) device templates
+P41: microsoft.directory/devices/allProperties/allTasks - Create and delete devices, and read and update all properties
+P42: microsoft.directory/devices/allProperties/read - Read all properties of devices
+P43: microsoft.directory/devices/basic/update - Update basic properties on devices
+P44: microsoft.directory/devices/create - Create devices (enroll in Microsoft Entra ID)
+P45: microsoft.directory/devices/customSecurityAttributes/read - Read custom security attribute values for devices
+P46: microsoft.directory/devices/customSecurityAttributes/update - Update custom security attribute values for devices
+P47: microsoft.directory/devices/delete - Delete devices from Microsoft Entra ID
+P48: microsoft.directory/devices/disable - Disable devices in Microsoft Entra ID
+P49: microsoft.directory/devices/enable - Enable devices in Microsoft Entra ID
+P50: microsoft.directory/devices/extensionAttributeSet1/update - Update the extensionAttribute1 to extensionAttribute5 properties on devices
+P51: microsoft.directory/devices/extensionAttributeSet2/update - Update the extensionAttribute6 to extensionAttribute10 properties on devices
+P52: microsoft.directory/devices/extensionAttributeSet3/update - Update the extensionAttribute11 to extensionAttribute15 properties on devices
+P53: microsoft.directory/devices/memberOf/read - Read device memberships
+P54: microsoft.directory/devices/permissions/update - Update the alternative name property on an IoT device
+P55: microsoft.directory/devices/registeredOwners/read - Read registered owners of devices
+P56: microsoft.directory/devices/registeredOwners/update - Update registered owners of devices
+P57: microsoft.directory/devices/registeredUsers/read - Read registered users of devices
+P58: microsoft.directory/devices/registeredUsers/update - Update registered users of devices
+P59: microsoft.directory/devices/standard/read - Read basic properties on devices
+P60: microsoft.directory/directoryRoleTemplates/allProperties/allTasks - Create and delete Microsoft Entra role templates, and read and update all properties
+P61: microsoft.directory/directoryRoleTemplates/allProperties/read - Read all properties of directory role templates
+P62: microsoft.directory/directoryRoles/allProperties/allTasks - Create and delete directory roles, and read and update all properties
+P63: microsoft.directory/directoryRoles/allProperties/read - Read all properties of directory roles
+P64: microsoft.directory/directoryRoles/eligibleMembers/read - Read the eligible members of Microsoft Entra roles
+P65: microsoft.directory/directoryRoles/members/read - Read all members of Microsoft Entra roles
+P66: microsoft.directory/directoryRoles/standard/read - Read basic properties of Microsoft Entra roles
+P67: microsoft.directory/domains/allProperties/allTasks - Create and delete domains, and read and update all properties
+P68: microsoft.directory/domains/allProperties/read - Read all properties of domains
+P69: microsoft.directory/domains/federation/update - Update federation property of domains
+P70: microsoft.directory/domains/federationConfiguration/basic/update - Update basic federation configuration for domains
+P71: microsoft.directory/domains/federationConfiguration/create - Create federation configuration for domains
+P72: microsoft.directory/domains/federationConfiguration/delete - Delete federation configuration for domains
+P73: microsoft.directory/domains/federationConfiguration/standard/read - Read standard properties of federation configuration for domains
+P74: microsoft.directory/domains/standard/read - Read basic properties on domains
+P75: microsoft.directory/entitlementManagement/allProperties/allTasks - Create and delete resources, and read and update all properties in Microsoft Entra entitlement management
+P76: microsoft.directory/entitlementManagement/allProperties/read - Read all properties in Microsoft Entra entitlement management
+P77: microsoft.directory/externalUserProfiles/basic/update - Update basic properties of external user profiles in the extended directory for Teams
+P78: microsoft.directory/externalUserProfiles/delete - Delete external user profiles in the extended directory for Teams
+P79: microsoft.directory/externalUserProfiles/standard/read - Read standard properties of external user profiles in the extended directory for Teams
+P80: microsoft.directory/groupSettingTemplates/allProperties/allTasks - Create and delete group setting templates, and read and update all properties
+P81: microsoft.directory/groupSettingTemplates/allProperties/read - Read all properties of group setting templates
+P82: microsoft.directory/groupSettingTemplates/standard/read - Read basic properties on group setting templates
+P83: microsoft.directory/groupSettings/allProperties/allTasks - Create and delete group settings, and read and update all properties
+P84: microsoft.directory/groupSettings/allProperties/read - Read all properties of group settings
+P85: microsoft.directory/groupSettings/basic/update - Update basic properties on group settings
+P86: microsoft.directory/groupSettings/create - Create group settings
+P87: microsoft.directory/groupSettings/delete - Delete group settings
+P88: microsoft.directory/groupSettings/standard/read - Read basic properties on group settings
+P89: microsoft.directory/groups.security/assignedLabels/update - Update the assigned labels property on Security groups of assigned membership type, excluding role-assignable groups
+P90: microsoft.directory/groups.security/basic/update - Update basic properties on Security groups, excluding role-assignable groups
+P91: microsoft.directory/groups.security/classification/update - Update the classification property on Security groups, excluding role-assignable groups
+P92: microsoft.directory/groups.security/create - Create Security groups, excluding role-assignable groups
+P93: microsoft.directory/groups.security/createAsOwner - Create Security groups, excluding role-assignable groups. Creator is added as the first owner.
+P94: microsoft.directory/groups.security/delete - Delete Security groups, excluding role-assignable groups
+P95: microsoft.directory/groups.security/dynamicMembershipRule/update - Update the dynamic membership rule on Security groups, excluding role-assignable groups
+P96: microsoft.directory/groups.security/members/update - Update members of Security groups, excluding role-assignable groups
+P97: microsoft.directory/groups.security/owners/update - Update owners of Security groups, excluding role-assignable groups
+P98: microsoft.directory/groups.security/visibility/update - Update the visibility property on Security groups, excluding role-assignable groups
+P99: microsoft.directory/groups.unified/assignedLabels/update - Update the assigned labels property on Microsoft 365 groups of assigned membership type, excluding role-assignable groups
+P100: microsoft.directory/groups.unified/basic/update - Update basic properties on Microsoft 365 groups, excluding role-assignable groups
+P101: microsoft.directory/groups.unified/create - Create Microsoft 365 groups, excluding role-assignable groups
+P102: microsoft.directory/groups.unified/delete - Delete Microsoft 365 groups, excluding role-assignable groups
+P103: microsoft.directory/groups.unified/members/update - Update members of Microsoft 365 groups, excluding role-assignable groups
+P104: microsoft.directory/groups.unified/owners/update - Update owners of Microsoft 365 groups, excluding role-assignable groups
+P105: microsoft.directory/groups.unified/restore - Restore Microsoft 365 groups from soft-deleted container, excluding role-assignable groups
+P106: microsoft.directory/groups/allProperties/allTasks - Create and delete groups, and read and update all properties
+P107: microsoft.directory/groups/allProperties/read - Read all properties (including privileged properties) on Security groups and Microsoft 365 groups, including role-assignable groups
+P108: microsoft.directory/groups/appRoleAssignments/read - Read application role assignments of groups
+P109: microsoft.directory/groups/assignLicense - Assign product licenses to groups for group-based licensing
+P110: microsoft.directory/groups/assignedLabels/update - Update the assigned labels property on groups of assigned membership type, excluding role-assignable groups
+P111: microsoft.directory/groups/basic/update - Update basic properties on Security groups and Microsoft 365 groups, excluding role-assignable groups
+P112: microsoft.directory/groups/classification/update - Update the classification property on Security groups and Microsoft 365 groups, excluding role-assignable groups
+P113: microsoft.directory/groups/create - Create Security groups and Microsoft 365 groups, excluding role-assignable groups
+P114: microsoft.directory/groups/delete - Delete Security groups and Microsoft 365 groups, excluding role-assignable groups
+P115: microsoft.directory/groups/dynamicMembershipRule/update - Update the dynamic membership rule on Security groups and Microsoft 365 groups, excluding role-assignable groups
+P116: microsoft.directory/groups/groupType/update - Update properties that would affect the group type of Security groups and Microsoft 365 groups, excluding role-assignable groups
+P117: microsoft.directory/groups/hiddenMembers/read - Read hidden members of Security groups and Microsoft 365 groups, including role-assignable groups
+P118: microsoft.directory/groups/memberOf/read - Read the memberOf property on Security groups and Microsoft 365 groups, including role-assignable groups
+P119: microsoft.directory/groups/members/read - Read members of Security groups and Microsoft 365 groups, including role-assignable groups
+P120: microsoft.directory/groups/members/update - Update members of Security groups and Microsoft 365 groups, excluding role-assignable groups
+P121: microsoft.directory/groups/onPremWriteBack/update - Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect
+P122: microsoft.directory/groups/owners/read - Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+P123: microsoft.directory/groups/owners/update - Update owners of Security groups and Microsoft 365 groups, excluding role-assignable groups
+P124: microsoft.directory/groups/reprocessLicenseAssignment - Reprocess license assignments for group-based licensing
+P125: microsoft.directory/groups/restore - Restore groups from soft-deleted container
+P126: microsoft.directory/groups/settings/read - Read settings of groups
+P127: microsoft.directory/groups/settings/update - Update settings of groups
+P128: microsoft.directory/groups/standard/read - Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups
+P129: microsoft.directory/groups/visibility/update - Update the visibility property of Security groups and Microsoft 365 groups, excluding role-assignable groups
+P130: microsoft.directory/groupsAssignableToRoles/allProperties/update - Update role-assignable groups
+P131: microsoft.directory/groupsAssignableToRoles/assignLicense - Assign a license to role-assignable groups
+P132: microsoft.directory/groupsAssignableToRoles/create - Create role-assignable groups
+P133: microsoft.directory/groupsAssignableToRoles/delete - Delete role-assignable groups
+P134: microsoft.directory/groupsAssignableToRoles/reprocessLicenseAssignment - Reprocess license assignments to role-assignable groups
+P135: microsoft.directory/groupsAssignableToRoles/restore - Restore role-assignable groups
+P136: microsoft.directory/hybridAuthenticationPolicy/allProperties/allTasks - Manage hybrid authentication policy in Microsoft Entra ID
+P137: microsoft.directory/identityProtection/allProperties/allTasks - Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection
+P138: microsoft.directory/identityProtection/allProperties/read - Read all resources in Microsoft Entra ID Protection
+P139: microsoft.directory/identityProtection/allProperties/update - Update all resources in Microsoft Entra ID Protection
+P140: microsoft.directory/identityProviders/allProperties/allTasks - Read and configure identity providers in Azure Active Directory B2C
+P141: microsoft.directory/lifecycleWorkflows/workflows/allProperties/allTasks - Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+P142: microsoft.directory/lifecycleWorkflows/workflows/allProperties/read - Read all properties of lifecycle workflows and tasks in Microsoft Entra ID
+P143: microsoft.directory/loginOrganizationBranding/allProperties/allTasks - Create and delete loginTenantBranding, and read and update all properties
+P144: microsoft.directory/loginOrganizationBranding/allProperties/read - Read all properties for your organization's branded sign-in page
+P145: microsoft.directory/multiTenantOrganization/basic/update - Update basic properties of a multi-tenant organization
+P146: microsoft.directory/multiTenantOrganization/create - Create a multi-tenant organization
+P147: microsoft.directory/multiTenantOrganization/joinRequest/organizationDetails/update - Join a multi-tenant organization
+P148: microsoft.directory/multiTenantOrganization/joinRequest/standard/read - Read properties of a multi-tenant organization join request
+P149: microsoft.directory/multiTenantOrganization/standard/read - Read basic properties of a multi-tenant organization
+P150: microsoft.directory/multiTenantOrganization/tenants/create - Create a tenant in a multi-tenant organization
+
+Answer with JSON only, in this form:
+{"roles": [{"name": "short role name", "permissions": ["P1", "P2"]}]}

@@ -1,0 +1,110 @@
+Mined Role ID,Mined Size,Best GT Match,Jaccard Score,Coherence
+Role_1,1,Security Operator,0.0769,Low
+Role_2,1,Attribute Log Administrator,0.5,Medium
+Role_3,1,Azure DevOps Administrator,1.0,High
+Role_4,1,Azure Information Protection Administrator,0.1429,Low
+Role_5,6,Printer Technician,0.8333,High
+Role_6,1,Desktop Analytics Administrator,0.25,Low
+Role_7,1,Desktop Analytics Administrator,0.25,Low
+Role_8,17,SharePoint Administrator,0.2941,Low
+Role_9,2,Windows 365 Administrator,0.0345,Low
+Role_10,3,Billing Administrator,0.1111,Low
+Role_11,16,Identity Governance Administrator,0.3684,Medium
+Role_12,6,Directory Readers,0.0345,Low
+Role_13,8,Cloud Application Administrator,0.1333,Low
+Role_14,27,Application Administrator,0.2692,Low
+Role_15,2,Attribute Definition Administrator,0.3333,Medium
+Role_16,1,Reports Reader,0.1429,Low
+Role_17,2,Desktop Analytics Administrator,0.2,Low
+Role_18,2,Attribute Assignment Administrator,0.2,Low
+Role_19,4,B2C IEF Keyset Administrator,0.25,Low
+Role_20,1,Helpdesk Administrator,0.1111,Low
+Role_21,5,Groups Administrator,0.1071,Low
+Role_22,4,IoT Device Administrator,0.4,Medium
+Role_23,2,Cloud App Security Administrator,0.3333,Medium
+Role_24,1,Hybrid Identity Administrator,0.0167,Low
+Role_25,10,Conditional Access Administrator,0.5333,Medium
+Role_26,4,Application Administrator,0.0556,Low
+Role_27,2,Global Secure Access Administrator,0.0476,Low
+Role_28,7,Exchange Administrator,0.1034,Low
+Role_29,2,Directory Readers,0.0182,Low
+Role_30,10,Security Administrator,0.125,Low
+Role_31,10,Security Administrator,0.125,Low
+Role_32,5,Attribute Log Reader,0.2,Low
+Role_33,9,Cloud Device Administrator,0.0769,Low
+Role_34,12,IoT Device Administrator,0.375,Medium
+Role_35,19,Windows 365 Administrator,0.2703,Low
+Role_36,7,Directory Readers,0.0517,Low
+Role_37,8,External Identity Provider Administrator,0.1111,Low
+Role_38,2,Compliance Administrator,0.125,Low
+Role_39,3,Extended Directory User Administrator,0.4286,Medium
+Role_40,9,Microsoft Entra Joined Device Local Administrator,0.2222,Low
+Role_41,10,Knowledge Manager,0.4,Medium
+Role_42,7,Yammer Administrator,0.4667,Medium
+Role_43,24,Groups Administrator,0.4706,Medium
+Role_44,6,Privileged Role Administrator,0.2143,Low
+Role_45,1,Hybrid Identity Administrator,0.0167,Low
+Role_46,3,Security Operator,0.0667,Low
+Role_47,1,External Identity Provider Administrator,0.5,Medium
+Role_48,2,Lifecycle Workflows Administrator,0.25,Low
+Role_49,2,Organizational Branding Administrator,0.5,Medium
+Role_50,6,Security Administrator,0.075,Low
+Role_51,150,Global Administrator,0.1748,Low
+Role_52,43,Cloud Application Administrator,0.3038,Medium
+Role_53,29,Privileged Authentication Administrator,0.2895,Low
+Role_54,13,Security Reader,0.125,Low
+Role_55,12,Privileged Role Administrator,0.1429,Low
+Role_56,7,Directory Synchronization Accounts,0.1429,Low
+Role_57,1,Conditional Access Administrator,0.0769,Low
+Role_58,3,Privileged Role Administrator,0.0333,Low
+Role_59,3,Privileged Role Administrator,0.0333,Low
+Role_60,2,Privileged Role Administrator,0.0345,Low
+Role_61,4,Global Administrator,0.0188,Low
+Role_62,4,Tenant Creator,0.25,Low
+Role_63,8,Authentication Policy Administrator,0.4211,Medium
+Role_64,1,Reports Reader,0.1429,Low
+Role_65,14,Guest Inviter,0.3043,Medium
+Role_66,7,Microsoft Hardware Warranty Specialist,0.4444,Medium
+Role_67,9,Authentication Policy Administrator,0.4737,Medium
+Role_68,2,Dynamics 365 Administrator,0.1429,Low
+Role_69,2,Edge Administrator,0.25,Low
+Role_70,1,Power Platform Administrator,0.125,Low
+Role_71,2,Microsoft Graph Data Connect Administrator,0.125,Low
+Role_72,6,Microsoft Hardware Warranty Specialist,0.5,Medium
+Role_73,5,Insights Business Leader,0.4,Medium
+Role_74,2,Security Operator,0.0714,Low
+Role_75,2,Organizational Data Source Administrator,0.125,Low
+Role_76,3,Global Secure Access Log Reader,0.3333,Medium
+Role_77,1,Compliance Administrator,0.1429,Low
+Role_78,2,AI Administrator,0.0909,Low
+Role_79,1,Desktop Analytics Administrator,0.25,Low
+Role_80,3,Exchange Recipient Administrator,0.6667,Medium
+Role_81,2,SharePoint Embedded Administrator,0.1429,Low
+Role_82,5,Knowledge Administrator,0.2,Low
+Role_83,1,Customer LockBox Access Approver,0.5,Medium
+Role_84,2,Message Center Privacy Reader,0.6667,Medium
+Role_85,1,Microsoft 365 Migration Administrator,0.3333,Medium
+Role_86,1,Network Administrator,0.3333,Medium
+Role_87,3,Organizational Messages Approver,0.5,Medium
+Role_88,10,Attack Simulation Administrator,0.3,Low
+Role_89,1,Search Editor,0.3333,Medium
+Role_90,2,Security Operator,0.0714,Low
+Role_91,1,Kaizala Administrator,0.25,Low
+Role_92,1,Knowledge Manager,0.0909,Low
+Role_93,1,Teams Communications Support Engineer,0.1667,Low
+Role_94,1,Domain Name Administrator,0.3333,Medium
+Role_95,2,Organizational Messages Writer,0.25,Low
+Role_96,1,Office Apps Administrator,0.1429,Low
+Role_97,1,Cloud App Security Administrator,0.5,Medium
+Role_98,2,Yammer Administrator,0.0625,Low
+Role_99,4,People Administrator,0.8,High
+Role_100,2,Permissions Management Administrator,0.5,Medium
+Role_101,1,Places Administrator,1.0,High
+Role_102,2,Fabric Administrator,0.1429,Low
+Role_103,7,Teams Communications Administrator,0.2,Low
+Role_104,2,Virtual Visits Administrator,0.3333,Medium
+Role_105,2,Viva Glint Tenant Administrator,0.125,Low
+Role_106,2,Viva Goals Administrator,0.25,Low
+Role_107,2,Viva Pulse Administrator,0.1429,Low
+Role_108,1,Security Operator,0.0769,Low
+Role_109,2,Windows Update Deployment Administrator,0.5,Medium

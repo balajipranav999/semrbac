@@ -1,0 +1,15 @@
+{
+  "CONFIG_NAME": "llm",
+  "BASELINE": "llm",
+  "USERS_FILE": "data/azure/Azure_User_Assignment.csv",
+  "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
+  "LLM_BACKEND": "ollama",
+  "LLM_MODEL": "llama3.1:8b",
+  "LLM_TEMPERATURE": 0.0,
+  "LLM_SEED": 42,
+  "LLM_CONTEXT_WINDOW": 32768,
+  "PLATFORM_NAME": "",
+  "MAX_PERMISSIONS_PER_PROMPT": 150,
+  "EMBEDDING": "sbert",
+  "OUTPUT_DIR": "outputs/baselines"
+}

@@ -1,0 +1,12 @@
+Access Desktop Analytics tools and services
+View and manage Desktop Analytics dashboards
+Configure data collection for Desktop Analytics
+View and manage device inventory in Desktop Analytics
+Configure data retention policies for Desktop Analytics
+View and manage user activity in Desktop Analytics
+Configure data export and sharing for Desktop Analytics
+Manage user access to Desktop Analytics tools and services
+View and manage device health in Desktop Analytics
+Configure alert and notification settings for Desktop Analytics
+View and manage device configuration in Desktop Analytics
+Configure data processing and analytics settings for Desktop Analytics

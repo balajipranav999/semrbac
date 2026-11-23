@@ -5,7 +5,7 @@ SemRBAC: semantically-aware role mining, role annotation and role generation.
     semrbac.annotate    cohesion, purpose alignment, tiers and flags for a role catalogue
     semrbac.miner       the semantic role miner (FastMiner, delta-approx, clustering,
                         evaluation) and its command line
-    semrbac.baselines   syntactic, Boolean, LLM and LLM-with-UPA baselines
+    semrbac.baselines   the unmodified (coverage-only) metric and the LLM baselines
     semrbac.evaluate    coverage, Jaccard and cohesion for any set of roles, plus extra checks
     semrbac/generator/  the LLM role generator scripts (run as scripts, not imported)
 """

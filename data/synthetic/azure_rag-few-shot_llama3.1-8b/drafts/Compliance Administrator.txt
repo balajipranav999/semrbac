@@ -1,7 +1,0 @@
-Read all properties in Microsoft Entra entitlement management
-Manage all aspects of Office 365 Compliance Manager
-Read and configure Service Health in the Microsoft 365 admin center
-Create and manage Azure support tickets
-Read basic properties on all resources in the Microsoft 365 admin center
-Track data in the Microsoft Purview compliance portal, Microsoft 365 admin center, and Azure
-Manage compliance alerts in Microsoft Purview compliance portal

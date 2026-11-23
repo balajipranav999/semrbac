@@ -1,0 +1,18 @@
+Read directory information
+Read user information
+Read group information
+Read role information
+Read license information
+Read password information
+Read user account status
+Read group membership
+Read directory settings
+Read Azure AD configuration
+Read user attributes
+Read group attributes
+Read role assignments
+Read license assignments
+Read user account lockout status
+Read directory replication status
+Read Azure AD authentication logs
+Read Azure AD sign-in logs

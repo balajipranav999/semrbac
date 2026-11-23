@@ -1,0 +1,20 @@
+Create and manage attack simulation templates in Attack Simulator
+Create and manage attack payloads in Attack Simulator
+Read reports of attack simulation, responses, and associated training
+Create and manage all aspects of attack simulation campaigns
+Create resource policy definitions
+Create tenant governance policy templates
+Create resource policy assignments
+Create all types of applications
+Deploy and manage programs in Insights app
+Manage all aspects of Insights app
+Manage all aspects of Dynamics 365
+Manage all aspects of Microsoft Defender for Endpoint
+Manage all aspects of Azure Advanced Threat Protection
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of the Security and Compliance centers
+Manage all resources in Teams
+Manage all aspects of Microsoft Power Automate
+Manage all aspects of authorization policy
+Manage all aspects of Dynamics 365 Business Central

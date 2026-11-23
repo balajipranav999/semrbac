@@ -1,0 +1,39 @@
+You are an access-control expert for Microsoft Entra ID (Azure).
+
+Task: list the permissions that the role "Attribute Assignment Reader" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Read custom security attribute keys and values for supported Microsoft Entra objects."
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read custom security attribute values for Microsoft Entra managed identities
+- Read basic properties of Microsoft Entra roles
+- Update custom security attribute values for Microsoft Entra managed identities
+- Read all resources in Microsoft Entra ID Protection
+- Read the eligible members of Microsoft Entra roles
+- Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection
+- Read all members of Microsoft Entra roles
+- Read all properties in Microsoft Entra entitlement management
+- Manage all aspects of pass-through authentication for Microsoft Entra Connect
+- Read all properties of consent requests for applications registered with Microsoft Entra ID
+- Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
+- Read all properties of access reviews of application role assignments in Microsoft Entra ID
+- Update basic properties in Microsoft Entra roles
+- Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
+- Read all properties of admin consent request policies in Microsoft Entra ID
+- Create policies in Microsoft Entra ID
+- Manage hybrid authentication policy in Microsoft Entra ID
+- Read all properties of Agent Registry in Microsoft Entra ID
+- Read all aspects of Entra Permissions Management
+- Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+- Update all resources in Microsoft Entra ID Protection
+- Create and delete Microsoft Entra role templates, and read and update all properties
+- Read all properties of access reviews for Microsoft Entra role assignments
+- Enable devices in Microsoft Entra ID
+- Read standard properties in Microsoft 365 Security and Compliance Center
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 5 and 20 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

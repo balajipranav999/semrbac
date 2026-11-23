@@ -1,122 +1,139 @@
 """
 ================================================================================
-utils_data.py
+utils_data.py  -  reading the input files, the knowledge base and LLM replies
 
-Contains helper functions for loading data, processing text, and RAG retrieval.
-These are shared utilities used by the different pipelines.
+Column names are matched case-insensitively, so CSVs from any platform work:
+  roles file           role name, description[, count]  (first two columns if unnamed)
+  role-permission file role, [permission id], description (examples and ground truth)
 ================================================================================
 """
 
+import json
 import os
 import re
-import json
+
+import numpy as np
 import pandas as pd
-import torch
-from sentence_transformers import SentenceTransformer, util
+
+ROLE_COLUMNS = ("role", "role name", "rolename", "role_name")
+ROLE_TEXT_COLUMNS = ("description", "role_description", "role description")
+PERMISSION_TEXT_COLUMNS = ("description", "permission description", "permission_description")
+COUNT_COLUMNS = ("count", "permissions", "permission count", "permission_count", "number of permissions",
+                 "num_permissions", "n_permissions")
 
 
-def load_ground_truth_roles(desc_filepath, perm_filepath):
-    """
-    Loads and merges the two CSV files to create a structured dictionary of roles.
-
-    Returns:
-        A dictionary in the format:
-        {
-            "Role Name": {
-                "description": "Role description...",
-                "permissions": ["Permission 1", "Permission 2", ...]
-            },
-            ...
-        }
-    """
-    if not os.path.exists(desc_filepath) or not os.path.exists(perm_filepath):
-        print(f"Error: One or both ground truth files not found.")
-        print(f"Checked for '{desc_filepath}' and '{perm_filepath}'")
-        return None
-    try:
-        desc_df = pd.read_csv(desc_filepath)
-        perm_df = pd.read_csv(perm_filepath)
-
-        # Clean column names
-        desc_df.columns = ['Role Name', 'Description'] + desc_df.columns[2:].tolist()
-        perm_df.columns = ['Role Name', 'Permission ID', 'Permission Description']
-
-        perm_df.dropna(subset=['Permission Description'], inplace=True)
-
-        # Group permissions by Role Name
-        permissions_grouped = perm_df.groupby('Role Name')['Permission Description'].apply(list).reset_index()
-
-        # Merge descriptions and permissions
-        merged_df = pd.merge(desc_df[['Role Name', 'Description']], permissions_grouped, on='Role Name', how='inner')
-
-        roles = {}
-        for _, row in merged_df.iterrows():
-            roles[row['Role Name']] = {
-                "description": row['Description'],
-                "permissions": row['Permission Description']
-            }
-
-        print(f"Loaded {len(roles)} ground truth roles.")
-        return roles
-    except Exception as e:
-        print(f"An unexpected error occurred while loading ground truth data: {e}")
-        return None
+def _column(df, candidates, default_index):
+    lower = {str(c).lower().strip(): c for c in df.columns}
+    for name in candidates:
+        if name in lower:
+            return lower[name]
+    return df.columns[default_index]
 
 
-def load_generated_roles(filepath):
-    """
-    Loads the generated role-permission map from a JSON file.
-
-    Returns:
-        A dictionary in the format:
-        {
-            "Role Name": ["Permission 1", "Permission 2", ...],
-            ...
-        }
-    """
-    if not os.path.exists(filepath):
-        print(f"Error: Generated PA file not found at '{filepath}'.");
-        return None
-    try:
-        with open(filepath, 'r', encoding='utf-8') as f:
-            generated_roles = json.load(f)
-        print(f"Loaded {len(generated_roles)} generated roles from '{filepath}'.")
-        return generated_roles
-    except Exception as e:
-        print(f"An unexpected error occurred while loading generated data: {e}");
-        return None
+def load_role_descriptions(path):
+    """Roles file -> {role name: description}, in file order."""
+    df = pd.read_csv(path)
+    role_col = _column(df, ROLE_COLUMNS, 0)
+    text_col = _column(df, ROLE_TEXT_COLUMNS, 1)
+    df = df[[role_col, text_col]].dropna()
+    return {str(r).strip(): str(d).strip() for r, d in zip(df[role_col], df[text_col])}
 
 
-def find_relevant_context(query, chunks, chunk_embeddings, model, top_k=5):
-    """
-    Finds the top_k most relevant chunks from the knowledge base using
-    semantic search.
-    """
-    query_embedding = model.encode(query, convert_to_tensor=True)
-    cos_scores = util.pytorch_cos_sim(query_embedding, chunk_embeddings)[0]
+def load_role_counts(path):
+    """Roles file -> {role name: number of permissions} from its count column; {} if it has none."""
+    df = pd.read_csv(path)
+    lower = {str(c).lower().strip(): c for c in df.columns}
+    count_col = next((lower[name] for name in COUNT_COLUMNS if name in lower), None)
+    if count_col is None:
+        return {}
+    role_col = _column(df, ROLE_COLUMNS, 0)
+    counts = pd.to_numeric(df[count_col], errors="coerce")
+    return {str(r).strip(): int(n) for r, n in zip(df[role_col], counts) if pd.notna(n) and n > 0}
 
-    # Get top_k results
-    top_results = torch.topk(cos_scores, k=min(top_k, len(chunks)))
 
-    return [chunks[i] for i in top_results.indices]
+def ground_truth_counts(path):
+    """Role-permission file -> {role name: number of permissions}. Only the counts are read."""
+    return {role: len(perms) for role, perms in load_role_permissions(path).items()}
+
+
+def load_role_permissions(path):
+    """Role-permission file -> {role name: [permission description, ...]}.
+    The description column is used because the generator writes descriptions."""
+    df = pd.read_csv(path)
+    role_col = _column(df, ROLE_COLUMNS, 0)
+    text_col = _column(df, PERMISSION_TEXT_COLUMNS, -1)
+    df = df[[role_col, text_col]].dropna()
+    roles = {}
+    for role, text in zip(df[role_col], df[text_col]):
+        roles.setdefault(str(role).strip(), []).append(str(text).strip())
+    return roles
+
+
+def load_role_map(path):
+    """Generated role map (JSON {role: [permissions]})."""
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_json(path, obj):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2, ensure_ascii=False, default=str)
+
+
+def safe_filename(name):
+    return re.sub(r'[<>:"/\\|?*]+', "_", name).strip() or "role"
+
+
+# =============================================================================
+# KNOWLEDGE BASE
+# =============================================================================
+
+def load_knowledge_base(chunks_file, embeddings_file):
+    """-> (entries, embeddings). Entries are {"name", "text"}; plain strings from
+    older knowledge bases are accepted too."""
+    with open(chunks_file, encoding="utf-8") as f:
+        entries = json.load(f)
+    entries = [e if isinstance(e, dict) else {"name": None, "text": str(e)} for e in entries]
+    embeddings = np.load(embeddings_file)
+    if len(entries) != len(embeddings):
+        raise ValueError("Knowledge base chunks and embeddings have different lengths; rebuild it.")
+    return entries, embeddings
+
+
+def knowledge_base_exists(config):
+    return os.path.exists(config.KNOWLEDGE_BASE_CHUNKS) and os.path.exists(config.KNOWLEDGE_BASE_EMBEDDINGS)
+
+
+def top_k_entries(query, entries, embeddings, model, k):
+    """The k entries whose embedding is closest (cosine) to the query; with scores."""
+    query_vec = np.asarray(model.encode([query]))[0]
+    matrix = np.asarray(embeddings)
+    sims = matrix @ query_vec / (np.linalg.norm(matrix, axis=1) * np.linalg.norm(query_vec) + 1e-12)
+    order = np.argsort(-sims)[:k]
+    return [(entries[i], float(sims[i])) for i in order]
+
+
+def entry_line(entry):
+    return f"{entry['name']}: {entry['text']}" if entry.get("name") else entry["text"]
+
+
+# =============================================================================
+# LLM REPLIES
+# =============================================================================
+
+CHATTER = ("here are", "here is", "based on", "note:", "these permissions", "generated permissions",
+           "permissions:", "i hope", "let me know")
 
 
 def clean_llm_response(content):
-    """
-    Cleans the raw LLM string output into a clean list of permissions.
-    """
-    # Remove potential "think" blocks from LLMs that use them
-    content = re.sub(r"<think>.*?</think>\n?", "", content, flags=re.DOTALL).strip()
-
-    predicted_permissions = []
-    for line in content.split('\n'):
-        # Strip whitespace, then remove list markers ('-', '*', '1.', etc.)
-        cleaned_line = line.strip().lstrip('-* ').lstrip('123456789. ').strip()
-
-        # Filter out empty lines or common LLM chatter
-        if cleaned_line and not any(phrase in cleaned_line for phrase in [
-            "Generated Permissions:", "Here", "Based", "Note:", "These permissions"
-        ]):
-            predicted_permissions.append(cleaned_line)
-
-    return predicted_permissions
+    """Model reply -> list of permissions, one per line, without list markers or chatter."""
+    content = re.sub(r"<think>.*?</think>\s*", "", content, flags=re.DOTALL)
+    permissions = []
+    for line in content.splitlines():
+        line = re.sub(r"^\s*(?:[-*\u2022]|\d+[.)])\s*", "", line).strip().strip("*").strip()
+        if not line or any(line.lower().startswith(c) for c in CHATTER):
+            continue
+        if line not in permissions:
+            permissions.append(line)
+    return permissions

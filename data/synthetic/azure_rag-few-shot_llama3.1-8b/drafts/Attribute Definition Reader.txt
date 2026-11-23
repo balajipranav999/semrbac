@@ -1,2 +1,0 @@
-Read all properties of custom security attribute definitions
-Read the definition of custom security attributes

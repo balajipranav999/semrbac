@@ -1,0 +1,13 @@
+Create and manage authentication methods policy for the entire tenant
+Configure tenant-wide multi-factor authentication (MFA) settings
+Create and manage password protection policy for the tenant
+Configure verifiable credentials settings for the tenant
+Create and manage custom authentication extensions
+Update authentication methods for users
+Read configuration required to create and manage verifiable credentials
+Create configuration required to create and manage verifiable credentials
+Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions
+Manage hybrid authentication policy in Microsoft Entra ID
+Configure pass-through authentication for Microsoft Entra Connect
+Update basic settings of cross-tenant access policy
+Create tenant governance policy templates
