@@ -3,32 +3,23 @@ checks.py  -  sanity checks on a set of roles
 
   single-permission roles  roles with exactly one permission (cohesion gives
                            them 1.0, which raises the average)
-  holder counts            how many users get each role; a role nobody gets is
-                           dead weight, a role only one user gets is barely a role
+  holder counts            the number of users holding all of each role's permissions (the
+                           same rule coverage uses); a role nobody holds is dead
+                           weight, a role only one user holds is barely a role
 """
 
-from typing import Dict, List, Optional, Set
-
-from semrbac.evaluate.coverage import Assignment, assign_roles
+from typing import Dict, List, Set
 
 Role = frozenset
 
 
-def holder_counts(user_perms: Dict[str, Set[str]], roles: List[Role],
-                  assignment: Optional[Assignment] = None) -> List[int]:
-    """Number of users assigned to each role (same order as `roles`)."""
-    if assignment is None:
-        assignment = assign_roles(user_perms, roles)
-    counts = [0] * len(roles)
-    for idx in assignment.values():
-        for i in idx:
-            counts[i] += 1
-    return counts
+def holder_counts(user_perms: Dict[str, Set[str]], roles: List[Role]) -> List[int]:
+    """Number of users holding every permission of each role (same order as `roles`)."""
+    return [sum(1 for perms in user_perms.values() if r and r <= perms) for r in roles]
 
 
-def role_checks(user_perms: Dict[str, Set[str]], roles: List[Role],
-                assignment: Optional[Assignment] = None) -> dict:
-    holders = holder_counts(user_perms, roles, assignment)
+def role_checks(user_perms: Dict[str, Set[str]], roles: List[Role]) -> dict:
+    holders = holder_counts(user_perms, roles)
     sizes = [len(r) for r in roles]
     return {
         "single_permission_roles": sum(1 for s in sizes if s == 1),

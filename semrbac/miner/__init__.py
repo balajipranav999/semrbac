@@ -7,18 +7,22 @@ the command line:
 
   common.py             shared by all notebooks: data loading (Phase 0), K-Means
                         clustering, FastMiner, coverage, Jaccard, cohesion
-  modified.py           "modified metric" selection     (MM_sbert / MM_glove / MM_fasttext / MM_word2vec)
-  modified_no_delta.py  modified metric, no coverage target (MM_sbert_experiments)
-  unmodified.py         "unmodified metric" selection   (UM_sbert / UM_glove / UM_fasttext / UM_word2vec)
-  embeddings/           generate_permission_vectors() of each notebook (+ TF-IDF for install checks)
+  modified.py           metric 1, "modified" (proposed): coverage + cohesion
+                        (MM_sbert / MM_glove / MM_fasttext / MM_word2vec)
+  modified_no_delta.py  metric 2, modified without a coverage target (MM_sbert_experiments)
+  unmodified.py         metric 3, "unmodified" (baseline): coverage only
+                        (UM_sbert / UM_glove / UM_fasttext / UM_word2vec)
+  embeddings/           generate_permission_vectors() of each notebook: sbert, glove,
+                        fasttext, word2vec (+ tfidf for install checks)
   __init__.py   this file: metric_module()
-  config.py     settings read from configs/miner/*.json
+  config.py     settings (Config) and the paper's named runs (RUNS)
   __main__.py   command line; saves results to outputs/miner/
 
-    python -m semrbac.miner --config configs/miner/modified_sbert.json
+    python -m semrbac.miner --run modified_sbert modified_glove modified_fasttext modified_word2vec
+    python -m semrbac.miner --run unmodified_sbert unmodified_glove unmodified_fasttext unmodified_word2vec
+    python -m semrbac.miner --run modified_sbert_no_delta
 
-The notebooks themselves are in notebooks/ModifiedMetrics/ and
-notebooks/UnmodifiedMetrics/.
+The notebooks themselves are in legacy/Semantic_RBAC_Project/notebooks/.
 ================================================================================
 """
 

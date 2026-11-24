@@ -1,0 +1,11 @@
+Create application registrations
+Create application policies
+Create application role assignments
+Create and manage application provisioning synchronization jobs and schema
+Create all types of applications
+Read provisioning settings associated with the application object
+Update appRoles on single-directory applications
+Update basic properties on device registration policies
+Update audience on single-directory applications
+Update policies of applications
+Update application role assignments of users

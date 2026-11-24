@@ -14,7 +14,7 @@ authors = [{ name = "The SemRBAC Authors" }]
 keywords = ["RBAC", "role mining", "access control", "semantic similarity", "large language models"]
 
 # Exact versions, so every install gets the environment the tests were run with.
-# Core: enough for the Boolean and syntactic baselines, the annotator, the tests and install checks.
+# Core: enough for the annotator, evaluation, the tests and install checks.
 dependencies = [
     "numpy==2.5.5",
     "pandas==3.1.1",
@@ -29,7 +29,7 @@ embeddings = [
     "torch==2.14.0",
     "gensim==4.4.0",
 ]
-# LLM and LLM-with-UPA baselines.
+# LLM back-ends (Ollama, OpenAI) for the role generator.
 llm = [
     "ollama==0.6.3",
     "openai==3.52.0",

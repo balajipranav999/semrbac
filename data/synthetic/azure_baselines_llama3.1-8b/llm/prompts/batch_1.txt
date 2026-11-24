@@ -1,0 +1,161 @@
+You are an access-control expert for Microsoft Azure.
+
+Group the permissions below into roles, the way an administrator designs roles for job functions.
+- Every role should serve one job function and hold permissions that belong together.
+- A permission may appear in more than one role. Try to use every permission at least once.
+- Use only the permission IDs listed below.
+
+PERMISSIONS (ID: name - description):
+P1: microsoft.azure.advancedThreatProtection/allEntities/allTasks - Manage all aspects of Azure Advanced Threat Protection
+P2: microsoft.azure.customSecurityAttributeDiagnosticSettings/allEntities/allProperties/allTasks - Configure all aspects of custom security attributes diagnostic settings
+P3: microsoft.azure.devOps/allEntities/allTasks - Read and configure Azure DevOps
+P4: microsoft.azure.informationProtection/allEntities/allTasks - Manage all aspects of Azure Information Protection
+P5: microsoft.azure.print/allEntities/allProperties/allTasks - Create and delete printers and connectors, and read and update all properties in Microsoft Print
+P6: microsoft.azure.print/connectors/allProperties/read - Read all properties of connectors in Microsoft Print
+P7: microsoft.azure.print/printers/allProperties/read - Read all properties of printers in Microsoft Print
+P8: microsoft.azure.print/printers/basic/update - Update basic properties of printers in Microsoft Print
+P9: microsoft.azure.print/printers/register - Register printers in Microsoft Print
+P10: microsoft.azure.print/printers/unregister - Unregister printers in Microsoft Print
+P11: microsoft.azure.serviceHealth/allEntities/allTasks - Read and configure Azure Service Health
+P12: microsoft.azure.supportTickets/allEntities/allTasks - Create and manage Azure support tickets
+P13: microsoft.backup/allEntities/allProperties/allTasks - Manage all aspects of Microsoft 365 Backup
+P14: microsoft.backup/allEntities/allProperties/read - Read all aspects of Microsoft 365 Backup
+P15: microsoft.backup/exchangeProtectionPolicies/allProperties/allTasks - Create and manage Exchange Online protection policy in Microsoft 365 Backup
+P16: microsoft.backup/exchangeRestoreSessions/allProperties/allTasks - Read and configure restore session for Exchange Online in Microsoft 365 Backup
+P17: microsoft.backup/oneDriveForBusinessProtectionPolicies/allProperties/allTasks - Create and manage OneDrive protection policy in Microsoft 365 Backup
+P18: microsoft.backup/oneDriveForBusinessRestoreSessions/allProperties/allTasks - Read and configure restore session for OneDrive in Microsoft 365 Backup
+P19: microsoft.backup/restorePoints/sites/allProperties/allTasks - Manage all restore points associated with selected SharePoint sites in M365 Backup
+P20: microsoft.backup/restorePoints/userDrives/allProperties/allTasks - Manage all restore points associated with selected OneDrive accounts in M365 Backup
+P21: microsoft.backup/restorePoints/userMailboxes/allProperties/allTasks - Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
+P22: microsoft.backup/sharePointProtectionPolicies/allProperties/allTasks - Create and manage SharePoint protection policy in Microsoft 365 Backup
+P23: microsoft.backup/sharePointRestoreSessions/allProperties/allTasks - Read and configure restore session for SharePoint in Microsoft 365 Backup
+P24: microsoft.backup/siteProtectionUnits/allProperties/allTasks - Manage sites added to SharePoint protection policy in Microsoft 365 Backup
+P25: microsoft.backup/siteRestoreArtifacts/allProperties/allTasks - Manage sites added to restore session for SharePoint in Microsoft 365 Backup
+P26: microsoft.backup/userDriveProtectionUnits/allProperties/allTasks - Manage accounts added to OneDrive protection policy in Microsoft 365 Backup
+P27: microsoft.backup/userDriveRestoreArtifacts/allProperties/allTasks - Manage accounts added to restore session for OneDrive in Microsoft 365 Backup
+P28: microsoft.backup/userMailboxProtectionUnits/allProperties/allTasks - Manage mailboxes added to Exchange Online protection policy in Microsoft 365 Backup
+P29: microsoft.backup/userMailboxRestoreArtifacts/allProperties/allTasks - Manage mailboxes added to restore session for Exchange Online in Microsoft 365 Backup
+P30: microsoft.cloudPC/allEntities/allProperties/allTasks - Manage all aspects of Windows 365
+P31: microsoft.cloudPC/allEntities/allProperties/read - Read all aspects of Windows 365
+P32: microsoft.commerce.billing/allEntities/allProperties/allTasks - Manage all aspects of Office 365 billing
+P33: microsoft.commerce.billing/allEntities/allProperties/read - Read all resources of Office 365 billing
+P34: microsoft.commerce.billing/purchases/standard/read - Read purchase services in Microsoft 365 admin center.
+P35: microsoft.directory/accessReviews/allProperties/allTasks - Create and delete access reviews, and read and update all properties of access reviews in Microsoft Entra ID
+P36: microsoft.directory/accessReviews/allProperties/read - Read all properties of access reviews
+P37: microsoft.directory/accessReviews/definitions.applications/allProperties/allTasks - Manage access reviews of application role assignments in Microsoft Entra ID
+P38: microsoft.directory/accessReviews/definitions.applications/allProperties/read - Read all properties of access reviews of application role assignments in Microsoft Entra ID
+P39: microsoft.directory/accessReviews/definitions.directoryRoles/allProperties/allTasks - Manage access reviews for Microsoft Entra role assignments
+P40: microsoft.directory/accessReviews/definitions.directoryRoles/allProperties/read - Read all properties of access reviews for Microsoft Entra role assignments
+P41: microsoft.directory/accessReviews/definitions.entitlementManagement/allProperties/allTasks - Manage access reviews for access package assignments in entitlement management
+P42: microsoft.directory/accessReviews/definitions.groups/allProperties/read - Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups.
+P43: microsoft.directory/accessReviews/definitions.groups/allProperties/update - Update all properties of access reviews for membership in Security and Microsoft 365 groups, excluding role-assignable groups.
+P44: microsoft.directory/accessReviews/definitions.groups/create - Create access reviews for membership in Security and Microsoft 365 groups.
+P45: microsoft.directory/accessReviews/definitions.groups/delete - Delete access reviews for membership in Security and Microsoft 365 groups.
+P46: microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/allProperties/update - Update all properties of access reviews for membership in groups that are assignable to Microsoft Entra roles
+P47: microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/create - Create access reviews for membership in groups that are assignable to Microsoft Entra roles
+P48: microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/delete - Delete access reviews for membership in groups that are assignable to Microsoft Entra roles
+P49: microsoft.directory/accessReviews/definitions/allProperties/allTasks - Manage access reviews of all reviewable resources in Microsoft Entra ID
+P50: microsoft.directory/accessReviews/definitions/allProperties/read - Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+P51: microsoft.directory/adminConsentRequestPolicy/allProperties/allTasks - Manage admin consent request policies in Microsoft Entra ID
+P52: microsoft.directory/adminConsentRequestPolicy/allProperties/read - Read all properties of admin consent request policies in Microsoft Entra ID
+P53: microsoft.directory/administrativeUnits/allProperties/allTasks - Create and manage administrative units (including members)
+P54: microsoft.directory/administrativeUnits/allProperties/read - Read all properties of administrative units, including members
+P55: microsoft.directory/administrativeUnits/members/read - Read members of administrative units
+P56: microsoft.directory/administrativeUnits/standard/read - Read basic properties on administrative units
+P57: microsoft.directory/appConsent/appConsentRequests/allProperties/read - Read all properties of consent requests for applications registered with Microsoft Entra ID
+P58: microsoft.directory/applicationPolicies/basic/update - Update standard properties of application policies
+P59: microsoft.directory/applicationPolicies/create - Create application policies
+P60: microsoft.directory/applicationPolicies/delete - Delete application policies
+P61: microsoft.directory/applicationPolicies/owners/read - Read owners on application policies
+P62: microsoft.directory/applicationPolicies/owners/update - Update the owner property of application policies
+P63: microsoft.directory/applicationPolicies/policyAppliedTo/read - Read application policies applied to objects list
+P64: microsoft.directory/applicationPolicies/standard/read - Read standard properties of application policies
+P65: microsoft.directory/applicationTemplates/instantiate - Instantiate gallery applications from application templates
+P66: microsoft.directory/applications/allProperties/allTasks - Create and delete applications, and read and update all properties
+P67: microsoft.directory/applications/allProperties/read - Read all properties (including privileged properties) on all types of applications
+P68: microsoft.directory/applications/appRoles/update - Update the appRoles property on all types of applications
+P69: microsoft.directory/applications/applicationProxy/read - Read all application proxy properties
+P70: microsoft.directory/applications/applicationProxy/update - Update all application proxy properties
+P71: microsoft.directory/applications/applicationProxyAuthentication/update - Update authentication on all types of applications
+P72: microsoft.directory/applications/applicationProxySslCertificate/update - Update SSL certificate settings for application proxy
+P73: microsoft.directory/applications/applicationProxyUrlSettings/update - Update URL settings for application proxy
+P74: microsoft.directory/applications/audience/update - Update the audience property for applications
+P75: microsoft.directory/applications/authentication/update - Update authentication on all types of applications
+P76: microsoft.directory/applications/basic/update - Update basic properties for applications
+P77: microsoft.directory/applications/create - Create all types of applications
+P78: microsoft.directory/applications/createAsOwner - Create all types of applications, and creator is added as the first owner
+P79: microsoft.directory/applications/credentials/update - Update application credentials
+P80: microsoft.directory/applications/delete - Delete all types of applications
+P81: microsoft.directory/applications/extensionProperties/update - Update extension properties on applications
+P82: microsoft.directory/applications/notes/update - Update notes of applications
+P83: microsoft.directory/applications/owners/read - Read owners of applications
+P84: microsoft.directory/applications/owners/update - Update owners of applications
+P85: microsoft.directory/applications/permissions/update - Update exposed permissions and required permissions on all types of applications
+P86: microsoft.directory/applications/policies/read - Read policies of applications
+P87: microsoft.directory/applications/policies/update - Update policies of applications
+P88: microsoft.directory/applications/standard/read - Read standard properties of applications
+P89: microsoft.directory/applications/synchronization/standard/read - Read provisioning settings associated with the application object
+P90: microsoft.directory/applications/tag/update - Update tags of applications
+P91: microsoft.directory/applications/verification/update - Update applicationsverification property
+P92: microsoft.directory/attributeSets/allProperties/allTasks - Manage all aspects of attribute sets
+P93: microsoft.directory/attributeSets/allProperties/read - Read all properties of attribute sets
+P94: microsoft.directory/auditLogs/allProperties/read - Read all properties on audit logs, excluding custom security attributes audit logs
+P95: microsoft.directory/authorizationPolicy/allProperties/allTasks - Manage all aspects of authorization policy
+P96: microsoft.directory/authorizationPolicy/standard/read - Read standard properties of authorization policy
+P97: microsoft.directory/azureManagedIdentities/customSecurityAttributes/read - Read custom security attribute values for Microsoft Entra managed identities
+P98: microsoft.directory/azureManagedIdentities/customSecurityAttributes/update - Update custom security attribute values for Microsoft Entra managed identities
+P99: microsoft.directory/b2cTrustFrameworkKeySet/allProperties/allTasks - Read and configure key sets in Azure Active Directory B2C
+P100: microsoft.directory/b2cTrustFrameworkPolicy/allProperties/allTasks - Read and configure custom policies in Azure Active Directory B2C
+P101: microsoft.directory/b2cUserAttribute/allProperties/allTasks - Read and configure user attribute in Azure Active Directory B2C
+P102: microsoft.directory/b2cUserFlow/allProperties/allTasks - Read and configure user flow in Azure Active Directory B2C
+P103: microsoft.directory/bitlockerKeys/key/read - Read bitlocker metadata and key on devices
+P104: microsoft.directory/bulkJobs.groups/basic/update - Update bulk jobs related to groups
+P105: microsoft.directory/bulkJobs.groups/create - Create bulk jobs related to groups
+P106: microsoft.directory/bulkJobs.groups/standard/read - Read bulk jobs related to groups
+P107: microsoft.directory/bulkJobs/basic/update - Update all the bulk jobs in a directory
+P108: microsoft.directory/bulkJobs/create - Create all bulk jobs in a directory
+P109: microsoft.directory/certificateBasedDeviceAuthConfigurations/create - Create Certificate Authorities configurations for IoT Device trust and authentication
+P110: microsoft.directory/certificateBasedDeviceAuthConfigurations/credentials/update - Update crendential related properties on certificate authority configurations for Internet of Things (IoT) device trust and authentication
+P111: microsoft.directory/certificateBasedDeviceAuthConfigurations/delete - Delete certificate authority configurations for Internet of Things (IoT) device
+P112: microsoft.directory/certificateBasedDeviceAuthConfigurations/standard/read - Read standard properties on certificate authority configurations for Internet of Things (IoT) device trust and authentication
+P113: microsoft.directory/cloudAppSecurity/allProperties/allTasks - Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps
+P114: microsoft.directory/cloudAppSecurity/allProperties/read - Read all properties for Cloud app security
+P115: microsoft.directory/cloudProvisioning/allProperties/allTasks - Read and configure all properties of Microsoft Entra cloud provisioning service.
+P116: microsoft.directory/conditionalAccessPolicies/allProperties/allTasks - Manage all properties of Conditional Access policies
+P117: microsoft.directory/conditionalAccessPolicies/allProperties/read - Read all properties of Conditional Access policies
+P118: microsoft.directory/conditionalAccessPolicies/basic/update - Update basic properties for Conditional Access policies
+P119: microsoft.directory/conditionalAccessPolicies/create - Create Conditional Access policies
+P120: microsoft.directory/conditionalAccessPolicies/delete - Delete Conditional Access policies
+P121: microsoft.directory/conditionalAccessPolicies/owners/read - Read the owners of Conditional Access policies
+P122: microsoft.directory/conditionalAccessPolicies/owners/update - Update owners for Conditional Access policies
+P123: microsoft.directory/conditionalAccessPolicies/policyAppliedTo/read - Read the "applied to" property for Conditional Access policies
+P124: microsoft.directory/conditionalAccessPolicies/standard/read - Read Conditional Access for policies
+P125: microsoft.directory/conditionalAccessPolicies/tenantDefault/update - Update the default tenant for Conditional Access policies
+P126: microsoft.directory/connectorGroups/allProperties/read - Read all properties of application proxy connector groups
+P127: microsoft.directory/connectorGroups/allProperties/update - Update all properties of application proxy connector groups
+P128: microsoft.directory/connectorGroups/create - Create application proxy connector groups
+P129: microsoft.directory/connectorGroups/delete - Delete application proxy connector groups
+P130: microsoft.directory/connectors/allProperties/read - Read all properties of application proxy connectors
+P131: microsoft.directory/connectors/create - Create application proxy connectors
+P132: microsoft.directory/contacts/allProperties/allTasks - Create and delete contacts, and read and update all properties
+P133: microsoft.directory/contacts/allProperties/read - Read all properties for contacts
+P134: microsoft.directory/contacts/basic/update - Update basic properties on contacts
+P135: microsoft.directory/contacts/create - Create contacts
+P136: microsoft.directory/contacts/delete - Delete contacts
+P137: microsoft.directory/contacts/memberOf/read - Read the group membership for all contacts in Microsoft Entra ID
+P138: microsoft.directory/contacts/standard/read - Read basic properties on contacts in Microsoft Entra ID
+P139: microsoft.directory/contracts/allProperties/allTasks - Create and delete partner contracts, and read and update all properties
+P140: microsoft.directory/contracts/standard/read - Read basic properties on partner contracts
+P141: microsoft.directory/crossTenantAccessPolicy/allowedCloudEndpoints/update - Update allowed cloud endpoints of cross-tenant access policy
+P142: microsoft.directory/crossTenantAccessPolicy/basic/update - Update basic settings of cross-tenant access policy
+P143: microsoft.directory/crossTenantAccessPolicy/default/b2bCollaboration/update - Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+P144: microsoft.directory/crossTenantAccessPolicy/default/b2bDirectConnect/update - Update Microsoft Entra B2B direct connect settings of the default cross-tenant access policy
+P145: microsoft.directory/crossTenantAccessPolicy/default/crossCloudMeetings/update - Update cross-cloud Teams meeting settings of the default cross-tenant access policy
+P146: microsoft.directory/crossTenantAccessPolicy/default/standard/read - Read basic properties of the default cross-tenant access policy
+P147: microsoft.directory/crossTenantAccessPolicy/default/tenantRestrictions/update - Update tenant restrictions of the default cross-tenant access policy
+P148: microsoft.directory/crossTenantAccessPolicy/partners/b2bCollaboration/update - Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+P149: microsoft.directory/crossTenantAccessPolicy/partners/b2bDirectConnect/update - Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners
+P150: microsoft.directory/crossTenantAccessPolicy/partners/create - Create cross-tenant access policy for partners
+
+Answer with JSON only, in this form:
+{"roles": [{"name": "short role name", "permissions": ["P1", "P2"]}]}

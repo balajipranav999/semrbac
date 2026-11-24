@@ -1,228 +1,178 @@
 """
 ================================================================================
-llm_generator.py
+llm_generator.py  -  builds the prompt for one role and calls the language model
 
-Contains the LLMGenerator class, which is responsible for building prompts
-and interfacing with the Ollama model to generate permissions based on
-the selected strategy.
+Strategies (config.GENERATION_STRATEGY):
+  zero-shot     role name and description only
+  few-shot      + a few example roles from EXAMPLES_FILE (never the role itself)
+  rag           + the knowledge-base permissions closest to the role description
+  rag-few-shot  + both
+
+The number of permissions comes from PERMISSION_COUNT_MODE: auto, fixed, range,
+or per-role (a number for each role, passed in as `counts`).
+
+Back-ends (config.LLM_PROVIDER): Ollama, OpenAI (OPENAI_API_KEY) and Gemini
+(GEMINI_API_KEY). With "auto", a model name containing "gpt" uses OpenAI, one
+containing "gemini" uses Gemini, and any other name Ollama. An API key can also
+be passed directly (the web UI does this), so it never goes into the environment.
 ================================================================================
 """
 
-import ollama
-import numpy as np
 import os
-from openai import OpenAI
-from utils_data import find_relevant_context, clean_llm_response
-from google import genai
+
+import numpy as np
+
+from config import PROVIDERS
+from utils_data import clean_llm_response, top_k_entries
+
+
+def provider_of(config):
+    if config.LLM_PROVIDER != "auto":
+        return config.LLM_PROVIDER
+    name = config.LLM_MODEL_NAME.lower()
+    return "openai" if "gpt" in name else "gemini" if "gemini" in name else "ollama"
 
 
 class LLMGenerator:
-    """
-    Handles all LLM prompting and permission generation logic.
-    """
 
-    def __init__(self, config, sbert_model=None, all_roles_data=None,
-                 kb_chunks=None, kb_embeddings=None):
+    def __init__(self, config, sbert_model=None, examples=None, role_descriptions=None,
+                 kb_entries=None, kb_embeddings=None, log=print, api_key=None, counts=None):
         """
-        Initializes the generator with necessary data and models.
+        examples          {role: [permission description]} for few-shot prompts
+        role_descriptions {role: description}, used to describe the example roles
+        kb_entries        knowledge-base entries and their embeddings, for RAG
+        counts            {role: number of permissions}, for PERMISSION_COUNT_MODE "per-role"
         """
         self.config = config
+        self.counts = counts or {}
         self.sbert_model = sbert_model
-        self.all_roles_data = all_roles_data
-        self.kb_chunks = kb_chunks
+        self.examples = examples or {}
+        self.role_descriptions = role_descriptions or {}
+        self.kb_entries = kb_entries
         self.kb_embeddings = kb_embeddings
-        # --- NEW: Service Detection ---
-        self.llm_service = "ollama"  # Default
-        self.openai_client = None
-        self.gemini_client = None
+        self.log = log
+        self.rng = np.random.default_rng(config.RANDOM_SEED)
 
-        if "gpt" in self.config.LLM_MODEL_NAME.lower():
-            self.llm_service = "openai"
-            # Check for the API key in the environment
-            if "OPENAI_API_KEY" not in os.environ:
-                print("FATAL ERROR: OpenAI model selected, but OPENAI_API_KEY environment variable is not set.")
-                # This error will be caught by main.py or app.py
-                raise ValueError("OPENAI_API_KEY not set.")
+        if config.uses_examples and not self.examples:
+            raise ValueError(f"The '{config.GENERATION_STRATEGY}' strategy needs example roles (EXAMPLES_FILE).")
+        if config.uses_knowledge_base and (kb_entries is None or kb_embeddings is None or sbert_model is None):
+            raise ValueError(f"The '{config.GENERATION_STRATEGY}' strategy needs the knowledge base.")
 
-            self.openai_client = OpenAI()
-            print("LLMGenerator initialized for OpenAI.")
-        elif "gemini" in self.config.LLM_MODEL_NAME.lower():
-            self.llm_service = "gemini"
-            # Check for the API key in the environment
-            if "GEMINI_API_KEY" not in os.environ:
-                print("FATAL ERROR: Gemini model selected, but GEMINI_API_KEY environment variable is not set.")
-                # This error will be caught by main.py or app.py
-                raise ValueError("GEMINI_API_KEY not set.")
+        self.service = provider_of(config)
+        self.api_key = api_key
+        self.client = None
 
-            self.gemini_client = genai.Client()
-            print("LLMGenerator initialized for Gemini.")
+    def connect(self):
+        """Creates the client of the chosen back-end; fails early if an API key is missing."""
+        if self.client is not None:
+            return
+        env_var = PROVIDERS[self.service][1]
+        key = self.api_key or (os.environ.get(env_var) if env_var else None)
+        if env_var and not key:
+            raise ValueError(f"{self.service} model selected, but no API key was given ({env_var}).")
+        if self.service == "openai":
+            from openai import OpenAI
+            self.client = OpenAI(api_key=key)
+        elif self.service == "gemini":
+            from google import genai
+            self.client = genai.Client(api_key=key)
         else:
-            print(f"LLMGenerator initialized for Ollama (Model: {self.config.LLM_MODEL_NAME}).")
+            import ollama
+            self.client = ollama
+        self.log(f"LLM: {self.config.LLM_MODEL_NAME} ({self.service}), strategy: {self.config.GENERATION_STRATEGY}")
 
-    def generate_permissions(self, role_name, role_description, ground_truth_count):
-        """
-        Generates permissions for a role using the strategy defined in config.
-        """
-        strategy = self.config.GENERATION_STRATEGY
-        print(f"--- Generating permissions for: {role_name} (Strategy: {strategy}) ---")
-        prompt = ""
+    # -------------------------------------------------------------------------
 
+    def generate_permissions(self, role_name, role_description):
+        """-> (permissions, prompt)."""
+        prompt = self.build_prompt(role_name, role_description)
+        permissions = clean_llm_response(self._call(prompt))
+        cap = self._max_count(role_name)
+        return permissions[:cap], prompt
+
+    def build_prompt(self, role_name, role_description):
+        platform = self.config.PLATFORM_NAME.strip()
+        intro = "You are a cloud architect who designs role-based access control (RBAC)."
+        if platform:
+            intro += f" The roles are for {platform}."
+        parts = [
+            intro,
+            f'Task: list the permissions that the role "{role_name}" needs. Write each permission as a short, '
+            f"human-readable description of one thing the role holder can do.",
+            f'Role description: "{role_description}"',
+        ]
+        if self.config.uses_examples:
+            parts.append("--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---\n"
+                         + self._examples_text(role_name) + "\n--- END OF EXAMPLES ---")
+        if self.config.uses_knowledge_base:
+            parts.append("--- PERMISSION REFERENCE (from the documentation; use it to stay factual, "
+                         "and leave out entries the role does not need) ---\n"
+                         + self._reference_text(role_description) + "\n--- END OF REFERENCE ---")
+        grounding = "the role description and the reference" if self.config.uses_knowledge_base else "the role description"
+        rules = [self._count_rule(role_name), f"Base every permission on {grounding}. Do not invent capabilities."]
+        if self.config.uses_knowledge_base:
+            rules.append("Write in plain words, like the reference. Do not copy API names or identifiers.")
+        rules.append('Answer with the list only: one permission per line, each starting with "- ".')
+        parts.append("Rules:\n" + "\n".join(f"- {r}" for r in rules))
+        return "\n\n".join(parts)
+
+    # -------------------------------------------------------------------------
+
+    def _role_count(self, role_name):
+        if self.config.PERMISSION_COUNT_MODE == "per-role":
+            return self.counts.get(role_name)
+        return self.config.PERMISSION_COUNT if self.config.PERMISSION_COUNT_MODE == "fixed" else None
+
+    def _count_rule(self, role_name=None):
+        c = self.config
+        exact = self._role_count(role_name)
+        if exact:
+            return f"Write exactly {exact} permissions."
+        if c.PERMISSION_COUNT_MODE == "range":
+            return f"Write between {c.PERMISSION_COUNT_MIN} and {c.PERMISSION_COUNT_MAX} permissions."
+        return (f"Write as many permissions as the role needs, and no more than {c.PERMISSION_COUNT_MAX}. "
+                "Do not pad the list.")
+
+    def _max_count(self, role_name=None):
+        return self._role_count(role_name) or self.config.PERMISSION_COUNT_MAX
+
+    def _examples_text(self, role_name):
+        others = sorted(r for r in self.examples if r != role_name)   # leave the role itself out
+        chosen = self.rng.choice(others, size=min(self.config.FEW_SHOT_ROLES, len(others)), replace=False)
+        blocks = []
+        for name in chosen:
+            lines = [f"Role: {name}"]
+            if name in self.role_descriptions:
+                lines.append(f'Description: "{self.role_descriptions[name]}"')
+            lines.append("Permissions:")
+            lines += [f"- {p}" for p in self.examples[name][:self.config.FEW_SHOT_PERMISSIONS]]
+            blocks.append("\n".join(lines))
+        return "\n\n".join(blocks)
+
+    def _reference_text(self, role_description):
+        """The RAG_TOP_K closest entries, as plain descriptions (identifiers are left out)."""
+        hits = top_k_entries(role_description, self.kb_entries, self.kb_embeddings, self.sbert_model,
+                             self.config.RAG_TOP_K)
+        return "\n".join(f"- {entry['text']}" for entry, _ in hits)
+
+    def _call(self, prompt):
+        self.connect()
+        temperature = self.config.LLM_TEMPERATURE
         try:
-            if strategy == 'few-shot':
-                prompt = self._build_few_shot_prompt(role_name, role_description, ground_truth_count)
-            elif strategy == 'rag':
-                prompt = self._build_rag_prompt(role_name, role_description, ground_truth_count)
-            elif strategy == 'rag-few-shot':
-                prompt = self._build_rag_few_shot_prompt(role_name, role_description, ground_truth_count)
-            else:
-                print(f"  -> ERROR: Unknown generation strategy '{strategy}'.")
-                return []
-        except ValueError as e:
-            print(f"  -> ERROR building prompt: {e}")
-            return []
-
-        # --- LLM Call Routing ---
-        if self.llm_service == "openai":
-            return self._call_openai(prompt)
-        elif self.llm_service == "gemini":
-            return self._call_gemini(prompt)
-        else:
-            return self._call_ollama(prompt)
-
-    def _call_ollama(self, prompt):
-        """Helper to call the Ollama API."""
-        try:
-            response = ollama.chat(
-                model=self.config.LLM_MODEL_NAME,
-                options={'temperature': 0.1},
-                messages=[{'role': 'user', 'content': prompt}]
-            )
-            content = response['message']['content']
-            predicted_permissions = clean_llm_response(content)
-            print(f"  -> Generated {len(predicted_permissions)} predicted permissions (Ollama).")
-            return predicted_permissions
+            if self.service == "openai":
+                reply = self.client.chat.completions.create(
+                    model=self.config.LLM_MODEL_NAME, messages=[{"role": "user", "content": prompt}])
+                return reply.choices[0].message.content or ""
+            if self.service == "gemini":
+                reply = self.client.models.generate_content(
+                    model=self.config.LLM_MODEL_NAME, contents=[{"role": "user", "parts": [{"text": prompt}]}])
+                return reply.text or ""
+            reply = self.client.chat(model=self.config.LLM_MODEL_NAME,
+                                     options={"temperature": temperature, "seed": self.config.RANDOM_SEED,
+                                              "num_predict": self.config.LLM_MAX_TOKENS,
+                                              "num_ctx": self.config.LLM_CONTEXT},
+                                     messages=[{"role": "user", "content": prompt}])
+            return reply["message"]["content"]
         except Exception as e:
-            print(f"  -> Error communicating with Ollama: {e}")
-            return []
-
-    def _call_openai(self, prompt):
-        """Helper to call the OpenAI API."""
-        try:
-            response = self.openai_client.chat.completions.create(
-                model=self.config.LLM_MODEL_NAME,
-                messages=[{'role': 'user', 'content': prompt}]
-            )
-            content = response.choices[0].message.content
-            predicted_permissions = clean_llm_response(content)
-            print(f"  -> Generated {len(predicted_permissions)} predicted permissions (OpenAI).")
-            return predicted_permissions
-        except Exception as e:
-            print(f"  -> Error communicating with OpenAI: {e}")
-            return []
-
-    def _call_gemini(self, prompt):
-        """Helper to call the Gemini API."""
-        try:
-            # Maps the prompt to the 'contents' parameter expected by Gemini
-            response = self.gemini_client.models.generate_content(
-                model=self.config.LLM_MODEL_NAME,
-                contents=[{'role': 'user', 'parts': [{'text': prompt}]}]
-            )
-
-            # Accessing the text directly (standard in Gemini SDKs)
-            content = response.text
-            print(content)
-
-            predicted_permissions = clean_llm_response(content)
-            print(f"  -> Generated {len(predicted_permissions)} predicted permissions (Gemini).")
-            return predicted_permissions
-
-        except Exception as e:
-            print(f"  -> Error communicating with Gemini: {e}")
-            return []
-
-    def _get_few_shot_examples(self, current_role_name, num_examples=3, num_perms=3):
-        """Helper to get random examples for few-shot prompts."""
-        if not self.all_roles_data:
-            raise ValueError("Few-shot strategy requires 'all_roles_data'.")
-
-        other_role_names = [name for name in self.all_roles_data if name != current_role_name]
-        if len(other_role_names) < num_examples:
-            print(f"  -> Warning: Not enough other roles for {num_examples} examples. Using {len(other_role_names)}.")
-            num_examples = len(other_role_names)
-
-        example_names = np.random.choice(other_role_names, size=num_examples, replace=False)
-        example_string = ""
-        for name in example_names:
-            example_string += f"\nEXAMPLE ROLE:\n"
-            example_string += f"Role Description: \"{self.all_roles_data[name]['description']}\"\n"
-            example_string += f"Generated Permissions:\n"
-            for perm in self.all_roles_data[name]['permissions'][:num_perms]:
-                example_string += f"- {perm}\n"
-        return example_string
-
-    def _get_rag_context(self, role_description, top_k=3):
-        """Helper to get RAG context."""
-        if not self.kb_chunks or self.kb_embeddings is None or self.sbert_model is None:
-            raise ValueError("RAG strategy requires knowledge base, embeddings, and SBERT model.")
-
-        context = find_relevant_context(role_description, self.kb_chunks, self.kb_embeddings, self.sbert_model,
-                                        top_k=top_k)
-        return "\n\n".join([f"- {c}" for c in context])
-
-    def _build_few_shot_prompt(self, role_name, role_description, ground_truth_count):
-        """Builds the prompt for the 'few-shot' strategy."""
-        example_string = self._get_few_shot_examples(role_name, num_examples=3, num_perms=3)
-        return f"""
-You are an expert in cloud security and Microsoft Azure. Your task is to generate a list of human-readable permission descriptions based on a role's official description.
-You MUST strictly adhere to the style, tone, and level of detail of the examples. Do NOT invent new capabilities.
-
---- EXAMPLES ---
-{example_string}
---- END OF EXAMPLES ---
-
-Now, perform the real task. Based ONLY on the following official role description for "{role_name}", generate a list of exactly {ground_truth_count} human-readable permission descriptions.
-
-Role Description: "{role_description}"
-Your entire response must consist ONLY of the list of permissions, with each on a new line, prefixed with a dash (-).
-"""
-
-    def _build_rag_prompt(self, role_name, role_description, ground_truth_count):
-        """Builds the prompt for the 'rag' strategy."""
-        context_string = self._get_rag_context(role_description, top_k=5)
-        return f"""
-You are an expert Azure security architect. Your task is to generate a list of human-readable permission descriptions for a role.
-You MUST use the provided context from the official documentation to inform your answer.
-
-**Official Role Description**: "{role_description}"
-
-**--- CONTEXT FROM DOCUMENTATION ---**
-{context_string}
-**--- END OF CONTEXT ---**
-
-Based on the role description and the provided context, generate a list of exactly {ground_truth_count} human-readable permission descriptions.
-IMPORTANT: Do not invent capabilities not mentioned. Your entire response must consist ONLY of the list of permissions, with each on a new line, prefixed with a dash (-).
-"""
-
-    def _build_rag_few_shot_prompt(self, role_name, role_description, ground_truth_count):
-        """Builds the prompt for the 'rag-few-shot' strategy."""
-        example_string = self._get_few_shot_examples(role_name, num_examples=2, num_perms=2)
-        context_string = self._get_rag_context(role_description, top_k=7)
-        return f"""
-You are an expert Azure security architect. Your task is to generate a list of human-readable permission descriptions for a role.
-You MUST follow the style and level of detail shown in the examples.
-You MUST also use the provided documentation context to ensure your answer is factually grounded.
-
---- STYLE GUIDE (EXAMPLES) ---
-{example_string}
---- END OF EXAMPLES ---
-
---- KNOWLEDGE BASE (CONTEXT FROM DOCUMENTATION) ---
-{context_string}
---- END OF CONTEXT ---
-
-Now, perform the real task. Based on the official role description for "{role_name}" AND the provided knowledge base context, generate a list of exactly {ground_truth_count} human-readable permission descriptions.
-Your entire response must consist ONLY of the list of permissions, with each on a new line, prefixed with a dash (-).
-
-Official Role Description: "{role_description}"
-"""
+            self.log(f"!! Error from {self.service}: {e}")
+            return ""

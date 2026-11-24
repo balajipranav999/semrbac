@@ -1,6 +1,0 @@
-{
-  "_comment": "Same as notebooks/ModifiedMetrics/MM_fasttext.ipynb.",
-  "extends": "base.json",
-  "METRIC": "modified",
-  "EMBEDDING": "fasttext"
-}

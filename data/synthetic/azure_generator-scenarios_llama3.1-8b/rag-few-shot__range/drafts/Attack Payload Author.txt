@@ -1,0 +1,15 @@
+Create attack payloads in Attack Simulator
+Read and update attack payload details in Attack Simulator
+Manage all aspects of attack payload execution
+Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions
+Create and manage policies that govern external access
+Create and manage policies for attack payload execution
+Read security messages in Message Center in the Microsoft 365 admin center
+Read strong authentication properties of an organization
+Update organization settings of authorization policy
+Enable service principals
+Create service principals
+Update policies of service principals
+Create service principal creation policies
+Enable agent identity blueprint principals
+Create agent identity blueprint principals

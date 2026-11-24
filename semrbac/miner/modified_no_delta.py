@@ -1,12 +1,16 @@
 """
 ================================================================================
-modified_no_delta.py  -  the "modified metric" without a coverage target
+modified_no_delta.py  -  miner metric 2: the modified metric without a coverage target
 
-The same code as notebooks/ModifiedMetrics/MM_sbert_experiments.ipynb.
+The same code as
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert_experiments.ipynb.
 
 Same score as modified.py (alpha * new coverage + (1 - alpha) * cohesion), but
 there is no delta: selection goes on until the best candidate adds 1 pair or
-fewer. The functions therefore take no delta / deltal argument.
+fewer. The functions therefore take no delta / deltal argument, and the
+miner reaches almost full coverage with more, less cohesive roles.
+
+    python -m semrbac.miner --run modified_sbert_no_delta
 ================================================================================
 """
 

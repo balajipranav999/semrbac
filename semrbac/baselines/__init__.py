@@ -1,22 +1,22 @@
 """
 ================================================================================
-semrbac.baselines  -  methods the semantic miner is compared against
+semrbac.baselines  -  LLM baselines: a language model designs the roles
 
-All of them read the same data and are scored by the same semrbac.evaluate
-code as the miner.
+A language model groups the permissions into roles. Two variants:
 
-  syntactic.py  coverage-only delta_approx_rmp on the whole UPA: roles picked
-                only by how many user-permission pairs they cover.
-                No descriptions, no clusters.
-  boolean.py    Boolean matrix factorisation. Roles may give users permissions
-                they did not have (false positives).
-  llm.py        an LLM groups the permissions into roles from their descriptions only.
-  llm_upa.py    the same, but the LLM also sees which permission sets users hold (the UPA).
-  config.py     all settings; JSON files in configs/baselines/ override them
-  __main__.py   command line
+  llm            the prompt lists the permissions (name and description) only
+  llm_with_upa   the prompt also lists the UPA (user-permission assignment):
+                 the sets of permissions real users hold, and the number of users holding each
 
-    python -m semrbac.baselines --config configs/baselines/syntactic.json
+The roles are scored with semrbac.evaluate, like any other set of roles,
+against the ground truth (Azure's own roles).
+
+  llm.py         prompt, LLM call, answer parsing
+  config.py      settings (Config) and the two runs (RUNS)
+  __main__.py    command line
+
+    python -m semrbac.baselines --run llm llm_with_upa
 ================================================================================
 """
 
-BASELINES = ("syntactic", "boolean", "llm", "llm_upa")
+BASELINES = ("llm", "llm_with_upa")

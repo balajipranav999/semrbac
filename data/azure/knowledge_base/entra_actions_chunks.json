@@ -1,0 +1,3670 @@
+[
+ {
+  "name": "microsoft.agentRegistry/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Agent Registry in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.agentRegistry/allEntities/allProperties/read",
+  "text": "Read all properties of Agent Registry in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.azure.advancedThreatProtection/allEntities/allTasks",
+  "text": "Manage all aspects of Azure Advanced Threat Protection"
+ },
+ {
+  "name": "microsoft.azure.customSecurityAttributeDiagnosticSettings/allEntities/allProperties/allTasks",
+  "text": "Configure all aspects of custom security attributes diagnostic settings"
+ },
+ {
+  "name": "microsoft.azure.devOps/allEntities/allTasks",
+  "text": "Read and configure Azure DevOps"
+ },
+ {
+  "name": "microsoft.azure.informationProtection/allEntities/allTasks",
+  "text": "Manage all aspects of Azure Information Protection"
+ },
+ {
+  "name": "microsoft.azure.print/allEntities/allProperties/allTasks",
+  "text": "Create and delete printers and connectors, and read and update all properties in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.print/connectors/allProperties/read",
+  "text": "Read all properties of connectors in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.print/printers/allProperties/read",
+  "text": "Read all properties of printers in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.print/printers/basic/update",
+  "text": "Update basic properties of printers in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.print/printers/register",
+  "text": "Register printers in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.print/printers/unregister",
+  "text": "Unregister printers in Microsoft Print"
+ },
+ {
+  "name": "microsoft.azure.serviceHealth/allEntities/allTasks",
+  "text": "Read and configure Azure Service Health"
+ },
+ {
+  "name": "microsoft.azure.supportTickets/allEntities/allTasks",
+  "text": "Create and manage Azure support tickets"
+ },
+ {
+  "name": "microsoft.backup/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/exchangeProtectionPolicies/allProperties/allTasks",
+  "text": "Create and manage Exchange Online protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/exchangeRestoreSessions/allProperties/allTasks",
+  "text": "Read and configure restore session for Exchange Online in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/oneDriveForBusinessProtectionPolicies/allProperties/allTasks",
+  "text": "Create and manage OneDrive protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/oneDriveForBusinessRestoreSessions/allProperties/allTasks",
+  "text": "Read and configure restore session for OneDrive in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/restorePoints/sites/allProperties/allTasks",
+  "text": "Manage all restore points associated with selected SharePoint sites in M365 Backup"
+ },
+ {
+  "name": "microsoft.backup/restorePoints/userDrives/allProperties/allTasks",
+  "text": "Manage all restore points associated with selected OneDrive accounts in M365 Backup"
+ },
+ {
+  "name": "microsoft.backup/restorePoints/userMailboxes/allProperties/allTasks",
+  "text": "Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup"
+ },
+ {
+  "name": "microsoft.backup/sharePointProtectionPolicies/allProperties/allTasks",
+  "text": "Create and manage SharePoint protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/sharePointRestoreSessions/allProperties/allTasks",
+  "text": "Read and configure restore session for SharePoint in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/siteProtectionUnits/allProperties/allTasks",
+  "text": "Manage sites added to SharePoint protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/siteRestoreArtifacts/allProperties/allTasks",
+  "text": "Manage sites added to restore session for SharePoint in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/userDriveProtectionUnits/allProperties/allTasks",
+  "text": "Manage accounts added to OneDrive protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/userDriveRestoreArtifacts/allProperties/allTasks",
+  "text": "Manage accounts added to restore session for OneDrive in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/userMailboxProtectionUnits/allProperties/allTasks",
+  "text": "Manage mailboxes added to Exchange Online protection policy in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.backup/userMailboxRestoreArtifacts/allProperties/allTasks",
+  "text": "Manage mailboxes added to restore session for Exchange Online in Microsoft 365 Backup"
+ },
+ {
+  "name": "microsoft.cloudPC/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Windows 365"
+ },
+ {
+  "name": "microsoft.cloudPC/allEntities/allProperties/read",
+  "text": "Read all aspects of Windows 365"
+ },
+ {
+  "name": "microsoft.commerce.billing/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Office 365 billing"
+ },
+ {
+  "name": "microsoft.commerce.billing/allEntities/allProperties/read",
+  "text": "Read all resources of Office 365 billing"
+ },
+ {
+  "name": "microsoft.commerce.billing/purchases/standard/read",
+  "text": "Read purchase services in Microsoft 365 admin center."
+ },
+ {
+  "name": "microsoft.commerce.tenantRelationships/customerDelegatedAdminPrivileges/allProperties/allTasks",
+  "text": "Manage all aspects of granular delegated admin privileges (GDAP) relationships in a customer tenant."
+ },
+ {
+  "name": "microsoft.commerce.volumeLicenseServiceCenter/allEntities/allTasks",
+  "text": "Manage all aspects of Volume Licensing Service Center"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/allProperties/allTasks",
+  "text": "Create and delete access reviews, and read and update all properties of access reviews in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/allProperties/read",
+  "text": "Read all properties of access reviews"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.applications/allProperties/allTasks",
+  "text": "Manage access reviews of application role assignments in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.applications/allProperties/read",
+  "text": "Read all properties of access reviews of application role assignments in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.directoryRoles/allProperties/allTasks",
+  "text": "Manage access reviews for Microsoft Entra role assignments"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.directoryRoles/allProperties/read",
+  "text": "Read all properties of access reviews for Microsoft Entra role assignments"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.entitlementManagement/allProperties/allTasks",
+  "text": "Manage access reviews for access package assignments in entitlement management"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groups/allProperties/read",
+  "text": "Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups."
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groups/allProperties/update",
+  "text": "Update all properties of access reviews for membership in Security and Microsoft 365 groups, excluding role-assignable groups."
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groups/create",
+  "text": "Create access reviews for membership in Security and Microsoft 365 groups."
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groups/delete",
+  "text": "Delete access reviews for membership in Security and Microsoft 365 groups."
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/allProperties/update",
+  "text": "Update all properties of access reviews for membership in groups that are assignable to Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/create",
+  "text": "Create access reviews for membership in groups that are assignable to Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions.groupsAssignableToRoles/delete",
+  "text": "Delete access reviews for membership in groups that are assignable to Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions/allProperties/allTasks",
+  "text": "Manage access reviews of all reviewable resources in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/accessReviews/definitions/allProperties/read",
+  "text": "Read all properties of access reviews of all reviewable resources in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/adminConsentRequestPolicy/allProperties/allTasks",
+  "text": "Manage admin consent request policies in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/adminConsentRequestPolicy/allProperties/read",
+  "text": "Read all properties of admin consent request policies in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/allProperties/allTasks",
+  "text": "Create and manage administrative units (including members)"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/allProperties/read",
+  "text": "Read all properties of administrative units, including members"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/basic/update",
+  "text": "Update basic properties on administrative units"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/create",
+  "text": "Create administrative units"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/members/read",
+  "text": "Read members of administrative units"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/members/update",
+  "text": "Update members of administrative units"
+ },
+ {
+  "name": "microsoft.directory/administrativeUnits/standard/read",
+  "text": "Read basic properties on administrative units"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/allProperties/read",
+  "text": "Read all properties of agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/appRoleAssignedTo/update",
+  "text": "Update agent identity role assignments"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/authentication/update",
+  "text": "Update authentication on agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/basic/update",
+  "text": "Update basic properties on agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/create",
+  "text": "Create agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/createAsOwner",
+  "text": "Create agent identities, and creator is added as the first owner"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/delete",
+  "text": "Delete agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/disable",
+  "text": "Disable agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/enable",
+  "text": "Enable agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/idJagConfiguration/update",
+  "text": "Update the ID-JAG outbound configuration of agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/owners/update",
+  "text": "Update owners on agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/policies/update",
+  "text": "Update policies of agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/standard/read",
+  "text": "Read basic properties on agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentities/tag/update",
+  "text": "Update tags of agent identities"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/allProperties/read",
+  "text": "Read all properties of agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/appRoleAssignedTo/update",
+  "text": "Update agent identity blueprint principal role assignments"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/authentication/update",
+  "text": "Update authentication on agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/basic/update",
+  "text": "Update basic properties on agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/create",
+  "text": "Create agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/createAsOwner",
+  "text": "Create agent identity blueprint principals, and creator is added as the first owner"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/delete",
+  "text": "Delete agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/disable",
+  "text": "Disable agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/enable",
+  "text": "Enable agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/idJagConfiguration/update",
+  "text": "Update the ID-JAG outbound configuration of agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/owners/update",
+  "text": "Update owners on agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/permissions/update",
+  "text": "Update exposed permissions and required permissions on agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/policies/update",
+  "text": "Update policies of agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/standard/read",
+  "text": "Read standard properties on agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprintPrincipals/tag/update",
+  "text": "Update tags of agent identity blueprint principals"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/allProperties/read",
+  "text": "Read all properties of agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/allProperties/update",
+  "text": "Update all properties of agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/appRoles/update",
+  "text": "Update appRoles on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/audience/update",
+  "text": "Update audience on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/authentication/update",
+  "text": "Update authentication on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/basic/update",
+  "text": "Update basic properties on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/create",
+  "text": "Create agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/createAsOwner",
+  "text": "Create agent identity blueprints, and creator is added as the first owner"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/credentials/update",
+  "text": "Update credentials on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/delete",
+  "text": "Delete agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/idJagConfiguration/update",
+  "text": "Update the ID-JAG outbound configuration of agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/owners/update",
+  "text": "Update owners on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/permissions/update",
+  "text": "Update exposed permissions and required permissions on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/policies/update",
+  "text": "Update policies of agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/standard/read",
+  "text": "Read standard properties on agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentIdentityBlueprints/tag/update",
+  "text": "Update tags of agent identity blueprints"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/assignLicense",
+  "text": "Assign product licenses for agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/basic/update",
+  "text": "Update basic properties on agent users, such display name, user type, and mail nickname"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/create",
+  "text": "Create agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/delete",
+  "text": "Delete agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/disable",
+  "text": "Disable agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/enable",
+  "text": "Enable agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/invalidateAllRefreshTokens",
+  "text": "Force sign-out by invalidating agent user refresh tokens"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/lifeCycleInfo/read",
+  "text": "Read lifecycle information of agent users, such as employeeLeaveDateTime"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/lifeCycleInfo/update",
+  "text": "Update lifecycle information of agent users, such as employeeLeaveDateTime"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/manager/update",
+  "text": "Update manager for agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/photo/update",
+  "text": "Update photo of agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/reprocessLicenseAssignment",
+  "text": "Reprocess license assignments for agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/restore",
+  "text": "Restore deleted agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/revokeSignInSessions",
+  "text": "Revoke sign-in sessions for agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/sponsors/update",
+  "text": "Update sponsors of agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/usageLocation/update",
+  "text": "Update usage location of agent users"
+ },
+ {
+  "name": "microsoft.directory/agentUsers/userPrincipalName/update",
+  "text": "Update the user principal name of agent users"
+ },
+ {
+  "name": "microsoft.directory/appConsent/appConsentRequests/allProperties/read",
+  "text": "Read all properties of consent requests for applications registered with Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/allProperties/allTasks",
+  "text": "Create and delete appRoleAssignments, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/basic/update",
+  "text": "Update basic properties of application role assignments"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/create",
+  "text": "Create application role assignments"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/createAsOwner",
+  "text": "Create application role assignments, with creator as the first owner"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/delete",
+  "text": "Delete application role assignments"
+ },
+ {
+  "name": "microsoft.directory/appRoleAssignments/standard/read",
+  "text": "Read standard properties of application role assignments"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/allProperties/read",
+  "text": "Read all properties (including privileged properties) on application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/allProperties/update",
+  "text": "Update all properties (including privileged properties) on application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/basic/update",
+  "text": "Update standard properties of application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/create",
+  "text": "Create application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/createAsOwner",
+  "text": "Create application policies, and creator is added as the first owner"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/delete",
+  "text": "Delete application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/owners/read",
+  "text": "Read owners on application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/owners/update",
+  "text": "Update the owner property of application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/policyAppliedTo/read",
+  "text": "Read application policies applied to objects list"
+ },
+ {
+  "name": "microsoft.directory/applicationPolicies/standard/read",
+  "text": "Read standard properties of application policies"
+ },
+ {
+  "name": "microsoft.directory/applicationTemplates/instantiate",
+  "text": "Instantiate gallery applications from application templates"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/allProperties/read",
+  "text": "Read all properties (including privileged properties) on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/allProperties/update",
+  "text": "Update all properties (including privileged properties) on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/appRoles/update",
+  "text": "Update appRoles on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/audience/update",
+  "text": "Update audience on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/authentication/update",
+  "text": "Update authentication on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/basic/update",
+  "text": "Update basic properties on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/credentials/update",
+  "text": "Update credentials on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/delete",
+  "text": "Delete single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/extensionProperties/update",
+  "text": "Update extension properties on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/notes/update",
+  "text": "Update notes on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/owners/read",
+  "text": "Read owners on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/owners/update",
+  "text": "Update owners on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/permissions/update",
+  "text": "Update exposed permissions and required permissions on single-tenant applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/standard/read",
+  "text": "Read basic properties on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications.myOrganization/tag/update",
+  "text": "Update tags on single-directory applications"
+ },
+ {
+  "name": "microsoft.directory/applications/allProperties/allTasks",
+  "text": "Create and delete applications, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/applications/allProperties/read",
+  "text": "Read all properties (including privileged properties) on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/allProperties/update",
+  "text": "Update all properties (including privileged properties) on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/appRoles/update",
+  "text": "Update the appRoles property on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/applicationProxy/read",
+  "text": "Read all application proxy properties"
+ },
+ {
+  "name": "microsoft.directory/applications/applicationProxy/update",
+  "text": "Update all application proxy properties"
+ },
+ {
+  "name": "microsoft.directory/applications/applicationProxyAuthentication/update",
+  "text": "Update authentication on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/applicationProxySslCertificate/update",
+  "text": "Update SSL certificate settings for application proxy"
+ },
+ {
+  "name": "microsoft.directory/applications/applicationProxyUrlSettings/update",
+  "text": "Update URL settings for application proxy"
+ },
+ {
+  "name": "microsoft.directory/applications/audience/update",
+  "text": "Update the audience property for applications"
+ },
+ {
+  "name": "microsoft.directory/applications/authentication/update",
+  "text": "Update authentication on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/basic/update",
+  "text": "Update basic properties for applications"
+ },
+ {
+  "name": "microsoft.directory/applications/create",
+  "text": "Create all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/createAsOwner",
+  "text": "Create all types of applications, and creator is added as the first owner"
+ },
+ {
+  "name": "microsoft.directory/applications/credentials/update",
+  "text": "Update application credentials"
+ },
+ {
+  "name": "microsoft.directory/applications/delete",
+  "text": "Delete all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/disablement/update",
+  "text": "Update whether an application is enabled for users to sign in"
+ },
+ {
+  "name": "microsoft.directory/applications/extensionProperties/update",
+  "text": "Update extension properties on applications"
+ },
+ {
+  "name": "microsoft.directory/applications/notes/update",
+  "text": "Update notes of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/owners/limitedRead",
+  "text": "Read the owners of a specific application, but cannot enumerate applications"
+ },
+ {
+  "name": "microsoft.directory/applications/owners/read",
+  "text": "Read owners of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/owners/update",
+  "text": "Update owners of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/permissions/update",
+  "text": "Update exposed permissions and required permissions on all types of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/policies/limitedRead",
+  "text": "Read policies of a specific application, but cannot enumerate applications"
+ },
+ {
+  "name": "microsoft.directory/applications/policies/read",
+  "text": "Read policies of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/policies/update",
+  "text": "Update policies of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/restore",
+  "text": "Restore applications"
+ },
+ {
+  "name": "microsoft.directory/applications/sponsors/read",
+  "text": "Read sponsors of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/standard/limitedRead",
+  "text": "Read standard properties of a specific application, but cannot enumerate applications"
+ },
+ {
+  "name": "microsoft.directory/applications/standard/read",
+  "text": "Read standard properties of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/synchronization/standard/read",
+  "text": "Read provisioning settings associated with the application object"
+ },
+ {
+  "name": "microsoft.directory/applications/tag/update",
+  "text": "Update tags of applications"
+ },
+ {
+  "name": "microsoft.directory/applications/verification/update",
+  "text": "Update applicationsverification property"
+ },
+ {
+  "name": "microsoft.directory/attributeSets/allProperties/allTasks",
+  "text": "Manage all aspects of attribute sets"
+ },
+ {
+  "name": "microsoft.directory/attributeSets/allProperties/read",
+  "text": "Read all properties of attribute sets"
+ },
+ {
+  "name": "microsoft.directory/auditLogs/allProperties/read",
+  "text": "Read all properties on audit logs, excluding custom security attributes audit logs"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/allProperties/allTasks",
+  "text": "Manage all aspects of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/basic/update",
+  "text": "Update basic properties of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/defaultUserRoleOverrides/update",
+  "text": "Update permissions for default user role overrides of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/defaultUserRolePermissions/update",
+  "text": "Update default user role permissions of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/guestUserSettings/update",
+  "text": "Update guest user settings of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/organizationSettings/update",
+  "text": "Update organization settings of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/authorizationPolicy/standard/read",
+  "text": "Read standard properties of authorization policy"
+ },
+ {
+  "name": "microsoft.directory/azureManagedIdentities/customSecurityAttributes/read",
+  "text": "Read custom security attribute values for Microsoft Entra managed identities"
+ },
+ {
+  "name": "microsoft.directory/azureManagedIdentities/customSecurityAttributes/update",
+  "text": "Update custom security attribute values for Microsoft Entra managed identities"
+ },
+ {
+  "name": "microsoft.directory/b2cTrustFrameworkKeySet/allProperties/allTasks",
+  "text": "Read and configure key sets in Azure Active Directory B2C"
+ },
+ {
+  "name": "microsoft.directory/b2cTrustFrameworkPolicy/allProperties/allTasks",
+  "text": "Read and configure custom policies in Azure Active Directory B2C"
+ },
+ {
+  "name": "microsoft.directory/b2cUserAttribute/allProperties/allTasks",
+  "text": "Read and configure user attribute in Azure Active Directory B2C"
+ },
+ {
+  "name": "microsoft.directory/b2cUserFlow/allProperties/allTasks",
+  "text": "Read and configure user flow in Azure Active Directory B2C"
+ },
+ {
+  "name": "microsoft.directory/backup/preview/cancel",
+  "text": "Cancel a Microsoft Entra backup operation to compare a backup snapshot with the current state."
+ },
+ {
+  "name": "microsoft.directory/backup/preview/create",
+  "text": "Create a Microsoft Entra backup operation that allows a user to compare a backup snapshot with the current state."
+ },
+ {
+  "name": "microsoft.directory/backup/recovery/cancel",
+  "text": "Cancel a Microsoft Entra recovery operation to recover the contents of a backup snapshot"
+ },
+ {
+  "name": "microsoft.directory/backup/recovery/create",
+  "text": "Create a Microsoft Entra recovery operation that allows a user to recover the contents of a backup snapshot."
+ },
+ {
+  "name": "microsoft.directory/backup/standard/read",
+  "text": "List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties."
+ },
+ {
+  "name": "microsoft.directory/bitlockerKeys/key/read",
+  "text": "Read bitlocker metadata and key on devices"
+ },
+ {
+  "name": "microsoft.directory/bitlockerKeys/metadata/read",
+  "text": "Read bitlocker key metadata on devices"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs.groups/basic/update",
+  "text": "Update bulk jobs related to groups"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs.groups/create",
+  "text": "Create bulk jobs related to groups"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs.groups/standard/read",
+  "text": "Read bulk jobs related to groups"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs/basic/update",
+  "text": "Update all the bulk jobs in a directory"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs/create",
+  "text": "Create all bulk jobs in a directory"
+ },
+ {
+  "name": "microsoft.directory/bulkJobs/standard/read",
+  "text": "Read all bulk jobs in a directory"
+ },
+ {
+  "name": "microsoft.directory/certificateBasedDeviceAuthConfigurations/create",
+  "text": "Create Certificate Authorities configurations for IoT Device trust and authentication"
+ },
+ {
+  "name": "microsoft.directory/certificateBasedDeviceAuthConfigurations/credentials/update",
+  "text": "Update crendential related properties on certificate authority configurations for Internet of Things (IoT) device trust and authentication"
+ },
+ {
+  "name": "microsoft.directory/certificateBasedDeviceAuthConfigurations/delete",
+  "text": "Delete certificate authority configurations for Internet of Things (IoT) device"
+ },
+ {
+  "name": "microsoft.directory/certificateBasedDeviceAuthConfigurations/standard/read",
+  "text": "Read standard properties on certificate authority configurations for Internet of Things (IoT) device trust and authentication"
+ },
+ {
+  "name": "microsoft.directory/cloudAppSecurity/allProperties/allTasks",
+  "text": "Create and delete all resources, and read and update standard properties in Microsoft Cloud App Security"
+ },
+ {
+  "name": "microsoft.directory/cloudAppSecurity/allProperties/read",
+  "text": "Read all properties for Cloud app security"
+ },
+ {
+  "name": "microsoft.directory/cloudProvisioning/allProperties/allTasks",
+  "text": "Read and configure all properties of Microsoft Entra cloud provisioning service."
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/allProperties/allTasks",
+  "text": "Manage all properties of Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/allProperties/read",
+  "text": "Read all properties of Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/basic/update",
+  "text": "Update basic properties for Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/create",
+  "text": "Create Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/delete",
+  "text": "Delete Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/owners/read",
+  "text": "Read the owners of Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/owners/update",
+  "text": "Update owners for Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/policyAppliedTo/read",
+  "text": "Read the \"applied to\" property for Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/standard/read",
+  "text": "Read Conditional Access for policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicies/tenantDefault/update",
+  "text": "Update the default tenant for Conditional Access policies"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicyPlans/basic/update",
+  "text": "Update basic properties for Conditional Access policy plans"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicyPlans/create",
+  "text": "Create Conditional Access policy plans"
+ },
+ {
+  "name": "microsoft.directory/conditionalAccessPolicyPlans/delete",
+  "text": "Delete Conditional Access policy plans"
+ },
+ {
+  "name": "microsoft.directory/connectorGroups/allProperties/read",
+  "text": "Read all properties of application proxy connector groups"
+ },
+ {
+  "name": "microsoft.directory/connectorGroups/allProperties/update",
+  "text": "Update all properties of application proxy connector groups"
+ },
+ {
+  "name": "microsoft.directory/connectorGroups/create",
+  "text": "Create application proxy connector groups"
+ },
+ {
+  "name": "microsoft.directory/connectorGroups/delete",
+  "text": "Delete application proxy connector groups"
+ },
+ {
+  "name": "microsoft.directory/connectors/allProperties/read",
+  "text": "Read all properties of application proxy connectors"
+ },
+ {
+  "name": "microsoft.directory/connectors/allProperties/update",
+  "text": "Update properties for application proxy connectors"
+ },
+ {
+  "name": "microsoft.directory/connectors/create",
+  "text": "Create application proxy connectors"
+ },
+ {
+  "name": "microsoft.directory/contacts/allProperties/allTasks",
+  "text": "Create and delete contacts, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/contacts/allProperties/read",
+  "text": "Read all properties for contacts"
+ },
+ {
+  "name": "microsoft.directory/contacts/basic/update",
+  "text": "Update basic properties on contacts"
+ },
+ {
+  "name": "microsoft.directory/contacts/create",
+  "text": "Create contacts"
+ },
+ {
+  "name": "microsoft.directory/contacts/delete",
+  "text": "Delete contacts"
+ },
+ {
+  "name": "microsoft.directory/contacts/memberOf/read",
+  "text": "Read the group membership for all contacts in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/contacts/standard/read",
+  "text": "Read basic properties on contacts in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/contracts/allProperties/allTasks",
+  "text": "Create and delete partner contracts, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/contracts/standard/read",
+  "text": "Read basic properties on partner contracts"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/allowedCloudEndpoints/update",
+  "text": "Update allowed cloud endpoints of cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/basic/update",
+  "text": "Update basic settings of cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/default/b2bCollaboration/update",
+  "text": "Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/default/b2bDirectConnect/update",
+  "text": "Update Microsoft Entra B2B direct connect settings of the default cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/default/crossCloudMeetings/update",
+  "text": "Update cross-cloud Teams meeting settings of the default cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/default/standard/read",
+  "text": "Read basic properties of the default cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/default/tenantRestrictions/update",
+  "text": "Update tenant restrictions of the default cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/b2bCollaboration/update",
+  "text": "Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/b2bDirectConnect/update",
+  "text": "Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/create",
+  "text": "Create cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/crossCloudMeetings/update",
+  "text": "Update cross-cloud Teams meeting settings of cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/delete",
+  "text": "Delete cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/basic/update",
+  "text": "Update basic settings of cross-tenant sync policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/create",
+  "text": "Create cross-tenant sync policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/standard/read",
+  "text": "Read basic properties of cross-tenant sync policy"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/standard/read",
+  "text": "Read basic properties of cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/basic/update",
+  "text": "Update cross tenant sync policy templates for multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/resetToDefaultSettings",
+  "text": "Reset cross tenant sync policy template for multi-tenant organization to default settings"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationIdentitySynchronization/standard/read",
+  "text": "Read basic properties of cross tenant sync policy templates for multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/basic/update",
+  "text": "Update cross tenant access policy templates for multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/resetToDefaultSettings",
+  "text": "Reset cross tenant access policy template for multi-tenant organization to default settings"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/templates/multiTenantOrganizationPartnerConfiguration/standard/read",
+  "text": "Read basic properties of cross tenant access policy templates for multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/partners/tenantRestrictions/update",
+  "text": "Update tenant restrictions of cross-tenant access policy for partners"
+ },
+ {
+  "name": "microsoft.directory/crossTenantAccessPolicy/standard/read",
+  "text": "Read basic properties of cross-tenant access policy"
+ },
+ {
+  "name": "microsoft.directory/customAuthenticationExtensions/allProperties/allTasks",
+  "text": "Create and manage custom authentication extensions"
+ },
+ {
+  "name": "microsoft.directory/customAuthenticationExtensions/allProperties/read",
+  "text": "Read custom authentication extensions"
+ },
+ {
+  "name": "microsoft.directory/customSecurityAttributeAuditLogs/allProperties/read",
+  "text": "Read audit logs related to custom secruity attributes"
+ },
+ {
+  "name": "microsoft.directory/customSecurityAttributeDefinitions/allProperties/allTasks",
+  "text": "Manage all aspects of custom security attribute definitions"
+ },
+ {
+  "name": "microsoft.directory/customSecurityAttributeDefinitions/allProperties/read",
+  "text": "Read all properties of custom security attribute definitions"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentities/delete",
+  "text": "Permanently delete agent identities, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentities/restore",
+  "text": "Restore soft-deleted agent identities to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentityBlueprintPrincipals/delete",
+  "text": "Permanently delete agent identity blueprint principals, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentityBlueprintPrincipals/restore",
+  "text": "Restore soft-deleted agent identity blueprint principals to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentityBlueprints/delete",
+  "text": "Permanently delete agent identity blueprints, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.agentIdentityBlueprints/restore",
+  "text": "Restore soft-deleted agent identity blueprints to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.applications/delete",
+  "text": "Permanently delete applications, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.applications/restore",
+  "text": "Restore soft deleted applications to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.devices/delete",
+  "text": "Permanently delete devices, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.devices/restore",
+  "text": "Restore soft deleted devices to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.groups/delete",
+  "text": "Permanently delete groups, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.groups/restore",
+  "text": "Restore soft deleted groups to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems.users/restore",
+  "text": "Restore soft deleted users to original state"
+ },
+ {
+  "name": "microsoft.directory/deletedItems/delete",
+  "text": "Permanently delete objects, which can no longer be restored"
+ },
+ {
+  "name": "microsoft.directory/deletedItems/restore",
+  "text": "Restore soft deleted objects to original state"
+ },
+ {
+  "name": "microsoft.directory/deviceLocalCredentials/password/read",
+  "text": "Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password"
+ },
+ {
+  "name": "microsoft.directory/deviceLocalCredentials/standard/read",
+  "text": "Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password"
+ },
+ {
+  "name": "microsoft.directory/deviceManagementPolicies/basic/update",
+  "text": "Update basic properties on mobile device management and mobile app management policies"
+ },
+ {
+  "name": "microsoft.directory/deviceManagementPolicies/standard/read",
+  "text": "Read standard properties on mobile device management and mobile app management policies"
+ },
+ {
+  "name": "microsoft.directory/deviceRegistrationPolicy/basic/update",
+  "text": "Update basic properties on device registration policies"
+ },
+ {
+  "name": "microsoft.directory/deviceRegistrationPolicy/standard/read",
+  "text": "Read standard properties on device registration policies"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/create",
+  "text": "Create Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/createDeviceFromTemplate",
+  "text": "Create IoT Device from Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/delete",
+  "text": "Delete Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/deviceInstances/read",
+  "text": "Read device instances from Internet of Things (IoT) device links"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/owners/read",
+  "text": "Read owners on Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/owners/update",
+  "text": "Update owners on Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/deviceTemplates/standard/read",
+  "text": "Read standard properties on Internet of Things (IoT) device templates"
+ },
+ {
+  "name": "microsoft.directory/devices/allProperties/allTasks",
+  "text": "Create and delete devices, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/devices/allProperties/read",
+  "text": "Read all properties of devices"
+ },
+ {
+  "name": "microsoft.directory/devices/basic/update",
+  "text": "Update basic properties on devices"
+ },
+ {
+  "name": "microsoft.directory/devices/create",
+  "text": "Create devices (enroll in Microsoft Entra ID)"
+ },
+ {
+  "name": "microsoft.directory/devices/createdFrom/read",
+  "text": "Read created from Internet of Things (IoT) device template links"
+ },
+ {
+  "name": "microsoft.directory/devices/customSecurityAttributes/read",
+  "text": "Read custom security attribute values for devices"
+ },
+ {
+  "name": "microsoft.directory/devices/customSecurityAttributes/update",
+  "text": "Update custom security attribute values for devices"
+ },
+ {
+  "name": "microsoft.directory/devices/delete",
+  "text": "Delete devices from Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/devices/disable",
+  "text": "Disable devices in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/devices/enable",
+  "text": "Enable devices in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/devices/extensionAttributeSet1/update",
+  "text": "Update the extensionAttribute1 to extensionAttribute5 properties on devices"
+ },
+ {
+  "name": "microsoft.directory/devices/extensionAttributeSet2/update",
+  "text": "Update the extensionAttribute6 to extensionAttribute10 properties on devices"
+ },
+ {
+  "name": "microsoft.directory/devices/extensionAttributeSet3/update",
+  "text": "Update the extensionAttribute11 to extensionAttribute15 properties on devices"
+ },
+ {
+  "name": "microsoft.directory/devices/memberOf/read",
+  "text": "Read device memberships"
+ },
+ {
+  "name": "microsoft.directory/devices/permissions/update",
+  "text": "Update the alternative name property on an IoT device"
+ },
+ {
+  "name": "microsoft.directory/devices/registeredOwners/read",
+  "text": "Read registered owners of devices"
+ },
+ {
+  "name": "microsoft.directory/devices/registeredOwners/update",
+  "text": "Update registered owners of devices"
+ },
+ {
+  "name": "microsoft.directory/devices/registeredUsers/read",
+  "text": "Read registered users of devices"
+ },
+ {
+  "name": "microsoft.directory/devices/registeredUsers/update",
+  "text": "Update registered users of devices"
+ },
+ {
+  "name": "microsoft.directory/devices/standard/read",
+  "text": "Read basic properties on devices"
+ },
+ {
+  "name": "microsoft.directory/directoryRoleTemplates/allProperties/allTasks",
+  "text": "Create and delete Microsoft Entra role templates, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/directoryRoleTemplates/allProperties/read",
+  "text": "Read all properties of directory role templates"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/allProperties/allTasks",
+  "text": "Create and delete directory roles, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/allProperties/read",
+  "text": "Read all properties of directory roles"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/basic/update",
+  "text": "Update basic properties in Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/eligibleMembers/read",
+  "text": "Read the eligible members of Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/members/read",
+  "text": "Read all members of Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/directoryRoles/standard/read",
+  "text": "Read basic properties of Microsoft Entra roles"
+ },
+ {
+  "name": "microsoft.directory/directorySync/allProperties/allTasks",
+  "text": "Perform all actions in Microsoft Entra Connect."
+ },
+ {
+  "name": "microsoft.directory/domains/allProperties/allTasks",
+  "text": "Create and delete domains, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/domains/allProperties/read",
+  "text": "Read all properties of domains"
+ },
+ {
+  "name": "microsoft.directory/domains/federation/update",
+  "text": "Update federation property of domains"
+ },
+ {
+  "name": "microsoft.directory/domains/federationConfiguration/basic/update",
+  "text": "Update basic federation configuration for domains"
+ },
+ {
+  "name": "microsoft.directory/domains/federationConfiguration/create",
+  "text": "Create federation configuration for domains"
+ },
+ {
+  "name": "microsoft.directory/domains/federationConfiguration/delete",
+  "text": "Delete federation configuration for domains"
+ },
+ {
+  "name": "microsoft.directory/domains/federationConfiguration/standard/read",
+  "text": "Read standard properties of federation configuration for domains"
+ },
+ {
+  "name": "microsoft.directory/domains/standard/read",
+  "text": "Read basic properties on domains"
+ },
+ {
+  "name": "microsoft.directory/entitlementManagement/allProperties/allTasks",
+  "text": "Create and delete resources, and read and update all properties in Microsoft Entra entitlement management"
+ },
+ {
+  "name": "microsoft.directory/entitlementManagement/allProperties/read",
+  "text": "Read all properties in Microsoft Entra entitlement management"
+ },
+ {
+  "name": "microsoft.directory/externalUserProfiles/basic/update",
+  "text": "Update basic properties of external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/externalUserProfiles/delete",
+  "text": "Delete external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/externalUserProfiles/standard/read",
+  "text": "Read standard properties of external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/federatedAuthentication/allProperties/allTasks",
+  "text": "Manage all aspects of federated authentication"
+ },
+ {
+  "name": "microsoft.directory/groupSettingTemplates/allProperties/allTasks",
+  "text": "Create and delete group setting templates, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/groupSettingTemplates/allProperties/read",
+  "text": "Read all properties of group setting templates"
+ },
+ {
+  "name": "microsoft.directory/groupSettingTemplates/standard/read",
+  "text": "Read basic properties on group setting templates"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/allProperties/allTasks",
+  "text": "Create and delete group settings, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/allProperties/read",
+  "text": "Read all properties of group settings"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/basic/update",
+  "text": "Update basic properties on group settings"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/create",
+  "text": "Create group settings"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/delete",
+  "text": "Delete group settings"
+ },
+ {
+  "name": "microsoft.directory/groupSettings/standard/read",
+  "text": "Read basic properties on group settings"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/allProperties/update",
+  "text": "Update all properties (including privileged properties) on Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/basic/update",
+  "text": "Update basic properties on Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/classification/update",
+  "text": "Update the classification property on Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/create",
+  "text": "Create Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/createAsOwner",
+  "text": "Create Security groups of assigned membership type, excluding role-assignable groups. Creator is added as the first owner."
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/delete",
+  "text": "Delete Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/members/update",
+  "text": "Update members of Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/members/update.add",
+  "text": "Add members to Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/members/update.remove",
+  "text": "Remove members from Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/owners/update",
+  "text": "Update owners of Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/owners/update.add",
+  "text": "Add owners to Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/owners/update.remove",
+  "text": "Remove owners from Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security.assignedMembership/visibility/update",
+  "text": "Update the visibility property on Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/allProperties/update",
+  "text": "Update all properties (including privileged properties) on Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/assignedLabels/update",
+  "text": "Update the assigned labels property on Security groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/basic/update",
+  "text": "Update basic properties on Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/classification/update",
+  "text": "Update the classification property on Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/create",
+  "text": "Create Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/createAsOwner",
+  "text": "Create Security groups, excluding role-assignable groups. Creator is added as the first owner."
+ },
+ {
+  "name": "microsoft.directory/groups.security/delete",
+  "text": "Delete Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/dynamicMembershipRule/update",
+  "text": "Update the dynamic membership rule on Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/members/update",
+  "text": "Update members of Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/members/update.add",
+  "text": "Add members to Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/members/update.remove",
+  "text": "Remove members from Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/owners/update",
+  "text": "Update owners of Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/owners/update.add",
+  "text": "Add owners to Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/owners/update.remove",
+  "text": "Remove owners from Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.security/visibility/update",
+  "text": "Update the visibility property on Security groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/allProperties/update",
+  "text": "Update all properties (including privileged properties) on Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/basic/update",
+  "text": "Update basic properties on Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/classification/update",
+  "text": "Update the classification property on Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/create",
+  "text": "Create Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/createAsOwner",
+  "text": "Create Microsoft 365 groups of assigned membership type, excluding role-assignable groups. Creator is added as the first owner."
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/delete",
+  "text": "Delete Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/members/update",
+  "text": "Update members of Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/members/update.add",
+  "text": "Add members to Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/members/update.remove",
+  "text": "Remove members from Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/owners/update",
+  "text": "Update owners of Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/owners/update.add",
+  "text": "Add owners to Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/owners/update.remove",
+  "text": "Remove owners from Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified.assignedMembership/visibility/update",
+  "text": "Update the visibility property on Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/allProperties/update",
+  "text": "Update all properties (including privileged properties) on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/appRoleAssignments/update",
+  "text": "Update app role assignments on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/assignedLabels/update",
+  "text": "Update the assigned labels property on Microsoft 365 groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/basic/update",
+  "text": "Update basic properties on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/classification/update",
+  "text": "Update the classification property on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/create",
+  "text": "Create Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/createAsOwner",
+  "text": "Create Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner."
+ },
+ {
+  "name": "microsoft.directory/groups.unified/delete",
+  "text": "Delete Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/dynamicMembershipRule/update",
+  "text": "Update the dynamic membership rule on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/members/update",
+  "text": "Update members of Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/members/update.add",
+  "text": "Add members to Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/members/update.remove",
+  "text": "Remove members from Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/owners/update",
+  "text": "Update owners of Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/owners/update.add",
+  "text": "Add owners to Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/owners/update.remove",
+  "text": "Remove owners from Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/restore",
+  "text": "Restore Microsoft 365 groups from soft-deleted container, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups.unified/visibility/update",
+  "text": "Update the visibility property on Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/allProperties/allTasks",
+  "text": "Create and delete groups, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/groups/allProperties/read",
+  "text": "Read all properties (including privileged properties) on Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/allProperties/update",
+  "text": "Update all properties (including privileged properties) on Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/allowAccessTo/read",
+  "text": "Read the allowAccessTo property of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/allowAccessTo/update",
+  "text": "Update the allowAccessTo property of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/appRoleAssignments/limitedRead",
+  "text": "Read the application role assignments of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/appRoleAssignments/read",
+  "text": "Read application role assignments of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/appRoleAssignments/update",
+  "text": "Update application role assignments of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/assignLicense",
+  "text": "Assign product licenses to groups for group-based licensing"
+ },
+ {
+  "name": "microsoft.directory/groups/assignedLabels/update",
+  "text": "Update the assigned labels property on groups of assigned membership type, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/basic/update",
+  "text": "Update basic properties on Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/classification/update",
+  "text": "Update the classification property on Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/create",
+  "text": "Create Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/createAsOwner",
+  "text": "Create Security groups and Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner."
+ },
+ {
+  "name": "microsoft.directory/groups/delete",
+  "text": "Delete Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/dynamicMembershipRule/update",
+  "text": "Update the dynamic membership rule on Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/groupType/update",
+  "text": "Update properties that would affect the group type of Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/hasAccessTo/read",
+  "text": "Read the hasAccessTo property of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/hiddenMembers/read",
+  "text": "Read hidden members of Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/memberOf/limitedRead",
+  "text": "Read memberships of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/memberOf/read",
+  "text": "Read the memberOf property on Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/members/limitedRead",
+  "text": "Read members of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/members/read",
+  "text": "Read members of Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/members/update",
+  "text": "Update members of Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/members/update.add",
+  "text": "Add members to Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/members/update.remove",
+  "text": "Remove members from Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/onPremWriteBack/update",
+  "text": "Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect"
+ },
+ {
+  "name": "microsoft.directory/groups/owners/limitedRead",
+  "text": "Read owners of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/owners/read",
+  "text": "Read owners of Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/owners/update",
+  "text": "Update owners of Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/owners/update.add",
+  "text": "Add owners to Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/owners/update.remove",
+  "text": "Remove owners from Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/pendingMembers/read",
+  "text": "Read pending members of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/pendingMembers/update",
+  "text": "Update pending members of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/reprocessLicenseAssignment",
+  "text": "Reprocess license assignments for group-based licensing"
+ },
+ {
+  "name": "microsoft.directory/groups/restore",
+  "text": "Restore groups from soft-deleted container"
+ },
+ {
+  "name": "microsoft.directory/groups/serviceEndpoints/read",
+  "text": "Read service endpoints of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/serviceEndpoints/update",
+  "text": "Update service endpoints of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/settings/limitedRead",
+  "text": "Read settings of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/settings/read",
+  "text": "Read settings of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/settings/update",
+  "text": "Update settings of groups"
+ },
+ {
+  "name": "microsoft.directory/groups/standard/limitedRead",
+  "text": "Read standard properties of a specific group, but cannot enumerate groups"
+ },
+ {
+  "name": "microsoft.directory/groups/standard/read",
+  "text": "Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groups/visibility/update",
+  "text": "Update the visibility property of Security groups and Microsoft 365 groups, excluding role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/allProperties/update",
+  "text": "Update role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/assignLicense",
+  "text": "Assign a license to role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/create",
+  "text": "Create role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/delete",
+  "text": "Delete role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/reprocessLicenseAssignment",
+  "text": "Reprocess license assignments to role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/groupsAssignableToRoles/restore",
+  "text": "Restore role-assignable groups"
+ },
+ {
+  "name": "microsoft.directory/hybridAuthenticationPolicy/allProperties/allTasks",
+  "text": "Manage hybrid authentication policy in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/hybridAuthenticationPolicy/standard/read",
+  "text": "Read standard properties of onPremAuthentication policies."
+ },
+ {
+  "name": "microsoft.directory/identityProtection/allProperties/allTasks",
+  "text": "Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection"
+ },
+ {
+  "name": "microsoft.directory/identityProtection/allProperties/read",
+  "text": "Read all resources in Microsoft Entra ID Protection"
+ },
+ {
+  "name": "microsoft.directory/identityProtection/allProperties/update",
+  "text": "Update all resources in Microsoft Entra ID Protection"
+ },
+ {
+  "name": "microsoft.directory/identityProviders/allProperties/allTasks",
+  "text": "Read and configure identity providers in Azure Active Directory B2C"
+ },
+ {
+  "name": "microsoft.directory/lifecycleWorkflows/workflows/allProperties/allTasks",
+  "text": "Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/lifecycleWorkflows/workflows/allProperties/read",
+  "text": "Read all properties of lifecycle workflows and tasks in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/lockbox/requests/update",
+  "text": "Update Customer Lockbox requests for Microsoft Entra resources"
+ },
+ {
+  "name": "microsoft.directory/loginOrganizationBranding/allProperties/allTasks",
+  "text": "Create and delete loginTenantBranding, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/loginOrganizationBranding/allProperties/read",
+  "text": "Read all properties for your organization's branded sign-in page"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/basic/update",
+  "text": "Update basic properties of a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/create",
+  "text": "Create a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/joinRequest/organizationDetails/update",
+  "text": "Join a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/joinRequest/standard/read",
+  "text": "Read properties of a multi-tenant organization join request"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/standard/read",
+  "text": "Read basic properties of a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/tenants/create",
+  "text": "Create a tenant in a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/tenants/delete",
+  "text": "Delete a tenant participating in a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/tenants/organizationDetails/read",
+  "text": "Read organization details of a tenant participating in a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/tenants/organizationDetails/update",
+  "text": "Update basic properties of a tenant participating in a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
+  "text": "Read basic properties of a tenant participating in a multi-tenant organization"
+ },
+ {
+  "name": "microsoft.directory/namedLocations/basic/update",
+  "text": "Update basic properties of custom rules that define network locations"
+ },
+ {
+  "name": "microsoft.directory/namedLocations/create",
+  "text": "Create custom rules that define network locations"
+ },
+ {
+  "name": "microsoft.directory/namedLocations/delete",
+  "text": "Delete custom rules that define network locations"
+ },
+ {
+  "name": "microsoft.directory/namedLocations/standard/read",
+  "text": "Read basic properties of custom rules that define network locations"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/allProperties/allTasks",
+  "text": "Create and delete OAuth 2.0 permission grants, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/allProperties/read",
+  "text": "Read all properties of OAuth 2.0 permission grants"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/basic/update",
+  "text": "Update OAuth 2.0 permission grants"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/create",
+  "text": "Create OAuth 2.0 permission grants"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/createAsOwner",
+  "text": "Create OAuth 2.0 permission grants, with creator as the first owner"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/delete",
+  "text": "Delete OAuth 2.0 permission grants"
+ },
+ {
+  "name": "microsoft.directory/oAuth2PermissionGrants/standard/read",
+  "text": "Read basic properties on OAuth 2.0 permission grants"
+ },
+ {
+  "name": "microsoft.directory/onPasswordSubmitCustomAuthenticationExtension/allProperties/allTasks",
+  "text": "Create and manage custom authentication extensions for onPasswordSubmit events"
+ },
+ {
+  "name": "microsoft.directory/onPasswordUpdateCustomAuthenticationExtension/allProperties/allTasks",
+  "text": "Create and manage custom authentication extensions for onPasswordUpdate events"
+ },
+ {
+  "name": "microsoft.directory/onPremisesSynchronization/basic/update",
+  "text": "Update basic on-premises directory synchronization information"
+ },
+ {
+  "name": "microsoft.directory/onPremisesSynchronization/standard/read",
+  "text": "Read standard on-premises directory synchronization information"
+ },
+ {
+  "name": "microsoft.directory/organization/allProperties/allTasks",
+  "text": "Read and update all properties for an organization"
+ },
+ {
+  "name": "microsoft.directory/organization/allProperties/read",
+  "text": "Read all properties for an organization"
+ },
+ {
+  "name": "microsoft.directory/organization/basic/update",
+  "text": "Update basic properties on organization"
+ },
+ {
+  "name": "microsoft.directory/organization/basicProfile/read",
+  "text": "Read basic organization profile information"
+ },
+ {
+  "name": "microsoft.directory/organization/dirSync/update",
+  "text": "Update the organization directory sync property"
+ },
+ {
+  "name": "microsoft.directory/organization/standard/read",
+  "text": "Read basic properties on an organization"
+ },
+ {
+  "name": "microsoft.directory/organization/strongAuthentication/allTasks",
+  "text": "Manage all aspects of strong authentication properties of an organization"
+ },
+ {
+  "name": "microsoft.directory/organization/strongAuthentication/read",
+  "text": "Read strong authentication properties of an organization"
+ },
+ {
+  "name": "microsoft.directory/organization/trustedCAsForPasswordlessAuth/read",
+  "text": "Read trusted certificate authorities for passwordless authentication"
+ },
+ {
+  "name": "microsoft.directory/organization/trustedCAsForPasswordlessAuth/update",
+  "text": "Update trusted certificate authorities for passwordless authentication"
+ },
+ {
+  "name": "microsoft.directory/passThroughAuthentication/allProperties/allTasks",
+  "text": "Manage all aspects of pass-through authentication for Microsoft Entra Connect"
+ },
+ {
+  "name": "microsoft.directory/passwordHashSync/allProperties/allTasks",
+  "text": "Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/pendingExternalUserProfiles/basic/update",
+  "text": "Update basic properties of external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/pendingExternalUserProfiles/create",
+  "text": "Create external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/pendingExternalUserProfiles/delete",
+  "text": "Delete external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/pendingExternalUserProfiles/standard/read",
+  "text": "Read standard properties of external user profiles in the extended directory for Teams"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/allProperties/read",
+  "text": "Read all properties of permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/allProperties/update",
+  "text": "Update all properties of permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/basic/update",
+  "text": "Update basic properties of permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/create",
+  "text": "Create permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/delete",
+  "text": "Delete permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/permissionGrantPolicies/standard/read",
+  "text": "Read standard properties of permission grant policies"
+ },
+ {
+  "name": "microsoft.directory/policies/allProperties/allTasks",
+  "text": "Create and delete policies, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/policies/allProperties/read",
+  "text": "Read all properties of policies"
+ },
+ {
+  "name": "microsoft.directory/policies/basic/update",
+  "text": "Update basic properties on policies"
+ },
+ {
+  "name": "microsoft.directory/policies/create",
+  "text": "Create policies in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/policies/delete",
+  "text": "Delete policies in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/policies/owners/read",
+  "text": "Read owners of policies"
+ },
+ {
+  "name": "microsoft.directory/policies/owners/update",
+  "text": "Update owners of policies"
+ },
+ {
+  "name": "microsoft.directory/policies/policyAppliedTo/read",
+  "text": "Read policies.policyAppliedTo property"
+ },
+ {
+  "name": "microsoft.directory/policies/standard/read",
+  "text": "Read basic properties on policies"
+ },
+ {
+  "name": "microsoft.directory/policies/tenantDefault/update",
+  "text": "Update default organization policies"
+ },
+ {
+  "name": "microsoft.directory/privilegedIdentityManagement/allProperties/allTasks",
+  "text": "Create and delete all resources, and read and update standard properties in Privileged Identity Management"
+ },
+ {
+  "name": "microsoft.directory/privilegedIdentityManagement/allProperties/read",
+  "text": "Read all resources in Privileged Identity Management"
+ },
+ {
+  "name": "microsoft.directory/provisioningLogs/allProperties/read",
+  "text": "Read all properties of provisioning logs"
+ },
+ {
+  "name": "microsoft.directory/resourceNamespaces/resourceActions/authenticationContext/update",
+  "text": "Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions"
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/assignments/basic/update",
+  "text": "Update resource policy assignments basic properties."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/assignments/create",
+  "text": "Create resource policy assignments."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/assignments/delete",
+  "text": "Delete resource policy assignments."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/assignments/standard/read",
+  "text": "Read resource policy assignments standard properties."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/configuration/basic/update",
+  "text": "Update basic properties of the tenant-wide resource policy configuration, such as the privileged-read app ID."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/configuration/standard/read",
+  "text": "Read standard properties of the tenant-wide resource policy configuration, such as the privileged-read app ID."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/definitions/basic/update",
+  "text": "Update resource policy definitions basic properties."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/definitions/create",
+  "text": "Create resource policy definitions."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/definitions/delete",
+  "text": "Delete resource policy definitions."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/definitions/standard/read",
+  "text": "Read resource policy definitions standard properties."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/evaluateAssignedPolicies",
+  "text": "Evaluate all policies assigned to a resource."
+ },
+ {
+  "name": "microsoft.directory/resourcePolicy/evaluatePolicy",
+  "text": "Evaluate a specific resource policy against a supplied resource."
+ },
+ {
+  "name": "microsoft.directory/roleAssignments/allProperties/allTasks",
+  "text": "Create and delete role assignments, and read and update all role assignment properties"
+ },
+ {
+  "name": "microsoft.directory/roleAssignments/allProperties/read",
+  "text": "Read all properties of role assignments"
+ },
+ {
+  "name": "microsoft.directory/roleAssignments/standard/read",
+  "text": "Read basic properties on role assignments"
+ },
+ {
+  "name": "microsoft.directory/roleDefinitions/allProperties/allTasks",
+  "text": "Create and delete role definitions, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/roleDefinitions/allProperties/read",
+  "text": "Read all properties of role definitions"
+ },
+ {
+  "name": "microsoft.directory/roleDefinitions/standard/read",
+  "text": "Read basic properties on role definitions"
+ },
+ {
+  "name": "microsoft.directory/scopedRoleMemberships/allProperties/allTasks",
+  "text": "Create and delete scopedRoleMemberships, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/scopedRoleMemberships/allProperties/read",
+  "text": "View members in administrative units"
+ },
+ {
+  "name": "microsoft.directory/seamlessSso/allProperties/allTasks",
+  "text": "Manage all aspects of single sign-on (SSO) in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/activateService",
+  "text": "Can perform the \"activate service\" action for a service"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/disableDirectoryFeature",
+  "text": "Can perform the \"disable directory feature\" service action"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/enableDirectoryFeature",
+  "text": "Can perform the \"enable directory feature\" service action"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/getAvailableExtentionProperties",
+  "text": "Can perform the getAvailableExtentionProperties service action"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/grantResourceSpecificConsent",
+  "text": "Grant consent for a specific resource"
+ },
+ {
+  "name": "microsoft.directory/serviceAction/revokeResourceSpecificConsent",
+  "text": "Revoke consent for a specific resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/allProperties/read",
+  "text": "Read all properties of service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/allProperties/update",
+  "text": "Update all properties of service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/basic/update",
+  "text": "Update basic properties of service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/create",
+  "text": "Create service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/delete",
+  "text": "Delete service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipalCreationPolicies/standard/read",
+  "text": "Read standard properties of service principal creation policies"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/allProperties/allTasks",
+  "text": "Create and delete service principals, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/allProperties/read",
+  "text": "Read all properties (including privileged properties) on servicePrincipals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/allProperties/update",
+  "text": "Update all properties (including privileged properties) on servicePrincipals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/appRoleAssignedTo/limitedRead",
+  "text": "Read app roles a specific instance of a service principal is assigned to, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/appRoleAssignedTo/read",
+  "text": "Read service principal role assignments"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/appRoleAssignedTo/update",
+  "text": "Update service principal role assignments"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/appRoleAssignments/limitedRead",
+  "text": "Read application roles assigned to a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/appRoleAssignments/read",
+  "text": "Read role assignments assigned to service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/audience/update",
+  "text": "Update audience properties on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/authentication/read",
+  "text": "Read authentication properties on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/authentication/update",
+  "text": "Update authentication properties on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/basic/update",
+  "text": "Update basic properties on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/create",
+  "text": "Create service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/createAsOwner",
+  "text": "Create service principals, with creator as the first owner"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/credentials/update",
+  "text": "Update credentials of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/customSecurityAttributes/read",
+  "text": "Read custom security attribute values for service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/customSecurityAttributes/update",
+  "text": "Update custom security attribute values for service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/delete",
+  "text": "Delete service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/disable",
+  "text": "Disable service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/enable",
+  "text": "Enable service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/getPasswordSingleSignOnCredentials",
+  "text": "Manage password single sign-on credentials on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePasswordSingleSignOnCredentials",
+  "text": "Read password single sign-on credentials on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.MITT_API-app-permissions-AppWithAppRoles",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.micron-application-admin",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-all-application-permissions",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-all-application-permissions-verified",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-application-admin",
+  "text": "Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-company-admin",
+  "text": "Grant consent for any permission to any application"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-user-default-allow-consent-apps",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-user-default-legacy",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-user-default-low",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-user-default-recommended",
+  "text": "Grant consent to delegated permissions on behalf of any user or all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-all-application-permissions-for-chat",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-all-application-permissions-for-team",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-pre-approval-apps-for-chat",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForOwnedResource.microsoft-pre-approval-apps-for-team",
+  "text": "Grant resource specific consent to application permissions as the owner of the resource"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-all-application-permissions-for-chat",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-all-application-permissions-for-team",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-dynamically-managed-permissions-for-chat",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-dynamically-managed-permissions-for-team",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-pre-approval-apps-for-chat",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-pre-approval-apps-for-team",
+  "text": "Grant resource specific consent to application permissions on behalf of all users"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.MITT_API-app-permissions-AppWithAppRoles",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.micron-application-admin",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-all-application-permissions",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-all-application-permissions-verified",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-application-admin",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-company-admin",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-user-default-legacy",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-user-default-low",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-user-default-recommended",
+  "text": "Grant consent to delegated permissions on behalf of themselves"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/memberOf/limitedRead",
+  "text": "Read memberships for a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/memberOf/read",
+  "text": "Read the group memberships on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/notes/update",
+  "text": "Update notes of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/oAuth2PermissionGrants/limitedRead",
+  "text": "Read OAuth 2.0 permission grants for specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/oAuth2PermissionGrants/read",
+  "text": "Read delegated permission grants on service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/ownedObjects/limitedRead",
+  "text": "Read objects owned by a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/ownedObjects/read",
+  "text": "Read owned objects of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/owners/limitedRead",
+  "text": "Read owners of a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/owners/read",
+  "text": "Read owners of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/owners/update",
+  "text": "Update owners of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/permissions/update",
+  "text": "Update permissions of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/policies/limitedRead",
+  "text": "Read policies of a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/policies/read",
+  "text": "Read policies of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/policies/update",
+  "text": "Update policies of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/standard/limitedRead",
+  "text": "Read standard properties of a specific service principal, but cannot enumerate service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/standard/read",
+  "text": "Read basic properties of service principals"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/credentials/manage",
+  "text": "Manage cloud tenant to cloud tenant application provisioning secrets and credentials."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/jobs/manage",
+  "text": "Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/schema/manage",
+  "text": "Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/credentials/manage",
+  "text": "Manage application provisioning secrets and credentials."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/jobs/manage",
+  "text": "Start, restart, and pause application provisioning synchronization jobs."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/schema/manage",
+  "text": "Create and manage application provisioning synchronization jobs and schema."
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.customSecurityAttributes/schema/read",
+  "text": "Read all custom security attributes in the synchronization schema"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization.customSecurityAttributes/schema/update",
+  "text": "Update custom security attribute mappings in the synchronization schema"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronization/standard/read",
+  "text": "Read provisioning settings associated with your service principal"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronizationCredentials/manage",
+  "text": "Manage application provisioning secrets and credentials"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronizationJobs/manage",
+  "text": "Start, restart, and pause application provisioning synchronization jobs"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/synchronizationSchema/manage",
+  "text": "Create and manage application provisioning synchronization jobs and schema"
+ },
+ {
+  "name": "microsoft.directory/servicePrincipals/tag/update",
+  "text": "Update the tag property for service principals"
+ },
+ {
+  "name": "microsoft.directory/signInReports/allProperties/read",
+  "text": "Read all properties on sign-in reports, including privileged properties"
+ },
+ {
+  "name": "microsoft.directory/subscribedSkus/allProperties/allTasks",
+  "text": "Buy and manage subscriptions and delete subscriptions"
+ },
+ {
+  "name": "microsoft.directory/subscribedSkus/allProperties/read",
+  "text": "Read all properties of product subscriptions"
+ },
+ {
+  "name": "microsoft.directory/subscribedSkus/standard/read",
+  "text": "Read basic properties on subscriptions"
+ },
+ {
+  "name": "microsoft.directory/tenantGovernance/policyTemplates/allProperties/update",
+  "text": "Update tenant governance policy templates"
+ },
+ {
+  "name": "microsoft.directory/tenantGovernance/policyTemplates/create",
+  "text": "Create tenant governance policy templates"
+ },
+ {
+  "name": "microsoft.directory/tenantGovernance/relationships/create",
+  "text": "Create tenant governance relationships"
+ },
+ {
+  "name": "microsoft.directory/tenantGovernance/requests/allProperties/update",
+  "text": "Update the status of tenant governance requests"
+ },
+ {
+  "name": "microsoft.directory/tenantGovernance/requests/create",
+  "text": "Create tenant governance requests"
+ },
+ {
+  "name": "microsoft.directory/tenantManagement/tenants/create",
+  "text": "Create new tenants in Microsoft Entra ID"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/basic/update",
+  "text": "Update basic policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/create",
+  "text": "Create credential policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/delete",
+  "text": "Delete credential policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/owners/read",
+  "text": "Read owners of credential policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/owners/update",
+  "text": "Update owners of credential policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/policyAppliedTo/read",
+  "text": "Read policy.appliesTo navigation link"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/standard/read",
+  "text": "Read standard properties of credential policies for users"
+ },
+ {
+  "name": "microsoft.directory/userCredentialPolicies/tenantDefault/update",
+  "text": "Update policy.isOrganizationDefault property"
+ },
+ {
+  "name": "microsoft.directory/userInfos/address/read",
+  "text": "Read address of users"
+ },
+ {
+  "name": "microsoft.directory/userInfos/email/read",
+  "text": "Read email address of users"
+ },
+ {
+  "name": "microsoft.directory/userInfos/openId/read",
+  "text": "Read OpenID of users"
+ },
+ {
+  "name": "microsoft.directory/userInfos/phone/read",
+  "text": "Read phone number of users"
+ },
+ {
+  "name": "microsoft.directory/userInfos/profile/read",
+  "text": "Read profile properties of users"
+ },
+ {
+  "name": "microsoft.directory/users/activateServicePlan",
+  "text": "Activate service plans for users"
+ },
+ {
+  "name": "microsoft.directory/users/allProperties/allTasks",
+  "text": "Create and delete users, and read and update all properties"
+ },
+ {
+  "name": "microsoft.directory/users/allProperties/read",
+  "text": "Read all properties of users"
+ },
+ {
+  "name": "microsoft.directory/users/appRoleAssignments/read",
+  "text": "Read application role assignments for users"
+ },
+ {
+  "name": "microsoft.directory/users/appRoleAssignments/update",
+  "text": "Update application role assignments of users"
+ },
+ {
+  "name": "microsoft.directory/users/assignLicense",
+  "text": "Manage user licenses"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.email/basic/update",
+  "text": "Update email address authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.email/create",
+  "text": "Add email address authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.email/delete",
+  "text": "Delete email address authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.email/standard/read",
+  "text": "Read email address authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.email/standard/restrictedRead",
+  "text": "Read masked email address authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.fido2/basic/update",
+  "text": "Update FIDO2 security key authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.fido2/create",
+  "text": "Add FIDO2 security key authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.fido2/delete",
+  "text": "Delete FIDO2 security key authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.fido2/standard/read",
+  "text": "Read FIDO2 security key authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.fido2/standard/restrictedRead",
+  "text": "Read masked FIDO2 security key authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.microsoftAuthenticator/basic/update",
+  "text": "Update Microsoft Authenticator app authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.microsoftAuthenticator/create",
+  "text": "Add Microsoft Authenticator app authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.microsoftAuthenticator/delete",
+  "text": "Delete Microsoft Authenticator app authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.microsoftAuthenticator/standard/read",
+  "text": "Read Microsoft Authenticator app authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.microsoftAuthenticator/standard/restrictedRead",
+  "text": "Read masked Microsoft Authenticator app authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.password/basic/update",
+  "text": "Update password authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.password/create",
+  "text": "Add password authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.password/delete",
+  "text": "Delete password authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.password/standard/read",
+  "text": "Read password authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.password/standard/restrictedRead",
+  "text": "Read masked password authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.passwordlessMicrosoftAuthenticator/basic/update",
+  "text": "Update Passwordless Microsoft Authenticator authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.passwordlessMicrosoftAuthenticator/create",
+  "text": "Add Passwordless Microsoft Authenticator authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.passwordlessMicrosoftAuthenticator/delete",
+  "text": "Delete Passwordless Microsoft Authenticator authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.passwordlessMicrosoftAuthenticator/standard/read",
+  "text": "Read Passwordless Microsoft Authenticator authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.passwordlessMicrosoftAuthenticator/standard/restrictedRead",
+  "text": "Read masked Passwordless Microsoft Authenticator authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.securityQuestion/basic/update",
+  "text": "Update security question authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.securityQuestion/create",
+  "text": "Add security question authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.securityQuestion/delete",
+  "text": "Delete security question authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.securityQuestion/standard/read",
+  "text": "Read security question authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.securityQuestion/standard/restrictedRead",
+  "text": "Read masked security question authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.sms/basic/update",
+  "text": "Update SMS number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.sms/create",
+  "text": "Add SMS number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.sms/delete",
+  "text": "Delete SMS number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.sms/standard/read",
+  "text": "Read SMS number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.sms/standard/restrictedRead",
+  "text": "Read masked SMS number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.softwareOath/basic/update",
+  "text": "Update software OATH token authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.softwareOath/create",
+  "text": "Add software OATH token authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.softwareOath/delete",
+  "text": "Delete software OATH token authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.softwareOath/standard/read",
+  "text": "Read software OATH token authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.softwareOath/standard/restrictedRead",
+  "text": "Read masked software OATH token authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.temporaryAccessPass/basic/update",
+  "text": "Update temporary access pass authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.temporaryAccessPass/create",
+  "text": "Add temporary access pass authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.temporaryAccessPass/delete",
+  "text": "Delete temporary access pass authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.temporaryAccessPass/standard/read",
+  "text": "Read temporary access pass authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.temporaryAccessPass/standard/restrictedRead",
+  "text": "Read masked temporary access pass authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.voice/basic/update",
+  "text": "Update phone number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.voice/create",
+  "text": "Add phone number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.voice/delete",
+  "text": "Delete phone number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.voice/standard/read",
+  "text": "Read phone number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods.voice/standard/restrictedRead",
+  "text": "Read masked phone number authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods/basic/update",
+  "text": "Update basic properties of authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods/create",
+  "text": "Update authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods/delete",
+  "text": "Delete authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods/standard/read",
+  "text": "Read standard properties of authentication methods for users"
+ },
+ {
+  "name": "microsoft.directory/users/authenticationMethods/standard/restrictedRead",
+  "text": "Read standard properties of authentication methods that do not include personally identifiable information for users"
+ },
+ {
+  "name": "microsoft.directory/users/authorizationInfo/update",
+  "text": "Update the multivalued Certificate user IDs property of users"
+ },
+ {
+  "name": "microsoft.directory/users/basic/update",
+  "text": "Update basic properties on users"
+ },
+ {
+  "name": "microsoft.directory/users/basicProfile/read",
+  "text": "Read basic profile of users"
+ },
+ {
+  "name": "microsoft.directory/users/basicProfile/update",
+  "text": "Update basic profile of users"
+ },
+ {
+  "name": "microsoft.directory/users/changePassword",
+  "text": "Change passwords for all users"
+ },
+ {
+  "name": "microsoft.directory/users/contactInfo/update",
+  "text": "Update contact properties on users"
+ },
+ {
+  "name": "microsoft.directory/users/contactProfile/update",
+  "text": "Update contact profile of users"
+ },
+ {
+  "name": "microsoft.directory/users/convertExternalToInternalMemberUser",
+  "text": "Convert external user to internal user"
+ },
+ {
+  "name": "microsoft.directory/users/create",
+  "text": "Add users"
+ },
+ {
+  "name": "microsoft.directory/users/customSecurityAttributes/read",
+  "text": "Read custom security attribute values for users"
+ },
+ {
+  "name": "microsoft.directory/users/customSecurityAttributes/update",
+  "text": "Update custom security attribute values for users"
+ },
+ {
+  "name": "microsoft.directory/users/delete",
+  "text": "Delete users"
+ },
+ {
+  "name": "microsoft.directory/users/deviceForResourceAccount/read",
+  "text": "Read deviceForResourceAccount of users"
+ },
+ {
+  "name": "microsoft.directory/users/directReports/read",
+  "text": "Read the direct reports for users"
+ },
+ {
+  "name": "microsoft.directory/users/disable",
+  "text": "Disable users"
+ },
+ {
+  "name": "microsoft.directory/users/eligibleMemberOf/read",
+  "text": "Read the \"eligible member\" of users"
+ },
+ {
+  "name": "microsoft.directory/users/enable",
+  "text": "Enable users"
+ },
+ {
+  "name": "microsoft.directory/users/extensionProperties/update",
+  "text": "Update extension properties of users"
+ },
+ {
+  "name": "microsoft.directory/users/guestBasicProfile/limitedRead",
+  "text": "Read basic guest profile properties of a specific user, but cannot enumerate users"
+ },
+ {
+  "name": "microsoft.directory/users/identities/read",
+  "text": "Read identities of users"
+ },
+ {
+  "name": "microsoft.directory/users/identities/update",
+  "text": "Update identity properties of users"
+ },
+ {
+  "name": "microsoft.directory/users/invalidateAllRefreshTokens",
+  "text": "Force sign-out by invalidating user refresh tokens"
+ },
+ {
+  "name": "microsoft.directory/users/inviteGuest",
+  "text": "Invite guest users"
+ },
+ {
+  "name": "microsoft.directory/users/invitedBy/read",
+  "text": "Read the user that invited an external user to a tenant"
+ },
+ {
+  "name": "microsoft.directory/users/jobInfo/update",
+  "text": "Update job information of users"
+ },
+ {
+  "name": "microsoft.directory/users/licenseDetails/read",
+  "text": "Read license details of users"
+ },
+ {
+  "name": "microsoft.directory/users/lifeCycleInfo/read",
+  "text": "Read lifecycle information of users, such as employeeLeaveDateTime"
+ },
+ {
+  "name": "microsoft.directory/users/mail/read",
+  "text": "Read mail of users"
+ },
+ {
+  "name": "microsoft.directory/users/manager/read",
+  "text": "Read manager of users"
+ },
+ {
+  "name": "microsoft.directory/users/manager/update",
+  "text": "Update manager for users"
+ },
+ {
+  "name": "microsoft.directory/users/memberOf/read",
+  "text": "Read the group memberships of users"
+ },
+ {
+  "name": "microsoft.directory/users/mobile/update",
+  "text": "Update mobile numbers of users"
+ },
+ {
+  "name": "microsoft.directory/users/oAuth2PermissionGrants/read",
+  "text": "Read delegated permission grants on users"
+ },
+ {
+  "name": "microsoft.directory/users/ownedDevices/read",
+  "text": "Read owned devices of users"
+ },
+ {
+  "name": "microsoft.directory/users/ownedObjects/read",
+  "text": "Read owned objects of users"
+ },
+ {
+  "name": "microsoft.directory/users/parentalControls/update",
+  "text": "Update parental controls of users"
+ },
+ {
+  "name": "microsoft.directory/users/password/update",
+  "text": "Reset passwords for all users"
+ },
+ {
+  "name": "microsoft.directory/users/passwordPolicies/update",
+  "text": "Update password policies of users"
+ },
+ {
+  "name": "microsoft.directory/users/pendingMemberOf/read",
+  "text": "Read \"users.pendingMemberOf\" property"
+ },
+ {
+  "name": "microsoft.directory/users/photo/read",
+  "text": "Read photo of users"
+ },
+ {
+  "name": "microsoft.directory/users/photo/update",
+  "text": "Update photo of users"
+ },
+ {
+  "name": "microsoft.directory/users/preferredDataLocation/update",
+  "text": "Update preferred data location of users"
+ },
+ {
+  "name": "microsoft.directory/users/registeredDevices/read",
+  "text": "Read registered devices of users"
+ },
+ {
+  "name": "microsoft.directory/users/reprocessLicenseAssignment",
+  "text": "Reprocess license assignments for users"
+ },
+ {
+  "name": "microsoft.directory/users/restore",
+  "text": "Restore deleted users"
+ },
+ {
+  "name": "microsoft.directory/users/scopedRoleMemberOf/read",
+  "text": "Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit"
+ },
+ {
+  "name": "microsoft.directory/users/searchableDeviceKey/update",
+  "text": "Update searchable device keys of users"
+ },
+ {
+  "name": "microsoft.directory/users/sponsorOf/read",
+  "text": "Read all the agents or applications the user is sponsor of"
+ },
+ {
+  "name": "microsoft.directory/users/sponsors/read",
+  "text": "Read sponsors of users"
+ },
+ {
+  "name": "microsoft.directory/users/sponsors/update",
+  "text": "Update sponsors of users"
+ },
+ {
+  "name": "microsoft.directory/users/standard/read",
+  "text": "Read basic properties on users"
+ },
+ {
+  "name": "microsoft.directory/users/strongAuthentication/read",
+  "text": "Read the strong authentication property for users"
+ },
+ {
+  "name": "microsoft.directory/users/strongAuthentication/update",
+  "text": "Update the strong authentication property for users"
+ },
+ {
+  "name": "microsoft.directory/users/usageLocation/update",
+  "text": "Update usage location of users"
+ },
+ {
+  "name": "microsoft.directory/users/userPrincipalName/read",
+  "text": "Read user principal name of users"
+ },
+ {
+  "name": "microsoft.directory/users/userPrincipalName/update",
+  "text": "Update User Principal Name of users"
+ },
+ {
+  "name": "microsoft.directory/users/userType/update",
+  "text": "Update user type of users"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/allProperties/read",
+  "text": "Read configuration required to create and manage verifiable credentials"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/allProperties/update",
+  "text": "Update configuration required to create and manage verifiable credentials"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/contracts/allProperties/read",
+  "text": "Read a verifiable credential contract"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/contracts/allProperties/update",
+  "text": "Update a verifiable credential contract"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/contracts/cards/allProperties/read",
+  "text": "Read a verifiable credential card"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/contracts/cards/revoke",
+  "text": "Revoke a verifiable credential card"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/contracts/create",
+  "text": "Create a verifiable credential contract"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/create",
+  "text": "Create configuration required to create and manage verifiable credentials"
+ },
+ {
+  "name": "microsoft.directory/verifiableCredentials/configuration/delete",
+  "text": "Delete configuration required to create and manage verifiable credentials and delete all of its verifiable credentials"
+ },
+ {
+  "name": "microsoft.dynamics365.businessCentral/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Dynamics 365 Business Central"
+ },
+ {
+  "name": "microsoft.dynamics365/allEntities/allTasks",
+  "text": "Manage all aspects of Dynamics 365"
+ },
+ {
+  "name": "microsoft.edge/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft Edge"
+ },
+ {
+  "name": "microsoft.edge/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft Edge"
+ },
+ {
+  "name": "microsoft.flow/allEntities/allTasks",
+  "text": "Manage all aspects of Microsoft Power Automate"
+ },
+ {
+  "name": "microsoft.graph.dataConnect/allEntities/allProperties/allTasks",
+  "text": "Manage aspects of Microsoft Graph Data Connect"
+ },
+ {
+  "name": "microsoft.graph.dataConnect/allEntities/allProperties/read",
+  "text": "Read aspects of Microsoft Graph Data Connect"
+ },
+ {
+  "name": "microsoft.hardware.support/shippingAddress/allProperties/allTasks",
+  "text": "Create, read, update, and delete shipping addresses for Microsoft hardware warranty claims, including shipping addresses created by others"
+ },
+ {
+  "name": "microsoft.hardware.support/shippingAddress/allProperties/read",
+  "text": "Read shipping addresses for Microsoft hardware warranty claims, including existing shipping addresses created by others"
+ },
+ {
+  "name": "microsoft.hardware.support/shippingAddress/allProperties/update",
+  "text": "Update shipping addresses for Microsoft hardware warranty claims, including existing shipping addresses created by others"
+ },
+ {
+  "name": "microsoft.hardware.support/shippingStatus/allProperties/read",
+  "text": "Read shipping status for open Microsoft hardware warranty claims"
+ },
+ {
+  "name": "microsoft.hardware.support/warrantyClaims/allProperties/allTasks",
+  "text": "Create and manage all aspects of Microsoft hardware warranty claims"
+ },
+ {
+  "name": "microsoft.hardware.support/warrantyClaims/allProperties/read",
+  "text": "Read Microsoft hardware warranty claims"
+ },
+ {
+  "name": "microsoft.hardware.support/warrantyClaims/createAsOwner",
+  "text": "Create Microsoft hardware warranty claims where creator is the owner"
+ },
+ {
+  "name": "microsoft.healthPlatform/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft Dragon admin center"
+ },
+ {
+  "name": "microsoft.healthPlatform/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft Dragon admin center"
+ },
+ {
+  "name": "microsoft.insights/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Insights app"
+ },
+ {
+  "name": "microsoft.insights/allEntities/allProperties/read",
+  "text": "Read all aspects of Viva Insights"
+ },
+ {
+  "name": "microsoft.insights/programs/allProperties/update",
+  "text": "Deploy and manage programs in Insights app"
+ },
+ {
+  "name": "microsoft.insights/queries/allProperties/allTasks",
+  "text": "Run and manage queries in Viva Insights"
+ },
+ {
+  "name": "microsoft.insights/reports/allProperties/read",
+  "text": "View reports and dashboard in Insights app"
+ },
+ {
+  "name": "microsoft.intune/allEntities/allTasks",
+  "text": "Manage all aspects of Microsoft Intune"
+ },
+ {
+  "name": "microsoft.intune/allEntities/read",
+  "text": "Read all resources in Microsoft Intune"
+ },
+ {
+  "name": "microsoft.microsoft365.organizationalData/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of organizational data in Microsoft 365"
+ },
+ {
+  "name": "microsoft.microsoft365.organizationalData/allEntities/allProperties/read",
+  "text": "Read all aspects of organizational data in Microsoft 365"
+ },
+ {
+  "name": "microsoft.networkAccess/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Entra Network Access"
+ },
+ {
+  "name": "microsoft.networkAccess/allEntities/allProperties/read",
+  "text": "Read all aspects of Entra Network Access"
+ },
+ {
+  "name": "microsoft.networkAccess/trafficLogs/standard/read",
+  "text": "Read standard properties of traffic logs such as DeviceId, DestinationIp and PolicyRuleId"
+ },
+ {
+  "name": "microsoft.office365.complianceManager/allEntities/allTasks",
+  "text": "Manage all aspects of Office 365 Compliance Manager"
+ },
+ {
+  "name": "microsoft.office365.copilot/allEntities/allProperties/allTasks",
+  "text": "Create and manage all settings for Microsoft 365 Copilot"
+ },
+ {
+  "name": "microsoft.office365.copilot/allEntities/allProperties/read",
+  "text": "Read all settings for Microsoft 365 Copilot"
+ },
+ {
+  "name": "microsoft.office365.desktopAnalytics/allEntities/allTasks",
+  "text": "Manage all aspects of Desktop Analytics"
+ },
+ {
+  "name": "microsoft.office365.exchange/allEntities/basic/allTasks",
+  "text": "Manage all aspects of Exchange Online"
+ },
+ {
+  "name": "microsoft.office365.exchange/messageTracking/allProperties/allTasks",
+  "text": "Manage all tasks in message tracking in Exchange Online"
+ },
+ {
+  "name": "microsoft.office365.exchange/migration/allProperties/allTasks",
+  "text": "Manage all tasks related to migration of recipients in Exchange Online"
+ },
+ {
+  "name": "microsoft.office365.exchange/recipients/allProperties/allTasks",
+  "text": "Create and delete all recipients, and read and update all properties of recipients in Exchange Online"
+ },
+ {
+  "name": "microsoft.office365.fileStorageContainers/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of SharePoint Embedded containers"
+ },
+ {
+  "name": "microsoft.office365.fileStorageContainers/allEntities/allProperties/read",
+  "text": "Read entities and permissions of SharePoint Embedded containers"
+ },
+ {
+  "name": "microsoft.office365.knowledge/contentUnderstanding/allProperties/allTasks",
+  "text": "Read and update all properties of content understanding in Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.knowledge/contentUnderstanding/analytics/allProperties/read",
+  "text": "Read analytics reports of content understanding in Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.knowledge/knowledgeNetwork/allProperties/allTasks",
+  "text": "Read and update all properties of knowledge network in Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.knowledge/knowledgeNetwork/topicVisibility/allProperties/allTasks",
+  "text": "Manage topic visibility of knowledge network in Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.knowledge/learningSources/allProperties/allTasks",
+  "text": "Manage learning sources and all their properties in Learning App."
+ },
+ {
+  "name": "microsoft.office365.lockbox/allEntities/allTasks",
+  "text": "Manage all aspects of Customer Lockbox"
+ },
+ {
+  "name": "microsoft.office365.messageCenter/messages/read",
+  "text": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages"
+ },
+ {
+  "name": "microsoft.office365.messageCenter/securityMessages/read",
+  "text": "Read security messages in Message Center in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.migrations/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft 365 migrations"
+ },
+ {
+  "name": "microsoft.office365.network/locations/allProperties/allTasks",
+  "text": "Manage all aspects of network locations"
+ },
+ {
+  "name": "microsoft.office365.network/performance/allProperties/read",
+  "text": "Read all network performance properties in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.organizationalMessages/allEntities/allProperties/allTasks",
+  "text": "Manage all authoring aspects of Microsoft 365 Organizational Messages"
+ },
+ {
+  "name": "microsoft.office365.organizationalMessages/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft 365 Organizational Messages"
+ },
+ {
+  "name": "microsoft.office365.organizationalMessages/allEntities/allProperties/update",
+  "text": "Approve or reject new organizational messages for delivery in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of the Security and Compliance centers"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/allEntities/allProperties/read",
+  "text": "Read all properties in the Security and Compliance centers"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/allEntities/allProperties/update",
+  "text": "Update all resources in Microsoft 365 Security and Compliance Center"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/allEntities/basic/update",
+  "text": "Update basic properties of all resources in the Security and Compliance centers"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/allEntities/standard/read",
+  "text": "Read standard properties of all resources in the Security and Compliance centers"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/attackSimulator/payload/allProperties/allTasks",
+  "text": "Create and manage attack payloads in Attack Simulator"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/attackSimulator/payload/allProperties/read",
+  "text": "Read all properties of attack payloads in Attack Simulator"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/attackSimulator/reports/allProperties/read",
+  "text": "Read reports of attack simulation, responses, and associated training"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/attackSimulator/simulation/allProperties/allTasks",
+  "text": "Create and manage attack simulation templates in Attack Simulator"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/attackSimulator/simulation/allProperties/read",
+  "text": "Read all properties of attack simulation templates in Attack Simulator"
+ },
+ {
+  "name": "microsoft.office365.protectionCenter/sensitivityLabels/allProperties/read",
+  "text": "Read all properties of sensitivity labels in the Security and Compliance centers"
+ },
+ {
+  "name": "microsoft.office365.search/allEntities/allTasks",
+  "text": "Create and delete all resources, and read and update all properties in Microsoft Search"
+ },
+ {
+  "name": "microsoft.office365.search/content/manage",
+  "text": "Create and delete content, and read and update all properties in Microsoft Search"
+ },
+ {
+  "name": "microsoft.office365.securityComplianceCenter/allEntities/allTasks",
+  "text": "Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center"
+ },
+ {
+  "name": "microsoft.office365.securityComplianceCenter/allEntities/read",
+  "text": "Read standard properties in Microsoft 365 Security and Compliance Center"
+ },
+ {
+  "name": "microsoft.office365.serviceHealth/allEntities/allTasks",
+  "text": "Read and configure Service Health in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.sharePoint/allEntities/allTasks",
+  "text": "Create and delete all resources, and read and update standard properties in SharePoint"
+ },
+ {
+  "name": "microsoft.office365.sharePointAdvancedManagement/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of SharePoint Advanced Management"
+ },
+ {
+  "name": "microsoft.office365.skypeForBusiness/allEntities/allTasks",
+  "text": "Manage all aspects of Skype for Business Online"
+ },
+ {
+  "name": "microsoft.office365.supportTickets/allEntities/allTasks",
+  "text": "Create and manage Microsoft 365 service requests"
+ },
+ {
+  "name": "microsoft.office365.usageReports/allEntities/allProperties/read",
+  "text": "Read Office 365 usage reports"
+ },
+ {
+  "name": "microsoft.office365.usageReports/allEntities/standard/read",
+  "text": "Read tenant-level aggregated Office 365 usage reports"
+ },
+ {
+  "name": "microsoft.office365.userCommunication/allEntities/allTasks",
+  "text": "Read and update what's new messages visibility"
+ },
+ {
+  "name": "microsoft.office365.webPortal/allEntities/standard/read",
+  "text": "Read basic properties on all resources in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.office365.yammer/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Yammer"
+ },
+ {
+  "name": "microsoft.office365.yammer/allEntities/allProperties/read",
+  "text": "Read all aspects of Yammer"
+ },
+ {
+  "name": "microsoft.people/users/photo/read",
+  "text": "Read profile photo of user"
+ },
+ {
+  "name": "microsoft.people/users/photo/update",
+  "text": "Update profile photo of user"
+ },
+ {
+  "name": "microsoft.peopleAdmin/organization/allProperties/read",
+  "text": "Read people settings for users, such as pronouns, name pronunciation, and profile card settings"
+ },
+ {
+  "name": "microsoft.peopleAdmin/organization/allProperties/update",
+  "text": "Update people settings for users, such as pronouns, name pronunciation, and profile card settings"
+ },
+ {
+  "name": "microsoft.permissionsManagement/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Entra Permissions Management"
+ },
+ {
+  "name": "microsoft.permissionsManagement/allEntities/allProperties/read",
+  "text": "Read all aspects of Entra Permissions Management"
+ },
+ {
+  "name": "microsoft.places/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of the Microsoft Places service"
+ },
+ {
+  "name": "microsoft.powerApps.powerBI/allEntities/allTasks",
+  "text": "Manage all aspects of Power BI"
+ },
+ {
+  "name": "microsoft.powerApps/allEntities/allTasks",
+  "text": "Manage all aspects of Power Apps"
+ },
+ {
+  "name": "microsoft.teams/allEntities/allProperties/allTasks",
+  "text": "Manage all resources in Teams"
+ },
+ {
+  "name": "microsoft.teams/allEntities/allProperties/read",
+  "text": "Read all properties of Microsoft Teams"
+ },
+ {
+  "name": "microsoft.teams/callQuality/allProperties/read",
+  "text": "Read all data in the Call Quality Dashboard (CQD)"
+ },
+ {
+  "name": "microsoft.teams/callQuality/standard/read",
+  "text": "Read basic data in the Call Quality Dashboard (CQD)"
+ },
+ {
+  "name": "microsoft.teams/devices/standard/read",
+  "text": "Manage all aspects of Teams-certified devices including configuration policies"
+ },
+ {
+  "name": "microsoft.teams/meetings/allProperties/allTasks",
+  "text": "Manage meetings including meeting policies, configurations, and conference bridges"
+ },
+ {
+  "name": "microsoft.teams/policies/externalAccessPolicy/allTasks",
+  "text": "Create and manage policies that govern external access."
+ },
+ {
+  "name": "microsoft.teams/voice/allProperties/allTasks",
+  "text": "Manage voice including calling policies and phone number inventory and assignment"
+ },
+ {
+  "name": "microsoft.virtualVisits/allEntities/allProperties/allTasks",
+  "text": "Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app"
+ },
+ {
+  "name": "microsoft.virtualVisits/allEntities/allProperties/read",
+  "text": "Read all aspects of Virtual Visits"
+ },
+ {
+  "name": "microsoft.viva.glint/allEntities/allProperties/allTasks",
+  "text": "Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.viva.glint/allEntities/allProperties/read",
+  "text": "Read all Microsoft Viva Glint settings in the Microsoft 365 admin center"
+ },
+ {
+  "name": "microsoft.viva.goals/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft Viva Goals"
+ },
+ {
+  "name": "microsoft.viva.goals/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft Viva Goals"
+ },
+ {
+  "name": "microsoft.viva.pulse/allEntities/allProperties/allTasks",
+  "text": "Manage all aspects of Microsoft Viva Pulse"
+ },
+ {
+  "name": "microsoft.viva.pulse/allEntities/allProperties/read",
+  "text": "Read all aspects of Microsoft Viva Pulse"
+ },
+ {
+  "name": "microsoft.windows.defenderAdvancedThreatProtection/allEntities/allTasks",
+  "text": "Manage all aspects of Microsoft Defender for Endpoint"
+ },
+ {
+  "name": "microsoft.windows.updatesDeployments/allEntities/allProperties/allTasks",
+  "text": "Read and configure all aspects of Windows Update Service"
+ },
+ {
+  "name": "microsoft.windows.updatesDeployments/allEntities/allProperties/read",
+  "text": "Read all aspects of Windows Update Service"
+ }
+]

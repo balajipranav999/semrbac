@@ -1,14 +1,18 @@
 """
 ================================================================================
-modified.py  -  the "modified metric" (semantic-aware role selection)
+modified.py  -  miner metric 1: the "modified metric" (proposed; coverage + cohesion)
 
-The same code as notebooks/ModifiedMetrics/MM_sbert.ipynb. MM_glove,
+The same code as
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert.ipynb. MM_glove,
 MM_fasttext, MM_word2vec and MM_sbert_hierarchy use the same functions; only
 the embedding differs (see semrbac/miner/embeddings/).
 
 A candidate role's score = alpha * (new pairs it covers / pairs still uncovered)
                          + (1 - alpha) * its cohesion,       alpha = 0.5.
-Selection stops at (1 - delta) coverage, or when no candidate adds anything.
+Candidates that cover no new pair are skipped. Selection stops at (1 - delta)
+coverage, or when no candidate adds anything.
+
+    python -m semrbac.miner --run modified_sbert modified_glove modified_fasttext modified_word2vec
 ================================================================================
 """
 

@@ -1,6 +1,0 @@
-{
-  "_comment": "Same as notebooks/ModifiedMetrics/MM_word2vec.ipynb (downloads a 1.6 GB model on first run).",
-  "extends": "base.json",
-  "METRIC": "modified",
-  "EMBEDDING": "word2vec"
-}

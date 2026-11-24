@@ -1,5 +1,0 @@
-{
-  "_comment": "LLM-with-UPA baseline with a local model (Ollama): the prompt also lists the permission sets users hold.",
-  "extends": "llm_llama3.1-8b.json",
-  "BASELINE": "llm_upa"
-}

@@ -1,3 +1,0 @@
-Create and manage all aspects of attack simulation templates in Attack Simulator
-Read reports of attack simulation, responses, and associated training
-Create and manage all aspects of attack simulation creation, launch/scheduling of a simulation, and the review of simulation results

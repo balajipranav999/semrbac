@@ -1,9 +1,0 @@
-Read basic properties on group settings
-Read basic properties on group setting templates
-Read basic properties on directory roles
-Read basic properties on directory role templates
-Read basic properties on directory role memberships
-Read basic properties on directory membership templates
-Read basic properties on users
-Read basic properties on groups
-Read basic properties on devices

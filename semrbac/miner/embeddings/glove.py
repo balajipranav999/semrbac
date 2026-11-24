@@ -1,5 +1,6 @@
 """
-GloVe embedding, as in notebooks/ModifiedMetrics/MM_glove.ipynb (same in
+GloVe embedding, as in
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_glove.ipynb (same in
 UM_glove). As in the notebook, the model is loaded when this file is imported
 (first run downloads it).
 """

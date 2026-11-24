@@ -1,5 +1,0 @@
-{
-  "_comment": "Quick check: Boolean baseline, cohesion measured with TF-IDF (no model download).",
-  "extends": "boolean.json",
-  "EMBEDDING": "tfidf"
-}

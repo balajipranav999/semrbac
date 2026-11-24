@@ -1,15 +1,27 @@
 """
 ================================================================================
-unmodified.py  -  the "unmodified metric" (coverage-only selection)
+unmodified.py  -  miner metric 3: the "unmodified metric" (coverage only; the baseline)
 
-The same code as notebooks/UnmodifiedMetrics/UM_sbert.ipynb. UM_glove,
-UM_fasttext and UM_word2vec use the same functions; only the embedding differs
-(see semrbac/miner/embeddings/).
+The selection rule of the original role-mining method. The rest of the miner
+is unchanged, so comparing it with modified.py shows the effect of cohesion:
+
+  same       data (load_data), embedding and K-Means clustering of the
+             permissions, FastMiner candidates per cluster, DELTA stopping
+             rule, standard and global strategies, scoring
+  different  delta_approx_rmp picks the candidate that covers the most
+             still-uncovered user-permission pairs. Cohesion is not used, so
+             descriptions only decide the clusters, not the roles.
 
 Candidates are sorted by area (size x number of users holding them); each step
-picks the candidate covering the most still-uncovered user-permission pairs,
-until (1 - delta) of the pairs are covered. Descriptions are used only to
-cluster the permissions, not to pick roles.
+picks the candidate covering the most still-uncovered pairs, until
+(1 - delta) of the pairs are covered.
+
+The same code as
+legacy/Semantic_RBAC_Project/notebooks/UnmodifiedMetrics/UM_sbert.ipynb. UM_glove,
+UM_fasttext and UM_word2vec use the same functions; only the embedding differs
+(see semrbac/miner/embeddings/). tests/test_miner_notebook_sync.py checks this.
+
+    python -m semrbac.miner --run unmodified_sbert unmodified_glove unmodified_fasttext unmodified_word2vec
 ================================================================================
 """
 

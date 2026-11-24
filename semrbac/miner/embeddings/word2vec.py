@@ -1,5 +1,6 @@
 """
-Word2Vec embedding, as in notebooks/ModifiedMetrics/MM_word2vec.ipynb (same in
+Word2Vec embedding, as in
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_word2vec.ipynb (same in
 UM_word2vec). As in the notebook, the model is loaded when this file is
 imported (first run downloads about 1.6 GB).
 """

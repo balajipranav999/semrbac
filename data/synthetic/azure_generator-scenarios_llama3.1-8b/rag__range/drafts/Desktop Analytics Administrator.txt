@@ -1,0 +1,17 @@
+Manage Desktop Analytics
+Access and manage Desktop management tools and services
+Manage Microsoft Intune
+Manage Windows 365
+Read Microsoft Dragon admin center
+Manage Security and Compliance centers
+Manage Office 365 Compliance Manager
+Manage Entra Permissions Management
+Manage Microsoft Edge
+Manage Power Apps
+Manage Dynamics 365
+Manage Teams-certified devices
+Manage Microsoft Places service
+Deploy and manage programs in Insights app
+Manage Insights app
+Manage granular delegated admin privileges (GDAP) relationships
+Manage user licenses

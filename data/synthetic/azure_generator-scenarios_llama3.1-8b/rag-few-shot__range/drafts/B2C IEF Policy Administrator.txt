@@ -1,0 +1,10 @@
+Create and manage trust framework policies in the Identity Experience Framework (IEF)
+Manage all aspects of federated authentication
+Create policies in Microsoft Entra ID
+Create credential policies for users
+Update policies of agent identity blueprints
+Manage all aspects of authorization policy
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Manage admin consent request policies in Microsoft Entra ID
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+Create and manage policies that govern external access

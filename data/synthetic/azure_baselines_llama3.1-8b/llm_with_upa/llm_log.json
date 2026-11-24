@@ -1,0 +1,9 @@
+{
+  "backend": "ollama",
+  "model": "llama3.1:8b",
+  "from_saved_answers": false,
+  "batches": 4,
+  "unparseable_answers": 0,
+  "unknown_ids": 0,
+  "permissions_in_no_role": 59
+}

@@ -1,0 +1,15 @@
+Create and manage all aspects of app registrations.
+Create and manage enterprise apps.
+Create all types of applications.
+Create application policies.
+Manage all aspects of Power Apps.
+Manage all aspects of SharePoint Advanced Management.
+Manage all aspects of Windows 365.
+Manage application provisioning secrets and credentials.
+Start, restart, and pause application provisioning synchronization jobs.
+Read owners of applications.
+Update basic properties on mobile device management and mobile app management policies.
+Update notes of applications.
+Manage all aspects of Dynamics 365.
+Manage all aspects of Dynamics 365 Business Central.
+Manage all aspects of Microsoft Edge.

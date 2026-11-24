@@ -1,0 +1,12 @@
+{
+  "_about": "Runs of the LLM baselines: python -m semrbac.baselines --run <name> (needs Ollama), or add --saved-answers <saved run folder> to score saved answers without a model. Every setting and its default is in semrbac/baselines/config.py; a run lists only the settings it changes. Results go to outputs/baselines/<name>/.",
+
+  "llm": {
+    "about": "LLM baseline: llama3.1:8b (Ollama) groups the permissions into roles from their names and descriptions only.",
+    "BASELINE": "llm"
+  },
+  "llm_with_upa": {
+    "about": "LLM-with-UPA baseline: as llm, but the prompt also lists the UPA (user-permission assignment): the permission sets real users hold and the number of users holding each.",
+    "BASELINE": "llm_with_upa"
+  }
+}

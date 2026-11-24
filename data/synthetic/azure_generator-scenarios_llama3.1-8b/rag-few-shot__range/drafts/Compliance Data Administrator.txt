@@ -1,0 +1,12 @@
+Create and manage compliance content in the Security and Compliance centers
+Update basic properties of all resources in the Security and Compliance centers
+Read standard properties of all resources in the Security and Compliance centers
+Read all properties of sensitivity labels in the Security and Compliance centers
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Read standard properties in Microsoft 365 Security and Compliance Center
+Create tenant governance policy templates
+Create application policies
+Create resource policy definitions
+Create and manage policies that govern external access
+Read policies of applications
+Manage all aspects of Azure Information Protection

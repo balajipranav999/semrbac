@@ -1,0 +1,50 @@
+Mined Role ID,Mined Size,Best GT Match,Jaccard Score,Coherence
+Role_1,29,SharePoint Administrator,0.2727,Low
+Role_2,21,SharePoint Administrator,0.3333,Medium
+Role_3,17,SharePoint Administrator,0.2941,Low
+Role_4,5,Billing Administrator,0.0909,Low
+Role_5,3,Billing Administrator,0.1111,Low
+Role_6,83,Application Administrator,0.3136,Medium
+Role_7,6,Printer Technician,0.8333,High
+Role_8,2,Desktop Analytics Administrator,0.5,Medium
+Role_9,1,Desktop Analytics Administrator,0.25,Low
+Role_10,1,Security Operator,0.0769,Low
+Role_11,1,Attribute Log Administrator,0.5,Medium
+Role_12,1,Azure DevOps Administrator,1.0,High
+Role_13,1,Azure Information Protection Administrator,0.1429,Low
+Role_14,2,Attribute Assignment Administrator,0.2,Low
+Role_15,4,B2C IEF Keyset Administrator,0.25,Low
+Role_16,5,Groups Administrator,0.1071,Low
+Role_17,4,IoT Device Administrator,0.4,Medium
+Role_18,1,Cloud App Security Administrator,0.5,Medium
+Role_19,1,Hybrid Identity Administrator,0.0167,Low
+Role_20,2,Global Reader,0.0102,Low
+Role_21,6,Application Administrator,0.0833,Low
+Role_22,2,Global Secure Access Administrator,0.0476,Low
+Role_23,5,Intune Administrator,0.075,Low
+Role_24,1,Global Administrator,0.0047,Low
+Role_25,10,Security Administrator,0.125,Low
+Role_26,24,Windows 365 Administrator,0.7931,High
+Role_27,8,Security Reader,0.25,Low
+Role_28,24,Global Reader,0.2474,Low
+Role_29,58,Global Administrator,0.2605,Low
+Role_30,64,Global Administrator,0.2534,Low
+Role_31,80,Global Administrator,0.2363,Low
+Role_32,16,Directory Readers,0.2963,Low
+Role_33,15,Groups Administrator,0.5769,Medium
+Role_34,150,Global Administrator,0.1748,Low
+Role_35,43,Cloud Application Administrator,0.3038,Medium
+Role_36,60,Cloud Application Administrator,0.2632,Low
+Role_37,29,Privileged Authentication Administrator,0.2895,Low
+Role_38,26,Cloud Application Administrator,0.4333,Medium
+Role_39,12,Authentication Policy Administrator,0.3478,Medium
+Role_40,14,Guest Inviter,0.3043,Medium
+Role_41,11,Microsoft Hardware Warranty Specialist,0.2143,Low
+Role_42,8,Guest Inviter,0.1429,Low
+Role_43,32,Global Reader,0.303,Medium
+Role_44,42,Global Administrator,0.1916,Low
+Role_45,32,Global Administrator,0.1239,Low
+Role_46,3,Network Administrator,0.5,Medium
+Role_47,7,Teams Communications Administrator,0.2,Low
+Role_48,6,Viva Goals Administrator,0.125,Low
+Role_49,2,Windows Update Deployment Administrator,0.5,Medium

@@ -1,0 +1,11 @@
+Create and manage authentication methods policy
+Configure tenant-wide multi-factor authentication (MFA) settings
+Create and manage password protection policy
+Configure verifiable credentials settings
+View and manage authentication methods policy settings
+Update tenant-wide MFA settings
+Configure password protection policy settings
+Manage verifiable credentials
+View and manage password protection policy settings
+Configure authentication methods policy settings
+View and manage verifiable credentials settings

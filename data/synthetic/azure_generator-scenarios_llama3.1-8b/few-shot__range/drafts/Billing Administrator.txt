@@ -1,0 +1,13 @@
+Update payment information for the organization
+View and manage billing subscriptions
+Read billing and usage reports
+Update billing contact information
+View and manage payment methods
+Read billing and subscription details
+Update organization's billing address
+View and manage billing notifications
+Read billing and usage trends
+Update payment terms and conditions
+View and manage billing settings
+Read billing and subscription history
+Update billing and usage alerts

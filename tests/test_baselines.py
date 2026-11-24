@@ -1,68 +1,81 @@
-"""Tests for the baselines. The LLM baselines are tested by replaying saved answers (no LLM call)."""
+"""The LLM baselines (from saved answers, no model call), scored like every other method."""
 
 import json
-from types import SimpleNamespace
+from pathlib import Path
 
 import pandas as pd
+import pytest
 
-from semrbac.baselines.boolean import mine_boolean
-from semrbac.baselines.llm import mine_llm, parse_roles, permission_ids
-from semrbac.baselines.llm_upa import build_upa_prompt, user_set_lines
-from semrbac.baselines.syntactic import mine_syntactic
-from semrbac.evaluate.coverage import reconstruction
+from semrbac.baselines import BASELINES
+from semrbac.baselines.__main__ import main as baselines_main
+from semrbac.baselines.config import RUNS, Config
+from semrbac.baselines.llm import build_prompt, mine_llm, parse_roles
+from semrbac.shared import REPO_ROOT
 
-R = frozenset
-UPA = {"u1": {"a", "b"}, "u2": {"a", "b"}, "u3": {"a", "b", "c", "d"}, "u4": {"c", "d"}}
-DESCRIPTIONS = pd.DataFrame({"Permission": ["a", "b", "c", "d"],
-                             "description": ["read mail", "send mail", "reset password", "create user"]})
-
-
-def test_syntactic_covers_everything():
-    roles = mine_syntactic(UPA, delta=0.0)
-    assert set(roles) == {R("ab"), R("cd")}
-    assert reconstruction(UPA, roles)["false_negatives"] == 0
+UPA = {"u1": {"a", "b"}, "u2": {"a", "b", "c"}, "u3": {"c", "d"}, "u4": {"c", "d"}}
+PD = pd.DataFrame({"Permission": ["a", "b", "c", "d"],
+                   "description": ["Read users", "Update users", "Read groups", "Update groups"]})
+RELEASED = Path(REPO_ROOT, "data", "synthetic", "azure_baselines_llama3.1-8b")
 
 
-def test_boolean_finds_the_two_true_roles_without_false_positives():
-    roles, assignment = mine_boolean(UPA, tau=0.8)
-    assert set(roles) == {R("ab"), R("cd")}
-    rec = reconstruction(UPA, roles, assignment)
-    assert rec["false_positives"] == 0 and rec["false_negatives"] == 0
+def test_only_llm_baselines():
+    assert BASELINES == ("llm", "llm_with_upa")
+    assert list(RUNS) == list(BASELINES)
 
 
-def test_boolean_can_add_access_when_that_pays_off():
-    # u4 lacks only "d" from a frequent role; with a small penalty the Boolean baseline gives it anyway.
-    upa = {"u1": {"a", "b", "c", "d"}, "u2": {"a", "b", "c", "d"}, "u3": {"a", "b", "c", "d"}, "u4": {"a", "b", "c"}}
-    roles, assignment = mine_boolean(upa, tau=0.75, bonus=1.0, penalty=0.5, max_roles=1)
-    assert roles == [R("abcd")] and reconstruction(upa, roles, assignment)["false_positives"] == 1
+
+def test_llm_prompt_ids_and_upa_block():
+    ids = {p: f"P{i}" for i, p in enumerate(PD["Permission"], 1)}
+    plain = build_prompt(PD, ids, "Azure")
+    with_upa = build_prompt(PD, ids, "Azure", UPA)
+    assert "P1: a - Read users" in plain and "users:" not in plain
+    assert "- 2 users: P3, P4" in with_upa
 
 
-def test_parse_roles_maps_ids_and_counts_unknown():
-    ids = permission_ids(DESCRIPTIONS)
-    answer = 'Sure! {"roles": [{"name": "Mail", "permissions": ["P1", "p2"]}, ' \
-             '{"name": "Admin", "permissions": ["P3", "P9", "d"]}, {"name": "Empty", "permissions": []}]}'
-    roles, notes = parse_roles(answer, ids)
-    assert roles == [("Mail", R("ab")), ("Admin", R("cd"))]
-    assert notes == {"parsed": True, "unknown_ids": 1, "empty_roles": 1}
-    assert parse_roles("no json here", ids)[0] == []
+@pytest.mark.parametrize("answer, expected", [
+    ('{"roles": [{"name": "Users", "permissions": ["P1", "P2"]}]}', [["P1", "P2"]]),
+    ('Sure: {"roles": [{"name": "X", "permissions": ["P3"]}]}', [["P3"]]),
+    ("not json", None)])
+def test_parse_roles(answer, expected):
+    parsed = parse_roles(answer)
+    assert (None if parsed is None else [r["permissions"] for r in parsed]) == expected
 
 
-def test_upa_prompt_lists_distinct_user_sets():
-    ids = permission_ids(DESCRIPTIONS)
-    lines = user_set_lines(["a", "b", "c", "d"], ids, UPA).splitlines()
-    assert lines == ["2 users: P1, P2", "1 user: P1, P2, P3, P4", "1 user: P3, P4"]
-    prompt = build_upa_prompt(["a", "b", "c", "d"], ids, dict(zip("abcd", DESCRIPTIONS["description"])),
-                              "Microsoft Azure", UPA)
-    assert "USER PERMISSION SETS" in prompt and "P3: c - reset password" in prompt
+def test_llm_saved_answers_map_ids_and_log_problems(tmp_path):
+    run = tmp_path / "saved_run"
+    (run / "responses").mkdir(parents=True)
+    (run / "prompts").mkdir()
+    (run / "responses" / "batch_1.json").write_text(json.dumps({"roles": [
+        {"name": "User admin", "permissions": ["P1", "P2"]},
+        {"name": "Group reader", "permissions": ["P3", "P99"]}]}))
+    (run / "prompts" / "batch_1.txt").write_text("the prompt that was sent")
+    cfg = Config()
+    roles, names, log = mine_llm(PD, cfg, str(tmp_path / "out"), saved_answers=str(run))
+    assert roles == [frozenset({"a", "b"}), frozenset({"c"})] and names == ["User admin", "Group reader"]
+    assert (log["unknown_ids"], log["permissions_in_no_role"], log["unparseable_answers"]) == (1, 1, 0)
+    assert log["from_saved_answers"] is True
+    # the saved prompt is kept, not rebuilt
+    assert (tmp_path / "out" / "prompts" / "batch_1.txt").read_text() == "the prompt that was sent"
 
 
-def test_llm_baseline_replays_saved_answers(tmp_path):
-    replay = tmp_path / "replay"
-    replay.mkdir()
-    (replay / "batch_01.txt").write_text(json.dumps({"roles": [{"name": "Mail", "permissions": ["P1", "P2"]}]}))
-    (replay / "batch_02.txt").write_text(json.dumps({"roles": [{"name": "Users", "permissions": ["P3", "P4"]}]}))
-    config = SimpleNamespace(MAX_PERMISSIONS_PER_PROMPT=2, PLATFORM_NAME="Microsoft Azure", REPLAY_DIR=str(replay))
-    roles, names, log = mine_llm(DESCRIPTIONS, config, str(tmp_path / "out"), user_perms=UPA)
-    assert roles == [R("ab"), R("cd")] and names == ["Mail", "Users"]
-    assert log["permissions_in_no_role"] == 0 and len(log["batches"]) == 2
-    assert (tmp_path / "out" / "prompts" / "batch_02.txt").exists()
+@pytest.mark.parametrize("name", BASELINES)
+def test_baseline_runs_match_baselines(name):
+    assert Config.for_run(RUNS, name).BASELINE == name
+
+
+@pytest.mark.parametrize("name", BASELINES)
+def test_released_llm_answers_give_released_roles(name, tmp_path):
+    from semrbac.evaluate.report import user_permissions
+    from semrbac.miner.common import load_data
+    cfg = Config.for_run(RUNS, name)
+    _, PD_real, UPA_real = load_data(cfg.PERMISSIONS_FILE, cfg.USERS_FILE)
+    users = user_permissions(UPA_real) if name == "llm_with_upa" else None
+    roles, _, _ = mine_llm(PD_real, cfg, str(tmp_path), users, saved_answers=str(RELEASED / name))
+    assert [sorted(r) for r in roles] == json.loads((RELEASED / name / "roles.json").read_text(encoding="utf-8"))
+
+
+def test_saved_answers_need_a_saved_run(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        baselines_main(["--run", "llm", "--saved-answers", str(tmp_path)])
+    with pytest.raises(SystemExit):
+        baselines_main(["--run", "llm", "llm_with_upa", "--saved-answers", str(tmp_path)])

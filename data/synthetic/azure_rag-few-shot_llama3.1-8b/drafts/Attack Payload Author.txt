@@ -1,2 +1,0 @@
-Create and manage all aspects of attack simulation campaigns
-Create attack payloads that an administrator can initiate later

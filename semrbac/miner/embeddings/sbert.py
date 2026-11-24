@@ -1,5 +1,6 @@
 """
-Sentence-BERT embedding, as in notebooks/ModifiedMetrics/MM_sbert.ipynb (same
+Sentence-BERT embedding, as in
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert.ipynb (same
 in UM_sbert, MM_sbert_experiments and MM_sbert_hierarchy).
 """
 

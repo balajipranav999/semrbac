@@ -1,12 +1,12 @@
 # data/
 
-Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each folder has a **datasheet** (where the data came from, what is in it, known limits) and a **SHA256SUMS** file (see [Checksums in plain words](#checksums-in-plain-words) below).
+Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each folder has a **datasheet** (source, contents, known limits) and a **SHA256SUMS** file (see [Checksums in plain words](#checksums-in-plain-words) below).
 
-| Folder | What it is | Datasheet |
+| Folder | Contents | Datasheet |
 |---|---|---|
 | [azure/](azure/) | Microsoft Entra (Azure AD) built-in roles: 115 roles, 571 permissions with descriptions, and which of 673 users hold which roles | [azure/DATASHEET.md](azure/DATASHEET.md) |
 | [aws/](aws/) | 20 AWS managed policies (used as roles), 2,506 IAM actions with descriptions. No user data. | [aws/DATASHEET.md](aws/DATASHEET.md) |
-| [synthetic/](synthetic/) | A role catalogue written by an LLM (llama3.1:8b, RAG + few-shot) with the role generator, and its validation against the real Azure roles | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
+| [synthetic/](synthetic/) | Saved LLM outputs (`llama3.1:8b`) behind the reported numbers: the role generator's runs on 30 Azure roles, and the two LLM baselines of the miner, with every prompt and answer | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
 
 ## The files
 
@@ -17,10 +17,13 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 | `Azure_Permission_Assignment.csv` | one permission in one role | `role`, `permission(action)`, `description` |
 | `Azure_Roles_Description.csv` | one role | `Role`, `Description` (the empty trailing columns are in the source) |
 | `Azure_User_Assignment.csv` | one user | `UserPrincipalName` (an anonymous number), `DirectoryRoles` (comma-separated roles) |
-| `knowledge_base/graph-api.pdf` | | Microsoft Graph documentation, the source for the generator's RAG |
-| `knowledge_base/knowledge_base_chunks.json`, `knowledge_base_embeddings.npy` | | That PDF split into text chunks, and one SBERT vector per chunk |
+| `knowledge_base/entra_resource_actions.csv` | one Entra action | `action`, `description`, `namespace`, `privileged`; read from the Graph API, no role column. Source of the generator's default knowledge base |
+| `knowledge_base/entra_actions_chunks.json` | one action | `name` (e.g. `microsoft.directory/users/password/update`), `text` (description) |
+| `knowledge_base/entra_actions_embeddings.npy` | | One Sentence-BERT vector per entry, same order |
+| `knowledge_base/graph-api.pdf` | | Microsoft Graph documentation, the source of the earlier knowledge base |
+| `knowledge_base/knowledge_base_chunks.json`, `knowledge_base_embeddings.npy` | one Graph permission | Earlier knowledge base: `name` (e.g. `User.Read.All`), `text`, from the PDF's permissions reference (pages 1-336) |
 
-Used by: annotator (`configs/annotate/azure.json`), miner, baselines, evaluate, generator.
+Used by: annotator (run `azure`), miner, evaluate, generator.
 
 ### aws/
 
@@ -29,54 +32,48 @@ Used by: annotator (`configs/annotate/azure.json`), miner, baselines, evaluate, 
 | `AWS_Permission_Assignment.csv` | one action in one policy | `role`, `permission(action)`, `description` |
 | `AWS_Role_Descriptions.csv` | one policy | `role`, `role_description` |
 
-Used by: the annotator (`configs/annotate/aws.json`). The miner and baselines need user data, so they run on Azure only. The generator reads Azure files by default; to run it on AWS, change its two CSV paths in `semrbac/generator/config.py`.
+Used by: the annotator (run `aws`). The miner needs user data, so it runs on Azure only. The generator reads Azure files by default; to run it on AWS, point its roles CSV (and, for validation, its ground-truth CSV) in `semrbac/generator/config.py` at these files and set `PLATFORM_NAME`.
 
-### synthetic/azure_rag-few-shot_llama3.1-8b/
+### synthetic/azure_generator-scenarios_llama3.1-8b/
 
-| File | What it is |
+The role generator on the first 30 Azure roles, one sub-folder per prompting strategy (`few-shot__range`, `rag__range`, `rag-few-shot__range`). These are the generator numbers in [docs/results.md](../docs/results.md). Each sub-folder has:
+
+| File | Contents |
 |---|---|
-| `drafts/<role>.txt` | What the LLM wrote for each role, before clean-up |
+| `drafts/<role>.txt`, `drafts/<role>.prompt.txt` | The raw LLM answer for each role, and the exact prompt sent |
 | `canonical_permission_namespace.csv` | The de-duplicated list of permissions the LLM produced |
 | `final_role_permission_map.json` | Generated role -> permissions, mapped onto that list |
-| `validation_results_rag-few-shot.json` | Scores against the real Azure roles (precision, recall, alignment, ...) |
-| `validation_report_rag-few-shot.pdf` | The same, as a readable report |
+| `generation_settings.json` | Every setting of the run |
+| `validation_results_<strategy>.json` | Scores against the real Azure roles (precision, recall, alignment, ...) |
+| `validation_report_<strategy>.pdf` | The same, as a readable report |
 
-You can inspect this run without installing anything or calling an LLM. Produced by the generator (`semrbac/generator/main.py`) with its default settings: RAG + few-shot, `llama3.1:8b`.
+You can inspect these runs without installing anything or calling an LLM.
+
+### synthetic/azure_baselines_llama3.1-8b/
+
+The two LLM baselines: the LLM is given all Azure permissions and asked to group them into roles, either from the descriptions alone (`llm/`) or also with the permission sets users hold (`llm_with_upa/`). These are the "Baseline: LLM / LLM-with-UPA" row of the role-mining results. Every prompt and answer is saved, so `python -m semrbac.baselines --run llm --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm` rebuilds and scores the roles without a model, and the tests check that this gives exactly the published roles. The run card has the settings; the numbers are in [docs/results.md](../docs/results.md).
 
 ## Checksums in plain words
 
-**What.** A checksum is a fingerprint of a file: a 64-character code computed from every byte in it. The same file always gives the same code. Change one comma and the code is completely different. Each `SHA256SUMS` file lists the code of every file in its folder, like this:
+**Definition.** A checksum is a fingerprint of a file: a 64-character code computed from every byte in it. The same file always gives the same code. Change one comma and the code is completely different. Each `SHA256SUMS` file lists the code of every file in its folder, like this:
 
 ```
 d7a3e2e55af799d7cd1c393a434c8169fec484d23cb62978327a9b34cdf3a7f0  Azure_Permission_Assignment.csv
 1c4aa41b5c11d74fd0e3746fb8551c9543525b2ec17f017bb4de373c7386a806  Azure_Roles_Description.csv
 ```
 
-**Why.** Results only mean something if everyone uses the same data. A file can change without anyone noticing: a spreadsheet program re-saves a CSV, a download is cut short, someone fixes a typo. The checksum shows it straight away.
+**Purpose.** Results only mean something if everyone uses the same data. A file can change without anyone noticing: a spreadsheet program re-saves a CSV, a download is cut short, someone fixes a typo. The checksum shows it straight away.
 
-**How to check.** One command, from the repository root:
+**Verification.** From the repository root:
 
 ```bash
-python scripts/checksums.py --verify
+python -m pytest tests/test_data.py
 ```
 
-```
-OK  data\azure (6 files)
-OK  data\aws (2 files)
-OK  data\synthetic (34 files)
+The test recomputes the code of every listed file and compares it with `SHA256SUMS`. A pass means every file is byte-for-byte the released version. A failure names the file that is `changed` or `missing`: download it again (or undo your edit). The files use the standard format, so on Linux and macOS `sha256sum -c SHA256SUMS` inside a data folder gives the same check.
 
-All data files are exactly the released versions.
-```
-
-| You see | It means | What to do |
-|---|---|---|
-| `OK` | Every file is byte-for-byte the released one | Nothing |
-| `CHANGED <file>` | The file is different from the released one | Download it again (or undo your edit) |
-| `MISSING <file>` | The file is not there | Download it again |
-| `UNLISTED <file>` | An extra file is in the folder | Fine for your own files; it is not part of the release |
-
-**When the data changes on purpose** (maintainers only): edit the data, run `python scripts/checksums.py --write` to update the checksums, add a `CHANGELOG.md` entry, and release a new version. The datasheets and README files are not checksummed, so fixing their text needs no checksum update.
+**Intentional data changes** (maintainers only): edit the data, recompute the line of each changed file in `SHA256SUMS` (`sha256sum <file>`), add a `CHANGELOG.md` entry, and release a new version. The datasheets and README files are not checksummed, so fixing their text needs no checksum update.
 
 ## Adding a dataset
 
-See [GOVERNANCE.md](../GOVERNANCE.md#accepting-a-new-dataset): a datasheet, permission to share it, how it was anonymised, and its checksums.
+See [GOVERNANCE.md](../GOVERNANCE.md#accepting-a-new-dataset): a datasheet, permission to share it, the anonymisation method, and its checksums.

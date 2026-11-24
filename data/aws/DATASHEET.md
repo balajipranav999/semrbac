@@ -4,8 +4,8 @@ Follows *Datasheets for Datasets* (Gebru et al., 2021).
 
 ## Motivation
 
-- **Why was it created?** To give SemRBAC a second, independent cloud role catalogue next to Azure. This lets cohesion, purpose-alignment and generator results be compared across providers.
-- **Who created it?** The SemRBAC team (see `CITATION.cff`).
+- **Purpose.** To give SemRBAC a second, independent cloud role catalogue next to Azure. This lets cohesion, purpose-alignment and generator results be compared across providers.
+- **Creators.** The SemRBAC team (see `CITATION.cff`).
 
 ## Composition
 
@@ -39,13 +39,13 @@ Summary statistics (computed from the released files):
 
 ## Uses
 
-- **Intended:** cross-provider comparison of role cohesion and purpose alignment (`semrbac/annotate.py`), and LLM role generation and validation on a second catalogue (the generator reads Azure files by default; point the two CSV paths in `semrbac/generator/config.py` at these files and use the `few-shot` strategy, since the RAG knowledge base is Azure-only).
+- **Intended:** cross-provider comparison of role cohesion and purpose alignment (`semrbac/annotate/`), and LLM role generation and validation on a second catalogue (the generator reads Azure files by default; point `ROLES_FILE`, `EXAMPLES_FILE` and `GROUND_TRUTH_FILE` in `semrbac/generator/config.py` at these files, set `PLATFORM_NAME` to `AWS IAM`, and use `zero-shot` or `few-shot`, since the bundled knowledge base is Microsoft Graph documentation).
 - **Not suitable for:** role mining, since there is no user-assignment file.
 
 ## Distribution
 
 - Licence: CC BY 4.0 for our compilation (see `LICENSE-DATA`). The policy and action text comes from AWS documentation and keeps its own terms (see `THIRD_PARTY.md`).
-- Integrity: check `SHA256SUMS` with `python scripts/checksums.py --verify`.
+- Integrity: check `SHA256SUMS` with `python -m pytest tests/test_data.py`.
 
 ## Maintenance
 

@@ -1,108 +1,248 @@
 """
 ================================================================================
-knowledge_base_builder.py
+knowledge_base_builder.py  -  builds the optional knowledge base for RAG
 
-This module is responsible for creating the RAG knowledge base from a source PDF.
-It is called by main.py if a RAG strategy is selected and the
-knowledge base files are missing.
+The knowledge base is a list of permission entries that the model can look up
+while it drafts a role. It is optional: the zero-shot and few-shot strategies
+do not use it.
+
+Sources (KB_SOURCE_FILE):
+  .pdf  Permission documentation.
+        KB_MODE "permissions"  keeps only the permission entries: the permission
+                               name, its display text and its description. It
+                               reads tables laid out as a permission heading
+                               followed by DisplayText / Description rows (the
+                               Microsoft Graph permissions reference). Identifiers,
+                               consent flags, request examples and every other
+                               page are skipped.
+        KB_MODE "text"         any PDF: the text is cut into overlapping
+                               windows of KB_CHUNK_SIZE sentences.
+        KB_MODE "auto"         "permissions" if such entries are found, else "text".
+        KB_PAGES               limits the pages read, e.g. "1-336" (1-based).
+  .csv  A permission catalogue: one row per permission, with a name column and a
+        description column. Do not use the ground-truth role-permission file here.
+
+Output:
+  KNOWLEDGE_BASE_CHUNKS      JSON list of {"name": ..., "text": ...}
+  KNOWLEDGE_BASE_EMBEDDINGS  Sentence-BERT vector of every "text" (NPY)
+
+    python semrbac/generator/main.py build-kb
 ================================================================================
 """
 
-import fitz  # PyMuPDF
-import re
-import numpy as np
-from sentence_transformers import SentenceTransformer
 import json
-import nltk
-from config import config  # Import our central config
+import os
+import re
+
+import numpy as np
+import pandas as pd
+
+LABELS = ("Category", "Identifier", "DisplayText", "Description", "AdminConsentRequired")
+KEPT_LABELS = ("DisplayText", "Description")
+PERMISSION_NAME = re.compile(r"^[A-Za-z][\w\-]*(?:[.:/][\w\-*]+)+$")  # e.g. User.Read.All, s3:GetObject
+HEADING_MIN_SIZE = 14      # permission headings are set in a larger font than the table text
+LABEL_COLUMN_MAX_X = 150   # row labels sit in the left column of each table
+NO_USER_PHRASES = re.compile(r",?\s*(without a signed[- ]in user|on behalf of the signed[- ]in user)\.?\s*$",
+                             re.IGNORECASE)
 
 
-def build():
-    """Main function to build and save the knowledge base."""
-    print("--- Starting Knowledge Base Builder ---")
+# =============================================================================
+# ENTRY POINT
+# =============================================================================
 
-    # 1. Extract and Clean
-    raw_text = _extract_and_clean_text(config.PDF_SOURCE_FILE)
+def build(cfg=None, sbert_model=None, log=print):
+    """Builds and saves the knowledge base. Returns the list of entries."""
+    if cfg is None:
+        from config import config as cfg
+    source = cfg.KB_SOURCE_FILE
+    log(f"--- Building knowledge base from '{source}' ---")
+    if not source or not os.path.exists(source):
+        raise FileNotFoundError(f"Knowledge-base source not found: {source}")
 
-    # 2. Chunk
-    text_chunks = _chunk_text(
-        raw_text,
-        config.KB_CHUNK_SIZE,
-        config.KB_CHUNK_OVERLAP
-    )
+    entries = extract_entries(source, cfg.KB_MODE, cfg.KB_PAGES, cfg.KB_CHUNK_SIZE, cfg.KB_CHUNK_OVERLAP, log)
+    if not entries:
+        raise ValueError("No entries were extracted. Check KB_MODE, KB_PAGES and the source file.")
 
-    if not text_chunks:
-        print("!! ERROR: No text chunks were created. Check the PDF content.")
-        return
+    if sbert_model is None:
+        from sentence_transformers import SentenceTransformer
+        log(f"Loading Sentence-BERT model '{cfg.SBERT_MODEL_NAME}'...")
+        sbert_model = SentenceTransformer(cfg.SBERT_MODEL_NAME)
+    log(f"Embedding {len(entries)} entries...")
+    embeddings = sbert_model.encode([e["text"] for e in entries], show_progress_bar=False)
 
-    # 3. Embed
-    print(f"Loading SBERT model '{config.SBERT_MODEL_NAME}' to create embeddings...")
-    model = SentenceTransformer(config.SBERT_MODEL_NAME)
-    chunk_embeddings = model.encode(text_chunks, show_progress_bar=True)
+    os.makedirs(os.path.dirname(cfg.KNOWLEDGE_BASE_CHUNKS), exist_ok=True)
+    with open(cfg.KNOWLEDGE_BASE_CHUNKS, "w", encoding="utf-8") as f:
+        json.dump(entries, f, indent=1, ensure_ascii=False)
+    np.save(cfg.KNOWLEDGE_BASE_EMBEDDINGS, np.asarray(embeddings, dtype=np.float32))
+    log(f"Saved {len(entries)} entries to {cfg.KNOWLEDGE_BASE_CHUNKS}")
+    return entries
 
-    # 4. Store
+
+def extract_entries(source, mode="auto", pages=None, chunk_size=5, chunk_overlap=2, log=print):
+    """Source file -> list of {"name", "text"} entries (no embeddings)."""
+    if source.lower().endswith(".csv"):
+        return _csv_entries(source, log)
+    import pymupdf
+    doc = pymupdf.open(source)
     try:
-        with open(config.KNOWLEDGE_BASE_CHUNKS, "w", encoding='utf-8') as f:
-            json.dump(text_chunks, f, indent=4)
+        page_numbers = parse_pages(pages, doc.page_count)
+        if mode in ("permissions", "auto"):
+            entries = _permission_entries(doc, page_numbers)
+            log(f"  -> Permission entries found: {len(entries)}")
+            if entries or mode == "permissions":
+                return entries
+            log("  -> No permission tables found; falling back to text chunks.")
+        return _text_entries(doc, page_numbers, chunk_size, chunk_overlap, log)
+    finally:
+        doc.close()
 
-        np.save(config.KNOWLEDGE_BASE_EMBEDDINGS, chunk_embeddings)
 
-        print("\n✅ Knowledge Base successfully created!")
-        print(f"-> Saved chunks to: {config.KNOWLEDGE_BASE_CHUNKS}")
-        print(f"-> Saved embeddings to: {config.KNOWLEDGE_BASE_EMBEDDINGS}")
+def parse_pages(pages, page_count):
+    """'1-336,400' -> zero-based page indexes. None or '' -> every page."""
+    if not pages:
+        return list(range(page_count))
+    result = []
+    for part in str(pages).split(","):
+        part = part.strip()
+        if not part:
+            continue
+        start, _, end = part.partition("-")
+        start = int(start)
+        end = int(end) if end else start
+        result.extend(range(max(start, 1) - 1, min(end, page_count)))
+    return result
 
-    except Exception as e:
-        print(f"!! ERROR saving knowledge base files: {e}")
+
+# =============================================================================
+# 1. PERMISSION TABLES (e.g. the Microsoft Graph permissions reference)
+# =============================================================================
+
+def _page_lines(page):
+    """(y, x, font size, text) for every text line on a page, top to bottom."""
+    lines = []
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):
+            spans = [s for s in line["spans"] if "docons" not in s["font"].lower()]  # icon font
+            text = "".join(s["text"] for s in spans).strip()
+            if not text or text == "Expand table":
+                continue
+            lines.append((round(line["bbox"][1]), line["bbox"][0], max(s["size"] for s in spans), text))
+    return sorted(lines)
 
 
-def _extract_and_clean_text(pdf_path):
-    """Extracts and cleans text from the PDF."""
-    print(f"Reading and cleaning text from '{pdf_path}'...")
+def _join(parts):
+    """Joins wrapped table lines; 'backed-' + 'up' -> 'backed-up'."""
+    text = ""
+    for part in parts:
+        if text.endswith("-") and text[-2:-1].isalpha():
+            text += part
+        else:
+            text = f"{text} {part}" if text else part
+    return " ".join(text.split())
+
+
+def _permission_entries(doc, page_numbers):
+    """A table that runs onto the next page repeats its header row there; the lines
+    under that repeated header continue the row that was cut (continued_label)."""
+    entries, current, label, columns = [], None, None, []
+    header_y, continued_label = None, None
+    for pno in page_numbers:
+        for y, x, size, text in _page_lines(doc[pno]):
+            if size >= HEADING_MIN_SIZE:
+                current, label, columns, continued_label = None, None, [], None
+                if PERMISSION_NAME.match(text):
+                    current = {"name": text, "cells": {}}
+                    entries.append(current)
+                continue
+            if current is None:
+                continue
+            if x < LABEL_COLUMN_MAX_X:
+                if text == "Category":
+                    continued_label, header_y, columns = label, y, []
+                label = text if text in LABELS else None
+                continue
+            row = label
+            if label == "Category":
+                if abs(y - header_y) <= 3:               # header row: column names and positions
+                    columns.append((x, text))
+                    continue
+                row = continued_label                    # rest of a row cut by a page break
+            if row in KEPT_LABELS and columns:
+                column = min(columns, key=lambda c: abs(c[0] - x))[1]
+                current["cells"].setdefault((row, column), []).append(text)
+    return [e for e in (_entry_text(raw) for raw in entries) if e]
+
+
+def _entry_text(raw):
+    """Prefers the Application column (organisation-wide wording), else the first other column."""
+    cells = {key: _join(parts) for key, parts in raw["cells"].items()}
+    cells = {key: value for key, value in cells.items() if value.strip(" -")}   # '-' = not available
+    column_order = sorted({c for _, c in cells}, key=lambda c: (c != "Application", c))
+
+    def pick(label):
+        for column in column_order:
+            if cells.get((label, column)):
+                return cells[(label, column)]
+        return ""
+
+    display = pick("DisplayText").rstrip(".")
+    description = NO_USER_PHRASES.sub(".", pick("Description")).strip()
+    if not display and not description:
+        return None
+    text = f"{display}. {description}" if display and description else (display or description)
+    return {"name": raw["name"], "text": text}
+
+
+# =============================================================================
+# 2. ANY PDF: SENTENCE WINDOWS
+# =============================================================================
+
+def _sentences(text):
     try:
-        doc = fitz.open(pdf_path)
-    except Exception as e:
-        print(f"!! FATAL ERROR: Could not open PDF file at '{pdf_path}'. {e}")
-        print("Please ensure the file exists and is a valid PDF.")
-        raise
-
-    full_text = ""
-    for page in doc:
-        full_text += page.get_text("text")
-    doc.close()
-
-    # Basic cleaning
-    cleaned_text = re.sub(r'\n{2,}', '\n', full_text)  # Collapse multiple newlines
-    cleaned_text = cleaned_text.replace('\n', ' ')  # Replace single newlines with spaces
-    cleaned_text = " ".join(cleaned_text.split())  # Normalize all whitespace
-    print(f"  -> Extracted {len(cleaned_text)} characters.")
-    return cleaned_text
+        import nltk
+        try:
+            nltk.data.find("tokenizers/punkt_tab")
+        except LookupError:
+            nltk.download("punkt_tab", quiet=True)
+        return nltk.sent_tokenize(text)
+    except Exception:
+        return re.split(r"(?<=[.!?])\s+", text)
 
 
-def _chunk_text(text, chunk_size, chunk_overlap):
-    """Splits the text into smaller, overlapping chunks based on sentences."""
-    print("Chunking text into overlapping sentences...")
-
-    # Ensure NLTK 'punkt' is downloaded (should be in config, but good to check)
-    try:
-        nltk.data.find('tokenizers/punkt')
-    except nltk.downloader.DownloadError:
-        print("Downloading NLTK 'punkt' model...")
-        nltk.download('punkt')
-
-    sentences = nltk.sent_tokenize(text)
-
-    chunks = []
-    # Use a sliding window to create overlapping chunks
-    for i in range(0, len(sentences), chunk_size - chunk_overlap):
+def _text_entries(doc, page_numbers, chunk_size, chunk_overlap, log):
+    text = " ".join(doc[p].get_text("text") for p in page_numbers)
+    text = " ".join(text.split())
+    sentences = _sentences(text)
+    step = max(chunk_size - chunk_overlap, 1)
+    entries = []
+    for i in range(0, len(sentences), step):
         chunk = " ".join(sentences[i:i + chunk_size])
-        # Filter out very short, likely irrelevant chunks
-        if len(chunk.strip()) > 100:  # Simple filter for quality
-            chunks.append(chunk)
+        if len(chunk) > 100:                             # drop fragments such as headers
+            entries.append({"name": None, "text": chunk})
+    log(f"  -> Text chunks: {len(entries)}")
+    return entries
 
-    print(f"Created {len(chunks)} text chunks.")
-    return chunks
+
+# =============================================================================
+# 3. CSV PERMISSION CATALOGUE
+# =============================================================================
+
+NAME_COLUMNS = ("permission", "permission(action)", "action", "name", "permission id", "permission_id")
+TEXT_COLUMNS = ("description", "permission description", "permission_description", "displaytext")
+
+
+def _csv_entries(path, log):
+    df = pd.read_csv(path)
+    lower = {c.lower().strip(): c for c in df.columns}
+    text_col = next((lower[c] for c in TEXT_COLUMNS if c in lower), df.columns[-1])
+    name_col = next((lower[c] for c in NAME_COLUMNS if c in lower and lower[c] != text_col), None)
+    df = df.dropna(subset=[text_col])
+    df = df.drop_duplicates(subset=[name_col] if name_col else [text_col])
+    entries = [{"name": (str(row[name_col]) if name_col else None), "text": str(row[text_col]).strip()}
+               for _, row in df.iterrows()]
+    log(f"  -> Catalogue entries: {len(entries)}")
+    return entries
 
 
 if __name__ == "__main__":
-    # This allows you to run this file directly to test/rebuild the KB
     build()

@@ -1,8 +1,0 @@
-{
-  "_comment": "Shared miner settings = the CONFIGURATION block at the top of every MM_/UM_ notebook. Keys match semrbac/miner/config.py.",
-  "USERS_FILE": "data/azure/Azure_User_Assignment.csv",
-  "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
-  "NUM_CLUSTERS": 5,
-  "DELTA": 0.1,
-  "STRATEGIES": ["standard", "global"]
-}

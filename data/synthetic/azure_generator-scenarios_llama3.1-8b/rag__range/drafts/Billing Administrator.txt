@@ -1,0 +1,11 @@
+Update payment information for Office 365 billing.
+Read all billing-related information in Office 365.
+Manage all aspects of Office 365 billing.
+Buy and manage subscriptions.
+Delete subscriptions.
+Update notes of applications.
+Read purchase services in Microsoft 365 admin center.
+Update basic properties of a multi-tenant organization.
+Update job information of users.
+Update notes of service principals.
+Update basic properties of a tenant participating in a multi-tenant organization.

@@ -1,0 +1,1595 @@
+{
+  "method": "llm",
+  "generated_file": "data/synthetic/azure_generator-scenarios_llama3.1-8b/few-shot__range/final_role_permission_map.json",
+  "ground_truth_file": "data/azure/Azure_Permission_Assignment.csv",
+  "summary_metrics": {
+    "roles_compared": 30,
+    "roles_without_ground_truth": 0,
+    "avg_alignment_score": 0.5823521912097931,
+    "avg_precision": 0.5696693121693122,
+    "avg_recall": 0.8432856000399861,
+    "match_threshold": 0.7,
+    "avg_match_precision": 0.13230616605616605,
+    "avg_match_recall": 0.2500458768002628,
+    "avg_match_f1": 0.12948883922317356,
+    "avg_predicted_count": 9.5,
+    "avg_ground_truth_count": 11.4
+  },
+  "advanced_metrics": {
+    "keyword_jaccard": 0.35135135135135137,
+    "js_divergence": 0.24892128934185764,
+    "ground_truth_total_assignments": 342,
+    "ground_truth_unique_permissions": 222,
+    "ground_truth_reuse": 1.5405405405405406,
+    "generated_total_assignments": 285,
+    "generated_unique_permissions": 273,
+    "generated_reuse": 1.043956043956044
+  },
+  "detailed_results_by_role": {
+    "AI Administrator": {
+      "alignment_score": 0.5098596811294556,
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "match_precision": 0.07142857142857142,
+      "match_recall": 0.1,
+      "match_f1": 0.08333333333333333,
+      "Predicted Count": 14,
+      "Ground Truth Count": 10,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure and manage AI-related conditional access in Microsoft 365",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.34222325682640076
+        },
+        {
+          "predicted": "Configure and manage AI-related policies and compliance in Microsoft 365",
+          "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+          "similarity": 0.5472740530967712
+        },
+        {
+          "predicted": "Configure and manage Microsoft 365 Copilot settings",
+          "ground_truth": "Create and manage all settings for Microsoft 365 Copilot",
+          "similarity": 0.9357990026473999
+        },
+        {
+          "predicted": "Create and manage AI models and workloads in Microsoft 365",
+          "ground_truth": "Read all network performance properties in the Microsoft 365 admin center",
+          "similarity": 0.34434255957603455
+        },
+        {
+          "predicted": "Create and manage AI-related custom roles and permissions in Microsoft 365",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.342447429895401
+        },
+        {
+          "predicted": "Manage AI-related service connections and integrations in Microsoft 365",
+          "ground_truth": "Create and manage Microsoft 365 service requests",
+          "similarity": 0.6077911853790283
+        },
+        {
+          "predicted": "Read and manage AI-related audit logs in Microsoft 365",
+          "ground_truth": "Read messages in Message Center in the Microsoft 365 admin center, excluding security messages",
+          "similarity": 0.48744654655456543
+        },
+        {
+          "predicted": "Read and manage all AI-related settings in Microsoft 365",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.6080600619316101
+        },
+        {
+          "predicted": "Read and update AI-related usage and analytics in Microsoft 365",
+          "ground_truth": "Read Office 365 usage reports",
+          "similarity": 0.6075032949447632
+        },
+        {
+          "predicted": "Read and update AI-related user and group permissions in Microsoft 365",
+          "ground_truth": "Create and delete content, and read and update all properties in Microsoft Search",
+          "similarity": 0.27570927143096924
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure and manage AI-related data loss prevention in Microsoft 365",
+        "Configure and manage AI-related identity and access management in Microsoft 365",
+        "Create and manage AI-related custom security attributes in Microsoft 365",
+        "Manage AI-related user and group assignments in Microsoft 365"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Application Administrator": {
+      "alignment_score": 0.659593939781189,
+      "precision": 1.0,
+      "recall": 0.2777777777777778,
+      "match_precision": 0.3,
+      "match_recall": 0.08333333333333333,
+      "match_f1": 0.13043478260869565,
+      "Predicted Count": 20,
+      "Ground Truth Count": 72,
+      "Matched Pairs": [
+        {
+          "predicted": "Create and manage API permissions for app registrations",
+          "ground_truth": "Manage application provisioning secrets and credentials",
+          "similarity": 0.49107104539871216
+        },
+        {
+          "predicted": "Create and manage app owners",
+          "ground_truth": "Manage application provisioning secrets and credentials.",
+          "similarity": 0.5140172839164734
+        },
+        {
+          "predicted": "Create and manage enterprise apps",
+          "ground_truth": "Create all types of applications",
+          "similarity": 0.5202955007553101
+        },
+        {
+          "predicted": "Create and manage service principals",
+          "ground_truth": "Create service principals",
+          "similarity": 0.9683247208595276
+        },
+        {
+          "predicted": "Create application registrations",
+          "ground_truth": "Create application policies",
+          "similarity": 0.5648428201675415
+        },
+        {
+          "predicted": "Delete API permissions for app registrations",
+          "ground_truth": "Create and delete OAuth 2.0 permission grants, and read and update all properties",
+          "similarity": 0.528839647769928
+        },
+        {
+          "predicted": "Delete app owners",
+          "ground_truth": "Update owners of applications",
+          "similarity": 0.6519349217414856
+        },
+        {
+          "predicted": "Delete app permissions",
+          "ground_truth": "Permanently delete applications, which can no longer be restored",
+          "similarity": 0.5439478158950806
+        },
+        {
+          "predicted": "Delete app registrations",
+          "ground_truth": "Delete application policies",
+          "similarity": 0.6039607524871826
+        },
+        {
+          "predicted": "Delete enterprise apps",
+          "ground_truth": "Delete all types of applications",
+          "similarity": 0.6752914190292358
+        },
+        {
+          "predicted": "Delete service principals",
+          "ground_truth": "Delete service principals",
+          "similarity": 1.000000238418579
+        },
+        {
+          "predicted": "Read and configure app permissions",
+          "ground_truth": "Read owners on application policies",
+          "similarity": 0.5696836709976196
+        },
+        {
+          "predicted": "Read and configure app registration properties",
+          "ground_truth": "Read provisioning settings associated with the application object",
+          "similarity": 0.6655980348587036
+        },
+        {
+          "predicted": "Read and configure enterprise app properties",
+          "ground_truth": "Read standard properties of application policies",
+          "similarity": 0.6272088885307312
+        },
+        {
+          "predicted": "Update API permissions for app registrations",
+          "ground_truth": "Update permissions of service principals",
+          "similarity": 0.5134793519973755
+        },
+        {
+          "predicted": "Update app owner properties",
+          "ground_truth": "Update the owner property of application policies",
+          "similarity": 0.8088098764419556
+        },
+        {
+          "predicted": "Update app permissions",
+          "ground_truth": "Update exposed permissions and required permissions on all types of applications",
+          "similarity": 0.7441320419311523
+        },
+        {
+          "predicted": "Update app registration properties",
+          "ground_truth": "Update applicationsverification property",
+          "similarity": 0.607958197593689
+        },
+        {
+          "predicted": "Update enterprise app properties",
+          "ground_truth": "Update basic properties for applications",
+          "similarity": 0.7229589223861694
+        },
+        {
+          "predicted": "Update service principal properties",
+          "ground_truth": "Update basic properties on service principals",
+          "similarity": 0.869523823261261
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read and configure Azure Service Health",
+        "Create and manage Azure support tickets",
+        "Manage admin consent request policies in Microsoft Entra ID",
+        "Read all properties of consent requests for applications registered with Microsoft Entra ID",
+        "Update standard properties of application policies",
+        "Read application policies applied to objects list",
+        "Read all application proxy properties",
+        "Update all application proxy properties",
+        "Update authentication on all types of applications",
+        "Update SSL certificate settings for application proxy",
+        "Update URL settings for application proxy",
+        "Update the appRoles property on all types of applications",
+        "Update the audience property for applications",
+        "Update authentication on all types of applications",
+        "Update application credentials",
+        "Update extension properties on applications",
+        "Update notes of applications",
+        "Update policies of applications",
+        "Update tags of applications",
+        "Instantiate gallery applications from application templates",
+        "Read all properties on audit logs, excluding custom security attributes audit logs",
+        "Read all properties of application proxy connector groups",
+        "Update all properties of application proxy connector groups",
+        "Create application proxy connector groups",
+        "Delete application proxy connector groups",
+        "Read all properties of application proxy connectors",
+        "Create application proxy connectors",
+        "Create and manage custom authentication extensions",
+        "Restore soft deleted applications to original state",
+        "Read all properties of provisioning logs",
+        "Update service principal role assignments",
+        "Update audience properties on service principals",
+        "Update authentication properties on service principals",
+        "Update credentials of service principals",
+        "Disable service principals",
+        "Enable service principals",
+        "Manage password single-sign-on credentials on service principals",
+        "Read password single-sign-on credentials on service principals",
+        "Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph",
+        "Update notes of service principals",
+        "Update owners of service principals",
+        "Update policies of service principals",
+        "Start, restart, and pause application provisioning synchronization jobs.",
+        "Create and manage application provisioning synchronization jobs and schema.",
+        "Read provisioning settings associated with your service principal",
+        "Start, restart, and pause application provisioning synchronization jobs",
+        "Create and manage application provisioning synchronization jobs and schema",
+        "Update the tag property for service principals",
+        "Read all properties on sign-in reports, including privileged properties",
+        "Read and configure Service Health in the Microsoft 365 admin center",
+        "Create and manage Microsoft 365 service requests",
+        "Read basic properties on all resources in the Microsoft 365 admin center"
+      ]
+    },
+    "Application Developer": {
+      "alignment_score": 0.44776272773742676,
+      "precision": 0.42857142857142855,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 7,
+      "Ground Truth Count": 3,
+      "Matched Pairs": [
+        {
+          "predicted": "Create and manage API permissions for app registrations",
+          "ground_truth": "Create OAuth 2.0 permission grants, with creator as the first owner",
+          "similarity": 0.4925345480442047
+        },
+        {
+          "predicted": "Create application registrations",
+          "ground_truth": "Create all types of applications, and creator is added as the first owner",
+          "similarity": 0.4994775950908661
+        },
+        {
+          "predicted": "Create application registrations with custom delegated permissions",
+          "ground_truth": "Create service principals, with creator as the first owner",
+          "similarity": 0.3512759804725647
+        }
+      ],
+      "Unmatched Predictions": [
+        "Create application registrations in any tenant",
+        "Create application registrations with custom API permissions for Microsoft Graph",
+        "Create application registrations with custom permissions for Azure AD",
+        "Register applications independently of the 'Users can register applications' setting"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attack Payload Author": {
+      "alignment_score": 0.5525541305541992,
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 9,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Initiate an attack payload created by the Attack Payload Author role",
+          "ground_truth": "Create and manage attack payloads in Attack Simulator",
+          "similarity": 0.5822397470474243
+        },
+        {
+          "predicted": "Read the history of initiated attack payloads",
+          "ground_truth": "Read reports of attack simulation, responses, and associated training",
+          "similarity": 0.5228684544563293
+        }
+      ],
+      "Unmatched Predictions": [
+        "Cancel an initiated attack payload",
+        "Create new attack payloads in Microsoft Entra ID",
+        "Delete attack payloads in Microsoft Entra ID",
+        "Delete trigger configurations for attack payloads",
+        "Read the configuration of attack payload triggers",
+        "Update the configuration of attack payload triggers",
+        "View the status of initiated attack payloads"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attack Simulation Administrator": {
+      "alignment_score": 0.6912571787834167,
+      "precision": 0.5,
+      "recall": 1.0,
+      "match_precision": 0.16666666666666666,
+      "match_recall": 0.3333333333333333,
+      "match_f1": 0.2222222222222222,
+      "Predicted Count": 6,
+      "Ground Truth Count": 3,
+      "Matched Pairs": [
+        {
+          "predicted": "Create new attack simulation campaign schedules",
+          "ground_truth": "Create and manage attack payloads in Attack Simulator",
+          "similarity": 0.6117619276046753
+        },
+        {
+          "predicted": "Create new attack simulation campaigns",
+          "ground_truth": "Create and manage attack simulation templates in Attack Simulator",
+          "similarity": 0.7731896638870239
+        },
+        {
+          "predicted": "Update basic properties of attack simulation campaigns",
+          "ground_truth": "Read reports of attack simulation, responses, and associated training",
+          "similarity": 0.6888198852539062
+        }
+      ],
+      "Unmatched Predictions": [
+        "Add new participants to attack simulation campaigns",
+        "Delete existing attack simulation campaigns",
+        "Remove participants from attack simulation campaigns"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Assignment Administrator": {
+      "alignment_score": 0.628450334072113,
+      "precision": 1.0,
+      "recall": 0.8,
+      "match_precision": 0.375,
+      "match_recall": 0.3,
+      "match_f1": 0.33333333333333326,
+      "Predicted Count": 8,
+      "Ground Truth Count": 10,
+      "Matched Pairs": [
+        {
+          "predicted": "Assign custom security attribute keys and values to service principals.",
+          "ground_truth": "Update custom security attribute values for service principals",
+          "similarity": 0.8750907778739929
+        },
+        {
+          "predicted": "Assign custom security attribute keys and values to users.",
+          "ground_truth": "Update custom security attribute values for users",
+          "similarity": 0.8152779936790466
+        },
+        {
+          "predicted": "Assign custom security attribute keys to supported Microsoft Entra objects.",
+          "ground_truth": "Read custom security attribute values for Microsoft Entra managed identities",
+          "similarity": 0.7306728959083557
+        },
+        {
+          "predicted": "Delete attribute assignment policies for supported Microsoft Entra objects.",
+          "ground_truth": "Update custom security attribute values for Microsoft Entra managed identities",
+          "similarity": 0.5375308990478516
+        },
+        {
+          "predicted": "Delete custom security attribute values on supported Microsoft Entra objects.",
+          "ground_truth": "Update custom security attribute values for devices",
+          "similarity": 0.5540391206741333
+        },
+        {
+          "predicted": "Read attribute assignment history for all Microsoft Entra objects",
+          "ground_truth": "Read all properties of attribute sets",
+          "similarity": 0.5128272771835327
+        },
+        {
+          "predicted": "Read custom security attribute keys for supported Microsoft Entra objects",
+          "ground_truth": "Read custom security attribute values for users",
+          "similarity": 0.6277956962585449
+        },
+        {
+          "predicted": "View attribute assignment policies for supported Microsoft Entra objects.",
+          "ground_truth": "Read all properties of custom security attribute definitions",
+          "similarity": 0.3743683099746704
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read custom security attribute values for devices",
+        "Read custom security attribute values for service principals"
+      ]
+    },
+    "Attribute Assignment Reader": {
+      "alignment_score": 0.5017393231391907,
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "match_precision": 0.2,
+      "match_recall": 0.16666666666666666,
+      "match_f1": 0.1818181818181818,
+      "Predicted Count": 5,
+      "Ground Truth Count": 6,
+      "Matched Pairs": [
+        {
+          "predicted": "Read attribute assignment history for all Microsoft Entra objects",
+          "ground_truth": "Read all properties of custom security attribute definitions",
+          "similarity": 0.42843419313430786
+        },
+        {
+          "predicted": "Read attribute assignment values for all Microsoft Entra objects",
+          "ground_truth": "Read all properties of attribute sets",
+          "similarity": 0.554601788520813
+        },
+        {
+          "predicted": "Read custom security attribute keys for supported Microsoft Entra objects",
+          "ground_truth": "Read custom security attribute values for Microsoft Entra managed identities",
+          "similarity": 0.8204396963119507
+        },
+        {
+          "predicted": "View attribute assignment permissions for all Microsoft Entra objects",
+          "ground_truth": "Read custom security attribute values for users",
+          "similarity": 0.4002780318260193
+        },
+        {
+          "predicted": "View attribute assignment policies for supported Microsoft Entra objects.",
+          "ground_truth": "Read custom security attribute values for service principals",
+          "similarity": 0.3049428462982178
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read custom security attribute values for devices"
+      ]
+    },
+    "Attribute Definition Administrator": {
+      "alignment_score": 0.7371183037757874,
+      "precision": 0.14285714285714285,
+      "recall": 1.0,
+      "match_precision": 0.07142857142857142,
+      "match_recall": 0.5,
+      "match_f1": 0.125,
+      "Predicted Count": 14,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Define custom security attributes",
+          "ground_truth": "Manage all aspects of custom security attribute definitions",
+          "similarity": 0.8711525201797485
+        },
+        {
+          "predicted": "Read and manage attribute definitions",
+          "ground_truth": "Manage all aspects of attribute sets",
+          "similarity": 0.6030840873718262
+        }
+      ],
+      "Unmatched Predictions": [
+        "Assign attribute definitions to users and groups",
+        "Configure attribute synchronization with Azure AD",
+        "Create and edit attribute definition templates",
+        "Delete attribute assignments for users and groups",
+        "Delete attribute definition templates",
+        "Manage attribute definition permissions for other administrators",
+        "Unassign attribute definitions from users and groups",
+        "Update attribute values for users and groups",
+        "View attribute assignments for users and groups",
+        "View attribute definition templates",
+        "View attribute history for users and groups",
+        "View attribute synchronization status"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Definition Reader": {
+      "alignment_score": 0.46719658374786377,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 3,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Read custom security attributes in the Microsoft Entra ID (Azure) portal",
+          "ground_truth": "Read all properties of custom security attribute definitions",
+          "similarity": 0.6097257733345032
+        },
+        {
+          "predicted": "View attribute definitions in the Microsoft Entra ID (Azure) portal",
+          "ground_truth": "Read all properties of attribute sets",
+          "similarity": 0.32466739416122437
+        }
+      ],
+      "Unmatched Predictions": [
+        "View attribute definition validation rules in the Microsoft Entra ID (Azure) portal"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Log Administrator": {
+      "alignment_score": 0.8596330881118774,
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "match_precision": 0.2857142857142857,
+      "match_recall": 1.0,
+      "match_f1": 0.4444444444444445,
+      "Predicted Count": 7,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Read audit log retention policies for custom security attributes",
+          "ground_truth": "Read audit logs related to custom secruity attributes",
+          "similarity": 0.7848867774009705
+        },
+        {
+          "predicted": "Read diagnostic settings for custom security attributes",
+          "ground_truth": "Configure all aspects of custom security attributes diagnostic settings",
+          "similarity": 0.9343794584274292
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure data export for Azure Monitor related to custom security attributes audit logs",
+        "Configure data export for custom security attributes audit logs",
+        "Configure diagnostic settings for Azure Monitor",
+        "Read audit logs in Azure Monitor",
+        "Read custom security attributes in Azure Monitor"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Log Reader": {
+      "alignment_score": 0.8445859551429749,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "match_precision": 0.3333333333333333,
+      "match_recall": 1.0,
+      "match_f1": 0.5,
+      "Predicted Count": 3,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "View custom security attributes in audit logs",
+          "ground_truth": "Read audit logs related to custom secruity attributes",
+          "similarity": 0.8445859551429749
+        }
+      ],
+      "Unmatched Predictions": [
+        "Read audit log events related to custom security attribute removals",
+        "View custom security attribute deletions in audit logs"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Provisioning Administrator": {
+      "alignment_score": 0.6928328275680542,
+      "precision": 0.4,
+      "recall": 1.0,
+      "match_precision": 0.2,
+      "match_recall": 0.5,
+      "match_f1": 0.28571428571428575,
+      "Predicted Count": 5,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Edit provisioning configuration of all active custom security attributes for an application",
+          "ground_truth": "Update custom security attribute mappings in the synchronization schema",
+          "similarity": 0.6319366693496704
+        },
+        {
+          "predicted": "Read all properties of all active custom security attributes for an application",
+          "ground_truth": "Read all custom security attributes in the synchronization schema",
+          "similarity": 0.7537290453910828
+        }
+      ],
+      "Unmatched Predictions": [
+        "Edit all properties of all applications in the Microsoft Entra ID tenant",
+        "Read all properties of all applications in the Microsoft Entra ID tenant",
+        "Read custom security attributes in the Microsoft Entra ID (Azure) portal"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Attribute Provisioning Reader": {
+      "alignment_score": 0.6552855372428894,
+      "precision": 0.07142857142857142,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 14,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "Read attribute synchronization settings for an application",
+          "ground_truth": "Read all custom security attributes in the synchronization schema",
+          "similarity": 0.6552855372428894
+        }
+      ],
+      "Unmatched Predictions": [
+        "Edit provisioning configuration of all active custom security attributes for an application",
+        "Read attribute display settings for an application",
+        "Read attribute filtering settings for an application",
+        "Read attribute history for an application",
+        "Read attribute provisioning settings for an application",
+        "Read attribute validation settings for an application",
+        "View attribute data retention settings for an application",
+        "View attribute data types for an application",
+        "View attribute dependencies for an application",
+        "View attribute mapping for an application",
+        "View attribute names and descriptions for an application",
+        "View attribute transformation rules for an application",
+        "View attribute validation rules for an application"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Authentication Administrator": {
+      "alignment_score": 0.6735568642616272,
+      "precision": 1.0,
+      "recall": 0.15789473684210525,
+      "match_precision": 0.3333333333333333,
+      "match_recall": 0.05263157894736842,
+      "match_f1": 0.09090909090909091,
+      "Predicted Count": 3,
+      "Ground Truth Count": 19,
+      "Matched Pairs": [
+        {
+          "predicted": "Reset authentication method information for all non-admin users",
+          "ground_truth": "Delete authentication methods for users",
+          "similarity": 0.703079342842102
+        },
+        {
+          "predicted": "Set authentication method information for all non-admin users",
+          "ground_truth": "Update basic properties of authentication methods for users",
+          "similarity": 0.6794558167457581
+        },
+        {
+          "predicted": "View authentication method information for any non-admin user",
+          "ground_truth": "Read standard properties of authentication methods that do not include personally identifiable information for users",
+          "similarity": 0.6381354331970215
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read and configure Azure Service Health",
+        "Create and manage Azure support tickets",
+        "Restore soft deleted users to original state",
+        "Update authentication methods for users",
+        "Update basic properties on users",
+        "Delete users",
+        "Disable users",
+        "Enable users",
+        "Force sign-out by invalidating user refresh tokens",
+        "Update manager for users",
+        "Reset passwords for all users",
+        "Restore deleted users",
+        "Update User Principal Name of users",
+        "Read and configure Service Health in the Microsoft 365 admin center",
+        "Create and manage Microsoft 365 service requests",
+        "Read basic properties on all resources in the Microsoft 365 admin center"
+      ]
+    },
+    "Authentication Extensibility Administrator": {
+      "alignment_score": 0.9614969491958618,
+      "precision": 0.08333333333333333,
+      "recall": 1.0,
+      "match_precision": 0.08333333333333333,
+      "match_recall": 1.0,
+      "match_f1": 0.15384615384615385,
+      "Predicted Count": 12,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "Create custom authentication extensions",
+          "ground_truth": "Create and manage custom authentication extensions",
+          "similarity": 0.9614969491958618
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure authentication extension settings for sign-in and sign-up experiences",
+        "Create and manage custom authentication extension policies",
+        "Delete authentication extension logs",
+        "Delete authentication extension settings in Azure Active Directory",
+        "Delete custom authentication extensions",
+        "Manage custom authentication extension permissions",
+        "Read and manage authentication extension logs",
+        "Read and manage existing custom authentication extensions",
+        "Update authentication extension logging settings",
+        "Update authentication extension settings in Azure Active Directory",
+        "Update custom authentication extension properties"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Authentication Policy Administrator": {
+      "alignment_score": 0.6023951768875122,
+      "precision": 1.0,
+      "recall": 0.2631578947368421,
+      "match_precision": 0.2,
+      "match_recall": 0.05263157894736842,
+      "match_f1": 0.08333333333333333,
+      "Predicted Count": 5,
+      "Ground Truth Count": 19,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure tenant-wide multi-factor authentication (MFA) settings",
+          "ground_truth": "Read configuration required to create and manage verifiable credentials",
+          "similarity": 0.4523365795612335
+        },
+        {
+          "predicted": "Create and manage authentication methods policy",
+          "ground_truth": "Manage all aspects of strong authentication properties of an organization",
+          "similarity": 0.5918459892272949
+        },
+        {
+          "predicted": "Create and manage password protection policy",
+          "ground_truth": "Create credential policies for users",
+          "similarity": 0.6573184728622437
+        },
+        {
+          "predicted": "Manage verifiable credentials",
+          "ground_truth": "Create configuration required to create and manage verifiable credentials",
+          "similarity": 0.8255758285522461
+        },
+        {
+          "predicted": "Update tenant-wide MFA settings",
+          "ground_truth": "Update owners of credential policies for users",
+          "similarity": 0.4848993718624115
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Create and manage Azure support tickets",
+        "Update basic policies for users",
+        "Delete credential policies for users",
+        "Read owners of credential policies for users",
+        "Read policy.appliesTo navigation link",
+        "Read standard properties of credential policies for users",
+        "Update policy.isOrganizationDefault property",
+        "Update configuration required to create and manage verifiable credentials",
+        "Read a verifiable credential contract",
+        "Update a verifiable credential contract",
+        "Read a verifiable credential card",
+        "Revoke a verifiable credential card",
+        "Create a verifiable credential contract",
+        "Delete configuration required to create and manage verifiable credentials and delete all of its verifiable credentials"
+      ]
+    },
+    "Azure DevOps Administrator": {
+      "alignment_score": 0.8127506971359253,
+      "precision": 0.125,
+      "recall": 1.0,
+      "match_precision": 0.125,
+      "match_recall": 1.0,
+      "match_f1": 0.2222222222222222,
+      "Predicted Count": 8,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "Read and update Azure DevOps project settings",
+          "ground_truth": "Read and configure Azure DevOps",
+          "similarity": 0.8127506971359253
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure Azure DevOps build and release settings",
+        "Configure Azure DevOps repository settings",
+        "Configure Azure DevOps security settings",
+        "Create and manage Azure DevOps policies",
+        "Create and manage Azure DevOps service connections",
+        "Create and manage Azure DevOps service endpoint settings",
+        "Manage Azure DevOps team settings"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Azure Information Protection Administrator": {
+      "alignment_score": 0.5162938833236694,
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "match_precision": 0.08333333333333333,
+      "match_recall": 0.14285714285714285,
+      "match_f1": 0.10526315789473685,
+      "Predicted Count": 12,
+      "Ground Truth Count": 7,
+      "Matched Pairs": [
+        {
+          "predicted": "Assign Azure Information Protection policies to users and groups",
+          "ground_truth": "Read standard properties of authorization policy",
+          "similarity": 0.49143075942993164
+        },
+        {
+          "predicted": "Configure Azure Information Protection policies",
+          "ground_truth": "Create and manage Microsoft 365 service requests",
+          "similarity": 0.3660866618156433
+        },
+        {
+          "predicted": "Configure Azure Information Protection templates",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.35036802291870117
+        },
+        {
+          "predicted": "Manage Azure Information Protection sensitive information types",
+          "ground_truth": "Manage all aspects of Azure Information Protection",
+          "similarity": 0.8678195476531982
+        },
+        {
+          "predicted": "Manage Azure Information Protection user and group assignments",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.44466978311538696
+        },
+        {
+          "predicted": "Read and configure Azure Information Protection settings in the Microsoft 365 admin center",
+          "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+          "similarity": 0.6259925961494446
+        },
+        {
+          "predicted": "Read audit logs in Azure Monitor",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.4676899313926697
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure Azure Information Protection data loss prevention (DLP) policies",
+        "Configure Azure Information Protection encryption settings",
+        "Configure Azure Information Protection protected data storage locations",
+        "Configure Azure Information Protection protected email settings",
+        "Manage Azure Information Protection labels"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "B2C IEF Keyset Administrator": {
+      "alignment_score": 0.39598768949508667,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 3,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "Create and manage keysets for federation and encryption in the Identity Experience Framework (IEF)",
+          "ground_truth": "Read and configure key sets in Azure Active Directory B2C",
+          "similarity": 0.39598768949508667
+        }
+      ],
+      "Unmatched Predictions": [
+        "Rotate and update secrets for federation and encryption in the Identity Experience Framework (IEF)",
+        "Update and manage keyset metadata in the Identity Experience Framework (IEF)"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "B2C IEF Policy Administrator": {
+      "alignment_score": 0.5331007242202759,
+      "precision": 0.08333333333333333,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 12,
+      "Ground Truth Count": 1,
+      "Matched Pairs": [
+        {
+          "predicted": "Assign policies to user groups",
+          "ground_truth": "Read and configure custom policies in Azure Active Directory B2C",
+          "similarity": 0.5331007242202759
+        }
+      ],
+      "Unmatched Predictions": [
+        "Create and manage trust framework policies in the Identity Experience Framework (IEF)",
+        "Create new trust framework policies",
+        "Delete existing trust framework policies",
+        "Delete policy versions",
+        "Unassign policies from specific applications",
+        "Unassign policies from user groups",
+        "View and edit policy settings for specific applications",
+        "View and edit trust framework policy settings",
+        "View and manage policy assignments",
+        "View and manage policy settings for user groups",
+        "View and manage policy versions"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Billing Administrator": {
+      "alignment_score": 0.3719358444213867,
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 12,
+      "Ground Truth Count": 7,
+      "Matched Pairs": [
+        {
+          "predicted": "Read billing and subscription details",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.3210988938808441
+        },
+        {
+          "predicted": "Read billing and usage reports",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.24992498755455017
+        },
+        {
+          "predicted": "Read billing and usage trends",
+          "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+          "similarity": 0.22773142158985138
+        },
+        {
+          "predicted": "Update payment information for the organization",
+          "ground_truth": "Update basic properties on organization",
+          "similarity": 0.5162354707717896
+        },
+        {
+          "predicted": "View and manage billing notifications",
+          "ground_truth": "Create and manage Microsoft 365 service requests",
+          "similarity": 0.23484855890274048
+        },
+        {
+          "predicted": "View and manage billing settings",
+          "ground_truth": "Manage all aspects of Office 365 billing",
+          "similarity": 0.6507993936538696
+        },
+        {
+          "predicted": "View and manage billing subscriptions",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.4029120206832886
+        }
+      ],
+      "Unmatched Predictions": [
+        "Update billing and usage alerts",
+        "Update billing contact information",
+        "Update organization's billing address",
+        "Update payment terms and conditions",
+        "View and manage payment methods"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Cloud App Security Administrator": {
+      "alignment_score": 0.5073772668838501,
+      "precision": 0.2,
+      "recall": 1.0,
+      "match_precision": 0.1,
+      "match_recall": 0.5,
+      "match_f1": 0.16666666666666669,
+      "Predicted Count": 10,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Read and analyze Defender for Cloud Apps cloud app inventory",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.2677549123764038
+        },
+        {
+          "predicted": "Read and configure Defender for Cloud Apps settings and features",
+          "ground_truth": "Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps",
+          "similarity": 0.7469996809959412
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure and manage Defender for Cloud Apps cloud app access reviews",
+        "Configure and manage Defender for Cloud Apps cloud discovery",
+        "Configure and manage Defender for Cloud Apps data retention",
+        "Configure and manage Defender for Cloud Apps policies",
+        "Create and manage Defender for Cloud Apps data connectors",
+        "Manage Defender for Cloud Apps user and group permissions",
+        "Read and analyze Defender for Cloud Apps alerts and incidents",
+        "Read and configure Defender for Cloud Apps reporting and analytics"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Cloud Application Administrator": {
+      "alignment_score": 0.5540263652801514,
+      "precision": 1.0,
+      "recall": 0.21666666666666667,
+      "match_precision": 0.07692307692307693,
+      "match_recall": 0.016666666666666666,
+      "match_f1": 0.0273972602739726,
+      "Predicted Count": 13,
+      "Ground Truth Count": 60,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure Conditional Access policies",
+          "ground_truth": "Create application policies",
+          "similarity": 0.5866856575012207
+        },
+        {
+          "predicted": "Create and manage API connections",
+          "ground_truth": "Create and manage application provisioning synchronization jobs and schema",
+          "similarity": 0.44603675603866577
+        },
+        {
+          "predicted": "Create and manage API subscriptions",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.4878343343734741
+        },
+        {
+          "predicted": "Create and manage enterprise apps",
+          "ground_truth": "Create all types of applications",
+          "similarity": 0.5202955007553101
+        },
+        {
+          "predicted": "Create application registrations",
+          "ground_truth": "Manage application provisioning secrets and credentials.",
+          "similarity": 0.5112591981887817
+        },
+        {
+          "predicted": "Read and configure API permissions",
+          "ground_truth": "Create and delete OAuth 2.0 permission grants, and read and update all properties",
+          "similarity": 0.5789573192596436
+        },
+        {
+          "predicted": "Read and configure API subscriptions",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.4942420721054077
+        },
+        {
+          "predicted": "Read and configure API usage",
+          "ground_truth": "Read provisioning settings associated with the application object",
+          "similarity": 0.45907795429229736
+        },
+        {
+          "predicted": "Read and configure app permissions",
+          "ground_truth": "Update exposed permissions and required permissions on all types of applications",
+          "similarity": 0.5374969244003296
+        },
+        {
+          "predicted": "Read and configure authentication methods",
+          "ground_truth": "Update authentication on all types of applications",
+          "similarity": 0.5489760637283325
+        },
+        {
+          "predicted": "Read and configure authorization policies",
+          "ground_truth": "Read standard properties of application policies",
+          "similarity": 0.6566071510314941
+        },
+        {
+          "predicted": "Read and configure enterprise app permissions",
+          "ground_truth": "Read owners on application policies",
+          "similarity": 0.5847532749176025
+        },
+        {
+          "predicted": "Read and configure service principal permissions",
+          "ground_truth": "Update permissions of service principals",
+          "similarity": 0.7901210784912109
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Manage admin consent request policies in Microsoft Entra ID",
+        "Read all properties of consent requests for applications registered with Microsoft Entra ID",
+        "Update standard properties of application policies",
+        "Delete application policies",
+        "Update the owner property of application policies",
+        "Read application policies applied to objects list",
+        "Update the appRoles property on all types of applications",
+        "Update the audience property for applications",
+        "Update basic properties for applications",
+        "Update application credentials",
+        "Delete all types of applications",
+        "Update extension properties on applications",
+        "Update notes of applications",
+        "Update owners of applications",
+        "Update policies of applications",
+        "Update tags of applications",
+        "Update applicationsverification property",
+        "Instantiate gallery applications from application templates",
+        "Read all properties on audit logs, excluding custom security attributes audit logs",
+        "Permanently delete applications, which can no longer be restored",
+        "Restore soft deleted applications to original state",
+        "Read all properties of provisioning logs",
+        "Update service principal role assignments",
+        "Update audience properties on service principals",
+        "Update authentication properties on service principals",
+        "Update basic properties on service principals",
+        "Create service principals",
+        "Update credentials of service principals",
+        "Delete service principals",
+        "Disable service principals",
+        "Enable service principals",
+        "Manage password single-sign-on credentials on service principals",
+        "Read password single-sign-on credentials on service principals",
+        "Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph",
+        "Update notes of service principals",
+        "Update owners of service principals",
+        "Update policies of service principals",
+        "Start, restart, and pause application provisioning synchronization jobs.",
+        "Create and manage application provisioning synchronization jobs and schema.",
+        "Read provisioning settings associated with your service principal",
+        "Manage application provisioning secrets and credentials",
+        "Start, restart, and pause application provisioning synchronization jobs",
+        "Update the tag property for service principals",
+        "Read all properties on sign-in reports, including privileged properties",
+        "Read and configure Service Health in the Microsoft 365 admin center",
+        "Create and manage Microsoft 365 service requests",
+        "Read basic properties on all resources in the Microsoft 365 admin center"
+      ]
+    },
+    "Cloud Device Administrator": {
+      "alignment_score": 0.4988239109516144,
+      "precision": 1.0,
+      "recall": 0.6842105263157895,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 13,
+      "Ground Truth Count": 19,
+      "Matched Pairs": [
+        {
+          "predicted": "Assign and manage device administrators",
+          "ground_truth": "Update owners on Internet of Things (IoT) device templates",
+          "similarity": 0.4334588944911957
+        },
+        {
+          "predicted": "Assign and manage device tags",
+          "ground_truth": "Update the alternative name property on an IoT device",
+          "similarity": 0.44094252586364746
+        },
+        {
+          "predicted": "Manage device conditional access policies",
+          "ground_truth": "Read standard properties of authorization policy",
+          "similarity": 0.4785348176956177
+        },
+        {
+          "predicted": "Manage device enrollment policies",
+          "ground_truth": "Update basic properties on device registration policies",
+          "similarity": 0.6297338008880615
+        },
+        {
+          "predicted": "Manage device update and patch policies",
+          "ground_truth": "Update basic properties on mobile device management and mobile app management policies",
+          "similarity": 0.663968026638031
+        },
+        {
+          "predicted": "Read device audit logs",
+          "ground_truth": "Read all properties on audit logs, excluding custom security attributes audit logs",
+          "similarity": 0.5359359383583069
+        },
+        {
+          "predicted": "Read device health and performance metrics",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.36680904030799866
+        },
+        {
+          "predicted": "Read device inventory and properties",
+          "ground_truth": "Read standard properties on device registration policies",
+          "similarity": 0.6388692855834961
+        },
+        {
+          "predicted": "Read device usage and activity reports",
+          "ground_truth": "Read owners on Internet of Things (IoT) device templates",
+          "similarity": 0.44953516125679016
+        },
+        {
+          "predicted": "View and manage device compliance policies",
+          "ground_truth": "Read standard properties on mobile device management and mobile app management policies",
+          "similarity": 0.6733468770980835
+        },
+        {
+          "predicted": "View and manage device configuration settings",
+          "ground_truth": "Enable devices in Microsoft Entra ID",
+          "similarity": 0.40476569533348083
+        },
+        {
+          "predicted": "View and manage device group membership",
+          "ground_truth": "Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password",
+          "similarity": 0.3489084243774414
+        },
+        {
+          "predicted": "View and manage device lifecycle settings",
+          "ground_truth": "Permanently delete devices, which can no longer be restored",
+          "similarity": 0.41990160942077637
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read bitlocker metadata and key on devices",
+        "Restore soft deleted devices to original state",
+        "Delete devices from Microsoft Entra ID",
+        "Disable devices in Microsoft Entra ID",
+        "Read all properties on sign-in reports, including privileged properties",
+        "Read and configure Service Health in the Microsoft 365 admin center"
+      ]
+    },
+    "Compliance Administrator": {
+      "alignment_score": 0.46162471175193787,
+      "precision": 1.0,
+      "recall": 1.0,
+      "match_precision": 0.14285714285714285,
+      "match_recall": 0.14285714285714285,
+      "match_f1": 0.14285714285714285,
+      "Predicted Count": 7,
+      "Ground Truth Count": 7,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure and manage compliance data classification in Microsoft Entra ID",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.20728611946105957
+        },
+        {
+          "predicted": "Read and manage compliance configuration in Microsoft Entra ID",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.382636696100235
+        },
+        {
+          "predicted": "Read and manage compliance data retention policies in Microsoft Entra ID",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.2547188699245453
+        },
+        {
+          "predicted": "Read and manage compliance data subject access requests in Microsoft 365",
+          "ground_truth": "Create and manage Microsoft 365 service requests",
+          "similarity": 0.5406919717788696
+        },
+        {
+          "predicted": "Read and manage compliance reports in Microsoft Entra ID",
+          "ground_truth": "Read all properties in Microsoft Entra entitlement management",
+          "similarity": 0.609776496887207
+        },
+        {
+          "predicted": "View and manage compliance data loss prevention reports in Microsoft 365",
+          "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+          "similarity": 0.44769150018692017
+        },
+        {
+          "predicted": "View and manage compliance settings in Microsoft 365",
+          "ground_truth": "Manage all aspects of Office 365 Compliance Manager",
+          "similarity": 0.7885713577270508
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": []
+    },
+    "Compliance Data Administrator": {
+      "alignment_score": 0.33196544647216797,
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 11,
+      "Ground Truth Count": 9,
+      "Matched Pairs": [
+        {
+          "predicted": "Assign compliance content to policies",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.2026452273130417
+        },
+        {
+          "predicted": "Assign compliance policies to users and groups",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.14666321873664856
+        },
+        {
+          "predicted": "Create and manage compliance content",
+          "ground_truth": "Manage all aspects of Office 365 Compliance Manager",
+          "similarity": 0.6448562741279602
+        },
+        {
+          "predicted": "Create and manage compliance policies",
+          "ground_truth": "Create and manage Microsoft 365 service requests",
+          "similarity": 0.2902301251888275
+        },
+        {
+          "predicted": "Read and update compliance policy settings",
+          "ground_truth": "Read and configure Service Health in the Microsoft 365 admin center",
+          "similarity": 0.40346962213516235
+        },
+        {
+          "predicted": "Unassign compliance content types from policies",
+          "ground_truth": "Manage all aspects of Azure Information Protection",
+          "similarity": 0.3051115870475769
+        },
+        {
+          "predicted": "Update compliance content settings",
+          "ground_truth": "Create and delete all resources, and read and update standard properties in Microsoft Defender for Cloud Apps",
+          "similarity": 0.2724948525428772
+        },
+        {
+          "predicted": "View compliance content library",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.2152101844549179
+        },
+        {
+          "predicted": "View compliance policy assignments",
+          "ground_truth": "Read standard properties of authorization policy",
+          "similarity": 0.5070081949234009
+        }
+      ],
+      "Unmatched Predictions": [
+        "Export compliance content reports",
+        "View compliance content assignments"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Conditional Access Administrator": {
+      "alignment_score": 0.6565941572189331,
+      "precision": 1.0,
+      "recall": 0.7692307692307693,
+      "match_precision": 0.3,
+      "match_recall": 0.23076923076923078,
+      "match_f1": 0.2608695652173913,
+      "Predicted Count": 10,
+      "Ground Truth Count": 13,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure Conditional Access access reviews",
+          "ground_truth": "Read the owners of Conditional Access policies",
+          "similarity": 0.6415002346038818
+        },
+        {
+          "predicted": "Configure Conditional Access application exclusions",
+          "ground_truth": "Delete Conditional Access policies",
+          "similarity": 0.6420984268188477
+        },
+        {
+          "predicted": "Configure Conditional Access authentication flows",
+          "ground_truth": "Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions",
+          "similarity": 0.5776290893554688
+        },
+        {
+          "predicted": "Configure Conditional Access policies",
+          "ground_truth": "Create Conditional Access policies",
+          "similarity": 0.9623991250991821
+        },
+        {
+          "predicted": "Create and manage Conditional Access access packages",
+          "ground_truth": "Update owners for Conditional Access policies",
+          "similarity": 0.5937168598175049
+        },
+        {
+          "predicted": "Create and manage Conditional Access sessions",
+          "ground_truth": "Create custom rules that define network locations",
+          "similarity": 0.2745020389556885
+        },
+        {
+          "predicted": "Read and manage Conditional Access reports",
+          "ground_truth": "Read Conditional Access for policies",
+          "similarity": 0.668725848197937
+        },
+        {
+          "predicted": "Update the access packages property on Conditional Access policies",
+          "ground_truth": "Update the default tenant for Conditional Access policies",
+          "similarity": 0.7027965784072876
+        },
+        {
+          "predicted": "Update the policy settings property on Conditional Access policies",
+          "ground_truth": "Update basic properties for Conditional Access policies",
+          "similarity": 0.8909384608268738
+        },
+        {
+          "predicted": "Update the session controls property on Conditional Access policies",
+          "ground_truth": "Read the \"applied to\" property for Conditional Access policies",
+          "similarity": 0.6116353869438171
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Update basic properties of custom rules that define network locations",
+        "Delete custom rules that define network locations",
+        "Read basic properties of custom rules that define network locations"
+      ]
+    },
+    "Customer LockBox Access Approver": {
+      "alignment_score": 0.32260507345199585,
+      "precision": 0.18181818181818182,
+      "recall": 1.0,
+      "match_precision": 0.0,
+      "match_recall": 0.0,
+      "match_f1": 0.0,
+      "Predicted Count": 11,
+      "Ground Truth Count": 2,
+      "Matched Pairs": [
+        {
+          "predicted": "Approve or reject support requests to access customer organizational data",
+          "ground_truth": "Manage all aspects of Customer Lockbox",
+          "similarity": 0.2877359986305237
+        },
+        {
+          "predicted": "View and manage Microsoft support requests for the organization",
+          "ground_truth": "Read basic properties on all resources in the Microsoft 365 admin center",
+          "similarity": 0.357474148273468
+        }
+      ],
+      "Unmatched Predictions": [
+        "Configure support request escalation policies",
+        "Read and configure support request notifications",
+        "Read and update the status of support requests",
+        "Update the support request access control settings",
+        "Update the support request approval workflow",
+        "View and manage support request approvers",
+        "View and manage support request attachments",
+        "View and manage support request categories",
+        "View and manage support request history"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Desktop Analytics Administrator": {
+      "alignment_score": 0.4256168603897095,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "match_precision": 0.08333333333333333,
+      "match_recall": 0.25,
+      "match_f1": 0.125,
+      "Predicted Count": 12,
+      "Ground Truth Count": 4,
+      "Matched Pairs": [
+        {
+          "predicted": "Configure data retention policies for Desktop Analytics",
+          "ground_truth": "Read standard properties of authorization policy",
+          "similarity": 0.25110259652137756
+        },
+        {
+          "predicted": "View and manage Desktop Analytics dashboards",
+          "ground_truth": "Manage all aspects of Desktop Analytics",
+          "similarity": 0.8503676056861877
+        },
+        {
+          "predicted": "View and manage device health in Desktop Analytics",
+          "ground_truth": "Read and configure Azure Service Health",
+          "similarity": 0.3802824914455414
+        },
+        {
+          "predicted": "View and manage device inventory in Desktop Analytics",
+          "ground_truth": "Create and manage Azure support tickets",
+          "similarity": 0.22071465849876404
+        }
+      ],
+      "Unmatched Predictions": [
+        "Access Desktop Analytics tools and services",
+        "Configure alert and notification settings for Desktop Analytics",
+        "Configure data collection for Desktop Analytics",
+        "Configure data export and sharing for Desktop Analytics",
+        "Configure data processing and analytics settings for Desktop Analytics",
+        "Manage user access to Desktop Analytics tools and services",
+        "View and manage device configuration in Desktop Analytics",
+        "View and manage user activity in Desktop Analytics"
+      ],
+      "Unmatched Ground Truth": []
+    },
+    "Directory Readers": {
+      "alignment_score": 0.5965445041656494,
+      "precision": 1.0,
+      "recall": 0.2962962962962963,
+      "match_precision": 0.4375,
+      "match_recall": 0.12962962962962962,
+      "match_f1": 0.19999999999999998,
+      "Predicted Count": 16,
+      "Ground Truth Count": 54,
+      "Matched Pairs": [
+        {
+          "predicted": "Read Azure AD configuration",
+          "ground_truth": "Read standard properties of application policies",
+          "similarity": 0.3843187391757965
+        },
+        {
+          "predicted": "Read Azure AD sign-in logs",
+          "ground_truth": "Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit",
+          "similarity": 0.37776970863342285
+        },
+        {
+          "predicted": "Read directory information",
+          "ground_truth": "Read basic properties on devices",
+          "similarity": 0.42767608165740967
+        },
+        {
+          "predicted": "Read directory replication status",
+          "ground_truth": "Read basic properties on subscriptions",
+          "similarity": 0.44000470638275146
+        },
+        {
+          "predicted": "Read directory settings",
+          "ground_truth": "Read basic properties on group settings",
+          "similarity": 0.5260984301567078
+        },
+        {
+          "predicted": "Read group attributes",
+          "ground_truth": "Read basic properties on group setting templates",
+          "similarity": 0.5934662818908691
+        },
+        {
+          "predicted": "Read group information",
+          "ground_truth": "Read settings of groups",
+          "similarity": 0.7779137492179871
+        },
+        {
+          "predicted": "Read group membership",
+          "ground_truth": "Read the group memberships of users",
+          "similarity": 0.895359218120575
+        },
+        {
+          "predicted": "Read license assignments",
+          "ground_truth": "Read license details of users",
+          "similarity": 0.738676130771637
+        },
+        {
+          "predicted": "Read password information",
+          "ground_truth": "Read device memberships",
+          "similarity": 0.4788179397583008
+        },
+        {
+          "predicted": "Read role assignments",
+          "ground_truth": "Read role assignments assigned to service principals",
+          "similarity": 0.7957147359848022
+        },
+        {
+          "predicted": "Read role information",
+          "ground_truth": "Read basic properties on role assignments",
+          "similarity": 0.7553443312644958
+        },
+        {
+          "predicted": "Read user account lockout status",
+          "ground_truth": "Read registered users of devices",
+          "similarity": 0.38861900568008423
+        },
+        {
+          "predicted": "Read user account status",
+          "ground_truth": "Read registered devices of users",
+          "similarity": 0.4924902319908142
+        },
+        {
+          "predicted": "Read user attributes",
+          "ground_truth": "Read basic properties on users",
+          "similarity": 0.7517739534378052
+        },
+        {
+          "predicted": "Read user information",
+          "ground_truth": "Read manager of users",
+          "similarity": 0.7206689715385437
+        }
+      ],
+      "Unmatched Predictions": [],
+      "Unmatched Ground Truth": [
+        "Read members of administrative units",
+        "Read basic properties on administrative units",
+        "Read owners of applications",
+        "Read policies of applications",
+        "Read standard properties of applications",
+        "Read the group membership for all contacts in Microsoft Entra ID",
+        "Read basic properties on contacts in Microsoft Entra ID",
+        "Read basic properties on partner contracts",
+        "Read registered owners of devices",
+        "Read the eligible members of Microsoft Entra roles",
+        "Read all members of Microsoft Entra roles",
+        "Read basic properties of Microsoft Entra roles",
+        "Read basic properties on domains",
+        "Read application role assignments of groups",
+        "Read the memberOf property on Security groups and Microsoft 365 groups, including role-assignable groups",
+        "Read members of Security groups and Microsoft 365 groups, including role-assignable groups",
+        "Read owners of Security groups and Microsoft 365 groups, including role-assignable groups",
+        "Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups",
+        "Read basic properties on OAuth 2.0 permission grants",
+        "Read basic properties on an organization",
+        "Read trusted certificate authorities for passwordless authentication",
+        "Read basic properties on role definitions",
+        "Read service principal role assignments",
+        "Read the group memberships on service principals",
+        "Read delegated permission grants on service principals",
+        "Read owned objects of service principals",
+        "Read owners of service principals",
+        "Read policies of service principals",
+        "Read basic properties of service principals",
+        "Read application role assignments for users",
+        "Read deviceForResourceAccount of users",
+        "Read the direct reports for users",
+        "Read the user that invited an external user to a tenant",
+        "Read delegated permission grants on users",
+        "Read owned devices of users",
+        "Read owned objects of users",
+        "Read photo of users",
+        "Read sponsors of users"
+      ]
+    }
+  }
+}

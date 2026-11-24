@@ -1,0 +1,11 @@
+Create and manage all aspects of attack simulation campaigns
+Create and manage attack simulation templates in Attack Simulator
+Create and manage attack payloads in Attack Simulator
+Read reports of attack simulation, responses, and associated training
+Read all properties of attack simulation templates in Attack Simulator
+Read all properties of attack payloads in Attack Simulator
+Update basic properties of attack simulation campaigns
+Read and configure attack simulation campaign settings
+Delete attack simulation campaigns
+View and manage attack simulation campaign history
+Export attack simulation campaign results

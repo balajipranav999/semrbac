@@ -6,7 +6,7 @@ SemRBAC is maintained by the SemRBAC team (faculty and student members). At
 least one faculty member is always a maintainer, so the project does not depend
 on students who graduate. Contact the team through GitHub Issues.
 
-## How decisions are made
+## Decision process
 
 - Routine changes (bug fixes, docs) need approval from one maintainer on the pull request.
 - Changes to released data, results, metrics or licences need approval from a faculty maintainer and a new version (see below).
@@ -23,12 +23,12 @@ A new dataset is accepted only if it comes with:
 
 1. A datasheet (use `data/azure/DATASHEET.md` as a template).
 2. Written proof that it may be shared publicly under CC BY 4.0 (or a compatible licence).
-3. A description of how it was anonymised, and on what basis (for example, consent) it was collected.
+3. A description of the anonymisation method, and of the basis (for example, consent) on which it was collected.
 4. Checksums added to `SHA256SUMS`.
 
 ## Support
 
-The maintainers keep the repository and the Colab quick start working after
+The maintainers keep the repository and the demo working after
 publication. When a student maintainer graduates, they hand over to another
 team member.
 
@@ -39,4 +39,4 @@ team member.
 | RBAC-NLP | <https://rbac-nlp.streamlit.app/> |
 | Role generator | <https://rbacgenerator.streamlit.app/> |
 
-The Colab quick start (`notebooks/quickstart.ipynb`) and the local demo (`demo/app.py`) work without these apps.
+The local demo (`demo/app.py`) works without these apps.

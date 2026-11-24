@@ -1,0 +1,161 @@
+You are an access-control expert for Microsoft Azure.
+
+Group the permissions below into roles, the way an administrator designs roles for job functions.
+- Every role should serve one job function and hold permissions that belong together.
+- A permission may appear in more than one role. Try to use every permission at least once.
+- Use only the permission IDs listed below.
+
+PERMISSIONS (ID: name - description):
+P1: microsoft.directory/multiTenantOrganization/tenants/delete - Delete a tenant participating in a multi-tenant organization
+P2: microsoft.directory/multiTenantOrganization/tenants/organizationDetails/read - Read organization details of a tenant participating in a multi-tenant organization
+P3: microsoft.directory/multiTenantOrganization/tenants/organizationDetails/update - Update basic properties of a tenant participating in a multi-tenant organization
+P4: microsoft.directory/multiTenantOrganization/tenants/standard/read - Read basic properties of a tenant participating in a multi-tenant organization
+P5: microsoft.directory/namedLocations/basic/update - Update basic properties of custom rules that define network locations
+P6: microsoft.directory/namedLocations/create - Create custom rules that define network locations
+P7: microsoft.directory/namedLocations/delete - Delete custom rules that define network locations
+P8: microsoft.directory/namedLocations/standard/read - Read basic properties of custom rules that define network locations
+P9: microsoft.directory/oAuth2PermissionGrants/allProperties/allTasks - Create and delete OAuth 2.0 permission grants, and read and update all properties
+P10: microsoft.directory/oAuth2PermissionGrants/allProperties/read - Read all properties of OAuth 2.0 permission grants
+P11: microsoft.directory/oAuth2PermissionGrants/basic/update - Update OAuth 2.0 permission grants
+P12: microsoft.directory/oAuth2PermissionGrants/create - Create OAuth 2.0 permission grants
+P13: microsoft.directory/oAuth2PermissionGrants/createAsOwner - Create OAuth 2.0 permission grants, with creator as the first owner
+P14: microsoft.directory/oAuth2PermissionGrants/standard/read - Read basic properties on OAuth 2.0 permission grants
+P15: microsoft.directory/onPremisesSynchronization/basic/update - Update basic on-premises directory synchronization information
+P16: microsoft.directory/onPremisesSynchronization/standard/read - Read standard on-premises directory synchronization information
+P17: microsoft.directory/organization/allProperties/allTasks - Read and update all properties for an organization
+P18: microsoft.directory/organization/allProperties/read - Read all properties for an organization
+P19: microsoft.directory/organization/basic/update - Update basic properties on organization
+P20: microsoft.directory/organization/dirSync/update - Update the organization directory sync property
+P21: microsoft.directory/organization/standard/read - Read basic properties on an organization
+P22: microsoft.directory/organization/strongAuthentication/allTasks - Manage all aspects of strong authentication properties of an organization
+P23: microsoft.directory/organization/strongAuthentication/read - Read strong authentication properties of an organization
+P24: microsoft.directory/organization/trustedCAsForPasswordlessAuth/read - Read trusted certificate authorities for passwordless authentication
+P25: microsoft.directory/passwordHashSync/allProperties/allTasks - Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+P26: microsoft.directory/pendingExternalUserProfiles/basic/update - Update basic properties of external user profiles in the extended directory for Teams
+P27: microsoft.directory/pendingExternalUserProfiles/create - Create external user profiles in the extended directory for Teams
+P28: microsoft.directory/pendingExternalUserProfiles/delete - Delete external user profiles in the extended directory for Teams
+P29: microsoft.directory/pendingExternalUserProfiles/standard/read - Read standard properties of external user profiles in the extended directory for Teams
+P30: microsoft.directory/permissionGrantPolicies/allProperties/read - Read all properties of permission grant policies
+P31: microsoft.directory/permissionGrantPolicies/allProperties/update - Update all properties of permission grant policies
+P32: microsoft.directory/permissionGrantPolicies/basic/update - Update basic properties of permission grant policies
+P33: microsoft.directory/permissionGrantPolicies/create - Create permission grant policies
+P34: microsoft.directory/permissionGrantPolicies/delete - Delete permission grant policies
+P35: microsoft.directory/permissionGrantPolicies/standard/read - Read standard properties of permission grant policies
+P36: microsoft.directory/policies/allProperties/allTasks - Create and delete policies, and read and update all properties
+P37: microsoft.directory/policies/allProperties/read - Read all properties of policies
+P38: microsoft.directory/policies/basic/update - Update basic properties on policies
+P39: microsoft.directory/policies/create - Create policies in Microsoft Entra ID
+P40: microsoft.directory/policies/delete - Delete policies in Microsoft Entra ID
+P41: microsoft.directory/policies/owners/read - Read owners of policies
+P42: microsoft.directory/policies/owners/update - Update owners of policies
+P43: microsoft.directory/policies/policyAppliedTo/read - Read policies.policyAppliedTo property
+P44: microsoft.directory/policies/standard/read - Read basic properties on policies
+P45: microsoft.directory/policies/tenantDefault/update - Update default organization policies
+P46: microsoft.directory/privilegedIdentityManagement/allProperties/allTasks - Create and delete all resources, and read and update standard properties in Privileged Identity Management
+P47: microsoft.directory/privilegedIdentityManagement/allProperties/read - Read all resources in Privileged Identity Management
+P48: microsoft.directory/provisioningLogs/allProperties/read - Read all properties of provisioning logs
+P49: microsoft.directory/resourceNamespaces/resourceActions/authenticationContext/update - Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions
+P50: microsoft.directory/roleAssignments/allProperties/allTasks - Create and delete role assignments, and read and update all role assignment properties
+P51: microsoft.directory/roleAssignments/allProperties/read - Read all properties of role assignments
+P52: microsoft.directory/roleAssignments/standard/read - Read basic properties on role assignments
+P53: microsoft.directory/roleDefinitions/allProperties/allTasks - Create and delete role definitions, and read and update all properties
+P54: microsoft.directory/roleDefinitions/allProperties/read - Read all properties of role definitions
+P55: microsoft.directory/roleDefinitions/standard/read - Read basic properties on role definitions
+P56: microsoft.directory/scopedRoleMemberships/allProperties/allTasks - Create and delete scopedRoleMemberships, and read and update all properties
+P57: microsoft.directory/scopedRoleMemberships/allProperties/read - View members in administrative units
+P58: microsoft.directory/serviceAction/activateService - Can perform the "activate service" action for a service
+P59: microsoft.directory/serviceAction/disableDirectoryFeature - Can perform the "disable directory feature" service action
+P60: microsoft.directory/serviceAction/enableDirectoryFeature - Can perform the "enable directory feature" service action
+P61: microsoft.directory/serviceAction/getAvailableExtentionProperties - Can perform the getAvailableExtentionProperties service action
+P62: microsoft.directory/servicePrincipalCreationPolicies/basic/update - Update basic properties of service principal creation policies
+P63: microsoft.directory/servicePrincipalCreationPolicies/create - Create service principal creation policies
+P64: microsoft.directory/servicePrincipalCreationPolicies/delete - Delete service principal creation policies
+P65: microsoft.directory/servicePrincipalCreationPolicies/standard/read - Read standard properties of service principal creation policies
+P66: microsoft.directory/servicePrincipals/allProperties/allTasks - Create and delete service principals, and read and update all properties
+P67: microsoft.directory/servicePrincipals/allProperties/read - Read all properties (including privileged properties) on servicePrincipals
+P68: microsoft.directory/servicePrincipals/appRoleAssignedTo/read - Read service principal role assignments
+P69: microsoft.directory/servicePrincipals/appRoleAssignedTo/update - Update service principal role assignments
+P70: microsoft.directory/servicePrincipals/appRoleAssignments/read - Read role assignments assigned to service principals
+P71: microsoft.directory/servicePrincipals/audience/update - Update audience properties on service principals
+P72: microsoft.directory/servicePrincipals/authentication/update - Update authentication properties on service principals
+P73: microsoft.directory/servicePrincipals/basic/update - Update basic properties on service principals
+P74: microsoft.directory/servicePrincipals/create - Create service principals
+P75: microsoft.directory/servicePrincipals/createAsOwner - Create service principals, with creator as the first owner
+P76: microsoft.directory/servicePrincipals/credentials/update - Update credentials of service principals
+P77: microsoft.directory/servicePrincipals/customSecurityAttributes/read - Read custom security attribute values for service principals
+P78: microsoft.directory/servicePrincipals/customSecurityAttributes/update - Update custom security attribute values for service principals
+P79: microsoft.directory/servicePrincipals/delete - Delete service principals
+P80: microsoft.directory/servicePrincipals/disable - Disable service principals
+P81: microsoft.directory/servicePrincipals/enable - Enable service principals
+P82: microsoft.directory/servicePrincipals/getPasswordSingleSignOnCredentials - Manage password single-sign-on credentials on service principals
+P83: microsoft.directory/servicePrincipals/managePasswordSingleSignOnCredentials - Read password single-sign-on credentials on service principals
+P84: microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-application-admin - Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph
+P85: microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-company-admin - Grant consent for any permission to any application
+P86: microsoft.directory/servicePrincipals/memberOf/read - Read the group memberships on service principals
+P87: microsoft.directory/servicePrincipals/notes/update - Update notes of service principals
+P88: microsoft.directory/servicePrincipals/oAuth2PermissionGrants/read - Read delegated permission grants on service principals
+P89: microsoft.directory/servicePrincipals/ownedObjects/read - Read owned objects of service principals
+P90: microsoft.directory/servicePrincipals/owners/read - Read owners of service principals
+P91: microsoft.directory/servicePrincipals/owners/update - Update owners of service principals
+P92: microsoft.directory/servicePrincipals/permissions/update - Update permissions of service principals
+P93: microsoft.directory/servicePrincipals/policies/read - Read policies of service principals
+P94: microsoft.directory/servicePrincipals/policies/update - Update policies of service principals
+P95: microsoft.directory/servicePrincipals/standard/read - Read basic properties of service principals
+P96: microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/credentials/manage - Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+P97: microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/jobs/manage - Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.
+P98: microsoft.directory/servicePrincipals/synchronization.cloudTenantToCloudTenant/schema/manage - Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+P99: microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/credentials/manage - Manage application provisioning secrets and credentials.
+P100: microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/jobs/manage - Start, restart, and pause application provisioning synchronization jobs.
+P101: microsoft.directory/servicePrincipals/synchronization.cloudTenantToExternalSystem/schema/manage - Create and manage application provisioning synchronization jobs and schema.
+P102: microsoft.directory/servicePrincipals/synchronization.customSecurityAttributes/schema/read - Read all custom security attributes in the synchronization schema
+P103: microsoft.directory/servicePrincipals/synchronization.customSecurityAttributes/schema/update - Update custom security attribute mappings in the synchronization schema
+P104: microsoft.directory/servicePrincipals/synchronization/standard/read - Read provisioning settings associated with your service principal
+P105: microsoft.directory/servicePrincipals/synchronizationCredentials/manage - Manage application provisioning secrets and credentials
+P106: microsoft.directory/servicePrincipals/synchronizationJobs/manage - Start, restart, and pause application provisioning synchronization jobs
+P107: microsoft.directory/servicePrincipals/synchronizationSchema/manage - Create and manage application provisioning synchronization jobs and schema
+P108: microsoft.directory/servicePrincipals/tag/update - Update the tag property for service principals
+P109: microsoft.directory/signInReports/allProperties/read - Read all properties on sign-in reports, including privileged properties
+P110: microsoft.directory/subscribedSkus/allProperties/allTasks - Buy and manage subscriptions and delete subscriptions
+P111: microsoft.directory/subscribedSkus/allProperties/read - Read all properties of product subscriptions
+P112: microsoft.directory/subscribedSkus/standard/read - Read basic properties on subscriptions
+P113: microsoft.directory/tenantManagement/tenants/create - Create new tenants in Microsoft Entra ID
+P114: microsoft.directory/userCredentialPolicies/basic/update - Update basic policies for users
+P115: microsoft.directory/userCredentialPolicies/create - Create credential policies for users
+P116: microsoft.directory/userCredentialPolicies/delete - Delete credential policies for users
+P117: microsoft.directory/userCredentialPolicies/owners/read - Read owners of credential policies for users
+P118: microsoft.directory/userCredentialPolicies/owners/update - Update owners of credential policies for users
+P119: microsoft.directory/userCredentialPolicies/policyAppliedTo/read - Read policy.appliesTo navigation link
+P120: microsoft.directory/userCredentialPolicies/standard/read - Read standard properties of credential policies for users
+P121: microsoft.directory/userCredentialPolicies/tenantDefault/update - Update policy.isOrganizationDefault property
+P122: microsoft.directory/users/allProperties/allTasks - Create and delete users, and read and update all properties
+P123: microsoft.directory/users/allProperties/read - Read all properties of users
+P124: microsoft.directory/users/appRoleAssignments/read - Read application role assignments for users
+P125: microsoft.directory/users/assignLicense - Manage user licenses
+P126: microsoft.directory/users/authenticationMethods/basic/update - Update basic properties of authentication methods for users
+P127: microsoft.directory/users/authenticationMethods/create - Update authentication methods for users
+P128: microsoft.directory/users/authenticationMethods/delete - Delete authentication methods for users
+P129: microsoft.directory/users/authenticationMethods/standard/read - Read standard properties of authentication methods for users
+P130: microsoft.directory/users/authenticationMethods/standard/restrictedRead - Read standard properties of authentication methods that do not include personally identifiable information for users
+P131: microsoft.directory/users/authorizationInfo/update - Update the multivalued Certificate user IDs property of users
+P132: microsoft.directory/users/basic/update - Update basic properties on users
+P133: microsoft.directory/users/convertExternalToInternalMemberUser - Convert external user to internal user
+P134: microsoft.directory/users/create - Add users
+P135: microsoft.directory/users/customSecurityAttributes/read - Read custom security attribute values for users
+P136: microsoft.directory/users/customSecurityAttributes/update - Update custom security attribute values for users
+P137: microsoft.directory/users/delete - Delete users
+P138: microsoft.directory/users/deviceForResourceAccount/read - Read deviceForResourceAccount of users
+P139: microsoft.directory/users/directReports/read - Read the direct reports for users
+P140: microsoft.directory/users/disable - Disable users
+P141: microsoft.directory/users/enable - Enable users
+P142: microsoft.directory/users/invalidateAllRefreshTokens - Force sign-out by invalidating user refresh tokens
+P143: microsoft.directory/users/inviteGuest - Invite guest users
+P144: microsoft.directory/users/invitedBy/read - Read the user that invited an external user to a tenant
+P145: microsoft.directory/users/licenseDetails/read - Read license details of users
+P146: microsoft.directory/users/lifeCycleInfo/read - Read lifecycle information of users, such as employeeLeaveDateTime
+P147: microsoft.directory/users/manager/read - Read manager of users
+P148: microsoft.directory/users/manager/update - Update manager for users
+P149: microsoft.directory/users/memberOf/read - Read the group memberships of users
+P150: microsoft.directory/users/oAuth2PermissionGrants/read - Read delegated permission grants on users
+
+Answer with JSON only, in this form:
+{"roles": [{"name": "short role name", "permissions": ["P1", "P2"]}]}

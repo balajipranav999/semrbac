@@ -1,0 +1,132 @@
+You are an access-control expert for Microsoft Azure.
+
+Group the permissions below into roles, the way an administrator designs roles for job functions.
+- Every role should serve one job function and hold permissions that belong together.
+- A permission may appear in more than one role. Try to use every permission at least once.
+- Use only the permission IDs listed below.
+
+PERMISSIONS (ID: name - description):
+P1: microsoft.directory/users/ownedDevices/read - Read owned devices of users
+P2: microsoft.directory/users/ownedObjects/read - Read owned objects of users
+P3: microsoft.directory/users/password/update - Reset passwords for all users
+P4: microsoft.directory/users/photo/read - Read photo of users
+P5: microsoft.directory/users/photo/update - Update photo of users
+P6: microsoft.directory/users/registeredDevices/read - Read registered devices of users
+P7: microsoft.directory/users/reprocessLicenseAssignment - Reprocess license assignments for users
+P8: microsoft.directory/users/restore - Restore deleted users
+P9: microsoft.directory/users/scopedRoleMemberOf/read - Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+P10: microsoft.directory/users/sponsors/read - Read sponsors of users
+P11: microsoft.directory/users/sponsors/update - Update sponsors of users
+P12: microsoft.directory/users/standard/read - Read basic properties on users
+P13: microsoft.directory/users/usageLocation/update - Update usage location of users
+P14: microsoft.directory/users/userPrincipalName/update - Update User Principal Name of users
+P15: microsoft.directory/verifiableCredentials/configuration/allProperties/read - Read configuration required to create and manage verifiable credentials
+P16: microsoft.directory/verifiableCredentials/configuration/allProperties/update - Update configuration required to create and manage verifiable credentials
+P17: microsoft.directory/verifiableCredentials/configuration/contracts/allProperties/read - Read a verifiable credential contract
+P18: microsoft.directory/verifiableCredentials/configuration/contracts/allProperties/update - Update a verifiable credential contract
+P19: microsoft.directory/verifiableCredentials/configuration/contracts/cards/allProperties/read - Read a verifiable credential card
+P20: microsoft.directory/verifiableCredentials/configuration/contracts/cards/revoke - Revoke a verifiable credential card
+P21: microsoft.directory/verifiableCredentials/configuration/contracts/create - Create a verifiable credential contract
+P22: microsoft.directory/verifiableCredentials/configuration/create - Create configuration required to create and manage verifiable credentials
+P23: microsoft.directory/verifiableCredentials/configuration/delete - Delete configuration required to create and manage verifiable credentials and delete all of its verifiable credentials
+P24: microsoft.dynamics365.businessCentral/allEntities/allProperties/allTasks - Manage all aspects of Dynamics 365 Business Central
+P25: microsoft.dynamics365/allEntities/allTasks - Manage all aspects of Dynamics 365
+P26: microsoft.edge/allEntities/allProperties/allTasks - Manage all aspects of Microsoft Edge
+P27: microsoft.edge/allEntities/allProperties/read - Read all aspects of Microsoft Edge
+P28: microsoft.flow/allEntities/allTasks - Manage all aspects of Microsoft Power Automate
+P29: microsoft.graph.dataConnect/allEntities/allProperties/allTasks - Manage aspects of Microsoft Graph Data Connect
+P30: microsoft.graph.dataConnect/allEntities/allProperties/read - Read aspects of Microsoft Graph Data Connect
+P31: microsoft.hardware.support/shippingAddress/allProperties/allTasks - Create, read, update, and delete shipping addresses for Microsoft hardware warranty claims, including shipping addresses created by others
+P32: microsoft.hardware.support/shippingAddress/allProperties/read - Read shipping addresses for Microsoft hardware warranty claims, including existing shipping addresses created by others
+P33: microsoft.hardware.support/shippingStatus/allProperties/read - Read shipping status for open Microsoft hardware warranty claims
+P34: microsoft.hardware.support/warrantyClaims/allProperties/allTasks - Create and manage all aspects of Microsoft hardware warranty claims
+P35: microsoft.hardware.support/warrantyClaims/allProperties/read - Read Microsoft hardware warranty claims
+P36: microsoft.hardware.support/warrantyClaims/createAsOwner - Create Microsoft hardware warranty claims where creator is the owner
+P37: microsoft.insights/allEntities/allProperties/allTasks - Manage all aspects of Insights app
+P38: microsoft.insights/allEntities/allProperties/read - Read all aspects of Viva Insights
+P39: microsoft.insights/programs/allProperties/update - Deploy and manage programs in Insights app
+P40: microsoft.insights/queries/allProperties/allTasks - Run and manage queries in Viva Insights
+P41: microsoft.insights/reports/allProperties/read - View reports and dashboard in Insights app
+P42: microsoft.intune/allEntities/allTasks - Manage all aspects of Microsoft Intune
+P43: microsoft.intune/allEntities/read - Read all resources in Microsoft Intune
+P44: microsoft.microsoft365.organizationalData/allEntities/allProperties/allTasks - Manage all aspects of organizational data in Microsoft 365
+P45: microsoft.microsoft365.organizationalData/allEntities/allProperties/read - Read all aspects of organizational data in Microsoft 365
+P46: microsoft.networkAccess/allEntities/allProperties/allTasks - Manage all aspects of Microsoft Entra Network Access
+P47: microsoft.networkAccess/allEntities/allProperties/read - Read all aspects of Microsoft Entra Network Access
+P48: microsoft.networkAccess/trafficLogs/standard/read - Read standard properties of traffic logs such as DeviceId, DestinationIp and PolicyRuleId
+P49: microsoft.office365.complianceManager/allEntities/allTasks - Manage all aspects of Office 365 Compliance Manager
+P50: microsoft.office365.copilot/allEntities/allProperties/allTasks - Create and manage all settings for Microsoft 365 Copilot
+P51: microsoft.office365.copilot/allEntities/allProperties/read - Read all settings for Microsoft 365 Copilot
+P52: microsoft.office365.desktopAnalytics/allEntities/allTasks - Manage all aspects of Desktop Analytics
+P53: microsoft.office365.exchange/allEntities/basic/allTasks - Manage all aspects of Exchange Online
+P54: microsoft.office365.exchange/migration/allProperties/allTasks - Manage all tasks related to migration of recipients in Exchange Online
+P55: microsoft.office365.exchange/recipients/allProperties/allTasks - Create and delete all recipients, and read and update all properties of recipients in Exchange Online
+P56: microsoft.office365.fileStorageContainers/allEntities/allProperties/allTasks - Manage all aspects of SharePoint Embedded containers
+P57: microsoft.office365.fileStorageContainers/allEntities/allProperties/read - Read entities and permissions of SharePoint Embedded containers
+P58: microsoft.office365.knowledge/contentUnderstanding/allProperties/allTasks - Read and update all properties of content understanding in Microsoft 365 admin center
+P59: microsoft.office365.knowledge/contentUnderstanding/analytics/allProperties/read - Read analytics reports of content understanding in Microsoft 365 admin center
+P60: microsoft.office365.knowledge/knowledgeNetwork/allProperties/allTasks - Read and update all properties of knowledge network in Microsoft 365 admin center
+P61: microsoft.office365.knowledge/knowledgeNetwork/topicVisibility/allProperties/allTasks - Manage topic visibility of knowledge network in Microsoft 365 admin center
+P62: microsoft.office365.knowledge/learningSources/allProperties/allTasks - Manage learning sources and all their properties in Learning App.
+P63: microsoft.office365.lockbox/allEntities/allTasks - Manage all aspects of Customer Lockbox
+P64: microsoft.office365.messageCenter/messages/read - Read messages in Message Center in the Microsoft 365 admin center, excluding security messages
+P65: microsoft.office365.messageCenter/securityMessages/read - Read security messages in Message Center in the Microsoft 365 admin center
+P66: microsoft.office365.migrations/allEntities/allProperties/allTasks - Manage all aspects of Microsoft 365 migrations
+P67: microsoft.office365.network/locations/allProperties/allTasks - Manage all aspects of network locations
+P68: microsoft.office365.network/performance/allProperties/read - Read all network performance properties in the Microsoft 365 admin center
+P69: microsoft.office365.organizationalMessages/allEntities/allProperties/allTasks - Manage all authoring aspects of Microsoft 365 Organizational Messages
+P70: microsoft.office365.organizationalMessages/allEntities/allProperties/read - Read all aspects of Microsoft 365 Organizational Messages
+P71: microsoft.office365.organizationalMessages/allEntities/allProperties/update - Approve or reject new organizational messages for delivery in the Microsoft 365 admin center
+P72: microsoft.office365.protectionCenter/allEntities/allProperties/allTasks - Manage all aspects of the Security and Compliance centers
+P73: microsoft.office365.protectionCenter/allEntities/allProperties/read - Read all properties in the Security and Compliance centers
+P74: microsoft.office365.protectionCenter/allEntities/basic/update - Update basic properties of all resources in the Security and Compliance centers
+P75: microsoft.office365.protectionCenter/allEntities/standard/read - Read standard properties of all resources in the Security and Compliance centers
+P76: microsoft.office365.protectionCenter/attackSimulator/payload/allProperties/allTasks - Create and manage attack payloads in Attack Simulator
+P77: microsoft.office365.protectionCenter/attackSimulator/payload/allProperties/read - Read all properties of attack payloads in Attack Simulator
+P78: microsoft.office365.protectionCenter/attackSimulator/reports/allProperties/read - Read reports of attack simulation, responses, and associated training
+P79: microsoft.office365.protectionCenter/attackSimulator/simulation/allProperties/allTasks - Create and manage attack simulation templates in Attack Simulator
+P80: microsoft.office365.protectionCenter/attackSimulator/simulation/allProperties/read - Read all properties of attack simulation templates in Attack Simulator
+P81: microsoft.office365.protectionCenter/sensitivityLabels/allProperties/read - Read all properties of sensitivity labels in the Security and Compliance centers
+P82: microsoft.office365.search/content/manage - Create and delete content, and read and update all properties in Microsoft Search
+P83: microsoft.office365.securityComplianceCenter/allEntities/allTasks - Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+P84: microsoft.office365.securityComplianceCenter/allEntities/read - Read standard properties in Microsoft 365 Security and Compliance Center
+P85: microsoft.office365.serviceHealth/allEntities/allTasks - Read and configure Service Health in the Microsoft 365 admin center
+P86: microsoft.office365.sharePoint/allEntities/allTasks - Create and delete all resources, and read and update standard properties in SharePoint
+P87: microsoft.office365.skypeForBusiness/allEntities/allTasks - Manage all aspects of Skype for Business Online
+P88: microsoft.office365.supportTickets/allEntities/allTasks - Create and manage Microsoft 365 service requests
+P89: microsoft.office365.usageReports/allEntities/allProperties/read - Read Office 365 usage reports
+P90: microsoft.office365.usageReports/allEntities/standard/read - Read tenant-level aggregated Office 365 usage reports
+P91: microsoft.office365.userCommunication/allEntities/allTasks - Read and update what's new messages visibility
+P92: microsoft.office365.webPortal/allEntities/standard/read - Read basic properties on all resources in the Microsoft 365 admin center
+P93: microsoft.office365.yammer/allEntities/allProperties/allTasks - Manage all aspects of Yammer
+P94: microsoft.office365.yammer/allEntities/allProperties/read - Read all aspects of Yammer
+P95: microsoft.people/users/photo/read - Read profile photo of user
+P96: microsoft.people/users/photo/update - Update profile photo of user
+P97: microsoft.peopleAdmin/organization/allProperties/read - Read people settings for users, such as pronouns, name pronunciation, and profile card settings
+P98: microsoft.peopleAdmin/organization/allProperties/update - Update people settings for users, such as pronouns, name pronunciation, and profile card settings
+P99: microsoft.permissionsManagement/allEntities/allProperties/allTasks - Manage all aspects of Microsoft Entra Permissions Management
+P100: microsoft.permissionsManagement/allEntities/allProperties/read - Read all aspects of Microsoft Entra Permissions Management
+P101: microsoft.places/allEntities/allProperties/allTasks - Manage all aspects of the Microsoft Places service
+P102: microsoft.powerApps.powerBI/allEntities/allTasks - Manage all aspects of Fabric and Power BI
+P103: microsoft.powerApps/allEntities/allTasks - Manage all aspects of Power Apps
+P104: microsoft.teams/allEntities/allProperties/allTasks - Manage all resources in Teams
+P105: microsoft.teams/allEntities/allProperties/read - Read all properties of Microsoft Teams
+P106: microsoft.teams/callQuality/allProperties/read - Read all data in the Call Quality Dashboard (CQD)
+P107: microsoft.teams/callQuality/standard/read - Read basic data in the Call Quality Dashboard (CQD)
+P108: microsoft.teams/devices/standard/read - Manage all aspects of Teams-certified devices including configuration policies
+P109: microsoft.teams/meetings/allProperties/allTasks - Manage meetings including meeting policies, configurations, and conference bridges
+P110: microsoft.teams/voice/allProperties/allTasks - Manage voice including calling policies and phone number inventory and assignment
+P111: microsoft.virtualVisits/allEntities/allProperties/allTasks - Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app
+P112: microsoft.virtualVisits/allEntities/allProperties/read - Read all aspects of Virtual Visits
+P113: microsoft.viva.glint/allEntities/allProperties/allTasks - Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
+P114: microsoft.viva.glint/allEntities/allProperties/read - Read all Microsoft Viva Glint settings in the Microsoft 365 admin center
+P115: microsoft.viva.goals/allEntities/allProperties/allTasks - Manage all aspects of Microsoft Viva Goals
+P116: microsoft.viva.goals/allEntities/allProperties/read - Read all aspects of Microsoft Viva Goals
+P117: microsoft.viva.pulse/allEntities/allProperties/allTasks - Manage all aspects of Microsoft Viva Pulse
+P118: microsoft.viva.pulse/allEntities/allProperties/read - Read all aspects of Microsoft Viva Pulse
+P119: microsoft.windows.defenderAdvancedThreatProtection/allEntities/allTasks - Manage all aspects of Microsoft Defender for Endpoint
+P120: microsoft.windows.updatesDeployments/allEntities/allProperties/allTasks - Read and configure all aspects of Windows Update Service
+P121: microsoft.windows.updatesDeployments/allEntities/allProperties/read - Read all aspects of Windows Update Service
+
+Answer with JSON only, in this form:
+{"roles": [{"name": "short role name", "permissions": ["P1", "P2"]}]}

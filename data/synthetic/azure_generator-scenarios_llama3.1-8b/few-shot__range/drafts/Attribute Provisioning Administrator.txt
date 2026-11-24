@@ -1,0 +1,11 @@
+Read provisioning configuration of all active custom security attributes for an application
+Edit provisioning configuration of all active custom security attributes for an application
+Read basic properties of all active custom security attributes for an application
+Read advanced properties of all active custom security attributes for an application
+Read all properties of all active custom security attributes for an application
+Edit basic properties of all active custom security attributes for an application
+Edit advanced properties of all active custom security attributes for an application
+Read all properties of all applications in the Microsoft Entra ID tenant
+Edit all properties of all applications in the Microsoft Entra ID tenant
+Read all properties of all custom security attributes in the Microsoft Entra ID tenant
+Edit all properties of all custom security attributes in the Microsoft Entra ID tenant

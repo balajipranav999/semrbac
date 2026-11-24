@@ -3,7 +3,8 @@
 common.py
 
 Functions shared by all MM_* / UM_* notebooks (the same code as in
-notebooks/ModifiedMetrics/MM_sbert.ipynb). load_data() is the notebooks'
+legacy/Semantic_RBAC_Project/notebooks/ModifiedMetrics/MM_sbert.ipynb).
+load_data() is the notebooks'
 "PHASE 0" block as a function, so it can be called with any file path.
 
   load_data                     CSVs -> perm_assign_df, PD, UPA (Phase 0)

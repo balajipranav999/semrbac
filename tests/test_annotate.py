@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import pandas as pd
 import pytest
 
-from semrbac.annotate import Config, annotate_catalogue, summarise, tier_cutoffs, to_tier
+from semrbac.annotate import RUNS, Config, annotate_catalogue, summarise, tier_cutoffs, to_tier
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -55,9 +55,9 @@ def test_quantile_and_fixed_cutoffs():
 
 
 @pytest.mark.parametrize("name", ["azure", "aws", "quickstart_aws_tfidf"])
-def test_annotate_configs_load(name):
-    cfg = Config().load_json(str(REPO_ROOT / "configs" / "annotate" / f"{name}.json"))
-    assert cfg.CONFIG_NAME == name and os.path.exists(cfg.PERMISSIONS_FILE)
+def test_annotate_runs_load(name):
+    cfg = Config.for_run(RUNS, name)
+    assert cfg.RUN_NAME == name and os.path.exists(cfg.PERMISSIONS_FILE)
 
 
 def test_aws_files_have_expected_shape():
