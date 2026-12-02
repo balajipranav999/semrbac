@@ -2,11 +2,11 @@
 
 This guide walks a new user through every screen of the web UI, from starting the app to reading the validation results and giving the roles to users.
 
-The UI does three things:
+The UI does three things, one after the other:
 
-1. **PA generator** (role-permission assignment). You give it a list of roles with a short description each. A language model writes the permissions each role needs.
-2. **PA validation.** You give it the real permissions of the same roles. It scores the closeness in meaning of the generated roles.
-3. **UA generator** (user-role assignment). It gives synthetic users the roles and lists the permissions each user holds. The result is compared with the Azure user-role assignment data.
+1. **Generation pipeline** (PA, role-permission assignment). You give it a list of roles with a short description each. A language model writes the permissions each role needs.
+2. **Validation pipeline.** You give it the real permissions of the same roles. It scores the closeness in meaning of the generated roles.
+3. **User assignment pipeline** (UA, user-role assignment). It gives synthetic users the roles and lists the permissions each user holds. The result is compared with the Azure user-role assignment data.
 
 > The bundled sample data (Azure roles) lets you try every step without preparing files. Your results depend on the model and the settings you choose.
 
@@ -24,9 +24,10 @@ The UI does three things:
 - [Step 9. Review the generated roles](#step-9-review-the-generated-roles)
 - [Step 10. Validate against real roles](#step-10-validate-against-real-roles)
 - [Step 11. Read the validation results](#step-11-read-the-validation-results)
-- [Step 11b. Give the roles to users (UA generator)](#step-11b-give-the-roles-to-users-ua-generator)
-- [Step 12. Explore the knowledge base](#step-12-explore-the-knowledge-base)
-- [Step 13. Method overview and disclaimer](#step-13-method-overview-and-disclaimer)
+- [Step 12. Give the roles to users (user assignment pipeline)](#step-12-give-the-roles-to-users-user-assignment-pipeline)
+- [Step 13. Read the user assignments](#step-13-read-the-user-assignments)
+- [Step 14. Explore the knowledge base](#step-14-explore-the-knowledge-base)
+- [Step 15. Method overview and disclaimer](#step-15-method-overview-and-disclaimer)
 - [Troubleshooting](#troubleshooting)
 - [Checklist](#checklist)
 
@@ -63,12 +64,12 @@ The UI does three things:
 | 1 | **Settings** (sidebar on the left) | Language model, prompting strategy, number of permissions, advanced options. |
 | 2 | **Use the sample data** switch | Off: you upload your own files. On: the bundled Azure files are used, so you can try the app without preparing anything. |
 | 3 | **Short disclaimer** | The generated permissions are suggestions. The full disclaimer is at the bottom of the page. |
-| 4 | **1. PA generator** | Upload role descriptions and write their permissions with the language model. |
-| 5 | **2. PA validation** | Compare the generated roles with real roles. |
-| 6 | **3. UA generator** | Give synthetic users the roles and compare with the Azure user-role assignment data. |
+| 4 | **Generation pipeline** | Upload role descriptions and write their permissions with the language model. |
+| 5 | **Validation pipeline** | Compare the generated roles with real roles. |
+| 6 | **User assignment pipeline** | Give synthetic users the roles and compare with the Azure user-role assignment data. |
 | 7 | **Result tabs** | *Generated roles*, *Validation results*, *User assignments* and *Knowledge base*. They fill in after you run the steps. |
 
-Work from top to bottom: **settings → PA generator → PA validation → UA generator → results**.
+Work from top to bottom: **settings → generation pipeline → validation pipeline → user assignment pipeline → results**.
 
 ---
 
@@ -111,9 +112,9 @@ If Ollama is not running, a yellow box in the sidebar says so, and the **Run gen
 
 ## Step 4. Upload your files
 
-With **Use the sample data** off, the PA generator asks for your files. Under every upload field, the **Example file** button explains what the file contains and its columns, shows a small example from the Azure sample data, and lets you download it as a template.
+With **Use the sample data** off, the generation pipeline asks for your files. Under every upload field, the **Example file** button explains what the file contains and its columns, shows a small example from the Azure sample data, and lets you download it as a template.
 
-![The upload fields of the PA generator](images/ui_upload_fields.png)
+![The upload fields of the generation pipeline](images/ui_upload_fields.png)
 
 | Role descriptions | Example roles (few-shot) | Knowledge base source |
 |---|---|---|
@@ -153,7 +154,7 @@ Column names are matched without regard to upper or lower case (`role`, `role na
 
 Switch **Use the sample data** on to fill everything in with the bundled Azure files:
 
-![The PA generator with the sample data, 3 roles](images/ui_sample_data.png)
+![The generation pipeline with the sample data, 3 roles](images/ui_sample_data.png)
 
 1. **Sample data on.** The switch at the top right.
 2. **Files filled in.** The fields now show the bundled files, marked *(sample)*.
@@ -187,7 +188,7 @@ Use this if you know the number of permissions each role should have.
 1. Under *Permissions per role*, choose **Per role**.
 2. **Fallback maximum.** Roles without a number are treated as *Model decides*, up to this maximum.
 
-**In the PA generator:**
+**In the generation pipeline:**
 
 1. **Source of the numbers:**
    - *From my roles file*: the `count` column of your roles CSV (appears only if the file has one).
@@ -206,7 +207,7 @@ The prompt of each role then says *Write exactly N permissions*. Check it with *
 
 Click **Run generation**. A progress bar shows which role is being written (*Role 3 of 10: ...*). With a local model this takes a few seconds to a minute per role; the first run also prepares the knowledge base.
 
-![The PA generator after a run](images/ui_generation_done.png)
+![The generation pipeline after a run](images/ui_generation_done.png)
 
 1. **Run generation**: click it again at any time to start over with the current settings.
 2. **Roles generated.**
@@ -241,7 +242,7 @@ Open the **Generated roles** tab below the three steps.
 
 You need the real permissions of (some of) the same roles.
 
-![The PA validation after a run](images/ui_validation_pipeline.png)
+![The validation pipeline after a run](images/ui_validation_pipeline.png)
 
 | Ground truth | Role map |
 |---|---|
@@ -255,7 +256,7 @@ You need the real permissions of (some of) the same roles.
    ```
 
    Role names must match the generated roles exactly. Only roles in both files are compared.
-2. **Roles to validate.** *From the PA generator* (the roles you just generated) or *Upload a role map* (a JSON file `{"role": ["permission", ...]}` from an earlier run or any other source; see its **Example file**).
+2. **Roles to validate.** *From the generation pipeline* (the roles you just generated) or *Upload a role map* (a JSON file `{"role": ["permission", ...]}` from an earlier run or any other source; see its **Example file**).
 3. **PDF report**: also write a detailed PDF report (slower).
 4. **Run validation.**
 
@@ -287,23 +288,61 @@ Reading tip: a high alignment with a low recall usually means the model wrote fe
 
 ---
 
-## Step 11b. Give the roles to users (UA generator)
+## Step 12. Give the roles to users (user assignment pipeline)
 
-The **3. UA generator** box makes users and gives them the roles (UA), then lists the permissions each user holds (UPA). The result is compared with the Azure user-role assignment data.
+The **User assignment pipeline** box makes synthetic users and gives them the roles (UA), then lists the permissions each user holds (UPA = UA × PA). The result is compared with the Azure user-role assignment data.
 
-1. **Roles to assign**: the roles from the PA generator, or an uploaded role map (JSON; see its **Example file**).
-2. **Users** (default 671, as many as the Azure users who hold a role), and the **minimum** and **maximum roles per user**.
-3. **Method**:
-   - *Role groups + random draw* (default): roles are grouped by meaning, and each user draws roles from different groups first (*Spread over groups*, as in the original prototype) or mostly from one group.
-   - *Language model*: the model assigns the roles, a batch of users per prompt.
-   - *Random*: roles drawn at random (baseline).
-4. **Every role to at least one user**: on by default.
-5. **Compare with user-role assignments**: the Azure user-role assignment data (with the sample data), or your own file of which users hold which roles (see its **Example file**); the two UA matrices are compared cell by cell, as in the prototype.
-6. **Run user assignment**, then open the **User assignments** tab: each user's roles and permissions, users per role, roles per user, the role groups, the role-similarity table and the downloads. `user_assignment.csv` and `permission_assignment.csv` have the format of the Azure data, so the role miner can run on them.
+1. **Roles to assign.** *From the generation pipeline* (the roles you just generated) or *Upload a role map* (JSON `{"role": ["permission", ...]}`; see its **Example file**).
+2. **Users.** The number of synthetic users (`User_1`, `User_2`, ...). Default 671, as many as the Azure users who hold a role.
+3. **Min / Max roles per user.** Each user gets a number of roles between the two.
+4. **Method:**
+   - *Role groups + random draw* (default): roles are grouped by similarity in meaning, and each user draws roles guided by the groups.
+     - *Roles of one user*: *Spread over groups* (roles from different groups first, as in the original prototype) or *Mostly one group* (like one job area).
+     - *Role groups*: 0 finds the number of groups automatically.
+   - *Language model*: the model reads the roles and their permissions and assigns them, a batch of users per prompt (*Users per prompt*, *Permissions shown per role*).
+   - *Random (baseline)*: roles drawn at random, ignoring their meaning. For comparison.
+5. **Every role to at least one user.** On by default.
+6. **Compare with user-role assignments.** With the sample data, the Azure user-role assignment data is used. Otherwise upload your own file of which users hold which roles (see its **Example file**). Role names must match the role map.
+7. **Run user assignment.**
+
+When it finishes, the main numbers appear in the box:
+
+- **Users**: the number of synthetic users.
+- **Roles per user**: the average number of roles of a user.
+- **Users per role**: the average number of users of a role.
+- **Roles without users**: roles that no user got. Add users or raise the maximum roles per user.
 
 ---
 
-## Step 12. Explore the knowledge base
+## Step 13. Read the user assignments
+
+Open the **User assignments** tab.
+
+1. **Tab**: *User assignments*.
+2. **Summary line**: users, roles, method, roles per user and the number of role groups.
+3. **Find a user or role**: type part of a user or role name.
+4. **Pick a user** from the list.
+5. **Roles** of the user, and the **Permissions** the user holds: the union of the permissions of these roles.
+6. **Users per role** and **Roles per user**: two bar charts.
+7. **Role groups**: the roles in each group, by similarity in meaning.
+8. **Role similarity**: the mean similarity of the permissions of every two roles.
+9. **Compared with the real user assignments** (if switched on in Step 12):
+   - **Jaccard**: cells that are 1 in both, divided by cells that are 1 in either.
+   - **Cosine**: the cosine of the two matrices read as vectors.
+
+   The first *N* users of both files are compared cell by cell, over the roles found in both, as in the original prototype.
+10. **Downloads**:
+    - *User assignments (CSV)*: one row per user with its roles.
+    - *UA matrix (CSV)* and *UPA matrix (CSV)*: users × roles and users × permissions, 0/1.
+    - *Role permissions (CSV)* and *Role similarity (CSV)*.
+
+    `user_assignment.csv` and `permission_assignment.csv` have the format of the Azure data, so the role miner can run on them.
+
+The users are synthetic: they describe no real person or organisation.
+
+---
+
+## Step 14. Explore the knowledge base
 
 The **Knowledge base** tab shows the permission entries taken from your documentation.
 
@@ -319,13 +358,13 @@ If you uploaded a new source, the tab offers **Build the knowledge base**. It is
 
 ---
 
-## Step 13. Method overview and disclaimer
+## Step 15. Method overview and disclaimer
 
 Scroll to the bottom of the page.
 
-1. **PA generator**: the path from the role descriptions to the permissions, the strategies and the count options.
-2. **PA validation**: the pairing and scoring of generated and real permissions, and the meaning of each number.
-3. **UA generator**: the role groups, the assignment methods and the comparison numbers.
+1. **Generation pipeline**: the path from the role descriptions to the permissions, the strategies and the count options.
+2. **Validation pipeline**: the pairing and scoring of generated and real permissions, and the meaning of each number.
+3. **User assignment pipeline**: the role groups, the assignment methods and the comparison numbers.
 4. **Disclaimer**: please read it before you share or use any result. In short: this is a research prototype, the permissions are suggestions that a person who knows the platform must review, a high score is not an approval, and with OpenAI or Gemini your role descriptions are sent to that provider.
 
 ---
@@ -335,7 +374,7 @@ Scroll to the bottom of the page.
 | Symptom | Fix |
 |---|---|
 | *Ollama is not running* in the sidebar; Run generation is disabled | Start `ollama serve`, refresh the page. Or choose OpenAI or Gemini. |
-| *Upload role descriptions, ...* under the PA generator | Upload the files listed; the chosen strategy needs them. Or switch the strategy (Step 3). |
+| *Upload role descriptions, ...* under the generation pipeline | Upload the files listed; the chosen strategy needs them. Or switch the strategy (Step 3). |
 | *Enter your OpenAI API key in the sidebar* | Paste the key (Step 2). |
 | *The model returned nothing*, or *Error from ollama: model ... not found* in the progress box | For Ollama run `ollama pull <model name>` (check with `ollama list`); for OpenAI and Gemini check the model name, the API key and its quota. |
 | *No role name appears in both files* after validation | Role names must be written the same way in the roles file and the ground truth. |
@@ -354,5 +393,6 @@ Every run is saved in `outputs/generator/app/<session>/`, one folder per browser
 3. Upload the **files** the strategy needs, or switch on the **sample data** (Steps 4–5).
 4. Optionally check the **prompt** (Step 6) and set **per-role numbers** (Step 7).
 5. **Run generation** and **review** every role (Steps 8–9).
-6. Optionally upload the **real roles** and **run validation** (Steps 10–11).
-7. **Download** the role map and the settings used.
+6. Upload the **real roles** and **run validation** (Steps 10–11).
+7. Give the roles to **users** and read the **user assignments** (Steps 12–13).
+8. **Download** the role map, the settings used and the user assignments.

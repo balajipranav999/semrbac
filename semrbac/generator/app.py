@@ -6,14 +6,14 @@ app.py  -  web UI of the RBAC generator (PA and UA)
 
 The page shows three steps, one below the other:
 
-  1. PA generator    role-permission assignment: role descriptions ->
-                     permissions, written by a language model. Never reads
-                     the real permissions.
-  2. PA validation   compares the generated roles with a real role-permission
-                     file.
-  3. UA generator    user-role assignment: gives users the generated roles (UA)
-                     and builds their permissions (UPA = UA x PA); compared
-                     with the Azure user-role assignment data.
+  Generation pipeline        PA, role-permission assignment: role descriptions
+                             -> permissions, written by a language model.
+                             Never reads the real permissions.
+  Validation pipeline        compares the generated roles with a real
+                             role-permission file.
+  User assignment pipeline   UA, user-role assignment: gives users the generated
+                             roles and builds their permissions (UPA = UA x PA);
+                             compared with the Azure user-role assignment data.
 
 Below them, tabs show the generated roles, the validation results, the user
 assignments and the knowledge base. The method overview and the disclaimer are at the bottom of the page.
@@ -94,7 +94,7 @@ GENERATION_STEPS = """
 4. **The model writes the permissions** of each role from its description.
 5. **One wording per permission.** Permissions that mean the same thing get the same wording in every role.
 
-The PA generator never sees the real permissions. Only *Per role, from the ground truth* uses their number, as the original study did. The settings file records this.
+The generation pipeline never sees the real permissions. Only *Per role, from the ground truth* uses their number, as the original study did. The settings file records this.
 """
 
 VALIDATION_STEPS = """
@@ -122,6 +122,17 @@ ASSIGNMENT_STEPS = """
 4. **Permissions of each user** (UPA): the union of the permissions of the user's roles.
 
 The result is compared with the Azure user-role assignment data. The files use the format of the Azure data, so the role miner can run on them.
+"""
+
+COMPARISON_HELP = """
+Only the roles found in both files are used. The UA matrices (users × roles, 1 = the user has the role) of the
+first *N* users of both files are compared cell by cell, as in the original prototype, so the numbers depend on the
+order of the users.
+
+| Number | Meaning |
+|---|---|
+| **Jaccard** | Cells that are 1 in both, divided by cells that are 1 in either. Higher = closer. |
+| **Cosine** | Cosine of the two matrices read as vectors. Higher = closer. |
 """
 
 
@@ -229,7 +240,7 @@ FILE_FORMATS = {
     },
     "map": {
         "title": "Role map (JSON)",
-        "what": "Roles with their permissions, as written by the PA generator (*Role map (JSON)* download) "
+        "what": "Roles with their permissions, as written by the generation pipeline (*Role map (JSON)* download) "
                 "or by any other method: **one key per role**, its value the list of permission descriptions.",
         "columns": "- key: the role name; must match the role names of the other file.\n"
                    "- value: a list of permission descriptions (text).",
@@ -406,8 +417,13 @@ def sidebar_settings(sample):
     sb.title("Settings")
 
     sb.subheader("Language model")
+    providers = list(PROVIDERS)
+    # Hosted app (no Ollama): start with the first provider whose API key is in the app secrets.
+    default = 0
+    if not ollama_running():
+        default = next((i for i, p in enumerate(providers) if PROVIDERS[p][1] and configured_key(PROVIDERS[p][1])), 0)
     cfg.LLM_PROVIDER = sb.radio(
-        "Provider", list(PROVIDERS), format_func=PROVIDER_LABELS.get, horizontal=True,
+        "Provider", providers, index=default, format_func=PROVIDER_LABELS.get, horizontal=True,
         help="Ollama runs models on your own machine (not available on a hosted app). "
              "OpenAI and Gemini need an API key.")
     model, env_var = PROVIDERS[cfg.LLM_PROVIDER]
@@ -460,7 +476,7 @@ def sidebar_settings(sample):
     elif cfg.PERMISSION_COUNT_MODE == "per-role":
         cfg.PERMISSION_COUNT_MAX = sb.number_input("Maximum for roles without a number", 1, 100,
                                                    DEFAULTS.PERMISSION_COUNT_MAX)
-        sb.caption("Set the numbers in the roles table of the PA generator.")
+        sb.caption("Set the numbers in the roles table of the generation pipeline.")
     else:
         cfg.PERMISSION_COUNT_MAX = sb.number_input("Maximum", 1, 100, DEFAULTS.PERMISSION_COUNT_MAX)
 
@@ -522,13 +538,13 @@ def build_knowledge_base(cfg, log):
 
 
 # =============================================================================
-# 1. PA GENERATOR (role-permission assignment)
+# GENERATION PIPELINE (PA, role-permission assignment)
 # =============================================================================
 
 def generation_pipeline(cfg, llm, sample):
     """-> {role: description} of the roles file."""
     with st.container(border=True):
-        st.subheader("1. PA generator (role → permissions)")
+        st.subheader("Generation pipeline")
         st.caption("Writes the permissions of each role from its description. Never sees the real permissions.")
 
         files = st.columns(3, gap="medium")
@@ -689,7 +705,7 @@ def run_generation_step(cfg, llm, roles):
         return
     sbert = get_sbert(cfg.SBERT_MODEL_NAME)
     bar = st.progress(0.0, "Starting...")
-    with st.status("Running the PA generator...", expanded=False) as status:
+    with st.status("Running the generation pipeline...", expanded=False) as status:
         def progress(i, n, role):
             bar.progress((i - 1) / n, f"Role {i} of {n}: {role}")
         try:
@@ -713,12 +729,12 @@ def run_generation_step(cfg, llm, roles):
 
 
 # =============================================================================
-# 2. PA VALIDATION
+# VALIDATION PIPELINE
 # =============================================================================
 
 def validation_pipeline(cfg, sample):
     with st.container(border=True):
-        st.subheader("2. PA validation")
+        st.subheader("Validation pipeline")
         st.caption("Compares the generated roles with real roles and scores their closeness in meaning.")
 
         inputs, roles_col, run_col = st.columns(3, gap="medium")
@@ -731,13 +747,13 @@ def validation_pipeline(cfg, sample):
         uploaded_map = None
         with roles_col:
             if gen:
-                labels = {"session": "From the PA generator", "upload": "Upload a role map"}
+                labels = {"session": "From the generation pipeline", "upload": "Upload a role map"}
                 source = st.radio("Roles to validate", list(labels), format_func=labels.get, horizontal=True)
             else:
                 source = "upload"
             if source == "upload":
                 up = st.file_uploader("Role map (JSON)", type="json", key="map_upload",
-                                      help='{"role": ["permission", ...], ...}. Or run the PA generator first.')
+                                      help='{"role": ["permission", ...], ...}. Or run the generation pipeline first.')
                 format_example("map", "_validation")
                 uploaded_map = save_upload(up, "role_map.json") if up else None
             else:
@@ -748,7 +764,7 @@ def validation_pipeline(cfg, sample):
             ready = gt_file and (uploaded_map or source == "session")
             if not ready:
                 st.caption("Upload the ground truth" + ("" if gen or uploaded_map else
-                                                        ", and run the PA generator or upload a role map") + ".")
+                                                        ", and run the generation pipeline or upload a role map") + ".")
             start = st.button("Run validation", type="primary", width="stretch", disabled=not ready)
         if start:
             run_validation_step(cfg, gt_file, uploaded_map if source == "upload" else None, with_report)
@@ -771,7 +787,7 @@ def run_validation_step(cfg, gt_file, uploaded_map, with_report):
     run_cfg.GROUND_TRUTH_FILE = gt_file
     run_cfg.REPORT_HIGHLIGHT_THRESHOLD = cfg.REPORT_HIGHLIGHT_THRESHOLD
     sbert = get_sbert(run_cfg.SBERT_MODEL_NAME)
-    with st.status("Running the PA validation...", expanded=False) as status:
+    with st.status("Running the validation pipeline...", expanded=False) as status:
         try:
             results = run_validation(run_cfg, sbert, uploaded_map, with_report, log=problems_only(status))
         except Exception as e:
@@ -788,12 +804,12 @@ def run_validation_step(cfg, gt_file, uploaded_map, with_report):
 
 
 # =============================================================================
-# 3. UA GENERATOR (user-role assignment)
+# USER ASSIGNMENT PIPELINE (UA, user-role assignment)
 # =============================================================================
 
 def assignment_pipeline(cfg, llm, sample):
     with st.container(border=True):
-        st.subheader("3. UA generator (users → roles)")
+        st.subheader("User assignment pipeline")
         st.caption("Gives users roles from the role map (UA) and builds the permissions each user holds (UPA). "
                    "The result is compared with the Azure user-role assignment data.")
 
@@ -802,14 +818,14 @@ def assignment_pipeline(cfg, llm, sample):
         uploaded_map = None
         with roles_col:
             if gen:
-                labels = {"session": "From the PA generator", "upload": "Upload a role map"}
+                labels = {"session": "From the generation pipeline", "upload": "Upload a role map"}
                 source = st.radio("Roles to assign", list(labels), format_func=labels.get, horizontal=True,
                                   key="ua_source")
             else:
                 source = "upload"
             if source == "upload":
                 up = st.file_uploader("Role map (JSON)", type="json", key="ua_map_upload",
-                                      help='{"role": ["permission", ...], ...}. Or run the PA generator first.')
+                                      help='{"role": ["permission", ...], ...}. Or run the generation pipeline first.')
                 format_example("map", "_ua")
                 uploaded_map = save_upload(up, "ua_role_map.json") if up else None
             else:
@@ -848,7 +864,7 @@ def assignment_pipeline(cfg, llm, sample):
                                   sample) if compare else None
             problems = []
             if not (uploaded_map or source == "session"):
-                problems.append("a role map (run the PA generator or upload one)")
+                problems.append("a role map (run the generation pipeline or upload one)")
             if cfg.MIN_ROLES_PER_USER > cfg.MAX_ROLES_PER_USER:
                 problems.append("a minimum no larger than the maximum")
             if compare and not ref_file:
@@ -883,7 +899,7 @@ def run_assignment_step(cfg, llm, role_map, uploaded_map, reference_file):
     run_cfg = copy.copy(cfg)
     sbert = get_sbert(run_cfg.SBERT_MODEL_NAME)
     bar = st.progress(0.0, "Starting...") if run_cfg.UA_METHOD == "llm" else None
-    with st.status("Running the UA generator...", expanded=False) as status:
+    with st.status("Running the user assignment pipeline...", expanded=False) as status:
         def progress(i, n, text):
             if bar:
                 bar.progress((i - 1) / n, f"Prompt {i} of {n}: {text}")
@@ -910,7 +926,7 @@ def run_assignment_step(cfg, llm, role_map, uploaded_map, reference_file):
 def tab_generated():
     gen = st.session_state.get("generated")
     if not gen:
-        st.info("Run the PA generator to see the roles here.")
+        st.info("Run the generation pipeline to see the roles here.")
         return
     cfg, llm_map = gen["cfg"], gen["llm"]
     descriptions = gen.get("roles", {})
@@ -962,7 +978,7 @@ def tab_generated():
 def tab_validated():
     state = st.session_state.get("validated")
     if not state:
-        st.info("Run the PA validation to see the results here.")
+        st.info("Run the validation pipeline to see the results here.")
         return
     cfg, results = state["cfg"], state["results"]
     labels = list(results)
@@ -1027,7 +1043,7 @@ def tab_validated():
 def tab_assigned():
     state = st.session_state.get("assigned")
     if not state:
-        st.info("Run the UA generator to see the users here.")
+        st.info("Run the user assignment pipeline to see the users here.")
         return
     cfg, result, role_map = state["cfg"], state["result"], state["role_map"]
     assignments, stats = result["assignments"], result["stats"]
@@ -1106,10 +1122,9 @@ def tab_assigned():
             st.warning(comparison.get("note", "No role in common."))
         else:
             fmt = lambda v: "n/a" if v is None else f"{v:.3f}"     # noqa: E731
-            m = st.columns(3)
-            m[0].metric("Hamming similarity", fmt(comparison["hamming_similarity"]))
-            m[1].metric("Jaccard", fmt(comparison["jaccard"]))
-            m[2].metric("Cosine", fmt(comparison["cosine"]))
+            m = st.columns(2)
+            m[0].metric("Jaccard", fmt(comparison["jaccard"]))
+            m[1].metric("Cosine", fmt(comparison["cosine"]))
             st.caption(f"{comparison['shared_roles']} of {comparison['generated_roles']} roles appear in the real "
                        f"file. The UA matrices of the first {comparison['users_compared']} users are compared "
                        "cell by cell, as in the original prototype, so the numbers depend on the order of the users.")
@@ -1129,7 +1144,7 @@ def tab_knowledge_base(cfg):
     st.caption("The permission entries taken from your documentation: a name and a description each. "
                "RAG shows the model the entries closest to a role description.")
     if not cfg.KB_SOURCE_FILE:
-        st.info("Choose a RAG strategy in the sidebar and add a knowledge base source in the PA generator.")
+        st.info("Choose a RAG strategy in the sidebar and add a knowledge base source in the generation pipeline.")
         return
     entries, embeddings = kb_info(cfg)
     if not entries:
@@ -1174,7 +1189,7 @@ def method_overview():
     st.markdown("### Method")
     left, right = st.columns(2, gap="large")
     with left:
-        st.markdown("#### 1. PA generator (role → permissions)")
+        st.markdown("#### Generation pipeline (PA: role → permissions)")
         st.markdown(GENERATION_STEPS)
         st.markdown("**Strategies**")
         st.markdown("\n".join(f"- **{STRATEGY_LABELS[k]}**: {STRATEGY_HELP[k]}" for k in STRATEGIES))
@@ -1184,12 +1199,12 @@ def method_overview():
                     "(only the number of permissions of each real role), or be typed in. Any of them can be edited "
                     "in the roles table.")
     with right:
-        st.markdown("#### 2. PA validation")
+        st.markdown("#### Validation pipeline")
         st.markdown(VALIDATION_STEPS)
         st.markdown(METRICS_HELP)
     left, right = st.columns(2, gap="large")
     with left:
-        st.markdown("#### 3. UA generator (users → roles)")
+        st.markdown("#### User assignment pipeline (UA: users → roles)")
         st.markdown(ASSIGNMENT_STEPS)
         st.markdown("**Methods**")
         st.markdown("\n".join(f"- **{UA_METHOD_LABELS[k]}**: {UA_METHOD_HELP[k]}" for k in UA_METHODS))
@@ -1201,14 +1216,16 @@ def method_overview():
     st.markdown(DISCLAIMER)
 
 
+
 # =============================================================================
 # PAGE
 # =============================================================================
 
 head, toggle = st.columns([4, 1], vertical_alignment="bottom")
 head.title("RBAC generator: PA and UA")
-head.caption("PA generator: writes the permissions of roles from their descriptions with a language model, for any "
-             "platform, and validates them against real roles. UA generator: assigns the roles to synthetic users.")
+head.caption("Generation pipeline: writes the permissions of roles from their descriptions with a language model, "
+             "for any platform. Validation pipeline: compares them with real roles. User assignment pipeline: "
+             "assigns the roles to synthetic users.")
 head.caption(f":material/info: {DISCLAIMER_SHORT} See the disclaimer at the bottom of the page.")
 sample_data = toggle.toggle("Use the sample data", False, key="sample",
                             help="Azure roles and permissions and the Microsoft Graph permissions reference, "
