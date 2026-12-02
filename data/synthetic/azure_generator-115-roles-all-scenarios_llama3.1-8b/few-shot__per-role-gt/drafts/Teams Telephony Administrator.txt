@@ -1,0 +1,10 @@
+Manage voice and telephony features in Microsoft Teams
+Configure call queues and call flow settings
+Assign and manage phone numbers for users
+Troubleshoot communication issues in Microsoft Teams
+View and manage call analytics and reporting
+Configure and manage audio conferencing settings
+Assign and manage roles for Teams Telephony Administrators
+Configure and manage call recording settings
+View and manage Teams telephony usage and billing
+Configure and manage emergency calling settings

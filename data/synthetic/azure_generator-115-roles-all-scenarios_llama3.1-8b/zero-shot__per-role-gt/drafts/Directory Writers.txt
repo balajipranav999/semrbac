@@ -1,0 +1,42 @@
+Create directory
+Delete directory
+Read directory metadata
+Update directory metadata
+Create subdirectory
+Delete subdirectory
+Read subdirectory metadata
+Update subdirectory metadata
+Create file
+Delete file
+Read file metadata
+Update file metadata
+Read directory contents
+Write directory contents
+Read subdirectory contents
+Write subdirectory contents
+Read file contents
+Write file contents
+Create directory alias
+Delete directory alias
+Read directory alias metadata
+Update directory alias metadata
+Create subdirectory alias
+Delete subdirectory alias
+Read subdirectory alias metadata
+Update subdirectory alias metadata
+Create file alias
+Delete file alias
+Read file alias metadata
+Update file alias metadata
+Read directory permissions
+Update directory permissions
+Read subdirectory permissions
+Update subdirectory permissions
+Read file permissions
+Update file permissions
+Create directory ACL
+Delete directory ACL
+Read directory ACL metadata
+Update directory ACL metadata
+Create subdirectory ACL
+Delete subdirectory ACL

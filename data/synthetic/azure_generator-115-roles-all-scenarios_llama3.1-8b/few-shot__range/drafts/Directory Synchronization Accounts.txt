@@ -1,0 +1,10 @@
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Update the appRoles property on all types of applications
+Read and write Directory Synchronization settings
+Configure and manage password hash synchronization (PHS)
+Configure and manage pass-through authentication (PTA)
+Configure and manage seamless single sign-on (seamless SSO)
+Configure and manage federation settings
+Read and write Microsoft Entra Connect settings
+Read and write Microsoft Entra Connect Health settings

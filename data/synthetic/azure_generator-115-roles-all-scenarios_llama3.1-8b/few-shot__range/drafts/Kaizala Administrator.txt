@@ -1,0 +1,15 @@
+Create and manage Kaizala settings
+Read and update Kaizala settings
+Configure Kaizala user roles and permissions
+Manage Kaizala user assignments and access
+View and manage Kaizala app settings
+Configure Kaizala data retention and storage
+Read and export Kaizala audit logs
+Manage Kaizala integration with other Microsoft services
+Configure Kaizala security and compliance settings
+View and manage Kaizala user activity and engagement
+Create and manage Kaizala custom workflows and forms
+Configure Kaizala notification and alert settings
+Read and update Kaizala organization settings
+Manage Kaizala user authentication and authorization
+View and manage Kaizala analytics and reporting

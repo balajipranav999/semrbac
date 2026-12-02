@@ -1,0 +1,10 @@
+Update billing information for a subscription
+View billing details for a subscription
+View all resources of Office 365 billing
+Manage all aspects of Office 365 billing
+View purchase services in Microsoft 365 admin center
+Buy and manage subscriptions
+Delete subscriptions
+Update notes of applications
+Update job information of users
+Update manager for users

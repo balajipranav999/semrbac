@@ -1,0 +1,15 @@
+Create and manage Viva Goals objectives and initiatives
+Configure and manage Viva Goals settings in the Microsoft 365 admin center
+Read and manage Viva Goals user and team assignments
+Create and manage Viva Goals custom fields and attributes
+Configure and manage Viva Goals workflows and approval processes
+Read and manage Viva Goals analytics and reporting
+Configure and manage Viva Goals integrations with other Microsoft apps
+Create and manage Viva Goals user roles and permissions
+Read and manage Viva Goals audit logs and activity history
+Configure and manage Viva Goals notifications and alerts
+Create and manage Viva Goals custom dashboards and views
+Configure and manage Viva Goals user experience and interface settings
+Read and manage Viva Goals data and content
+Create and manage Viva Goals custom content and templates
+Configure and manage Viva Goals security and access controls

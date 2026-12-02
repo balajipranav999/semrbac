@@ -1,0 +1,12 @@
+Create and manage app registrations
+Read and configure app registration settings
+Create and manage enterprise app configurations
+Assign and manage app permissions for users and groups
+Create and manage app proxy settings
+Configure and manage app authentication methods
+Create and manage app security policies
+Read and configure app usage and analytics
+Create and manage app custom domains
+Assign and manage admin consent for app registrations
+Create and manage app API connections
+Configure and manage app data loss prevention policies

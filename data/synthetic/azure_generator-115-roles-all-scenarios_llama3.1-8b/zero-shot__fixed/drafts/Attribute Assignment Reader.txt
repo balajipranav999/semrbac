@@ -1,0 +1,10 @@
+Read custom security attribute keys for Microsoft Entra users.
+Read custom security attribute keys for Microsoft Entra groups.
+Read custom security attribute keys for Microsoft Entra service principals.
+Read custom security attribute values for Microsoft Entra users.
+Read custom security attribute values for Microsoft Entra groups.
+Read custom security attribute values for Microsoft Entra service principals.
+View custom security attribute keys for Microsoft Entra users in the Azure portal.
+View custom security attribute keys for Microsoft Entra groups in the Azure portal.
+View custom security attribute keys for Microsoft Entra service principals in the Azure portal.
+View custom security attribute values for Microsoft Entra users in the Azure portal.

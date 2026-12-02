@@ -1,0 +1,10 @@
+Configure Defender for Cloud Apps policies.
+View Defender for Cloud Apps alerts and incidents.
+Manage Defender for Cloud Apps data sources.
+Configure Defender for Cloud Apps data connectors.
+View Defender for Cloud Apps data usage and analytics.
+Manage Defender for Cloud Apps users and roles.
+Configure Defender for Cloud Apps alerts and notifications.
+View Defender for Cloud Apps security posture and risk.
+Manage Defender for Cloud Apps settings and preferences.
+Configure Defender for Cloud Apps data retention and export.

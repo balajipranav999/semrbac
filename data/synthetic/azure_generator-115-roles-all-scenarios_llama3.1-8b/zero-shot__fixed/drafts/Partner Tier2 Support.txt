@@ -1,0 +1,10 @@
+View partner account information.
+Manage partner account settings.
+Access partner account activity logs.
+View partner account billing information.
+Resolve partner account issues.
+Escalate partner account issues to Tier 1 support.
+Collaborate with partner account managers.
+Provide support to partner customers.
+View partner account technical details.
+Troubleshoot partner account technical issues.

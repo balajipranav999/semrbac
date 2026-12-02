@@ -1,0 +1,18 @@
+Read and manage extended directory resources
+Read and update user profile properties in the extended directory
+Read and update user profile photos in the extended directory
+Read and manage user profile settings in the extended directory
+Read and update user profile custom attributes in the extended directory
+Read and manage user profile external identities in the extended directory
+Read and update user profile licenses in the extended directory
+Read and manage user profile groups in the extended directory
+Read and update user profile roles in the extended directory
+Read and manage user profile permissions in the extended directory
+Read and update user profile external connections in the extended directory
+Read and manage user profile external applications in the extended directory
+Read and update user profile external services in the extended directory
+Read and manage user profile external data in the extended directory
+Read and update user profile external attributes in the extended directory
+Read and manage user profile external permissions in the extended directory
+Read and update user profile external roles in the extended directory
+Read and manage user profile external groups in the extended directory

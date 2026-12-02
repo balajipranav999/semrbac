@@ -1,0 +1,54 @@
+Read basic directory information
+Read directory objects
+Read directory attributes
+Read directory permissions
+Read directory group membership
+Read directory user information
+Read directory group information
+Read directory contact information
+Read directory organizational unit information
+Read directory site information
+Read directory domain information
+Read directory forest information
+Read directory schema information
+Read directory configuration information
+Read directory service information
+Read directory resource information
+Read directory printer information
+Read directory computer information
+Read directory user account information
+Read directory group account information
+Read directory contact account information
+Read directory organizational unit account information
+Read directory site account information
+Read directory domain account information
+Read directory forest account information
+Read directory schema account information
+Read directory configuration account information
+Read directory service account information
+Read directory resource account information
+Read directory printer account information
+Read directory computer account information
+Read directory user account properties
+Read directory group account properties
+Read directory contact account properties
+Read directory organizational unit account properties
+Read directory site account properties
+Read directory domain account properties
+Read directory forest account properties
+Read directory schema account properties
+Read directory configuration account properties
+Read directory service account properties
+Read directory resource account properties
+Read directory printer account properties
+Read directory computer account properties
+Read directory user account permissions
+Read directory group account permissions
+Read directory contact account permissions
+Read directory organizational unit account permissions
+Read directory site account permissions
+Read directory domain account permissions
+Read directory forest account permissions
+Read directory schema account permissions
+Read directory configuration account permissions
+Read directory service account permissions

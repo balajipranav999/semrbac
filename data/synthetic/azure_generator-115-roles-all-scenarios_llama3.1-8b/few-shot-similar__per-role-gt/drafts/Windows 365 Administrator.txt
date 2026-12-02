@@ -1,0 +1,27 @@
+Create and manage Cloud PCs
+Read and configure Cloud PC settings
+Provision new Cloud PCs
+Delete existing Cloud PCs
+Update Cloud PC images
+Create and manage Cloud PC images
+Assign Cloud PC images to users
+Unassign Cloud PC images from users
+Manage Cloud PC user assignments
+View Cloud PC user assignments
+Manage Cloud PC groups
+View Cloud PC groups
+Create and manage Cloud PC policies
+Update Cloud PC policies
+Assign Cloud PC policies to users
+Unassign Cloud PC policies from users
+View Cloud PC policy assignments
+Manage Cloud PC settings
+View Cloud PC settings
+Create and manage Cloud PC reports
+View Cloud PC reports
+Manage Cloud PC monitoring
+View Cloud PC monitoring data
+Manage Cloud PC troubleshooting
+View Cloud PC troubleshooting data
+Create and manage Cloud PC backup and restore
+View Cloud PC backup and restore data

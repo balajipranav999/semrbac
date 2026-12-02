@@ -1,0 +1,10 @@
+View customer data for Tier 1 partners.
+Access partner-specific support tickets.
+Escalate support tickets to Tier 2 support.
+View partner account information.
+Manage partner support contacts.
+View support request history for Tier 1 partners.
+Access partner-specific knowledge base articles.
+View partner performance metrics.
+Escalate support requests to management.
+View support request queue for Tier 1 partners.

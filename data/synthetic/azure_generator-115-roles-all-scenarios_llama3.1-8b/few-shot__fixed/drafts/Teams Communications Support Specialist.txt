@@ -1,0 +1,10 @@
+View Teams service health in Azure Service Health
+Create and manage support tickets for Teams communications issues
+Troubleshoot Teams connectivity issues using Network Connectivity Tool
+View and manage Teams meeting recordings
+Configure Teams meeting policies for users
+View and manage Teams channel permissions
+Troubleshoot Teams audio and video issues using Audio and Video Troubleshooter
+View and manage Teams app permissions
+Configure Teams meeting settings for users
+View Teams usage and analytics reports

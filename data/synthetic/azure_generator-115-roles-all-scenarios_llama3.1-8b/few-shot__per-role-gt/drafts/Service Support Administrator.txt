@@ -1,0 +1,6 @@
+View service health status
+Create new support tickets
+Update status of existing support tickets
+View details of support tickets
+Assign support tickets to team members
+Close resolved support tickets

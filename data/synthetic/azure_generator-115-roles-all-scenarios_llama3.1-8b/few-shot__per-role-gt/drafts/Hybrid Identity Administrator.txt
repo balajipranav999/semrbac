@@ -1,0 +1,60 @@
+Create and manage Active Directory to Microsoft Entra cloud provisioning
+Read and update all properties of Microsoft Entra cloud provisioning
+Create and manage Microsoft Entra Connect
+Read and update all properties of Microsoft Entra Connect
+Create and manage pass-through authentication (PTA) settings
+Read and update all properties of pass-through authentication (PTA)
+Create and manage password hash synchronization (PHS) settings
+Read and update all properties of password hash synchronization (PHS)
+Create and manage seamless single sign-on (seamless SSO) settings
+Read and update all properties of seamless single sign-on (seamless SSO)
+Create and manage federation settings
+Read and update all properties of federation settings
+Read and update all properties of Active Directory
+Create and manage Azure AD groups
+Read and update all properties of Azure AD groups
+Create and manage Azure AD users
+Read and update all properties of Azure AD users
+Create and manage Azure AD roles
+Read and update all properties of Azure AD roles
+Create and manage Azure AD service principals
+Read and update all properties of Azure AD service principals
+Create and manage Azure AD applications
+Read and update all properties of Azure AD applications
+Create and manage Azure AD service providers
+Read and update all properties of Azure AD service providers
+Create and manage Azure AD enterprise applications
+Read and update all properties of Azure AD enterprise applications
+Create and manage Azure AD B2C applications
+Read and update all properties of Azure AD B2C applications
+Create and manage Azure AD B2B collaborations
+Read and update all properties of Azure AD B2B collaborations
+Create and manage Azure AD conditional access policies
+Read and update all properties of Azure AD conditional access policies
+Create and manage Azure AD access reviews
+Read and update all properties of Azure AD access reviews
+Create and manage Azure AD privileged identity management
+Read and update all properties of Azure AD privileged identity management
+Create and manage Azure AD identity protection
+Read and update all properties of Azure AD identity protection
+Create and manage Azure AD security defaults
+Read and update all properties of Azure AD security defaults
+Create and manage Azure AD authentication methods
+Read and update all properties of Azure AD authentication methods
+Create and manage Azure AD self-service password reset
+Read and update all properties of Azure AD self-service password reset
+Create and manage Azure AD self-service group management
+Read and update all properties of Azure AD self-service group management
+Create and manage Azure AD self-service password reset policies
+Read and update all properties of Azure AD self-service password reset policies
+Create and manage Azure AD self-service group management policies
+Read and update all properties of Azure AD self-service group management policies
+Create and manage Azure AD user provisioning
+Read and update all properties of Azure AD user provisioning
+Create and manage Azure AD group provisioning
+Read and update all properties of Azure AD group provisioning
+Create and manage Azure AD application provisioning
+Read and update all properties of Azure AD application provisioning
+Create and manage Azure AD service principal provisioning
+Read and update all properties of Azure AD service principal provisioning
+Create and manage Azure AD user deletion

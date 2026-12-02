@@ -1,0 +1,14 @@
+Manage Microsoft Teams service settings
+Create and manage Microsoft Teams groups
+Update cross-cloud Teams meeting settings
+Manage Microsoft Teams-certified devices
+Read all properties of Microsoft Teams
+Create and manage Microsoft 365 service requests related to Teams
+Manage organizational data in Microsoft 365 related to Teams
+Update owners of Microsoft Teams groups
+Delete Microsoft Teams groups
+Add members to Microsoft Teams groups
+Update members of Microsoft Teams groups
+Create access reviews for membership in Microsoft Teams groups
+Read owners of Microsoft Teams groups
+Create Microsoft Teams groups of assigned membership type

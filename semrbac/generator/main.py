@@ -1,14 +1,18 @@
 """
 ================================================================================
-main.py  -  command line for the role generator
+main.py  -  command line for the PA generator (role-permission) and the UA
+            generator (user-role)
 
-    python semrbac/generator/main.py              generate, then validate
-    python semrbac/generator/main.py generate     generation only (reads no real permissions)
-    python semrbac/generator/main.py validate     validate the saved role maps
+    python semrbac/generator/main.py              PA generator, PA validation, then UA generator
+    python semrbac/generator/main.py generate     PA generator only (reads no real permissions)
+    python semrbac/generator/main.py validate     PA validation of the saved role maps
     python semrbac/generator/main.py validate --generated my_roles.json
+    python semrbac/generator/main.py assign       UA generator: give synthetic users the generated roles (UA, UPA)
+    python semrbac/generator/main.py assign --generated my_roles.json --users 200 --method llm
     python semrbac/generator/main.py build-kb     (re)build the knowledge base
 
-Settings are in config.py. Everything is written to outputs/generator/.
+Settings are in config.py. Everything is written to outputs/generator/
+(the user assignment to outputs/generator/assignment/).
 The functions below are also used by app.py and test.py.
 ================================================================================
 """
@@ -18,7 +22,7 @@ import os
 
 from config import config
 from utils_data import (ground_truth_counts, knowledge_base_exists, load_knowledge_base, load_role_counts,
-                        load_role_descriptions, load_role_permissions)
+                        load_role_descriptions, load_role_map, load_role_permissions, load_user_assignments)
 
 
 def load_sbert(cfg, log=print):
@@ -56,7 +60,7 @@ def permission_counts(cfg, log=print):
 
 
 def run_generation(cfg, sbert_model, roles=None, log=print, progress=None, api_key=None):
-    """Generation pipeline. api_key overrides the provider's environment variable.
+    """PA generator (role-permission). api_key overrides the provider's environment variable.
     -> {role: [permissions]}."""
     from llm_generator import LLMGenerator
     from pipeline_generation import GenerationPipeline
@@ -71,7 +75,12 @@ def run_generation(cfg, sbert_model, roles=None, log=print, progress=None, api_k
     if cfg.uses_knowledge_base:
         kb_entries, kb_embeddings = load_or_build_knowledge_base(cfg, sbert_model, log)
 
-    generator = LLMGenerator(cfg, sbert_model, examples=examples, role_descriptions=roles,
+    # Descriptions of the example roles too, not only of the roles being generated (with NUM_ROLES set,
+    # an example role outside the first N roles would otherwise be shown, and compared, without one).
+    descriptions = roles
+    if cfg.uses_examples:
+        descriptions = {**load_role_descriptions(cfg.ROLES_FILE), **roles}
+    generator = LLMGenerator(cfg, sbert_model, examples=examples, role_descriptions=descriptions,
                              kb_entries=kb_entries, kb_embeddings=kb_embeddings, log=log, api_key=api_key,
                              counts=counts)
     generator.connect()
@@ -79,7 +88,7 @@ def run_generation(cfg, sbert_model, roles=None, log=print, progress=None, api_k
 
 
 def run_validation(cfg, sbert_model, generated_file=None, with_report=True, log=print):
-    """Validation pipeline for the generated role map (or generated_file). -> {label: results}."""
+    """PA validation of the generated role map (or generated_file). -> {label: results}."""
     from pipeline_validation import ValidationPipeline
     from report_generator import ReportGenerator
 
@@ -100,11 +109,54 @@ def run_validation(cfg, sbert_model, generated_file=None, with_report=True, log=
     return all_results
 
 
+def run_assignment(cfg, sbert_model, role_map=None, role_map_file=None, reference_file=None, log=print,
+                   progress=None, api_key=None, llm_call=None):
+    """User assignment for a role map (default: the generated one), compared with reference_file
+    (the Azure user-role assignment data). -> results of AssignmentPipeline.run."""
+    from pipeline_assignment import AssignmentPipeline
+
+    if role_map is None:
+        path = role_map_file or cfg.FINAL_ROLE_PERMISSION_MAP_FILE
+        if not os.path.exists(path):
+            raise FileNotFoundError(f"{path} not found; run the generation first.")
+        role_map = load_role_map(path)
+    reference = load_user_assignments(reference_file) if reference_file else None
+    pipeline = AssignmentPipeline(cfg, sbert_model, role_map, log, api_key=api_key, llm_call=llm_call)
+    return pipeline.run(reference, progress)
+
+
+def print_assignment(result):
+    s = result["stats"]
+    print(f"{'assignment':>20}: {s['users']} users, {s['roles']} roles, {s['avg_roles_per_user']} roles per user, "
+          f"{s['avg_users_per_role']} users per role, {len(s['roles_without_users'])} roles without users")
+    comparison = result.get("comparison")
+    if comparison and comparison.get("shared_roles"):
+        print(f"{'vs real UA':>20}: {comparison['shared_roles']} shared roles, popularity Spearman "
+              f"{comparison['role_popularity_spearman']}, distribution distance "
+              f"{comparison['role_distribution_distance']}, co-assigned pairs Jaccard "
+              f"{comparison['co_assigned_pairs_jaccard']}")
+    elif comparison:
+        print(f"{'vs real UA':>20}: {comparison.get('note')}")
+
+
 def main():
-    parser = argparse.ArgumentParser(description="RBAC role generator")
-    parser.add_argument("step", nargs="?", default="all", choices=["all", "generate", "validate", "build-kb"])
-    parser.add_argument("--generated", help="validate this role map (JSON {role: [permissions]}) instead")
+    parser = argparse.ArgumentParser(description="RBAC generator: PA and UA")
+    parser.add_argument("step", nargs="?", default="all", choices=["all", "generate", "validate", "assign", "build-kb"])
+    parser.add_argument("--generated", help="validate / assign this role map (JSON {role: [permissions]}) instead")
+    parser.add_argument("--users", type=int, help=f"assign: number of users (default {config.NUM_USERS})")
+    parser.add_argument("--method", choices=["cluster", "llm", "random"], help=f"assign: UA method (default {config.UA_METHOD})")
+    parser.add_argument("--reference", help="assign: real user assignments to compare with "
+                                            "(default UA_REFERENCE_FILE; 'none' = no comparison)")
     args = parser.parse_args()
+    if args.users:
+        config.NUM_USERS = args.users
+    if args.method:
+        config.UA_METHOD = args.method
+    reference = config.UA_REFERENCE_FILE if args.reference is None else args.reference
+    reference = None if not reference or reference.lower() == "none" else reference
+    if reference and not os.path.exists(reference):
+        print(f"!! {reference} not found; the user assignment is not compared with real data.")
+        reference = None
 
     sbert_model = load_sbert(config)
     if args.step == "build-kb":
@@ -117,7 +169,9 @@ def main():
         for label, results in run_validation(config, sbert_model, args.generated).items():
             s = results["summary_metrics"]
             print(f"{label:>20}: alignment {s['avg_alignment_score']:.4f}  precision {s['avg_precision']:.2%}  "
-                  f"recall {s['avg_recall']:.2%}  ({s['roles_compared']} roles)")
+                  f"recall {s['avg_recall']:.2%}  match F1 {s['avg_match_f1']:.4f}  ({s['roles_compared']} roles)")
+    if args.step in ("all", "assign"):
+        print_assignment(run_assignment(config, sbert_model, role_map_file=args.generated, reference_file=reference))
 
 
 if __name__ == "__main__":

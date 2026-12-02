@@ -1,0 +1,4 @@
+Invite guest users
+Read the user that invited an external user to a tenant
+Read basic guest profile properties of a specific user, but cannot enumerate users
+Create cross-tenant access policy for partners

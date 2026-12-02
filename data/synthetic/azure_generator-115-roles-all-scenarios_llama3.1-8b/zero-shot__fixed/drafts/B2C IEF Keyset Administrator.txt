@@ -1,0 +1,10 @@
+Create and manage federation secrets in the IEF.
+Create and manage encryption secrets in the IEF.
+View and manage all federation secrets in the IEF.
+View and manage all encryption secrets in the IEF.
+Delete federation secrets in the IEF.
+Delete encryption secrets in the IEF.
+Update federation secret permissions in the IEF.
+Update encryption secret permissions in the IEF.
+Rotate federation secrets in the IEF.
+Rotate encryption secrets in the IEF.

@@ -1,0 +1,2 @@
+Add user to local administrators group on Microsoft Entra joined devices
+Remove user from local administrators group on Microsoft Entra joined devices

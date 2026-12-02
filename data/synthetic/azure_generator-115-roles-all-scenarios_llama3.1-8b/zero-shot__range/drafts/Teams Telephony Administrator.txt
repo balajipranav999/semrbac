@@ -1,0 +1,18 @@
+Manage voice and video conferencing settings
+Configure call forwarding rules
+Assign and manage phone numbers
+Troubleshoot communication issues
+Monitor and view call logs
+Manage call queues and routing
+Configure audio and video conferencing policies
+Assign and manage phone extensions
+Manage Microsoft Teams meeting settings
+Configure and manage call recording
+Assign and manage call analytics
+Manage Microsoft Teams presence and status
+Configure and manage voicemail settings
+Troubleshoot audio and video conferencing issues
+Manage Microsoft Teams meeting policies
+Configure and manage call hold and transfer settings
+Assign and manage call permissions
+Manage Microsoft Teams communication policies

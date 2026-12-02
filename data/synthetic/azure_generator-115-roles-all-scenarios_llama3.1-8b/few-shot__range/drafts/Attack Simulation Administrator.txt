@@ -1,0 +1,13 @@
+Create new attack simulation campaigns
+Read all properties of existing attack simulation campaigns
+Update basic properties of attack simulation campaigns
+Delete existing attack simulation campaigns
+Assign users to attack simulation campaigns
+Unassign users from attack simulation campaigns
+View user assignments for attack simulation campaigns
+Configure simulation settings for attack simulation campaigns
+Start and stop attack simulation campaigns
+View results and analytics for attack simulation campaigns
+Export results and analytics for attack simulation campaigns
+Configure notification settings for attack simulation campaigns
+View notification history for attack simulation campaigns

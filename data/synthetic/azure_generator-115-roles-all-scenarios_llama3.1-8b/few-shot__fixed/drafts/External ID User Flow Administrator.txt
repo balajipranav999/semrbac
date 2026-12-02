@@ -1,0 +1,10 @@
+Create new user flows
+Read and edit user flow properties
+Manage user flow triggers and actions
+Configure user flow conditions and logic
+Add and manage user flow steps
+View and manage user flow history
+Delete user flows
+View and manage user flow settings
+Configure user flow notifications
+Export and import user flow configurations

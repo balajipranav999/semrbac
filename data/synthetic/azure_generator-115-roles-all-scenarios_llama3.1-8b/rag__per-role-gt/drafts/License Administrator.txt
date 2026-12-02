@@ -1,0 +1,9 @@
+Manage user licenses
+Assign product licenses to users
+Assign product licenses to groups for group-based licensing
+Reprocess license assignments for users
+Reprocess license assignments for group-based licensing
+Read license details of users
+Assign product licenses for agent users
+Reprocess license assignments for agent users
+Assign a license to role-assignable groups

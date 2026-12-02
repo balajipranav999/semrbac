@@ -1,0 +1,13 @@
+Read Office 365 usage reports
+View Adoption Score
+View Usage reports
+Read basic organization profile information
+Read basic properties on users
+Read identities of users
+Read user principal name of users
+Read OpenID of users
+Read the "eligible member" of users
+Read registered users of devices
+Read owned devices of users
+Read registered devices of users
+Read purchase services in Microsoft 365 admin center

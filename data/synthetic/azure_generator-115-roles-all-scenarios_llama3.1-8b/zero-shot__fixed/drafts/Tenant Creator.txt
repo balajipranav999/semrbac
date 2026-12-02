@@ -1,0 +1,10 @@
+Create new Microsoft Entra tenants.
+Create new Azure AD B2C tenants.
+Manage Microsoft Entra tenant creation settings.
+Manage Azure AD B2C tenant creation settings.
+View Microsoft Entra tenant creation history.
+View Azure AD B2C tenant creation history.
+Cancel pending Microsoft Entra tenant creations.
+Cancel pending Azure AD B2C tenant creations.
+Delete unused Microsoft Entra tenant creation templates.
+Delete unused Azure AD B2C tenant creation templates.

@@ -1,0 +1,10 @@
+Manage Microsoft Kaizala settings in the Microsoft 365 admin center
+Read all Microsoft Kaizala settings in the Microsoft 365 admin center
+Create and manage all settings for Microsoft Kaizala
+Update basic properties on mobile device management and mobile app management policies for Kaizala
+Read standard properties on mobile device management and mobile app management policies for Kaizala
+Manage all aspects of Kaizala mobile device management and mobile app management policies
+Create application policies for Kaizala
+Manage all aspects of Kaizala configuration policies
+Start, restart, and pause application provisioning synchronization jobs for Kaizala
+Read people settings for Kaizala users, such as pronouns, name pronunciation, and profile card settings

@@ -1,0 +1,13 @@
+Create attribute schema for all user flows
+View attribute schema for all user flows
+Edit attribute schema for all user flows
+Delete attribute schema for all user flows
+Create custom attribute for all user flows
+View custom attribute for all user flows
+Edit custom attribute for all user flows
+Delete custom attribute for all user flows
+Configure attribute visibility for all user flows
+Configure attribute required settings for all user flows
+View attribute schema history for all user flows
+Export attribute schema for all user flows
+Import attribute schema for all user flows

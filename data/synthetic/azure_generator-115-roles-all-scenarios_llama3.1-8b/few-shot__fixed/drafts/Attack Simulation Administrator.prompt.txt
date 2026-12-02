@@ -1,0 +1,26 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Attack Simulation Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can create and manage all aspects of attack simulation campaigns."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Printer Technician
+Description: "Can register and unregister printers and update printer status."
+Permissions:
+- Read all properties of connectors in Microsoft Print
+- Read all properties of printers in Microsoft Print
+- Update basic properties of printers in Microsoft Print
+
+Role: Reports Reader
+Description: "Can read sign-in and audit reports."
+Permissions:
+- Read and configure Azure Service Health
+- Read all properties on audit logs, excluding custom security attributes audit logs
+- Read all properties of provisioning logs
+--- END OF EXAMPLES ---
+
+Rules:
+- Write exactly 10 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

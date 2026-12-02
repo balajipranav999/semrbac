@@ -1,0 +1,19 @@
+Create and manage all aspects of Microsoft Dynamics 365
+Create and manage all aspects of Power Apps
+Create and manage all aspects of Power Automate
+Read and manage all data in Microsoft Dynamics 365
+Read and manage all data in Power Apps
+Read and manage all data in Power Automate
+Configure and manage Power Automate flows
+Configure and manage Power Apps portals
+Configure and manage Power Apps model-driven apps
+Configure and manage Power Apps canvas apps
+Manage Power Apps environments
+Manage Power Automate environments
+Manage Power Apps and Power Automate licenses
+Read and manage all security settings in Microsoft Dynamics 365
+Read and manage all security settings in Power Apps
+Read and manage all security settings in Power Automate
+Configure and manage Power Automate gateways
+Configure and manage Power Apps data gateways
+Configure and manage Power Apps and Power Automate APIs

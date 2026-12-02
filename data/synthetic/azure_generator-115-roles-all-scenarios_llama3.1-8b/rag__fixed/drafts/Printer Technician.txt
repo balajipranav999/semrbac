@@ -1,0 +1,10 @@
+Register printers in Microsoft Print
+Unregister printers in Microsoft Print
+Update printer status in Microsoft Print
+Read all properties of printers in Microsoft Print
+Update basic properties of printers in Microsoft Print
+Permanently delete agent identity blueprint principals
+Permanently delete agent identity blueprints
+Update policies of agent identity blueprint principals
+Update owners on agent identity blueprint principals
+Update registered owners of devices

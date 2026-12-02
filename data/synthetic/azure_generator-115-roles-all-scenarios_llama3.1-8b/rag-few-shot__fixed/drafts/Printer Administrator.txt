@@ -1,0 +1,10 @@
+Create and delete printers and connectors in Microsoft Print
+Read and update all properties of printers in Microsoft Print
+Register printers in Microsoft Print
+Unregister printers in Microsoft Print
+Update basic properties of printers in Microsoft Print
+Read all properties of connectors in Microsoft Print
+Create and delete printer connectors in Microsoft Print
+Update advanced properties of printers in Microsoft Print
+Read all properties of printers in Microsoft Print
+Manage all aspects of printer settings in Microsoft Print

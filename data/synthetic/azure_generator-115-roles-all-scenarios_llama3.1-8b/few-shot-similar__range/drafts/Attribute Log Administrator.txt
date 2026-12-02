@@ -1,0 +1,11 @@
+Read audit logs related to custom security attributes
+Configure diagnostic settings for events related to custom security attributes
+View all properties of attribute sets
+View all properties of custom security attribute definitions
+Create custom diagnostic settings for events related to custom security attributes
+Update custom diagnostic settings for events related to custom security attributes
+Delete custom diagnostic settings for events related to custom security attributes
+View audit log retention settings for custom security attributes
+Configure audit log retention settings for custom security attributes
+View audit log export settings for custom security attributes
+Configure audit log export settings for custom security attributes

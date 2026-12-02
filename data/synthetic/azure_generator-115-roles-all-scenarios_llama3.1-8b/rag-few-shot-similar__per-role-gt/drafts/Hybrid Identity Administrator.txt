@@ -1,0 +1,52 @@
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
+Read the eligible members of Microsoft Entra roles
+Read and configure all properties of Microsoft Entra cloud provisioning service
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
+Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect
+Manage all aspects of Entra Network Access
+Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Read basic properties of Microsoft Entra roles
+Read all members of Microsoft Entra roles
+Create devices (enroll in Microsoft Entra ID)
+Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+Enable devices in Microsoft Entra ID
+Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners
+Perform all actions in Microsoft Entra Connect
+Update Microsoft Entra B2B direct connect settings of the default cross-tenant access policy
+Manage admin consent request policies in Microsoft Entra ID
+Disable devices in Microsoft Entra ID
+Read and configure federation settings
+Manage all aspects of Microsoft Entra Connect
+Update Microsoft Entra groups to be written back to on-premises
+Read all aspects of Microsoft Entra Connect
+Read all aspects of Microsoft Entra cloud provisioning service
+Update Microsoft Entra B2B collaboration settings of cross-tenant access policy
+Read user's membership of a Microsoft Entra role
+Enable pass-through authentication for Microsoft Entra Connect
+Read all aspects of Microsoft Entra B2B collaboration settings
+Update Microsoft Entra B2B collaboration settings
+Read all aspects of Microsoft Entra B2B direct connect settings
+Update Microsoft Entra B2B direct connect settings
+Read all aspects of Microsoft Entra groups
+Update Microsoft Entra groups
+Read all aspects of Microsoft Entra roles
+Update Microsoft Entra roles
+Read all aspects of Microsoft Entra Network Access
+Update Microsoft Entra Network Access
+Read all aspects of Microsoft Entra PHS
+Update Microsoft Entra PHS
+Read all aspects of Microsoft Entra SSO
+Update Microsoft Entra SSO
+Read all aspects of Microsoft Entra federation settings
+Update Microsoft Entra federation settings
+Read all aspects of Microsoft Entra admin consent request policies
+Update Microsoft Entra admin consent request policies
+Read all aspects of Microsoft Entra devices
+Update Microsoft Entra devices
+Read all aspects of Microsoft Entra device settings
+Update Microsoft Entra device settings

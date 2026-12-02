@@ -1,0 +1,3 @@
+Read Office 365 usage reports
+Read Adoption Score
+Read basic organization profile information

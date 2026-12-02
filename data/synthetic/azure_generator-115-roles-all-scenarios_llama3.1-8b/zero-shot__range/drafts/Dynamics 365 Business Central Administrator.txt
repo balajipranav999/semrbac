@@ -1,0 +1,17 @@
+Create and manage users and their roles.
+Assign and manage permissions for users and roles.
+Configure and manage company settings.
+Create and manage business units.
+Manage and assign licenses for Dynamics 365 Business Central.
+Configure and manage security roles.
+Create and manage data encryption policies.
+Manage and monitor system logs.
+Configure and manage data backup and recovery.
+Create and manage custom pages and extensions.
+Manage and assign access to company data.
+Configure and manage user authentication methods.
+Create and manage workflows and business processes.
+Manage and assign access to system settings.
+Configure and manage data retention policies.
+Create and manage custom reports and dashboards.
+Manage and assign access to company settings.

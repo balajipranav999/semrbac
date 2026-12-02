@@ -1,0 +1,14 @@
+Create and manage topics
+Read and update topic properties
+Create and manage knowledge
+Read and update knowledge properties
+Organize topics into categories
+Promote topics to featured or recommended status
+Delete topics and knowledge
+Create and manage topic tags and categories
+Read and update topic and knowledge permissions
+View and manage knowledge analytics and metrics
+Create and manage knowledge workflows and approval processes
+Assign and manage topic and knowledge owners
+Read and update topic and knowledge metadata
+Export and import topic and knowledge content

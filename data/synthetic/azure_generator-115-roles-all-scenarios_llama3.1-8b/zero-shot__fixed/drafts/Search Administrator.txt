@@ -1,0 +1,10 @@
+Create new Microsoft Search settings.
+Edit existing Microsoft Search settings.
+Delete Microsoft Search settings.
+View all Microsoft Search settings.
+Assign Microsoft Search settings to users or groups.
+Reassign Microsoft Search settings to different users or groups.
+View Microsoft Search settings assigned to users or groups.
+Export Microsoft Search settings for auditing or backup.
+Import Microsoft Search settings from a backup or export.
+Reset Microsoft Search settings to their default values.

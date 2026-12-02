@@ -1,0 +1,17 @@
+Create new app registrations
+View and edit existing app registrations
+Delete app registrations
+Manage app registration permissions
+Create new enterprise apps
+View and edit existing enterprise apps
+Delete enterprise apps
+Assign users to enterprise apps
+Unassign users from enterprise apps
+View app registration details
+View enterprise app details
+Export app registration data
+Export enterprise app data
+View app registration history
+View enterprise app history
+Configure app registration settings
+Configure enterprise app settings

@@ -1,0 +1,6 @@
+View Teams communication logs
+Troubleshoot Teams connectivity issues
+Reset Teams user passwords
+Configure Teams basic settings
+Monitor Teams service health
+Access Teams support resources

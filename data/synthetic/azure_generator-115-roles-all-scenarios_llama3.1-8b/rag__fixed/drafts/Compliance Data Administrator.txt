@@ -1,0 +1,10 @@
+Manage all aspects of Office 365 Compliance Manager
+Create and manage compliance content
+Update basic properties of all resources in the Security and Compliance centers
+Read all properties of sensitivity labels in the Security and Compliance centers
+Create and delete all resources in the Microsoft 365 Security and Compliance Center
+Create tenant governance policy templates
+Create application policies
+Create resource policy definitions
+Manage all aspects of Azure Information Protection
+Create and manage policies that govern external access

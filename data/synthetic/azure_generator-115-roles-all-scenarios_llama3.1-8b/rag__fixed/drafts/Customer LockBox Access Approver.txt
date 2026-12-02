@@ -1,0 +1,10 @@
+View Microsoft support requests to access customer organizational data.
+View details of customer organizational data in Microsoft 365.
+Approve or reject Microsoft support requests to access customer organizational data.
+View customer organizational data in Microsoft 365 admin center.
+View details of consent requests for applications registered with Microsoft Entra ID.
+View Microsoft 365 Organizational Messages.
+View eligible members of Microsoft Entra roles.
+View access reviews for membership in Security and Microsoft 365 groups.
+View details of Microsoft Teams.
+Update Customer Lockbox requests for Microsoft Entra resources.

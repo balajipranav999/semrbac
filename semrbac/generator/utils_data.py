@@ -75,6 +75,37 @@ def load_role_map(path):
         return json.load(f)
 
 
+UA_USER_COLUMNS = ("userprincipalname", "user", "user_id", "user id", "username", "user name")
+UA_ROLE_COLUMNS = ("directoryroles", "roles", "role", "role name", "role_name")
+
+
+def load_user_assignments(path):
+    """User-assignment file -> {user: [roles]}, in file order, without duplicates.
+
+    Accepted layouts (column names case-insensitive):
+      long   user, roles     roles comma-separated in one cell (Azure_User_Assignment.csv,
+                             UserPrincipalName/DirectoryRoles) or one row per user-role pair
+      wide   user, <role>... a 0/1 matrix with one column per role (ua_matrix.csv)
+    """
+    df = pd.read_csv(path)
+    user_col = _column(df, UA_USER_COLUMNS, 0)
+    others = [c for c in df.columns if c != user_col]
+    if len(others) > 1 and all(pd.to_numeric(df[c], errors="coerce").fillna(-1).isin([0, 1]).all() for c in others):
+        return {str(u).strip(): [str(r).strip() for r in others if int(row[r]) == 1]
+                for u, (_, row) in zip(df[user_col], df[others].iterrows())}
+    role_col = _column(df, UA_ROLE_COLUMNS, -1)
+    assignments = {}
+    for user, cell in zip(df[user_col], df[role_col]):
+        roles = assignments.setdefault(str(user).strip(), [])
+        if pd.isna(cell):
+            continue
+        for role in str(cell).replace('"', "").split(","):
+            role = role.strip()
+            if role and role.lower() not in ("nan", "none") and role not in roles:
+                roles.append(role)
+    return assignments
+
+
 def save_json(path, obj):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:

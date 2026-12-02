@@ -1,0 +1,13 @@
+Read all properties of Microsoft Teams
+Manage meetings including meeting policies, configurations, and conference bridges
+Read all aspects of Entra Network Access
+Read standard properties of external user profiles in the extended directory for Teams
+Update basic properties of external user profiles in the extended directory for Teams
+Read reports of attack simulation, responses, and associated training
+Read all aspects of Microsoft 365 Organizational Messages
+Manage all authoring aspects of Microsoft 365 Organizational Messages
+Approve or reject new organizational messages for delivery in the Microsoft 365 admin center
+Read the direct reports for users
+Read aspects of Microsoft Graph Data Connect
+Read all aspects of Microsoft Viva Pulse
+Read basic organization profile information

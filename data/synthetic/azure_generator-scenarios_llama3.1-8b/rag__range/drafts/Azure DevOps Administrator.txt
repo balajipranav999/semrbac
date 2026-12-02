@@ -1,9 +1,0 @@
-Read and configure Azure DevOps
-Manage all aspects of Azure Information Protection
-Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
-Create and manage Azure support tickets
-Read and configure custom policies in Azure Active Directory B2C
-Read and configure all properties of Microsoft Entra cloud provisioning service.
-Create resource policy definitions.
-Manage all aspects of authorization policy
-Manage all aspects of Microsoft Power Automate

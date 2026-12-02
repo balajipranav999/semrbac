@@ -1,0 +1,6 @@
+Create and manage Microsoft 365 Insights app settings
+View and export Microsoft 365 Insights app reports
+Configure data retention and deletion policies for Microsoft 365 Insights
+Manage user access and permissions to Microsoft 365 Insights
+View and configure Microsoft 365 Insights app dashboards
+Create and manage custom views and filters in Microsoft 365 Insights

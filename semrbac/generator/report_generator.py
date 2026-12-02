@@ -152,6 +152,7 @@ class ReportGenerator:
         pdf.metric_cell("Alignment score:", summary.get("avg_alignment_score", 0))
         pdf.metric_cell("Precision:", summary.get("avg_precision", 0), is_percent=True)
         pdf.metric_cell("Recall:", summary.get("avg_recall", 0), is_percent=True)
+        pdf.metric_cell("Match F1 (similarity >= threshold):", summary.get("avg_match_f1", 0))
         pdf.ln(5)
         pdf.section_title("Over all roles")
         pdf.metric_cell("Keyword Jaccard:", corpus.get("keyword_jaccard", 0))

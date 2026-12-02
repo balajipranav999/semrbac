@@ -1,0 +1,19 @@
+View service health information in the Microsoft 365 admin center.
+View service health information in Azure.
+Create new support tickets for services.
+View details of existing support tickets.
+View the policies associated with service principals.
+View the owners of service principals.
+View the group memberships of service principals.
+View the services purchased in the Microsoft 365 admin center.
+View the members of administrative units.
+View the lifecycle information of users.
+View the basic properties of service principals.
+View the service principal role assignments.
+View the basic properties of subscriptions.
+View the owned objects of service principals.
+View the service endpoints of groups.
+View the sponsors of applications.
+View the owners of policies.
+View the role assignments assigned to service principals.
+View the lifecycle information of agent users.

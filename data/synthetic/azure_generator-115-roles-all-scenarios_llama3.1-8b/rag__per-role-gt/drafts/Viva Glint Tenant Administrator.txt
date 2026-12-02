@@ -1,0 +1,7 @@
+Read all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Read all aspects of Microsoft Viva Pulse
+Read all aspects of Microsoft Viva Goals
+Create and manage all settings for Microsoft 365 Copilot
+Read and configure Service Health in the Microsoft 365 admin center
+Read all aspects of Viva Insights

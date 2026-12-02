@@ -1,0 +1,19 @@
+Enable devices in Microsoft Entra ID
+Disable devices in Microsoft Entra ID
+Create devices (enroll in Microsoft Entra ID)
+Delete devices from Microsoft Entra ID
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
+Read all resources in Microsoft Entra ID Protection
+Create policies in Microsoft Entra ID
+Delete policies in Microsoft Entra ID
+Read all properties of consent requests for applications registered with Microsoft Entra ID
+Manage admin consent request policies in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Read the eligible members of Microsoft Entra roles
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Read all aspects of Entra Permissions Management
+Manage all aspects of Entra Network Access
+Manage all aspects of Entra Permissions Management
+Update all resources in Microsoft Entra ID Protection

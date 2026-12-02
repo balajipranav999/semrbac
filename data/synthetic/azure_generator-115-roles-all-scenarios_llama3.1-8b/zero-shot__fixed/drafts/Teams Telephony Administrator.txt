@@ -1,0 +1,10 @@
+Manage voice policies for Teams users.
+Configure call queues and call queue settings.
+Assign and manage phone numbers for Teams users.
+Create and manage voice routes for Teams users.
+Configure and manage call analytics for Teams users.
+Troubleshoot and resolve communication issues for Teams users.
+Manage and assign Teams phone numbers to users or teams.
+Configure and manage call forwarding settings for Teams users.
+Assign and manage Teams phone numbers for auto-attendants.
+Configure and manage call recording settings for Teams users.

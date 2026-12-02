@@ -1,0 +1,3 @@
+Create Lifecycle Workflows in Microsoft Entra ID
+Update properties on existing Lifecycle Workflows in Microsoft Entra ID
+Delete Lifecycle Workflows in Microsoft Entra ID

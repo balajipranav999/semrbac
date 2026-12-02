@@ -1,0 +1,10 @@
+Manage voice including calling policies and phone number inventory and assignment
+Read all properties of Microsoft Teams
+Manage meetings including meeting policies, configurations, and conference bridges
+Manage all resources in Teams
+Manage voice and telephony features
+Read all settings for Microsoft 365 Copilot
+Read all aspects of Microsoft Viva Goals
+Create and manage Microsoft 365 service requests
+Read and configure Service Health in the Microsoft 365 admin center
+Manage all aspects of Skype for Business Online

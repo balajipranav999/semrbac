@@ -1,0 +1,10 @@
+Read security information in Microsoft Entra ID
+View security reports in Microsoft Entra ID
+Read security information in Office 365
+View security reports in Office 365
+Read security policies in Microsoft Entra ID
+View security policy assignments in Office 365
+Read security alerts in Microsoft Entra ID
+View security alert history in Office 365
+Read security configuration in Microsoft Entra ID
+View security configuration reports in Office 365

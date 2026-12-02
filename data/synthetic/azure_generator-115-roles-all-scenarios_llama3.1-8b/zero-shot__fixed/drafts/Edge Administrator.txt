@@ -1,0 +1,10 @@
+Manage Edge browser settings.
+Configure Edge browser extensions.
+Install new Edge browser extensions.
+Uninstall Edge browser extensions.
+Update Edge browser to a new version.
+Configure Edge browser policies.
+Manage Edge browser user profiles.
+Reset Edge browser to default settings.
+Configure Edge browser security settings.
+Monitor Edge browser performance metrics.

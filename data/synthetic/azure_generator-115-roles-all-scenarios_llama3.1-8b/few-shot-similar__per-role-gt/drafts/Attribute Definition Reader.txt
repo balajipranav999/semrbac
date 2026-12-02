@@ -1,0 +1,2 @@
+Read custom security attribute definitions
+View attribute set definitions

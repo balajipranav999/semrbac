@@ -1,0 +1,4 @@
+Access and manage Desktop Analytics tools
+View and configure Desktop management settings
+Create and manage Desktop management policies
+Monitor and troubleshoot Desktop management services

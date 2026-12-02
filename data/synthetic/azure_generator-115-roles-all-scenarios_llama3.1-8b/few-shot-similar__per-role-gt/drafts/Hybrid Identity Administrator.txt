@@ -1,0 +1,44 @@
+Manage Active Directory to Microsoft Entra cloud provisioning
+Configure Microsoft Entra Connect
+Configure pass-through authentication (PTA)
+Configure password hash synchronization (PHS)
+Configure seamless single sign-on (seamless SSO)
+Configure federation settings
+View Microsoft Entra Connect configuration
+View pass-through authentication (PTA) configuration
+View password hash synchronization (PHS) configuration
+View seamless single sign-on (seamless SSO) configuration
+View federation settings configuration
+Read Microsoft Entra Connect health reports
+Manage Microsoft Entra Connect configuration (excluding health)
+Configure Microsoft Entra Connect authentication methods
+Configure Microsoft Entra Connect authorization methods
+Configure Microsoft Entra Connect user provisioning
+Configure Microsoft Entra Connect group provisioning
+Configure Microsoft Entra Connect application provisioning
+Configure Microsoft Entra Connect service provisioning
+Configure Microsoft Entra Connect resource access
+Configure Microsoft Entra Connect conditional access
+Configure Microsoft Entra Connect access reviews
+Configure Microsoft Entra Connect access packages
+Configure Microsoft Entra Connect access policies
+Configure Microsoft Entra Connect access controls
+Configure Microsoft Entra Connect access monitoring
+Configure Microsoft Entra Connect access reporting
+Configure Microsoft Entra Connect access analytics
+Configure Microsoft Entra Connect access insights
+Configure Microsoft Entra Connect access recommendations
+Configure Microsoft Entra Connect access settings
+Configure Microsoft Entra Connect access rules
+Configure Microsoft Entra Connect access exceptions
+Configure Microsoft Entra Connect access overrides
+Configure Microsoft Entra Connect access customizations
+Configure Microsoft Entra Connect access integrations
+Configure Microsoft Entra Connect access APIs
+Configure Microsoft Entra Connect access SDKs
+Configure Microsoft Entra Connect access libraries
+Configure Microsoft Entra Connect access frameworks
+Configure Microsoft Entra Connect access tools
+Configure Microsoft Entra Connect access consoles
+Configure Microsoft Entra Connect access dashboards
+Configure Microsoft Entra Connect access reports

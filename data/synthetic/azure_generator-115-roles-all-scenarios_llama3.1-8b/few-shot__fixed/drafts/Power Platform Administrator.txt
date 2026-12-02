@@ -1,0 +1,10 @@
+Create and manage all aspects of Microsoft Dynamics 365
+Create and manage all aspects of Power Apps
+Create and manage all aspects of Power Automate
+Read and configure all settings for Microsoft Dynamics 365
+Read and configure all settings for Power Apps
+Read and configure all settings for Power Automate
+Create and manage custom entities in Microsoft Dynamics 365
+Create and manage custom connectors in Power Automate
+Read and manage all data in Microsoft Dynamics 365
+Read and manage all data in Power Apps and Power Automate

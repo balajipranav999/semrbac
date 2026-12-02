@@ -1,0 +1,1 @@
+Perform all actions in Microsoft Entra Connect.

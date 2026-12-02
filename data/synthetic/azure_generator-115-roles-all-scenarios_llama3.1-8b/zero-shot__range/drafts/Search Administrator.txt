@@ -1,0 +1,18 @@
+Create and manage search indexes
+Configure search query rules
+Set up search result sources
+Manage search query keywords
+Define search query filters
+Configure search result ranking
+Set up search query synonyms
+Manage search query language
+Configure search result formatting
+Create and manage search scopes
+Set up search query diagnostics
+Configure search result throttling
+Manage search query logging
+Create and manage search query policies
+Set up search result caching
+Configure search query authentication
+Manage search query permissions
+Create and manage search query alerts

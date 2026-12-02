@@ -1,0 +1,13 @@
+Configure knowledge topics and categories
+Create and manage learning paths and courses
+Update basic properties on knowledge assets
+Create and manage knowledge assets, including documents and videos
+Configure and manage intelligent search and filtering
+Update and manage knowledge taxonomy and metadata
+Create and manage knowledge communities and forums
+Configure and manage knowledge analytics and reporting
+Update and manage knowledge workflows and approval processes
+Create and manage knowledge templates and blueprints
+Configure and manage knowledge permissions and access control
+Update and manage knowledge content and assets
+Configure and manage knowledge integrations with other systems

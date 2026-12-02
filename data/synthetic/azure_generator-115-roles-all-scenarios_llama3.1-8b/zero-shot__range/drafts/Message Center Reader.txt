@@ -1,0 +1,18 @@
+Read messages in Office 365 Message Center.
+View updates in Office 365 Message Center.
+Filter messages by organization in Office 365 Message Center.
+Filter updates by organization in Office 365 Message Center.
+Search messages in Office 365 Message Center.
+Search updates in Office 365 Message Center.
+View message details in Office 365 Message Center.
+View update details in Office 365 Message Center.
+View message history in Office 365 Message Center.
+View update history in Office 365 Message Center.
+View organization's message center settings.
+View organization's update settings.
+View organization's message center notifications.
+View organization's update notifications.
+View organization's message center alerts.
+View organization's update alerts.
+View organization's message center reports.
+View organization's update reports.

@@ -1,0 +1,10 @@
+Create new IoT device templates
+Create new IoT devices from existing templates
+Update IoT device template owners
+Create and manage Certificate Authorities for IoT device trust and authentication
+Delete IoT device templates
+Read IoT device template links
+Read IoT device template owners
+Delete Certificate Authorities for IoT devices
+Update IoT device certificate credentials
+Create and manage IoT devices

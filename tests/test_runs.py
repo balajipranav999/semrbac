@@ -28,7 +28,7 @@ def test_one_config_file_per_component():
 def test_paper_runs_are_listed():
     assert len(miner_config.RUNS) == 10
     assert list(baselines_config.RUNS) == ["llm", "llm_with_upa"]
-    assert list(annotate.RUNS) == ["azure", "aws", "quickstart_aws_tfidf"]
+    assert list(annotate.RUNS) == ["azure", "aws", "azure_eval", "aws_eval", "quickstart_aws_tfidf"]
     for module in COMPONENTS.values():
         assert module.DEFAULT_RUN in module.RUNS
 

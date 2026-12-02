@@ -1,0 +1,18 @@
+View product licenses assigned to users.
+View product licenses assigned to groups.
+Assign product licenses to users.
+Assign product licenses to groups.
+Revoke product licenses from users.
+Revoke product licenses from groups.
+Update product license details for users.
+Update product license details for groups.
+Delete product licenses assigned to users.
+Delete product licenses assigned to groups.
+View user license history.
+View group license history.
+Assign product licenses to multiple users at once.
+Assign product licenses to multiple groups at once.
+Revoke product licenses from multiple users at once.
+Revoke product licenses from multiple groups at once.
+Export product license assignments for users.
+Export product license assignments for groups.

@@ -1,0 +1,12 @@
+Create trust framework policies in the Identity Experience Framework (IEF)
+Manage all aspects of federated authentication
+Create policies in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Manage all aspects of authorization policy
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Create and manage policies that govern external access
+Create and manage trust framework policies in the Identity Experience Framework (IEF)
+Create and manage Exchange Online protection policy in Microsoft 365 Backup
+Create and manage SharePoint protection policy in Microsoft 365 Backup
+Create and manage policies in Microsoft Entra ID
+Manage admin consent request policies in Microsoft Entra ID

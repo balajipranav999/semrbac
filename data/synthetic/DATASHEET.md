@@ -4,7 +4,7 @@ Follows *Datasheets for Datasets* (Gebru et al., 2021).
 
 ## Motivation
 
-- **Purpose.** To publish the output of the role generator (`semrbac/generator/`) and its scores against a real catalogue, so the numbers can be checked without running an LLM. It is also usable data for people who need a realistic role catalogue but have no production tenant.
+- **Purpose.** To publish the output of the RBAC generator (`semrbac/generator/`: the PA generator and the UA generator) and its scores against real data, so the numbers can be checked without running an LLM. It is also usable data for people who need a realistic role catalogue and synthetic users but have no production tenant.
 - **Creators.** The SemRBAC team (see `CITATION.cff`), using the generator in this repository.
 
 ## Composition
@@ -13,10 +13,10 @@ One folder per run, named `<dataset>_<method>_<model>`. Each folder has a run ca
 
 | Folder | Content | LLM |
 |---|---|---|
-| [azure_generator-scenarios_llama3.1-8b/](azure_generator-scenarios_llama3.1-8b/) | The role generator on the first 30 Azure roles (alphabetical), knowledge base = Entra action catalogue: few-shot, rag and rag-few-shot, 5-20 permissions per role (3 sub-folders) | `llama3.1:8b` (Ollama) |
+| [azure_generator-115-roles-all-scenarios_llama3.1-8b/](azure_generator-115-roles-all-scenarios_llama3.1-8b/README.md) | All 115 Azure roles, knowledge base = Entra action catalogue. PA generator: every strategy x the fixed, range and per-role-gt count rules, plus few-shot examples chosen by similar descriptions (`-similar`) or drawn without a seed (`-noseed`), 20 sub-folders; each is a role map for the UA generator (`run_ua_scenarios.py`) | `llama3.1:8b` (Ollama) |
 | [azure_baselines_llama3.1-8b/](azure_baselines_llama3.1-8b/) | The two LLM baselines (`semrbac/baselines/`): all 571 Azure permissions grouped into roles by the LLM, without and with the users' permission sets (UPA), with every prompt and answer. They give the "Baseline: LLM / LLM-with-UPA" row of the results. | `llama3.1:8b` (Ollama) |
 
-Files in each generator run folder (in `azure_generator-scenarios_llama3.1-8b/`, one level down per scenario):
+Files in each PA scenario folder:
 
 | File | Content |
 |---|---|
@@ -32,7 +32,7 @@ The output of the original generator (before this release) is kept with its code
 
 ## Collection process
 
-- All runs were made with the current code from `data/azure/` on one CPU-only machine (Ollama, `llama3.1:8b`, seed 42; generator temperature 0.1, baselines 0.0). Prompts contain only public role names, permission names and descriptions, and anonymous user permission sets, so no personal data is involved. The generator runs do not use the ground truth: the number of permissions per role is a range (5-20). Paths inside the JSON files are relative to the repository root.
+- All runs were made with the current code from `data/azure/` on one CPU-only machine (Ollama, `llama3.1:8b`, seed 42; generator temperature 0.1, baselines 0.0). Prompts contain only public role names, permission names and descriptions, and anonymous user permission sets, so no personal data is involved. Synthetic users are named `User_1`, `User_2`, ...; the real assignments are used only to choose how many users to make and to score the synthetic ones. The PA generator runs do not use the ground truth, except the `per-role-gt` scenarios, which are told the real number of permissions of each role. Paths inside the JSON files are relative to the repository root.
 - LLM answers can differ between machines and Ollama versions even with a fixed seed. The numbers are computed from the saved answers: `python -m semrbac.baselines --run <llm or llm_with_upa> --saved-answers <its folder here>` scores the baselines from them without a model, and the generator scenarios can be re-validated from their role maps.
 
 ## Preprocessing

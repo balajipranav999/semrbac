@@ -1,0 +1,7 @@
+View reports and dashboards in the Insights app
+View analytics reports of content understanding in the Microsoft 365 admin center
+Read Office 365 usage reports
+Run and manage queries in Viva Insights
+Read all aspects of organizational data in Microsoft 365
+Read tenant-level aggregated Office 365 usage reports
+Read all aspects of Viva Insights

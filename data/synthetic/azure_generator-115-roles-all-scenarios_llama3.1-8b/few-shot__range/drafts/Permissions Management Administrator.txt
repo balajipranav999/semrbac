@@ -1,0 +1,16 @@
+Create and manage permission policies
+Read and write basic properties on permission settings
+Read and write basic properties on permission setting templates
+Create and manage permission scopes
+Assign and manage permissions to users and groups
+Read and write basic properties on permission scopes
+Create and manage permission assignments
+Read and write basic properties on permission assignments
+Update basic policies for permissions
+Manage all aspects of permission management settings
+Read and write advanced properties on permission settings
+Create and manage permission templates
+Read and write basic properties on permission templates
+Assign and manage permissions to permission scopes
+Create and manage permission requests
+Read and write basic properties on permission requests

@@ -1,0 +1,2 @@
+Manage all aspects of Teams-certified devices including configuration policies
+Read all properties of Microsoft Teams

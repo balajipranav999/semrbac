@@ -1,0 +1,12 @@
+Read all resources in Microsoft Entra ID Protection
+Read Office 365 usage reports
+Read all properties of consent requests for applications registered with Microsoft Entra ID
+Read the eligible members of Microsoft Entra roles
+Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+Read security messages in Message Center in the Microsoft 365 admin center
+Read standard properties in Microsoft 365 Security and Compliance Center
+Read all properties of admin consent request policies in Microsoft Entra ID
+Read custom security attribute values for Microsoft Entra managed identities
+Read basic properties of Microsoft Entra roles
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups.

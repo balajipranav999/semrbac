@@ -1,0 +1,10 @@
+Manage all aspects of Office 365 billing
+Read all resources of Office 365 billing
+Buy and manage subscriptions and delete subscriptions
+Update payment information for Office 365 subscriptions
+Read purchase services in Microsoft 365 admin center
+Update notes of applications
+Update job information of users
+Update basic properties of a multi-tenant organization
+Manage all aspects of Volume Licensing Service Center
+Update lifecycle information of agent users

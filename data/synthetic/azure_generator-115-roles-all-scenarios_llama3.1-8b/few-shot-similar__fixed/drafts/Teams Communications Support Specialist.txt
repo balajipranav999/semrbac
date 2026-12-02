@@ -1,0 +1,10 @@
+Read and configure Teams settings
+View and manage Teams user accounts
+Troubleshoot Teams connectivity issues
+Read and configure Microsoft 365 service health
+View and manage Teams meeting settings
+Read and configure Teams audio and video settings
+View and manage Teams chat settings
+Read and configure Teams presence settings
+View and manage Teams user permissions
+Read and configure Teams service health

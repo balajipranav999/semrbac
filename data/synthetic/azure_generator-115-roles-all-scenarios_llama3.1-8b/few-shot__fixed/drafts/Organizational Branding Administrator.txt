@@ -1,0 +1,10 @@
+Manage organizational branding settings
+Create and edit organizational branding templates
+Assign organizational branding templates to users and groups
+View and manage organizational branding template versions
+Upload and manage organizational branding assets (e.g. logos, images)
+Configure organizational branding settings for specific user groups
+Manage organizational branding permissions for other users and groups
+View and manage organizational branding audit logs
+Create and manage organizational branding reports
+Configure organizational branding settings for specific applications

@@ -1,0 +1,13 @@
+Create and manage security events
+Read all aspects of Entra Permissions Management
+Manage all aspects of the Security and Compliance centers
+Create Security groups, excluding role-assignable groups. Creator is added as the first owner
+Create and manage policies that govern external access
+Manage all aspects of authorization policy
+Manage all aspects of Azure Advanced Threat Protection
+Create and manage custom authentication extensions for onPasswordUpdate events
+Update basic properties of all resources in the Security and Compliance centers
+Read standard properties of all resources in the Security and Compliance centers
+Create and manage attack payloads in Attack Simulator
+Add security question authentication methods for users
+Manage all aspects of strong authentication properties of an organization

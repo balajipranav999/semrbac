@@ -2,26 +2,61 @@
 
 All numbers come from the code in this repository, run on the Azure data on one CPU-only machine with `llama3.1:8b` (Ollama, seed 42). The generated files are in [data/synthetic/](../data/synthetic/DATASHEET.md), so every number can be checked without running a model.
 
-## Role generator
+## RBAC generator
 
-30 Azure roles (the first 30 of `Azure_Roles_Description.csv`), 5 to 20 permissions per role, generated and validated by [run_scenarios.py](../semrbac/generator/run_scenarios.py) with the same code as `main.py` and the web UI. The knowledge base is the catalogue of 917 Microsoft Entra actions (descriptions only, no role data); RAG shows the 25 closest entries. Files and settings: [data/synthetic/azure_generator-scenarios_llama3.1-8b/](../data/synthetic/azure_generator-scenarios_llama3.1-8b/README.md).
+Two generators of synthetic RBAC data:
 
-| Strategy | Alignment | Match F1 | Precision | Recall | Generated per role |
-|---|---|---|---|---|---|
-| few-shot | 0.5824 | 0.1295 | 57.0% | 84.3% | 9.50 |
-| rag | 0.7142 | 0.2093 | 51.4% | 84.9% | 10.63 |
-| rag-few-shot | 0.7284 | **0.2399** | 54.1% | 86.0% | 9.63 |
+- the **PA generator** (role-permission assignment): a language model writes the permissions of each role from its description;
+- the **UA generator** (user-role assignment): synthetic users are given the roles, and their permissions follow (UPA = UA x PA).
 
-Real roles have 11.4 permissions on average.
+### PA generator (role-permission): every scenario on all 115 roles
 
-- Alignment is the mean similarity of the one-to-one matched pairs. Match F1 counts only pairs with similarity at least 0.7, so it penalises both missing and extra permissions. Precision and recall only count pairs.
-- **Precision versus the earlier ~100%.** Precision here is matched pairs / generated permissions, and it has no similarity cut-off, so it only measures list lengths.
-  - The earlier runs told the model the real number of permissions of each role (count rule `per-role-gt`). De-duplication only removes permissions, so a list was never longer than the real one, and precision was 100% by construction.
-  - These runs ask for 5-20 permissions and do not read the ground truth. 16 of the 30 roles have fewer than 5 real permissions (1.9 on average) but get about 9 generated, so their precision is about 20%. On the 14 roles with 5 or more real permissions, precision is 90-93%, and it is 100% wherever the list is not longer than the real one.
-  - Match precision (pairs with similarity at least 0.7) is the measure of correctness.
-- The knowledge base raises alignment from 0.58 (few-shot) to 0.71-0.73. It shares wording with the real catalogue (563 of 571 real descriptions appear in it) but says nothing about which action belongs to which role. RAG + few-shot has the best alignment and match F1.
-- "Generated per role" is counted after de-duplication into the shared namespace.
-- Other count rules (`per-role-gt`, `auto`, `fixed`) and all 115 roles: `run_scenarios.py` (see below).
+A PA scenario is one prompting strategy x one count rule: 20 scenarios, each run on all 115 Azure roles and compared with their real permissions. Files: [data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/](../data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/README.md).
+
+- **Strategies.** `zero-shot`: the role name and description only. `few-shot`: plus two example roles with a few of their permissions (never the role being generated). `rag`: plus the closest entries of a knowledge base of Microsoft Entra action descriptions (no role data). `rag-few-shot`: both. The example roles are drawn at random by default; `-similar`: the roles whose descriptions are closest in meaning; `-noseed`: drawn at random without a fixed seed, as in the original study.
+- **Count rules.** `fixed`: 10 permissions per role. `range`: 5 to 20. `per-role-gt`: the real number of permissions of each role. Only `per-role-gt` reads the ground truth, so it is a reference setting, not a fair generation setting.
+
+| Count rule | Strategy | Alignment | Match F1 | Precision | Recall | Generated per role | Keyword Jaccard | JS divergence |
+|---|---|---|---|---|---|---|---|---|
+| per-role-gt (reads the ground truth) | zero-shot | 0.4665 | 0.1803 | 100% | 80.9% | 8.35 | 0.2346 | 0.2717 |
+| | few-shot | 0.4961 | 0.2166 | 100% | 79.7% | 7.55 | 0.3158 | 0.2232 |
+| | few-shot-noseed | 0.4998 | 0.2046 | 100% | 77.1% | 6.83 | 0.2658 | 0.2341 |
+| | few-shot-similar | 0.5196 | 0.2274 | 100% | 78.1% | 6.87 | 0.3514 | 0.2064 |
+| | rag | 0.5577 | 0.3112 | 100% | 87.5% | 8.90 | 0.4706 | 0.1213 |
+| | rag-few-shot | 0.5811 | 0.3388 | 100% | 85.9% | 8.31 | 0.4925 | 0.1081 |
+| | rag-few-shot-noseed | 0.5814 | 0.3247 | 100% | 85.8% | 8.59 | 0.4925 | 0.1106 |
+| | rag-few-shot-similar | **0.6027** | **0.3637** | 100% | 86.4% | 8.68 | **0.5385** | **0.0957** |
+| range (5-20) | zero-shot | 0.4747 | 0.0870 | 52.6% | 84.9% | 12.81 | 0.2500 | 0.2968 |
+| | few-shot | 0.5056 | 0.1135 | 58.6% | 83.5% | 10.70 | 0.2987 | 0.2434 |
+| | few-shot-similar | 0.5591 | 0.1472 | 56.3% | 83.4% | 10.93 | 0.3514 | 0.2260 |
+| | rag | 0.6260 | 0.1924 | 57.5% | 84.4% | 11.03 | 0.4706 | 0.1163 |
+| | rag-few-shot | 0.6439 | 0.2130 | 60.9% | 84.0% | 9.90 | 0.4706 | 0.1101 |
+| | rag-few-shot-similar | **0.6659** | **0.2513** | 62.3% | 82.2% | 9.43 | **0.5385** | **0.0965** |
+| fixed (10) | zero-shot | 0.4722 | 0.0985 | 67.7% | 77.8% | 7.47 | 0.2658 | 0.2911 |
+| | few-shot | 0.5121 | 0.1232 | 67.1% | 79.7% | 7.87 | 0.2821 | 0.2340 |
+| | few-shot-similar | 0.5442 | 0.1539 | 66.2% | 79.0% | 7.77 | 0.3158 | 0.2167 |
+| | rag | 0.6254 | 0.1933 | 63.2% | 81.4% | 8.65 | 0.5385 | 0.1087 |
+| | rag-few-shot | 0.6547 | 0.2213 | 62.5% | 82.3% | 8.82 | 0.5152 | 0.1013 |
+| | rag-few-shot-similar | **0.6619** | **0.2392** | 63.5% | 81.8% | 8.50 | **0.5625** | **0.0942** |
+
+Real roles: 13.9 permissions on average (up to 213).
+
+- **Measures.** Alignment is the mean similarity of the one-to-one matched pairs. Match F1 counts only pairs with similarity at least 0.7, so it penalises both missing and extra permissions. Precision and recall only count pairs. Keyword Jaccard is the overlap of the words used in the generated and real permissions; JS divergence compares their word distributions (lower is closer). "Generated per role" is counted after de-duplication into the shared namespace.
+- **The knowledge base matters most.** Under every count rule: rag-few-shot > rag > few-shot > zero-shot. RAG raises alignment by 0.08-0.15 and more than halves the JS divergence. The knowledge base shares wording with the real catalogue (563 of 571 real descriptions appear in it) but says nothing about which action belongs to which role.
+- **Similar examples beat random ones in every setting**: +0.007 to +0.054 alignment and +0.01 to +0.04 match F1 (rag-few-shot: 0.581 to 0.603, 0.644 to 0.666, 0.655 to 0.662). `rag-few-shot-similar` is the best setting under every count rule.
+- **The seed of the example draw does not matter.** Drawn without a seed, few-shot gives 0.500 against 0.496 and rag-few-shot 0.581 against 0.581 (match F1 within 0.014), so the results do not depend on which random example roles are shown.
+- **Count rules.** `range` and `fixed` agree within 0.011 alignment for the RAG strategies. `per-role-gt`: precision is 100% by construction (precision is matched pairs / generated permissions, with no similarity cut-off; told the real count, the model never writes a longer list). Its match F1 is highest (0.36 against 0.24-0.25 for the best setting) because the lists are short, but its alignment is lower (0.60 against 0.66-0.67).
+- **Precision without the ground truth.** 48 of the 115 roles have fewer than 5 real permissions but get at least 5 in `range`, so their precision is 26-28% (rag-few-shot, rag-few-shot-similar). On the 67 roles with 5 or more real permissions, precision is 86-87%.
+- **The hardest roles.** With the best setting (rag-few-shot-similar + range), 27 of the 115 roles have alignment below 0.5; the weakest are small or support roles (e.g. B2C IEF Policy Administrator, Directory Synchronization Accounts, SharePoint Administrator). Many real roles also hold generic permissions that their description does not suggest (read the Microsoft 365 admin center, manage service requests, read and configure service health).
+
+### UA generator (user-role): scenarios
+
+A UA scenario is one role map x one UA method. [run_ua_scenarios.py](../semrbac/generator/run_ua_scenarios.py) runs them on any PA run folder (see Reproducing).
+
+- **Role maps.** Any PA scenario above, or `ground-truth` (the real permissions of the 115 roles).
+- **Users.** 671, as many as the Azure users who hold a role, with 1 to 3 roles each.
+- **UA methods.** `random`: roles drawn uniformly (baseline). `cluster-spread` / `cluster-cohesive`: the roles are grouped by meaning, and a user's roles come from different groups / from one group. `llm`: a language model assigns the roles from their permissions.
+- **Measures.** The synthetic user-role assignment is compared with the Azure user-role assignment data (Hamming similarity, Jaccard and cosine), and the semantic role miner is run on the synthetic UPA (coverage, Jaccard to the planted roles, cohesion).
 
 ## Role miner and baselines
 
@@ -74,10 +109,16 @@ Cohesion is measured with the embedding of the same row, so compare it only with
 ## Reproducing
 
 ```bash
-# generator: the released 30-role run (about 1 hour on a 16-core CPU; resumes if interrupted)
-python semrbac/generator/run_scenarios.py --roles 30 --only few-shot__range rag__range rag-few-shot__range --out outputs/generator/scenarios
-# every strategy x count rule on all 115 roles (about 18 hours on CPU)
+# PA generator: every PA scenario on all 115 roles (about 18 hours on CPU; resumes if interrupted)
 python semrbac/generator/run_scenarios.py --out outputs/generator/scenarios
+# one PA scenario only (about 1 hour)
+python semrbac/generator/run_scenarios.py --only rag-few-shot-similar__range --out outputs/generator/scenarios
+# UA generator: every UA scenario on the released PA role maps (no PA generation needed); random and cluster methods
+python semrbac/generator/run_ua_scenarios.py --scenarios data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b --out outputs/generator/scenarios_ua --no-llm
+# the LLM UA method on chosen role maps
+python semrbac/generator/run_ua_scenarios.py --scenarios data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b --out outputs/generator/scenarios_ua --methods llm --only ground-truth rag-few-shot-similar__range
+# score saved PA role maps again (no model needed)
+python semrbac/generator/run_scenarios.py --out outputs/generator/scenarios --revalidate --only rag-few-shot-similar__range
 
 # miner: modified metric (proposed) and unmodified metric (baseline), every embedding
 PYTHONHASHSEED=0 python -m semrbac.miner --run modified_sbert modified_glove modified_fasttext modified_word2vec
@@ -93,3 +134,8 @@ python -m semrbac.baselines --run llm_with_upa --saved-answers data/synthetic/az
 ```
 
 LLM answers can differ between machines and Ollama versions even with the same seed. The non-LLM numbers, and the LLM baselines scored from the saved answers, are exact.
+
+```bash
+# annotations under the mining encoder and a second encoder (all-mpnet-base-v2)
+python -m semrbac.annotate --run azure aws azure_eval aws_eval
+```

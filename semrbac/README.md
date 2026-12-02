@@ -4,7 +4,7 @@ This folder holds all SemRBAC code. Each component is a folder with its own guid
 
 | Part | Component | Purpose | Command | Guide |
 |---|---|---|---|---|
-| Role generation | **Role generator** | A language model writes the permissions of every role; validation measures their closeness to the real ones. | `python semrbac/generator/main.py` | [generator/README.md](generator/README.md) |
+| Role generation | **RBAC generator: PA generator and UA generator** | PA generator: a language model writes the permissions of every role; PA validation measures their closeness to the real ones. UA generator: synthetic users are given the roles (UA, UPA), compared with the Azure user-role assignment data. | `python semrbac/generator/main.py` | [generator/README.md](generator/README.md) |
 | Role mining | **Semantic role miner** | Mines roles in which meaning decides the permissions that may go together and user data decides the roles that exist. Three metrics (modified, modified without coverage target, unmodified baseline), four embeddings. | `python -m semrbac.miner --run ...` | [miner/README.md](miner/README.md) |
 | Baselines | **Baselines** | LLM and LLM-with-UPA role design, scored like every other method. | `python -m semrbac.baselines --run ...` | [baselines/README.md](baselines/README.md) |
 | Role mining | **Evaluation** | Scores a set of roles. One set of metrics for the miner, its baselines and any other role set. | `python -m semrbac.evaluate --roles ...` | [evaluate/README.md](evaluate/README.md) |

@@ -1,0 +1,3 @@
+Create application registrations in Azure Active Directory
+View and manage application registration settings
+Bypass the 'Users can register applications' setting for application registrations

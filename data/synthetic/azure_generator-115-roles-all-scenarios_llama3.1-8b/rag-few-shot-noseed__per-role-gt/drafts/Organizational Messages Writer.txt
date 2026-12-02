@@ -1,0 +1,3 @@
+Write and publish organizational messages in the Microsoft 365 admin center
+Manage the authoring aspects of organizational messages in the Microsoft 365 admin center
+Review and approve new organizational messages for delivery in the Microsoft 365 admin center

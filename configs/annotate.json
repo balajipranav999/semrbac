@@ -15,6 +15,22 @@
     "ROLES_FILE": "data/aws/AWS_Role_Descriptions.csv",
     "USERS_FILE": null
   },
+  "azure_eval": {
+    "about": "As azure, under a second encoder (all-mpnet-base-v2), which no miner uses.",
+    "DATASET_NAME": "Azure",
+    "PERMISSIONS_FILE": "data/azure/Azure_Permission_Assignment.csv",
+    "ROLES_FILE": "data/azure/Azure_Roles_Description.csv",
+    "USERS_FILE": "data/azure/Azure_User_Assignment.csv",
+    "EMBEDDING_MODEL": "all-mpnet-base-v2"
+  },
+  "aws_eval": {
+    "about": "As aws, under a second encoder (all-mpnet-base-v2).",
+    "DATASET_NAME": "AWS",
+    "PERMISSIONS_FILE": "data/aws/AWS_Permission_Assignment.csv",
+    "ROLES_FILE": "data/aws/AWS_Role_Descriptions.csv",
+    "USERS_FILE": null,
+    "EMBEDDING_MODEL": "all-mpnet-base-v2"
+  },
   "quickstart_aws_tfidf": {
     "about": "Install check, runs in seconds: the AWS catalogue with TF-IDF word counts instead of Sentence-BERT, so no model is downloaded. Not a paper setting.",
     "DATASET_NAME": "AWS",

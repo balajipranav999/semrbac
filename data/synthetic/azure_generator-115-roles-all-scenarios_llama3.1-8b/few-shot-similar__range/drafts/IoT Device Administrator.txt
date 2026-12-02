@@ -1,0 +1,16 @@
+Create and manage IoT device templates
+Provision new IoT devices
+Read and configure IoT device certificates
+Update and delete existing IoT devices
+View and manage IoT device lifecycle
+Configure and manage IoT device security settings
+Create and manage IoT device groups
+Assign and manage IoT device roles
+View and manage IoT device inventory
+Monitor and troubleshoot IoT device performance
+Reset and reconfigure IoT device certificates
+Delete IoT devices permanently, which can no longer be restored
+View and manage IoT device configuration settings
+Update and manage IoT device firmware
+Assign and manage IoT device permissions
+View and manage IoT device logs and audit trails

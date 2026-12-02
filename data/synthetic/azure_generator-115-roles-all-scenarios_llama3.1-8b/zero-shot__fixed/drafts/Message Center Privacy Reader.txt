@@ -1,0 +1,10 @@
+Read security messages in Office 365 Message Center.
+Read security updates in Office 365 Message Center.
+View Message Center security message history.
+View Message Center security update history.
+Read Message Center security message details.
+Read Message Center security update details.
+Search for security messages in Office 365 Message Center.
+Search for security updates in Office 365 Message Center.
+Filter Message Center security messages by category.
+Filter Message Center security updates by category.

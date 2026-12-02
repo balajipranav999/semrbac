@@ -153,12 +153,101 @@ def test_match_f1_counts_only_close_pairs(tmp_path):
     assert far["recall"] == 1.0 and far["match_f1"] == 0.0     # paired by count, but not close enough
 
 
+def test_validation_summary(tmp_path):
+    from pipeline_validation import ValidationPipeline
+    gt = tmp_path / "gt.csv"
+    gt.write_text("role,permission,description\n"
+                  "Reader,p1,read all users\nReader,p2,read all groups\n"
+                  "Billing,p3,pay the invoices\nBilling,p4,read the invoices\n")
+    generated = tmp_path / "gen.json"
+    generated.write_text(json.dumps({"Reader": ["read all users", "launch the rockets", "pay the invoices"],
+                                     "Billing": ["pay the invoices", "read the invoices"], "Other": ["x"]}))
+    cfg = make_config(tmp_path, MATCH_THRESHOLD=0.7, GROUND_TRUTH_FILE=str(gt))
+    r = ValidationPipeline(cfg, HashEmbedder(), str(generated), str(tmp_path / "res.json"), log=lambda *_: None).run()
+    s, a = r["summary_metrics"], r["advanced_metrics"]
+    assert s["roles_compared"] == 2 and s["roles_without_ground_truth"] == 1
+    assert r["detailed_results_by_role"]["Billing"]["match_f1"] == pytest.approx(1)
+    assert 0 < s["avg_match_f1"] < 1 and s["avg_predicted_count"] == pytest.approx(2.5)
+    assert 0 < a["keyword_jaccard"] <= 1 and a["js_divergence"] >= 0
+    assert a["generated_unique_permissions"] == 4 and a["generated_total_assignments"] == 5
+
+
 def test_role_is_never_its_own_example(tmp_path):
     cfg = make_config(tmp_path, GENERATION_STRATEGY="few-shot", FEW_SHOT_ROLES=5)
     examples = {"A": ["secret-a"], "B": ["perm-b"], "C": ["perm-c"]}
     for seed in range(5):
         cfg.RANDOM_SEED = seed
         assert "secret-a" not in LLMGenerator(cfg, examples=examples).build_prompt("A", "desc")
+
+
+def test_similar_selection_picks_closest_descriptions(tmp_path):
+    examples = {"Groups Admin": ["Create groups"], "Group Reader": ["Read groups"],
+                "Billing Admin": ["Pay invoices"], "Mail Admin": ["Send mail"]}
+    descriptions = {"Groups Admin": "Create and manage all groups.", "Group Reader": "Read all groups.",
+                    "Billing Admin": "Pay invoices and manage billing.", "Mail Admin": "Send mail as any user."}
+    cfg = make_config(tmp_path, GENERATION_STRATEGY="few-shot", FEW_SHOT_ROLES=2, FEW_SHOT_SELECTION="similar")
+    generator = LLMGenerator(cfg, sbert_model=HashEmbedder(), examples=examples, role_descriptions=descriptions)
+    chosen = generator.example_roles("Groups Admin", "Create and manage all groups.")
+    assert "Groups Admin" not in chosen and chosen[0] == "Group Reader" and len(chosen) == 2
+    # the same roles in every call (no randomness), and the setting is recorded
+    assert generator.example_roles("Groups Admin", "Create and manage all groups.") == chosen
+    assert cfg.generation_settings()["FEW_SHOT_SELECTION"] == "similar"
+    with pytest.raises(ValueError, match="Sentence-BERT"):
+        LLMGenerator(cfg, examples=examples)
+
+
+def test_scenarios_include_similar_selection():
+    import run_scenarios
+    names = run_scenarios.scenarios()
+    assert len(names) == 32 and "rag-few-shot-similar__per-role-gt" in names
+    assert names[:4] == ["zero-shot__per-role-gt", "few-shot__per-role-gt", "rag__per-role-gt",
+                         "rag-few-shot__per-role-gt"]
+    cfg = run_scenarios.make_config("few-shot-similar__range", "out", 0, "llama3.1:8b")
+    assert (cfg.GENERATION_STRATEGY, cfg.FEW_SHOT_SELECTION, cfg.PERMISSION_COUNT_MODE) == ("few-shot", "similar", "range")
+    cfg = run_scenarios.make_config("rag-few-shot-noseed__per-role-gt", "out", 0, "llama3.1:8b")
+    assert (cfg.GENERATION_STRATEGY, cfg.FEW_SHOT_SELECTION) == ("rag-few-shot", "random-unseeded")
+    cfg = run_scenarios.make_config("few-shot__range", "out", 0, "llama3.1:8b")
+    assert cfg.FEW_SHOT_SELECTION == "random"
+
+
+def test_unseeded_selection_changes_between_runs(tmp_path):
+    examples = {f"Role {i}": [f"Do {i}"] for i in range(30)}
+    picks = {}
+    for selection in ("random", "random-unseeded"):
+        cfg = make_config(tmp_path, GENERATION_STRATEGY="few-shot", FEW_SHOT_ROLES=2, FEW_SHOT_SELECTION=selection)
+        picks[selection] = {tuple(LLMGenerator(cfg, examples=examples).example_roles("Role 0", "d"))
+                            for _ in range(5)}
+    assert len(picks["random"]) == 1           # seeded: the same examples in every run
+    assert len(picks["random-unseeded"]) > 1   # no seed: they change
+
+
+def test_resume_reuses_drafts_with_the_same_prompt(tmp_path, monkeypatch):
+    from pipeline_generation import GenerationPipeline
+    examples = {f"Role {i}": [f"Do {i}"] for i in range(10)}
+    roles = {f"Role {i}": f"Description {i}" for i in range(4)}
+    calls = []
+    monkeypatch.setattr(LLMGenerator, "connect", lambda self: None)
+    monkeypatch.setattr(LLMGenerator, "_call", lambda self, prompt: calls.append(prompt) or f"- P{len(calls)}")
+
+    def drafts(**overrides):
+        cfg = make_config(tmp_path, GENERATION_STRATEGY="few-shot", NUM_ROLES=0, PERMISSION_COUNT_MODE="auto",
+                          **overrides)
+        cfg.ensure_output_dirs()
+        generator = LLMGenerator(cfg, examples=examples, role_descriptions=roles)
+        return GenerationPipeline(cfg, HashEmbedder(), generator, roles, log=lambda *_: None).generate_drafts()
+
+    first = drafts()
+    prompts = list(calls)
+    from utils_data import safe_filename
+    cfg = make_config(tmp_path)
+    os.remove(os.path.join(cfg.DRAFT_PERMISSIONS_DIR, safe_filename("Role 3") + ".txt"))   # stopped in the last role
+    calls.clear()
+    resumed = drafts(RESUME_DRAFTS=True)
+    assert calls == prompts[3:]                       # only the missing role is asked again, with the same prompt
+    assert {r: resumed[r] for r in list(roles)[:3]} == {r: first[r] for r in list(roles)[:3]}
+    calls.clear()
+    drafts()                                          # without RESUME_DRAFTS every role is asked again
+    assert len(calls) == 4
 
 
 def test_platform_is_configurable(tmp_path):

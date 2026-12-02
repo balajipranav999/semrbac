@@ -1,0 +1,10 @@
+Create and manage Global Secure Internet Access policies
+Create and manage Global Secure Private Access policies
+Manage access to public endpoints
+Manage access to private endpoints
+View and edit Global Secure Internet Access settings
+View and edit Global Secure Private Access settings
+Configure global security policies for Internet Access
+Configure global security policies for Private Access
+View and manage access to all endpoints
+Monitor and troubleshoot Global Secure Internet Access and Private Access

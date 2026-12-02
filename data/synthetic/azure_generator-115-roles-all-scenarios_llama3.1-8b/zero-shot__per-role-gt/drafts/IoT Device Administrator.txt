@@ -1,0 +1,10 @@
+Create new IoT device instances
+Delete existing IoT devices
+Configure SSL/TLS certificates for IoT devices
+Update IoT device templates
+View IoT device lifecycle status
+Provision new IoT devices from templates
+Revoke access to IoT devices
+Manage IoT device certificate rotation
+View and edit IoT device configuration settings
+Assign IoT devices to device templates

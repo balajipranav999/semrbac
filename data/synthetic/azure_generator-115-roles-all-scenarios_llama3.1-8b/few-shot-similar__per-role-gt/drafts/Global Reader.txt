@@ -1,0 +1,27 @@
+Read all properties of the Microsoft 365 admin center
+Read all properties of the Azure Active Directory (AAD) portal
+Read all properties of the Azure portal
+Read all properties of the Microsoft Intune admin center
+Read all properties of the Microsoft 365 Groups admin center
+Read all properties of the Microsoft 365 Security & Compliance admin center
+Read all properties of the Microsoft 365 Teams admin center
+Read all properties of the Microsoft 365 User Management admin center
+Read all properties of the Microsoft 365 Device Management admin center
+Read all properties of the Microsoft 365 Identity Protection admin center
+Read all properties of the Microsoft 365 Threat Intelligence admin center
+Read all properties of the Microsoft 365 Compliance admin center
+Read all properties of the Microsoft 365 Security admin center
+Read all properties of the Microsoft 365 Information Protection admin center
+Read all properties of the Microsoft 365 Data Loss Prevention admin center
+Read all properties of the Microsoft 365 Advanced Threat Protection admin center
+Read all properties of the Microsoft 365 Cloud App Security admin center
+Read all properties of the Microsoft 365 Azure Active Directory B2C admin center
+Read all properties of the Microsoft 365 Azure Active Directory B2B admin center
+Read all properties of the Microsoft 365 Azure Active Directory Domain Services admin center
+Read all properties of the Microsoft 365 Azure Active Directory External Identities admin center
+Read all properties of the Microsoft 365 Azure Active Directory Identity Protection admin center
+Read all properties of the Microsoft 365 Azure Active Directory Privileged Identity Management admin center
+Read all properties of the Microsoft 365 Azure Active Directory Self-Service Password Reset admin center
+Read all properties of the Microsoft 365 Azure Active Directory Self-Service Group Management admin center
+Read all properties of the Microsoft 365 Azure Active Directory Self-Service Password Management admin center
+Read all properties of the Microsoft 365 Azure Active Directory Domain Services

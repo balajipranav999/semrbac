@@ -1,0 +1,10 @@
+Create and manage custom authentication extensions
+Read custom authentication extensions
+Create custom authentication extensions for onPasswordUpdate events
+Create custom authentication extensions for onPasswordSubmit events
+Update authentication methods for users
+Update basic properties of authentication methods for users
+Update Microsoft Authenticator app authentication methods for users
+Update security question authentication methods for users
+Update passwordless Microsoft Authenticator authentication methods for users
+Update phone number authentication methods for users

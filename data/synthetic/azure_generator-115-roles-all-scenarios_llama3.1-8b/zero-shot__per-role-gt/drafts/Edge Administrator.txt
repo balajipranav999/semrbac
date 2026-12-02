@@ -1,0 +1,3 @@
+Configure Microsoft Edge settings.
+Manage Edge extensions and add-ons.
+Reset or uninstall Microsoft Edge.

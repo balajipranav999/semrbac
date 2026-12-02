@@ -1,0 +1,18 @@
+View sign-in reports.
+View audit reports.
+View report details.
+View report filters.
+View report time ranges.
+View report time zones.
+View report formats.
+View report schedules.
+View report recipients.
+View report senders.
+View report timestamps.
+View report IP addresses.
+View report user agents.
+View report locations.
+View report user information.
+View report session information.
+View report login information.
+View report logout information.

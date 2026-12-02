@@ -1,0 +1,10 @@
+Read all active custom security attributes for an application
+Edit the provisioning configuration of all active custom security attributes for an application
+View all attribute sets used in the provisioning configuration
+Edit attribute sets used in the provisioning configuration
+View all custom security attribute definitions used in the provisioning configuration
+Edit custom security attribute definitions used in the provisioning configuration
+View all properties of attribute sets used in the provisioning configuration
+Edit all properties of attribute sets used in the provisioning configuration
+View all properties of custom security attribute definitions used in the provisioning configuration
+Edit all properties of custom security attribute definitions used in the provisioning configuration

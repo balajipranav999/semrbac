@@ -1,0 +1,10 @@
+Create and manage network locations for Microsoft 365 applications.
+View and edit network location settings for Microsoft 365 applications.
+Review enterprise network design insights for Microsoft 365 applications.
+Access network design and topology for Microsoft 365 applications.
+Configure network settings for Microsoft 365 applications.
+View and manage network device connections for Microsoft 365 applications.
+Monitor network performance and health for Microsoft 365 applications.
+Troubleshoot network issues for Microsoft 365 applications.
+Review network security settings and configurations for Microsoft 365 applications.
+Export network design and topology reports for Microsoft 365 applications.

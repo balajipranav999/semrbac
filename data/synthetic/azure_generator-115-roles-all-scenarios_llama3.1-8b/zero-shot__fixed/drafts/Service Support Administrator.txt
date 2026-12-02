@@ -1,0 +1,10 @@
+View service status and performance metrics.
+View service incident history.
+View support ticket details.
+Create new support tickets.
+Update support ticket status.
+Update support ticket priority.
+Update support ticket assignee.
+View support ticket assignments.
+View support ticket history.
+Close support tickets.

@@ -1,0 +1,15 @@
+View and manage Azure support tickets for partner organizations
+Configure and monitor Azure Service Health for partner customers
+Update and manage Azure subscription settings for partner accounts
+Read and analyze Azure usage and billing data for partner customers
+Create and manage Azure resource groups for partner projects
+Configure and troubleshoot Azure networking for partner environments
+Update and manage Azure security settings for partner accounts
+Read and analyze Azure monitoring and logging data for partner customers
+Create and manage Azure storage accounts for partner projects
+Configure and manage Azure identity and access for partner environments
+Update and manage Azure policy and compliance settings for partner accounts
+Read and analyze Azure cost and usage data for partner customers
+Create and manage Azure virtual networks for partner projects
+Configure and troubleshoot Azure compute and storage for partner environments
+Update and manage Azure security and compliance settings for partner accounts

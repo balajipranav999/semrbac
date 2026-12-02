@@ -1,0 +1,15 @@
+Configure Conditional Access policies
+View Conditional Access policy history
+Manage Conditional Access policy assignments
+Create and edit Conditional Access signals
+View and manage Conditional Access signal assignments
+Configure Conditional Access authentication methods
+View and manage Conditional Access authentication method assignments
+Configure Conditional Access access reviews
+View and manage Conditional Access access review assignments
+Configure Conditional Access session controls
+View and manage Conditional Access session control assignments
+Configure Conditional Access application enforcement
+View and manage Conditional Access application enforcement assignments
+Configure Conditional Access device compliance
+View and manage Conditional Access device compliance assignments

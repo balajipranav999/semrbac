@@ -1,0 +1,10 @@
+View and manage partner support tickets
+Create and update partner support requests
+Read and update partner organization details
+View and manage partner support contacts
+Create and manage partner support cases
+Read and update partner service level agreements
+View and manage partner support escalation policies
+Create and update partner support knowledge base articles
+Read and update partner support analytics
+View and manage partner support notifications

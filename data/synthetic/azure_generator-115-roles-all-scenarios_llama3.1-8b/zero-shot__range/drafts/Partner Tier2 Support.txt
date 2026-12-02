@@ -1,0 +1,16 @@
+View partner account information
+Manage partner account settings
+Access partner account activity logs
+View partner account billing information
+Resolve partner account issues
+Escalate partner account issues to Tier 1 support
+View partner account technical details
+Configure partner account integrations
+Monitor partner account performance metrics
+Update partner account contact information
+View partner account support requests
+Respond to partner account support requests
+Close partner account support requests
+Reopen partner account support requests
+View partner account security settings
+Update partner account security settings

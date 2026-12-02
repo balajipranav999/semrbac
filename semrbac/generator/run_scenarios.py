@@ -1,19 +1,21 @@
 """
 ================================================================================
-run_scenarios.py  -  every generation scenario, generated and validated with the
-same pipeline as main.py and the web UI.
+run_scenarios.py  -  every PA generator scenario (role-permission), generated
+and validated with the same code as main.py and the web UI.
 
-    python semrbac/generator/run_scenarios.py                     # all roles
-    python semrbac/generator/run_scenarios.py --roles 30 --model llama3.1:8b --out outputs/generator/scenarios
+    python semrbac/generator/run_scenarios.py                     # all 115 roles
+    python semrbac/generator/run_scenarios.py --model llama3.1:8b --out outputs/generator/scenarios
     python semrbac/generator/run_scenarios.py --only rag-few-shot__per-role-gt
 
-Scenarios = the 4 prompting strategies x 4 count rules:
+Scenarios = the prompting strategies x 4 count rules:
 
-    strategies   zero-shot, few-shot, rag, rag-few-shot
+    strategies   zero-shot, few-shot, rag, rag-few-shot, and few-shot-similar, rag-few-shot-similar
+                 (the same, with the example roles chosen by similarity of their descriptions to the
+                 role being generated instead of at random: FEW_SHOT_SELECTION "similar")
     count rules  per-role-gt  exactly the real number of each role (counts only, as in the original study)
+                 range        between PERMISSION_COUNT_MIN and PERMISSION_COUNT_MAX
                  auto         the model decides, at most PERMISSION_COUNT_MAX
                  fixed        exactly PERMISSION_COUNT for every role
-                 range        between PERMISSION_COUNT_MIN and PERMISSION_COUNT_MAX
 
 All other settings are the defaults in config.py. Each scenario gets its own folder
 (drafts and prompts, namespace, role map, generation_settings.json, validation JSON
@@ -38,23 +40,36 @@ from utils_data import load_role_descriptions  # noqa: E402
 
 COUNT_RULES = {
     "per-role-gt": {"PERMISSION_COUNT_MODE": "per-role", "PERMISSION_COUNT_SOURCE": "ground-truth"},
+    "range": {"PERMISSION_COUNT_MODE": "range"},
     "auto": {"PERMISSION_COUNT_MODE": "auto"},
     "fixed": {"PERMISSION_COUNT_MODE": "fixed"},
-    "range": {"PERMISSION_COUNT_MODE": "range"},
 }
+SIMILAR = "-similar"          # strategy suffix: example roles chosen by similarity
+NOSEED = "-noseed"            # strategy suffix: example roles drawn at random without a seed
+SCENARIO_STRATEGIES = (list(STRATEGIES) + [s + SIMILAR for s in STRATEGIES if "few-shot" in s]
+                       + [s + NOSEED for s in STRATEGIES if "few-shot" in s])
 
 
 def scenarios():
     """Ordered so the setting of the original study (per-role counts) comes first."""
-    return [f"{s}__{c}" for c in COUNT_RULES for s in STRATEGIES]
+    return [f"{s}__{c}" for c in COUNT_RULES for s in SCENARIO_STRATEGIES]
 
 
-def make_config(name, out_root, num_roles, model):
+def make_config(name, out_root, num_roles, model, seed=None):
     cfg = Config()
     cfg.OUTPUT_DIR = os.path.join(out_root, name)
     cfg.NUM_ROLES = num_roles
     cfg.LLM_MODEL_NAME = model
+    cfg.RESUME_DRAFTS = True                               # an interrupted scenario continues where it stopped
+    if seed is not None:
+        cfg.RANDOM_SEED = seed
     strategy, rule = name.split("__")
+    if strategy.endswith(SIMILAR):
+        strategy = strategy[:-len(SIMILAR)]
+        cfg.FEW_SHOT_SELECTION = "similar"
+    elif strategy.endswith(NOSEED):
+        strategy = strategy[:-len(NOSEED)]
+        cfg.FEW_SHOT_SELECTION = "random-unseeded"
     cfg.GENERATION_STRATEGY = strategy
     for key, value in COUNT_RULES[rule].items():
         setattr(cfg, key, value)
@@ -100,15 +115,24 @@ def main():
     parser.add_argument("--out", default=os.path.join(OUTPUT_DIR, "scenarios"))
     parser.add_argument("--only", nargs="+", choices=scenarios(), help="run only these scenarios")
     parser.add_argument("--no-report", action="store_true", help="skip the PDF reports")
+    parser.add_argument("--seed", type=int, default=None,
+                        help="RANDOM_SEED (example roles and the Ollama seed); default from config.py (42)")
+    parser.add_argument("--revalidate", action="store_true",
+                        help="validate the saved role maps of finished scenarios again (no LLM call), "
+                             "e.g. after the validation measures changed")
     args = parser.parse_args()
 
     out_root = os.path.abspath(args.out)
     os.makedirs(out_root, exist_ok=True)
     sbert = load_sbert(Config())
     for name in args.only or scenarios():
-        cfg = make_config(name, out_root, args.roles, args.model)
+        cfg = make_config(name, out_root, args.roles, args.model, args.seed)
         done = os.path.isdir(cfg.OUTPUT_DIR) and any(
             f.startswith("validation_results_") for f in os.listdir(cfg.OUTPUT_DIR))
+        if done and args.revalidate and os.path.exists(cfg.FINAL_ROLE_PERMISSION_MAP_FILE):
+            print(f"=== {name}: validating the saved role map again")
+            run_validation(cfg, sbert, with_report=not args.no_report, log=print)
+            continue
         if done:
             print(f"=== {name}: already done, skipped")
             continue

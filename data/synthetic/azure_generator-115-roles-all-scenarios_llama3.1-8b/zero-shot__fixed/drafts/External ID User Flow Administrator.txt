@@ -1,0 +1,10 @@
+Create new user flows.
+Edit existing user flows.
+Delete user flows.
+View all user flows.
+Assign user flows to applications.
+Unassign user flows from applications.
+View user flow assignments.
+View user flow logs.
+Export user flow data.
+Revoke user flow access for users.

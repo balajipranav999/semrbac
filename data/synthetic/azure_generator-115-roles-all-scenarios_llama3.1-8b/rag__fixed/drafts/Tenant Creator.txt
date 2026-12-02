@@ -1,0 +1,10 @@
+Create new tenants in Microsoft Entra ID
+Create a tenant in a multi-tenant organization
+Create new Microsoft Entra or Azure AD B2C tenants
+Read and configure identity providers in Azure Active Directory B2C
+Read and configure user attribute in Azure Active Directory B2C
+Read and configure user flow in Azure Active Directory B2C
+Read and configure key sets in Azure Active Directory B2C
+Create cross-tenant access policy for partners
+Create tenant governance requests
+Create devices (enroll in Microsoft Entra ID)

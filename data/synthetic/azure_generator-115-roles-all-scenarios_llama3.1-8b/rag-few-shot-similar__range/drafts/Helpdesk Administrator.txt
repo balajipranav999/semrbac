@@ -1,0 +1,10 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+Read basic properties on all resources in the Microsoft 365 admin center
+Read password authentication methods for users
+Update password authentication methods for users
+Update basic properties of authentication methods for users
+Add password authentication methods for users
+Delete password authentication methods for users
+Update password policies of users
+Read password single sign-on credentials on service principals

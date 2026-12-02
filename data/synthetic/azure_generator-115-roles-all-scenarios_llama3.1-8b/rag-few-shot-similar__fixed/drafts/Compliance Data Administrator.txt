@@ -1,0 +1,10 @@
+Manage all aspects of Office 365 Compliance Manager
+Create and delete all resources in the Microsoft 365 Security and Compliance Center
+Read all properties of sensitivity labels in the Security and Compliance centers
+Read all properties in the Security and Compliance centers
+Create and manage policies that govern external access
+Manage all aspects of Entra Permissions Management
+Read policies of applications
+Manage all aspects of authorization policy
+Create and manage application provisioning synchronization jobs and schema
+Update all resources in Microsoft 365 Security and Compliance Center

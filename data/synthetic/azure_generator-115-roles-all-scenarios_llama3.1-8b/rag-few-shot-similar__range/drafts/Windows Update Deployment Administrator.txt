@@ -1,0 +1,14 @@
+Create and manage Windows Update deployments
+Read and configure all aspects of Windows Update Service
+Update policies of Windows Update deployments
+Start, restart, and pause Windows Update deployments
+Create and delete Windows Update deployment packages
+Read and update all properties of Windows Update deployments
+Manage all aspects of Windows Update for Business deployment service
+Deploy and manage Windows Update deployments
+Update notes of Windows Update deployments
+Manage all aspects of Windows Update Service settings
+Create and manage Windows Update deployment schedules
+Read and configure Windows Update Service settings
+Update members of Windows Update deployment groups
+Manage all aspects of Windows Update deployment reports

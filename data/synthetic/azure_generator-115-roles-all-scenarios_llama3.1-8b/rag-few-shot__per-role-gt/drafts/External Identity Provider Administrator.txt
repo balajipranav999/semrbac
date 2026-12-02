@@ -1,0 +1,2 @@
+Create federation configuration for domains
+Manage all aspects of federated authentication

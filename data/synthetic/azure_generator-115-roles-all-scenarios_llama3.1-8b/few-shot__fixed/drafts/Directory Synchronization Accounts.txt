@@ -1,0 +1,10 @@
+Read and configure Microsoft Entra Connect settings
+Create and manage Microsoft Entra Connect accounts
+Update the synchronization status of Microsoft Entra Connect accounts
+View synchronization logs for Microsoft Entra Connect accounts
+Configure account synchronization for Microsoft Entra Connect
+Read and configure Microsoft Entra Connect Health settings
+Update the status of Microsoft Entra Connect accounts
+View account synchronization status for Microsoft Entra Connect
+Configure account deletion for Microsoft Entra Connect
+Read all properties of Microsoft Entra Connect accounts

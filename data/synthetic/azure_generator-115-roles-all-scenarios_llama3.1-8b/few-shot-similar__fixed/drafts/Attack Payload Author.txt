@@ -1,0 +1,10 @@
+Create new attack payloads
+Edit existing attack payloads
+Delete attack payloads
+View all attack payloads
+Initiate an attack payload
+Cancel an ongoing attack payload
+View the status of all attack payloads
+Assign an attack payload to an administrator
+Unassign an attack payload from an administrator
+View the history of all attack payloads initiated

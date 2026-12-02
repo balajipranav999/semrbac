@@ -1,0 +1,3 @@
+Create application registrations
+Create application role assignments
+Create application policies

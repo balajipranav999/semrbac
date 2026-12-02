@@ -1,0 +1,17 @@
+Create new printer configurations
+Edit existing printer configurations
+Delete printer configurations
+Assign printer configurations to users
+Unassign printer configurations from users
+View printer configuration history
+Manage printer connector settings
+Add new printer connectors
+Remove existing printer connectors
+Assign printer connectors to printers
+Unassign printer connectors from printers
+View printer connector usage statistics
+Monitor printer performance metrics
+Restart or shut down printers
+Update printer firmware
+Configure printer security settings
+View printer logs and error reports

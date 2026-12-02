@@ -1,0 +1,14 @@
+Read security information in Microsoft Entra ID
+Read security reports in Microsoft Entra ID
+Read security information in Office 365
+Read security reports in Office 365
+View security settings in the Microsoft 365 admin center
+Read security-related messages in Message Center
+View security-related audit logs in the Microsoft 365 admin center
+Read security-related settings in the Microsoft 365 admin center
+View security-related reports in the Microsoft 365 admin center
+Read security information in Azure Active Directory
+Read security reports in Azure Active Directory
+View security settings in Azure Active Directory
+Read security-related messages in Azure Active Directory
+View security-related audit logs in Azure Active Directory

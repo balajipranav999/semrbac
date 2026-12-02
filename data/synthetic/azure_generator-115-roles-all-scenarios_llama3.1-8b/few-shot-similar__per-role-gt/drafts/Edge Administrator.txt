@@ -1,0 +1,3 @@
+Manage all aspects of Microsoft Edge settings
+Configure and manage Microsoft Edge policies
+Reset and remove all Microsoft Edge data and settings

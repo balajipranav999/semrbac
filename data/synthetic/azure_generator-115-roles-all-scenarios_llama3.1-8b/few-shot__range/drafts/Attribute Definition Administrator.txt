@@ -1,0 +1,13 @@
+Create and manage custom security attribute definitions
+Read and update attribute definition properties
+Delete custom security attribute definitions
+View and manage attribute definition permissions
+Assign attribute definitions to security entities
+Unassign attribute definitions from security entities
+View and manage attribute definition history
+Export attribute definition data
+Import attribute definition data
+Define and manage attribute definition validation rules
+View and manage attribute definition validation results
+Configure attribute definition notifications
+View and manage attribute definition audit logs

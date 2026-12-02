@@ -1,0 +1,12 @@
+Read basic properties on single-directory applications
+Read owners on single-directory applications
+Update basic properties on single-directory applications
+Update owners on single-directory applications
+Read standard properties of application role assignments
+Read policies of applications
+Read application role assignments for users
+Read all properties (including privileged properties) on single-directory applications
+Read license details of users
+Read manager of users
+Read basic profile of users
+Read owners on application policies

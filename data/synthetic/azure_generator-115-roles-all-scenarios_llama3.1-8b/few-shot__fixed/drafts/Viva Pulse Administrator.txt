@@ -1,0 +1,10 @@
+Manage all settings for Microsoft Viva Pulse app
+Read and configure Viva Pulse app settings
+Create and manage Viva Pulse user roles
+Assign and manage Viva Pulse permissions for users
+View and manage Viva Pulse user activity logs
+Configure Viva Pulse data retention policies
+Read and manage Viva Pulse analytics settings
+Create and manage Viva Pulse custom dashboards
+Configure Viva Pulse integration with other Microsoft apps
+Reset and manage Viva Pulse user passwords

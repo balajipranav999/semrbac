@@ -1,0 +1,54 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Teams Communications Support Specialist" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can troubleshoot communications issues within Teams using basic tools."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: SharePoint Administrator
+Description: "Can manage all aspects of the SharePoint service."
+Permissions:
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Create and manage OneDrive protection policy in Microsoft 365 Backup
+
+Role: External Identity Provider Administrator
+Description: "Can configure identity providers for use in direct federation."
+Permissions:
+- Update federation property of domains
+- Read and configure identity providers in Azure Active Directory B2C
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Manage all aspects of Teams-certified devices including configuration policies
+- Read all properties of Microsoft Teams
+- Manage all resources in Teams
+- Manage meetings including meeting policies, configurations, and conference bridges
+- Read all aspects of Microsoft 365 Organizational Messages
+- Read reports of attack simulation, responses, and associated training
+- Read standard properties of external user profiles in the extended directory for Teams
+- Read standard properties of external user profiles in the extended directory for Teams
+- Read all aspects of Entra Network Access
+- Manage all authoring aspects of Microsoft 365 Organizational Messages
+- Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+- Read all aspects of Entra Permissions Management
+- Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+- Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+- Read the direct reports for users
+- Read aspects of Microsoft Graph Data Connect
+- Read all aspects of Microsoft Viva Pulse
+- Manage all aspects of Entra Network Access
+- Update cross-cloud Teams meeting settings of the default cross-tenant access policy
+- Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect
+- Update basic properties of external user profiles in the extended directory for Teams
+- Update basic properties of external user profiles in the extended directory for Teams
+- Read basic organization profile information
+- Approve or reject new organizational messages for delivery in the Microsoft 365 admin center
+- Manage aspects of Microsoft Graph Data Connect
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 5 and 20 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

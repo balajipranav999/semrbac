@@ -1,0 +1,18 @@
+Create and manage network locations in Microsoft 365
+View enterprise network design insights for Microsoft 365 Software as a Service applications
+Configure network settings for Microsoft 365 applications
+Review network usage and performance metrics
+Manage network security settings for Microsoft 365 applications
+Create and manage network access policies for Microsoft 365 users
+View and manage network device inventory
+Configure network routing and connectivity settings
+Review network design and architecture for Microsoft 365 applications
+Manage network capacity and scalability settings
+Configure network authentication and authorization settings
+View and manage network security logs and alerts
+Create and manage network backup and recovery policies
+Configure network monitoring and alert settings
+Review network performance and optimization recommendations
+Manage network user access and permissions
+Configure network resource access controls
+View and manage network configuration and settings history

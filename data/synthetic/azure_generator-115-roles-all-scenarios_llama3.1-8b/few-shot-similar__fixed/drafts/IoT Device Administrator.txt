@@ -1,0 +1,10 @@
+Create and manage IoT device templates
+Provision new IoT devices
+Read and configure IoT device certificates
+Update IoT device configurations
+Delete IoT devices from the system
+View IoT device lifecycle status
+Configure IoT device certificate renewal policies
+Manage IoT device template versions
+Assign IoT devices to device templates
+Revoke IoT device certificates

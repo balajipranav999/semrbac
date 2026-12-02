@@ -1,0 +1,11 @@
+Read provisioning configuration of all active custom security attributes for an application
+Edit provisioning configuration of all active custom security attributes for an application
+Read basic properties of all active custom security attributes for an application
+Read advanced properties of all active custom security attributes for an application
+Read all properties of all active custom security attributes for an application
+Edit basic properties of all active custom security attributes for an application
+Edit advanced properties of all active custom security attributes for an application
+Delete active custom security attributes for an application
+Create new custom security attributes for an application
+Read all applications with custom security attributes
+Edit all applications with custom security attributes

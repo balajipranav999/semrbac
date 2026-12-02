@@ -1,0 +1,10 @@
+Manage voice including calling policies and phone number inventory and assignment
+Read all properties of Microsoft Teams
+Manage meetings including meeting policies, configurations, and conference bridges
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all resources in Teams
+Manage all aspects of Skype for Business Online
+Manage voice and troubleshoot communication issues
+Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+Manage all authoring aspects of Microsoft 365 Organizational Messages
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center

@@ -1,0 +1,15 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+View user account information
+Update user account information
+Manage user account status (active/inactive)
+Unlock user accounts
+Change user account passwords (for non-administrators)
+Change user account passwords (for Helpdesk Administrators)
+View user account permissions
+Update user account permissions
+Manage user account access to resources
+View helpdesk ticket history
+Update helpdesk ticket status
+Delete helpdesk tickets
+View user account login history

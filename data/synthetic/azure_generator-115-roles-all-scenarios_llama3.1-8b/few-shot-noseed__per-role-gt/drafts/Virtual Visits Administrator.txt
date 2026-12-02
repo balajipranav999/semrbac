@@ -1,0 +1,2 @@
+View and manage Virtual Visits metrics from admin centers
+Share Virtual Visits information with other users or teams from the Virtual Visits app

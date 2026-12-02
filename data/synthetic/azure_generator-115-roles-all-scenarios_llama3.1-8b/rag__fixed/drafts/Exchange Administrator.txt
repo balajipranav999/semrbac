@@ -1,0 +1,10 @@
+Manage all aspects of Exchange Online
+Manage all aspects of SharePoint Advanced Management
+Manage all tasks in message tracking in Exchange Online
+Create and delete all recipients, and read and update all properties of recipients in Exchange Online
+Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
+Manage all aspects of Office 365 billing
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Microsoft Intune
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of the Security and Compliance centers

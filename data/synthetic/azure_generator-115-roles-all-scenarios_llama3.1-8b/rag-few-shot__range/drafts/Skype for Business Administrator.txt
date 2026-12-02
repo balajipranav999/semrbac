@@ -1,0 +1,16 @@
+Manage all aspects of Skype for Business Online
+Manage voice including calling policies and phone number inventory and assignment
+Manage meetings including meeting policies, configurations, and conference bridges
+Read all aspects of Microsoft Viva Goals
+Manage all aspects of Microsoft Edge
+Manage all aspects of Exchange Online
+Manage all aspects of Dynamics 365
+Manage all aspects of Power Apps
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Office 365 billing
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of the Microsoft Places service
+Manage all aspects of Microsoft Intune
+Manage all aspects of Customer Lockbox
+Manage all aspects of Yammer
+Manage all authoring aspects of Microsoft 365 Organizational Messages

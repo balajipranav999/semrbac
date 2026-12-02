@@ -1,6 +1,6 @@
 """
 ================================================================================
-pipeline_generation.py  -  generation pipeline (reads no ground truth)
+pipeline_generation.py  -  PA generator: role-permission assignment (reads no ground truth)
 
 GenerationPipeline, for the roles in ROLES_FILE:
   1. Draft        the language model writes permissions for every role
@@ -57,23 +57,43 @@ class GenerationPipeline:
 
     # 1. -----------------------------------------------------------------------
     def generate_drafts(self, progress=None):
-        for old in glob.glob(os.path.join(self.config.DRAFT_PERMISSIONS_DIR, "*.txt")):
-            os.remove(old)                              # drafts of an earlier run must not leak in
+        resume = getattr(self.config, "RESUME_DRAFTS", False)
+        if not resume:
+            for old in glob.glob(os.path.join(self.config.DRAFT_PERMISSIONS_DIR, "*.txt")):
+                os.remove(old)                          # drafts of an earlier run must not leak in
         selected = self.selected_roles()
         self.log(f"--- Step 1: drafting permissions for {len(selected)} roles ---")
         drafts = {}
         for i, (role, description) in enumerate(selected, 1):
             if progress:
                 progress(i, len(selected), role)
-            permissions, prompt = self.generator.generate_permissions(role, description)
+            base = os.path.join(self.config.DRAFT_PERMISSIONS_DIR, safe_filename(role))
+            # the prompt is built for every role, also a resumed one, so the random example draws stay in step
+            prompt = self.generator.build_prompt(role, description)
+            saved = self._saved_draft(base, prompt) if resume else None
+            if saved is not None:
+                drafts[role] = saved
+                self.log(f"  [{i}/{len(selected)}] {role}: {len(saved)} permissions (saved draft)")
+                continue
+            permissions = self.generator.answer(role, prompt)
             drafts[role] = permissions
             self.log(f"  [{i}/{len(selected)}] {role}: {len(permissions)} permissions")
-            base = os.path.join(self.config.DRAFT_PERMISSIONS_DIR, safe_filename(role))
             with open(base + ".txt", "w", encoding="utf-8") as f:
                 f.write("\n".join(permissions) + "\n")
             with open(base + ".prompt.txt", "w", encoding="utf-8") as f:
                 f.write(prompt)
         return drafts
+
+    def _saved_draft(self, base, prompt):
+        """RESUME_DRAFTS: the draft of an interrupted run, if it was written for the same prompt (any prompt
+        with unseeded examples, which differ on every run) and is not empty; else None."""
+        if not (os.path.exists(base + ".txt") and os.path.exists(base + ".prompt.txt")):
+            return None
+        with open(base + ".prompt.txt", encoding="utf-8") as f:
+            same = f.read() == prompt or getattr(self.config, "FEW_SHOT_SELECTION", "") == "random-unseeded"
+        with open(base + ".txt", encoding="utf-8") as f:
+            permissions = [line for line in f.read().splitlines() if line.strip()]
+        return permissions if same and permissions else None
 
     # 2. -----------------------------------------------------------------------
     def build_namespace(self, drafts):

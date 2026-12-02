@@ -1,0 +1,10 @@
+View Virtual Visits metrics from admin centers.
+View Virtual Visits information from admin centers.
+Share Virtual Visits information with other users.
+Manage Virtual Visits user access and permissions.
+Create and edit Virtual Visits sessions.
+Delete Virtual Visits sessions.
+View and manage Virtual Visits user lists.
+Share Virtual Visits metrics with other users.
+View Virtual Visits session history.
+Export Virtual Visits metrics and information.

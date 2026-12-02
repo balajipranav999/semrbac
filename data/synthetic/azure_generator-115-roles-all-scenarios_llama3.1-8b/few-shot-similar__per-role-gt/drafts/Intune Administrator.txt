@@ -1,0 +1,15 @@
+Create and manage Intune device enrollment policies
+Create and manage Intune device configuration policies
+Create and manage Intune device compliance policies
+Create and manage Intune device security policies
+Create and manage Intune device enrollment restrictions
+Create and manage Intune device configuration restrictions
+Create and manage Intune device compliance restrictions
+Create and manage Intune device security restrictions
+Create and manage Intune device settings
+Create and manage Intune device settings policies
+Create and manage Intune device settings templates
+Create and manage Intune device settings profiles
+Create and manage Intune device settings groups
+Create and manage Intune device settings categories
+Create and manage Int

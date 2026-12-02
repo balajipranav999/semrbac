@@ -1,0 +1,9 @@
+Invite guest users to the organization
+View the list of invited guest users
+Cancel pending guest invitations
+View the details of a guest invitation
+Update the status of a guest invitation
+Delete a guest invitation
+View the list of guest users in the organization
+View the details of a guest user
+Update the properties of a guest user

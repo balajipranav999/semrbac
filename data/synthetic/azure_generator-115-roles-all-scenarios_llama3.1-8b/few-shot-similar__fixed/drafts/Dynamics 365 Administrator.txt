@@ -1,0 +1,10 @@
+Manage Dynamics 365 environments
+Configure Azure Active Directory for Dynamics 365
+Read and configure Azure Service Health for Dynamics 365
+Create and manage Dynamics 365 users and groups
+Assign and manage Dynamics 365 security roles
+Configure and manage Dynamics 365 security settings
+Read and manage Dynamics 365 audit logs
+Configure and manage Dynamics 365 data encryption
+Manage Dynamics 365 data retention and deletion
+Configure and manage Dynamics 365 integration with other services

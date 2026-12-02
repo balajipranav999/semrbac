@@ -1,0 +1,10 @@
+Manage user licenses
+Assign product licenses to groups for group-based licensing
+Assign product licenses for agent users
+Reprocess license assignments for group-based licensing
+Reprocess license assignments for users
+Read license details of users
+Assign a license to role-assignable groups
+Manage all aspects of Volume Licensing Service Center
+Reprocess license assignments to role-assignable groups
+Read all aspects of Entra Permissions Management

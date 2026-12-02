@@ -1,0 +1,2 @@
+Manage Teams certified devices.
+Perform management tasks on Teams certified devices.

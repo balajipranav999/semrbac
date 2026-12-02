@@ -1,0 +1,1 @@
+Create and manage attribute schema available to all user flows

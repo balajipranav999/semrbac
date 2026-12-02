@@ -1,0 +1,18 @@
+Read security information in Microsoft Entra ID.
+View security reports in Microsoft Entra ID.
+Manage Microsoft Entra ID configuration.
+Read security information in Office 365.
+View security reports in Office 365.
+Manage Office 365 configuration.
+Configure conditional access policies in Office 365.
+Configure multi-factor authentication in Office 365.
+Configure Azure Active Directory (Azure AD) settings.
+View Azure AD user and group information.
+Manage Azure AD user and group settings.
+Configure Azure AD authentication methods.
+View Microsoft Entra ID security alerts.
+Manage Microsoft Entra ID security policies.
+Configure Microsoft Entra ID authentication methods.
+View Office 365 security alerts.
+Manage Office 365 security policies.
+Configure Office 365 authentication methods.

@@ -4,7 +4,8 @@ llm_generator.py  -  builds the prompt for one role and calls the language model
 
 Strategies (config.GENERATION_STRATEGY):
   zero-shot     role name and description only
-  few-shot      + a few example roles from EXAMPLES_FILE (never the role itself)
+  few-shot      + a few example roles from EXAMPLES_FILE (never the role itself), drawn at random
+                  or, with FEW_SHOT_SELECTION "similar", the ones whose descriptions are closest
   rag           + the knowledge-base permissions closest to the role description
   rag-few-shot  + both
 
@@ -51,10 +52,14 @@ class LLMGenerator:
         self.kb_entries = kb_entries
         self.kb_embeddings = kb_embeddings
         self.log = log
-        self.rng = np.random.default_rng(config.RANDOM_SEED)
+        unseeded = getattr(config, "FEW_SHOT_SELECTION", "random") == "random-unseeded"
+        self.rng = np.random.default_rng(None if unseeded else config.RANDOM_SEED)   # example roles only
+        self._example_vectors = None                       # FEW_SHOT_SELECTION "similar": {role: vector}
 
         if config.uses_examples and not self.examples:
             raise ValueError(f"The '{config.GENERATION_STRATEGY}' strategy needs example roles (EXAMPLES_FILE).")
+        if config.uses_examples and self.selects_similar and sbert_model is None:
+            raise ValueError("FEW_SHOT_SELECTION 'similar' needs the Sentence-BERT model.")
         if config.uses_knowledge_base and (kb_entries is None or kb_embeddings is None or sbert_model is None):
             raise ValueError(f"The '{config.GENERATION_STRATEGY}' strategy needs the knowledge base.")
 
@@ -86,9 +91,11 @@ class LLMGenerator:
     def generate_permissions(self, role_name, role_description):
         """-> (permissions, prompt)."""
         prompt = self.build_prompt(role_name, role_description)
-        permissions = clean_llm_response(self._call(prompt))
-        cap = self._max_count(role_name)
-        return permissions[:cap], prompt
+        return self.answer(role_name, prompt), prompt
+
+    def answer(self, role_name, prompt):
+        """The model's permissions for a prompt from build_prompt."""
+        return clean_llm_response(self._call(prompt))[:self._max_count(role_name)]
 
     def build_prompt(self, role_name, role_description):
         platform = self.config.PLATFORM_NAME.strip()
@@ -103,7 +110,7 @@ class LLMGenerator:
         ]
         if self.config.uses_examples:
             parts.append("--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---\n"
-                         + self._examples_text(role_name) + "\n--- END OF EXAMPLES ---")
+                         + self._examples_text(role_name, role_description) + "\n--- END OF EXAMPLES ---")
         if self.config.uses_knowledge_base:
             parts.append("--- PERMISSION REFERENCE (from the documentation; use it to stay factual, "
                          "and leave out entries the role does not need) ---\n"
@@ -136,11 +143,38 @@ class LLMGenerator:
     def _max_count(self, role_name=None):
         return self._role_count(role_name) or self.config.PERMISSION_COUNT_MAX
 
-    def _examples_text(self, role_name):
+    @property
+    def selects_similar(self):
+        return getattr(self.config, "FEW_SHOT_SELECTION", "random") == "similar"
+
+    def example_roles(self, role_name, role_description):
+        """The example roles for one prompt; the role itself is never one of them.
+        random:  FEW_SHOT_ROLES roles drawn at random (one generator seeded with RANDOM_SEED per run).
+        random-unseeded: the same, without a seed (different roles on every run; the LLM seed is kept).
+        similar: the FEW_SHOT_ROLES roles whose descriptions are closest in meaning (cosine similarity
+                 of Sentence-BERT embeddings) to role_description; the role name is used for a role
+                 without a description."""
         others = sorted(r for r in self.examples if r != role_name)   # leave the role itself out
-        chosen = self.rng.choice(others, size=min(self.config.FEW_SHOT_ROLES, len(others)), replace=False)
+        k = min(self.config.FEW_SHOT_ROLES, len(others))
+        if not self.selects_similar:
+            return [str(r) for r in self.rng.choice(others, size=k, replace=False)]
+        if self._example_vectors is None:
+            names = sorted(self.examples)
+            vectors = self._unit(self.sbert_model.encode([self.role_descriptions.get(n) or n for n in names],
+                                                         show_progress_bar=False))
+            self._example_vectors = dict(zip(names, vectors))
+        target = self._unit(self.sbert_model.encode([role_description or role_name], show_progress_bar=False))[0]
+        similarity = np.array([float(self._example_vectors[r] @ target) for r in others])
+        return [others[i] for i in np.argsort(-similarity, kind="stable")[:k]]
+
+    @staticmethod
+    def _unit(vectors):
+        vectors = np.asarray(vectors, dtype=np.float32)
+        return vectors / (np.linalg.norm(vectors, axis=1, keepdims=True) + 1e-12)
+
+    def _examples_text(self, role_name, role_description=""):
         blocks = []
-        for name in chosen:
+        for name in self.example_roles(role_name, role_description):
             lines = [f"Role: {name}"]
             if name in self.role_descriptions:
                 lines.append(f'Description: "{self.role_descriptions[name]}"')

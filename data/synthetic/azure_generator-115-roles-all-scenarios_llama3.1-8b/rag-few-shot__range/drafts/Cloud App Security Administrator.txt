@@ -1,0 +1,14 @@
+Create and delete all resources in Microsoft Cloud App Security
+Read and update standard properties in Microsoft Cloud App Security
+Manage all aspects of Defender for Cloud Apps product
+Update policies of applications in Defender for Cloud Apps
+Read policies of applications in Defender for Cloud Apps
+Update owners of applications in Defender for Cloud Apps
+Start, restart, and pause application provisioning synchronization jobs in Defender for Cloud Apps
+Manage application provisioning secrets and credentials in Defender for Cloud Apps
+Manage all aspects of authorization policy in Defender for Cloud Apps
+Create and manage application protection policies in Defender for Cloud Apps
+Read and configure Defender for Cloud Apps settings
+View Defender for Cloud Apps activity and audit reports
+Create and manage Defender for Cloud Apps support tickets
+Update bulk jobs related to Defender for Cloud Apps

@@ -1,0 +1,8 @@
+Create and manage Dynamics 365 Business Central environments
+Configure and manage user access to Dynamics 365 Business Central
+Assign and manage roles and permissions in Dynamics 365 Business Central
+Monitor and troubleshoot Dynamics 365 Business Central performance and issues
+Configure and manage data backup and recovery for Dynamics 365 Business Central
+Manage and configure Dynamics 365 Business Central security settings
+View and manage all Dynamics 365 Business Central company and user data
+Configure and manage Dynamics 365 Business Central integration with other Microsoft services

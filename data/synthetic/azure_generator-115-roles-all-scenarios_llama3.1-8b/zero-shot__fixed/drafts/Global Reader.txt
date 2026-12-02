@@ -1,0 +1,10 @@
+View all users and their roles.
+Read all user profiles and contact information.
+Access all system settings and configuration.
+View all system logs and audit trails.
+Read all application data and content.
+View all system notifications and alerts.
+Read all system reports and analytics.
+Access all system documentation and guides.
+View all system dashboards and metrics.
+Read all system announcements and messages.

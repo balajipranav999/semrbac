@@ -1,0 +1,10 @@
+Add users to the local administrators group on Microsoft Entra joined devices
+Read the local administrators group on Microsoft Entra joined devices
+Remove users from the local administrators group on Microsoft Entra joined devices
+Update the local administrators group on Microsoft Entra joined devices
+Read the members of the local administrators group on Microsoft Entra joined devices
+Manage the local administrators group on Microsoft Entra joined devices
+Read the properties of the local administrators group on Microsoft Entra joined devices
+Update the properties of the local administrators group on Microsoft Entra joined devices
+Read the membership of the local administrators group on Microsoft Entra joined devices
+Remove members from the local administrators group on Microsoft Entra joined devices

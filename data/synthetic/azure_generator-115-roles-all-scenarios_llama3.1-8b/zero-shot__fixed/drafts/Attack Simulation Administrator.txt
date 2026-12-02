@@ -1,0 +1,10 @@
+Create new attack simulation campaigns
+Edit existing attack simulation campaigns
+Delete attack simulation campaigns
+View all attack simulation campaigns
+Assign users to attack simulation campaigns
+Assign teams to attack simulation campaigns
+Assign assets to attack simulation campaigns
+View simulation campaign results and analytics
+Schedule attack simulation campaigns to run at specific times
+Cancel or pause running attack simulation campaigns

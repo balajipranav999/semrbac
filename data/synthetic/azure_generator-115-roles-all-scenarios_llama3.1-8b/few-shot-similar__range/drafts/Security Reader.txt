@@ -1,0 +1,16 @@
+Read security information in Microsoft Entra ID
+View security reports in Microsoft Entra ID
+Read security information in Office 365
+View security reports in Office 365
+Read configuration in Microsoft Entra ID
+Read configuration in Office 365
+View security alerts in Microsoft Entra ID
+View security alerts in Office 365
+Read security policies in Microsoft Entra ID
+Read security policies in Office 365
+View security audit logs in Microsoft Entra ID
+View security audit logs in Office 365
+Read security settings in Microsoft Entra ID
+Read security settings in Office 365
+View security compliance reports in Microsoft Entra ID
+View security compliance reports in Office 365

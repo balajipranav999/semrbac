@@ -1,0 +1,13 @@
+Review new organizational messages for delivery in the Microsoft 365 admin center
+Approve new organizational messages for delivery in the Microsoft 365 admin center
+Reject new organizational messages for delivery in the Microsoft 365 admin center
+View the status of pending organizational message approvals
+View the history of organizational message approvals and rejections
+View the list of all organizational messages awaiting approval
+View the list of all organizational messages that have been approved or rejected
+View the list of users who have been sent organizational messages
+View the list of users who are eligible to receive organizational messages
+Edit the text of an organizational message awaiting approval
+Edit the subject of an organizational message awaiting approval
+Edit the sender information of an organizational message awaiting approval
+Delete an organizational message awaiting approval

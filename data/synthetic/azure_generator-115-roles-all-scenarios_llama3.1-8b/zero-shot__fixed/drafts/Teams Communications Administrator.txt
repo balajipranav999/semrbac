@@ -1,0 +1,10 @@
+Manage calling features for all users in the organization.
+Configure meeting settings for all users in the organization.
+Assign calling and meeting policies to teams and channels.
+Create and manage calling and meeting policies.
+View and edit meeting settings for specific users.
+Configure audio conferencing settings for meetings.
+Manage meeting recording settings for all users.
+Assign and manage calling and meeting features for specific users.
+View and manage calling and meeting usage reports.
+Configure meeting settings for specific teams and channels.

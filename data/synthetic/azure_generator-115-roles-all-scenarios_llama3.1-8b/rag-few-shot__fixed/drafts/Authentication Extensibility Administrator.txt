@@ -1,0 +1,10 @@
+Create and manage custom authentication extensions
+Read custom authentication extensions
+Create and manage custom authentication extensions for onPasswordUpdate events
+Create and manage custom authentication extensions for onPasswordSubmit events
+Update authentication methods for users
+Add custom authentication methods for users
+Update basic properties of custom authentication methods for users
+Read Microsoft Authenticator app authentication methods for users
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+Update authentication on all types of applications

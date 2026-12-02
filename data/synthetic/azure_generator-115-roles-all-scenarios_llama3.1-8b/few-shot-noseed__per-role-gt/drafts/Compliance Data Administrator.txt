@@ -1,0 +1,9 @@
+Create and manage compliance content
+Read and update compliance content metadata
+Create and publish compliance content
+Delete and archive compliance content
+Assign and manage compliance content tags
+View and manage compliance content versions
+Create and manage compliance content workflows
+Read and update compliance content permissions
+Export and report on compliance content metrics

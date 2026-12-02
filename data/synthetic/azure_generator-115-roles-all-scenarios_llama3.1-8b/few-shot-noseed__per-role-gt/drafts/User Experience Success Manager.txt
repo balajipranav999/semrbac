@@ -1,0 +1,7 @@
+View product feedback
+View survey results
+View training reports
+View communication reports
+View product feedback analytics
+View survey results analytics
+View training and communication opportunity recommendations

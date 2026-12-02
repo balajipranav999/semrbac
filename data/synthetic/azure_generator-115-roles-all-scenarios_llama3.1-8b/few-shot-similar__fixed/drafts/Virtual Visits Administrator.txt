@@ -1,0 +1,10 @@
+View Virtual Visits metrics from admin centers
+Share Virtual Visits information with other users
+Manage Virtual Visits settings from admin centers
+Configure Virtual Visits data retention policies
+View Virtual Visits usage and analytics
+Share Virtual Visits reports with stakeholders
+Manage Virtual Visits user roles and permissions
+Configure Virtual Visits notification settings
+View Virtual Visits system logs and activity
+Manage Virtual Visits data export and import

@@ -1,0 +1,17 @@
+Create backups of SharePoint content in Microsoft 365 Backup
+Create backups of OneDrive content in Microsoft 365 Backup
+Create backups of Exchange Online content in Microsoft 365 Backup
+Read backup status for SharePoint content in Microsoft 365 Backup
+Read backup status for OneDrive content in Microsoft 365 Backup
+Read backup status for Exchange Online content in Microsoft 365 Backup
+Restore SharePoint content from backups in Microsoft 365 Backup
+Restore OneDrive content from backups in Microsoft 365 Backup
+Restore Exchange Online content from backups in Microsoft 365 Backup
+Configure backup schedules for SharePoint content in Microsoft 365 Backup
+Configure backup schedules for OneDrive content in Microsoft 365 Backup
+Configure backup schedules for Exchange Online content in Microsoft 365 Backup
+View backup history for SharePoint content in Microsoft 365 Backup
+View backup history for OneDrive content in Microsoft 365 Backup
+View backup history for Exchange Online content in Microsoft 365 Backup
+Manage backup storage for Microsoft 365 Backup
+Monitor backup performance for Microsoft 365 Backup

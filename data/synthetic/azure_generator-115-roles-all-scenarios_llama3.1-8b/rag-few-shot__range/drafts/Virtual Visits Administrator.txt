@@ -1,0 +1,12 @@
+View Virtual Visits information and metrics in admin centers
+Share Virtual Visits information and metrics with others
+Read all aspects of Virtual Visits
+Manage Virtual Visits information and metrics in admin centers
+Create and manage Virtual Visits metrics
+Delete Virtual Visits metrics
+View Virtual Visits analytics reports
+Share Virtual Visits analytics reports with others
+View Virtual Visits usage metrics
+Manage Virtual Visits usage metrics in admin centers
+Create and manage Virtual Visits dashboards
+Delete Virtual Visits dashboards

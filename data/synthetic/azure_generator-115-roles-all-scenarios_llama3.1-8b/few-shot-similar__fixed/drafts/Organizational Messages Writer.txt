@@ -1,0 +1,10 @@
+Write and publish organizational messages for end-users through Microsoft product surfaces
+Read and manage organizational messages for end-users through Microsoft product surfaces
+Review and approve organizational messages for end-users through Microsoft product surfaces
+Reject or decline organizational messages for end-users through Microsoft product surfaces
+Edit and update existing organizational messages for end-users through Microsoft product surfaces
+Delete or remove organizational messages for end-users through Microsoft product surfaces
+View and manage organizational message delivery settings through Microsoft product surfaces
+Configure and manage organizational message templates through Microsoft product surfaces
+Read and manage organizational message analytics and reporting through Microsoft product surfaces
+Publish organizational messages to specific Microsoft product surfaces for end-users

@@ -1,0 +1,16 @@
+Create custom authentication extensions
+Read and manage custom authentication extensions
+Update custom authentication extensions
+Delete custom authentication extensions
+Configure sign in experience for custom authentication extensions
+Configure sign up experience for custom authentication extensions
+Manage authentication extension properties
+Read and configure authentication extension settings
+Update authentication extension settings
+Delete authentication extension settings
+Create custom authentication extension templates
+Read and manage custom authentication extension templates
+Update custom authentication extension templates
+Delete custom authentication extension templates
+Configure authentication extension template settings
+Manage authentication extension template properties

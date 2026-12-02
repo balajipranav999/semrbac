@@ -1,0 +1,3 @@
+Create new attack simulation campaigns.
+Manage existing attack simulation campaigns, including editing and deleting them.
+View detailed reports and analytics for all attack simulation campaigns.

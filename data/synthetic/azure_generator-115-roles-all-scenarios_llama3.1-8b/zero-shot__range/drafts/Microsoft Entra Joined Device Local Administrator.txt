@@ -1,0 +1,16 @@
+Manage local administrators group membership on Microsoft Entra joined devices
+Add users to the local administrators group on Microsoft Entra joined devices
+Remove users from the local administrators group on Microsoft Entra joined devices
+View membership of the local administrators group on Microsoft Entra joined devices
+Modify local group policies on Microsoft Entra joined devices
+Manage device settings on Microsoft Entra joined devices
+View device settings on Microsoft Entra joined devices
+Install and manage software on Microsoft Entra joined devices
+Configure device security settings on Microsoft Entra joined devices
+View device security settings on Microsoft Entra joined devices
+Manage device updates on Microsoft Entra joined devices
+View device update history on Microsoft Entra joined devices
+Restart or shut down Microsoft Entra joined devices
+View device performance and resource usage on Microsoft Entra joined devices
+Manage device backups on Microsoft Entra joined devices
+View device backup history on Microsoft Entra joined devices

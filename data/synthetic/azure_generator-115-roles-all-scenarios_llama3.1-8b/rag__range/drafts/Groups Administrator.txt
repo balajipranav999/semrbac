@@ -1,0 +1,15 @@
+Create and manage groups
+Create and manage group settings, such as naming and expiration policies
+View group activity
+View group audit reports
+Read owners of groups
+Read group memberships
+Read standard properties of groups
+Read members of groups
+Create Security groups
+Create Microsoft 365 groups
+Read settings of groups
+Read all properties of access reviews for membership in groups
+Create access reviews for membership in groups that are assignable to Microsoft Entra roles
+Read application role assignments of groups
+Read group memberships of users

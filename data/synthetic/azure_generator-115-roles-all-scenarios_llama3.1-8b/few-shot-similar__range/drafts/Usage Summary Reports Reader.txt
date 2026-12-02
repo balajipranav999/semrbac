@@ -1,0 +1,10 @@
+View Usage Summary Reports
+View Adoption Score
+Read all properties on Usage Summary Reports
+Read all properties on Adoption Score reports
+View report filters and time ranges for Usage Summary Reports
+View report filters and time ranges for Adoption Score reports
+Download Usage Summary Reports
+Download Adoption Score reports
+View report data for Usage Summary Reports
+View report data for Adoption Score reports

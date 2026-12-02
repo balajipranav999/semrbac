@@ -1,0 +1,6 @@
+Create and manage SharePoint Embedded containers
+Read and configure Azure Service Health for SharePoint Embedded
+Create and manage Azure support tickets for SharePoint Embedded
+Manage all aspects of SharePoint Embedded container configuration
+Manage all aspects of SharePoint Embedded container security
+Monitor and troubleshoot SharePoint Embedded container performance

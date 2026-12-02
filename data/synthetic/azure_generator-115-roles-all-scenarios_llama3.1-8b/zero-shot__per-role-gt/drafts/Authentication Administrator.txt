@@ -1,0 +1,19 @@
+View authentication method for any non-admin user.
+View authentication method for a specific non-admin user.
+View authentication method for all non-admin users.
+View authentication method for a specific group of non-admin users.
+View authentication method for a specific department of non-admin users.
+Set authentication method for any non-admin user.
+Set authentication method for a specific non-admin user.
+Set authentication method for all non-admin users.
+Set authentication method for a specific group of non-admin users.
+Set authentication method for a specific department of non-admin users.
+Reset authentication method for any non-admin user.
+Reset authentication method for a specific non-admin user.
+Reset authentication method for all non-admin users.
+Reset authentication method for a specific group of non-admin users.
+Reset authentication method for a specific department of non-admin users.
+View authentication method history for any non-admin user.
+View authentication method history for a specific non-admin user.
+View authentication method history for all non-admin users.
+View authentication method history for a specific group of non-admin users.

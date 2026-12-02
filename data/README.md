@@ -6,7 +6,7 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 |---|---|---|
 | [azure/](azure/) | Microsoft Entra (Azure AD) built-in roles: 115 roles, 571 permissions with descriptions, and which of 673 users hold which roles | [azure/DATASHEET.md](azure/DATASHEET.md) |
 | [aws/](aws/) | 20 AWS managed policies (used as roles), 2,506 IAM actions with descriptions. No user data. | [aws/DATASHEET.md](aws/DATASHEET.md) |
-| [synthetic/](synthetic/) | Saved LLM outputs (`llama3.1:8b`) behind the reported numbers: the role generator's runs on 30 Azure roles, and the two LLM baselines of the miner, with every prompt and answer | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
+| [synthetic/](synthetic/) | Saved LLM outputs (`llama3.1:8b`) behind the reported numbers: the PA generator on all 115 Azure roles in every scenario, and the two LLM baselines of the miner, with every prompt and answer | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
 
 ## The files
 
@@ -14,7 +14,8 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 
 | File | One row is | Columns |
 |---|---|---|
-| `Azure_Permission_Assignment.csv` | one permission in one role | `role`, `permission(action)`, `description` |
+| `Azure_Permission_Assignment.csv` | one permission in one role | `role`, `permission(action)`, `description`. The ground truth |
+| `Azure_Example_Roles.csv` | one permission in one example role | Same rows as `Azure_Permission_Assignment.csv`; the generator's few-shot examples, a separate file so they can be replaced without touching the ground truth |
 | `Azure_Roles_Description.csv` | one role | `Role`, `Description` (the empty trailing columns are in the source) |
 | `Azure_User_Assignment.csv` | one user | `UserPrincipalName` (an anonymous number), `DirectoryRoles` (comma-separated roles) |
 | `knowledge_base/entra_resource_actions.csv` | one Entra action | `action`, `description`, `namespace`, `privileged`; read from the Graph API, no role column. Source of the generator's default knowledge base |
@@ -34,9 +35,9 @@ Used by: annotator (run `azure`), miner, evaluate, generator.
 
 Used by: the annotator (run `aws`). The miner needs user data, so it runs on Azure only. The generator reads Azure files by default; to run it on AWS, point its roles CSV (and, for validation, its ground-truth CSV) in `semrbac/generator/config.py` at these files and set `PLATFORM_NAME`.
 
-### synthetic/azure_generator-scenarios_llama3.1-8b/
+### synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/
 
-The role generator on the first 30 Azure roles, one sub-folder per prompting strategy (`few-shot__range`, `rag__range`, `rag-few-shot__range`). These are the generator numbers in [docs/results.md](../docs/results.md). Each sub-folder has:
+All 115 Azure roles. **PA generator** (role-permission): every prompting strategy under the `fixed`, `range` and `per-role-gt` count rules, 20 scenarios, one sub-folder each (`<strategy>__<count rule>`). Each is a role map the **UA generator** (user-role) can give to synthetic users (`run_ua_scenarios.py`). These are the PA generator numbers in [docs/results.md](../docs/results.md); the run card lists every setting. Each scenario sub-folder has:
 
 | File | Contents |
 |---|---|

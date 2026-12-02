@@ -1,0 +1,9 @@
+Read all properties on sign-in reports, including privileged properties
+Read audit logs related to custom security attributes
+Read all properties in the Security and Compliance centers
+Read standard properties of onPremAuthentication policies
+Read all properties for your organization's branded sign-in page
+Read identities of users
+Read lifecycle information of users, such as employeeLeaveDateTime
+Read registered users of devices
+Read Office 365 usage reports

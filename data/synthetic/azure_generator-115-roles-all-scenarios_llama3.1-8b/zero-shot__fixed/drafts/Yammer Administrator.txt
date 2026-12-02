@@ -1,0 +1,10 @@
+Create and manage Yammer groups.
+Add and remove Yammer administrators.
+Configure Yammer settings and policies.
+Manage Yammer user accounts and permissions.
+Create and manage Yammer channels and conversations.
+Monitor and analyze Yammer usage and analytics.
+Integrate Yammer with other Microsoft services.
+Configure Yammer security and access controls.
+Manage Yammer content and moderation.
+Reset Yammer passwords and account access.

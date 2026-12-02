@@ -1,0 +1,19 @@
+View device inventory
+Create new devices
+Delete existing devices
+Update device properties
+View device details
+Assign device tags
+Remove device tags
+View device relationships
+Create device groups
+Delete device groups
+Update device group properties
+View device group details
+Assign device group tags
+Remove device group tags
+View device group relationships
+Manage device access policies
+View device access policies
+Update device access policy settings
+Delete device access policies

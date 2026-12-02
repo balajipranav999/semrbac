@@ -1,0 +1,10 @@
+Create and manage attribute schema for all user flows
+View and edit attribute schema for all user flows
+Delete attribute schema for all user flows
+Create new attribute schema for all user flows
+Update existing attribute schema for all user flows
+View attribute schema for all user flows
+Assign attribute schema to all user flows
+Remove attribute schema from all user flows
+View and manage attribute schema history for all user flows
+Export attribute schema for all user flows

@@ -1,0 +1,6 @@
+Manage all aspects of Dynamics 365
+Manage all aspects of Office 365 billing
+Manage all aspects of Exchange Online
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Power Apps
+Manage all aspects of Power Automate

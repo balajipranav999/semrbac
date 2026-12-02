@@ -1,0 +1,9 @@
+Create custom authentication extensions.
+Edit existing custom authentication extensions.
+Delete custom authentication extensions.
+View all custom authentication extensions.
+Assign custom authentication extensions to user groups.
+Unassign custom authentication extensions from user groups.
+Configure sign in experience for custom authentication extensions.
+Configure sign up experience for custom authentication extensions.
+Test custom authentication extensions in a sandbox environment.

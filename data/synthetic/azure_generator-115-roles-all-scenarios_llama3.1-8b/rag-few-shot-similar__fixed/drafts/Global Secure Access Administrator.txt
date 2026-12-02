@@ -1,0 +1,10 @@
+Create and manage policies that govern external access.
+Manage all aspects of Microsoft Global Secure Internet Access.
+Manage all aspects of Microsoft Global Secure Private Access.
+Manage access to public endpoints.
+Manage access to private endpoints.
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center.
+Update basic properties of all resources in the Microsoft 365 Security and Compliance Center.
+Read standard properties of all resources in the Microsoft 365 Security and Compliance Center.
+Create and manage access reviews for membership in Security and Microsoft 365 groups.
+Manage all aspects of Entra Network Access.

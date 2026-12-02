@@ -1,0 +1,18 @@
+Access Desktop management tools.
+View Desktop management tool logs.
+Create new Desktop management tools.
+Edit existing Desktop management tools.
+Delete Desktop management tools.
+Configure Desktop management tool settings.
+Manage Desktop management tool users.
+Assign Desktop management tool roles.
+View Desktop management tool performance metrics.
+Monitor Desktop management tool health.
+Restart Desktop management tools.
+Schedule Desktop management tool maintenance.
+View Desktop management tool configuration.
+Update Desktop management tool software.
+Back up Desktop management tool data.
+Restore Desktop management tool data.
+View Desktop management tool audit logs.
+Export Desktop management tool data.

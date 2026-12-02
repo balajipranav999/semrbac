@@ -1,0 +1,55 @@
+Create and manage user accounts
+Update user profile information
+Reset passwords for all users
+Manage user group membership
+Create and manage user groups
+Delete user groups
+Update group membership
+Assign roles to users
+Revoke roles from users
+Manage user permissions
+Update user attributes
+View user activity logs
+View user session information
+Terminate user sessions
+Lock and unlock user accounts
+Change user passwords
+Reset passwords for limited admins
+Manage user authentication methods
+Update user MFA settings
+View user account status
+Update user account status
+Manage user account lockout policies
+Update user account lockout policies
+View user account lockout history
+Manage user account expiration policies
+Update user account expiration policies
+View user account expiration history
+Manage user account password policies
+Update user account password policies
+View user account password history
+Manage user account access policies
+Update user account access policies
+View user account access history
+Manage user account session policies
+Update user account session policies
+View user account session history
+Manage user account authentication policies
+Update user account authentication policies
+View user account authentication history
+Manage user account MFA policies
+Update user account MFA policies
+View user account MFA history
+Manage user account password reset policies
+Update user account password reset policies
+View user account password reset history
+Manage user account access requests
+Update user account access requests
+View user account access request history
+Manage user account session requests
+Update user account session requests
+View user account session request history
+Manage user account authentication requests
+Update user account authentication requests
+View user account authentication request history
+Manage user account MFA requests

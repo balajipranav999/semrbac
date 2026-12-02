@@ -1,0 +1,17 @@
+Invite guest users to the organization.
+Invite guest users to a specific project.
+Invite guest users to a specific team.
+View guest user invitations.
+Cancel guest user invitations.
+View guest user invitation history.
+Update guest user invitation settings.
+Delete guest user invitations.
+View guest user invitation status.
+Send guest user invitations via email.
+Send guest user invitations via in-app notification.
+View guest user invitation details.
+Edit guest user invitation details.
+Delete guest user invitation details.
+Cancel all pending guest user invitations.
+View all guest user invitations.
+View guest user invitation logs.

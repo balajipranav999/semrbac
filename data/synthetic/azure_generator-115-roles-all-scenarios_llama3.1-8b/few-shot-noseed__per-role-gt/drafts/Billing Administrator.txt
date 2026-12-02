@@ -1,0 +1,7 @@
+Update payment information for a subscription
+View billing history for a specific customer
+Add or remove payment methods for a subscription
+Update billing address for a subscription
+View current and past due invoices for a subscription
+Cancel or suspend a subscription
+Update credit card information for a subscription

@@ -1,0 +1,9 @@
+Create and manage attack payloads in Attack Simulator
+Read attack payload configurations
+Update attack payload configurations
+Create new attack payloads
+Delete existing attack payloads
+View all attack payloads
+Initiate attack payloads created by this role
+View details of initiated attack payloads
+Cancel initiated attack payloads

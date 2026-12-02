@@ -6,7 +6,7 @@ numbers reproducible.
 ## Getting set up
 
 ```bash
-git clone https://github.com/bits-hyd-semrbac/semrbac.git
+git clone https://github.com/balajipranav999/semrbac.git
 cd semrbac
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[all]"                              # exact versions from pyproject.toml

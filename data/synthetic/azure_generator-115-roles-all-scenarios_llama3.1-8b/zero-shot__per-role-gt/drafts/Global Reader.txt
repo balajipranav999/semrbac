@@ -1,0 +1,93 @@
+Read all users
+Read all groups
+Read all roles
+Read all applications
+Read all services
+Read all databases
+Read all files
+Read all folders
+Read all networks
+Read all servers
+Read all virtual machines
+Read all containers
+Read all pipelines
+Read all workflows
+Read all dashboards
+Read all reports
+Read all logs
+Read all metrics
+Read all alerts
+Read all notifications
+Read all subscriptions
+Read all policies
+Read all access control lists
+Read all network policies
+Read all security groups
+Read all identity providers
+Read all authentication methods
+Read all authorization methods
+Read all session management
+Read all user profiles
+Read all user attributes
+Read all group memberships
+Read all role assignments
+Read all application settings
+Read all service settings
+Read all database settings
+Read all file settings
+Read all folder settings
+Read all network settings
+Read all server settings
+Read all virtual machine settings
+Read all container settings
+Read all pipeline settings
+Read all workflow settings
+Read all dashboard settings
+Read all report settings
+Read all log settings
+Read all metric settings
+Read all alert settings
+Read all notification settings
+Read all subscription settings
+Read all policy settings
+Read all access control list settings
+Read all network policy settings
+Read all security group settings
+Read all identity provider settings
+Read all authentication method settings
+Read all authorization method settings
+Read all session management settings
+Read all user profile settings
+Read all user attribute settings
+Read all group membership settings
+Read all role assignment settings
+Read all application setting
+Read all service setting
+Read all database setting
+Read all file setting
+Read all folder setting
+Read all network setting
+Read all server setting
+Read all virtual machine setting
+Read all container setting
+Read all pipeline setting
+Read all workflow setting
+Read all dashboard setting
+Read all report setting
+Read all log setting
+Read all metric setting
+Read all alert setting
+Read all notification setting
+Read all subscription setting
+Read all policy setting
+Read all access control list setting
+Read all network policy setting
+Read all security group setting
+Read all identity provider setting
+Read all authentication method setting
+Read all authorization method setting
+Read all session management setting
+Read all user profile setting
+Read all user attribute setting
+Read all group membership setting
+Read all role assignment setting

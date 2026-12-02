@@ -1,0 +1,10 @@
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Create policies in Microsoft Entra ID
+Create devices (enroll in Microsoft Entra ID)
+Read all resources in Microsoft Entra ID Protection
+Update all resources in Microsoft Entra ID Protection
+Manage admin consent request policies in Microsoft Entra ID
+Read and configure all properties of Microsoft Entra cloud provisioning service
+Create new tenants in Microsoft Entra ID

@@ -1,0 +1,10 @@
+Manage Kaizala settings.
+View and edit Kaizala settings.
+Configure Kaizala user settings.
+Manage Kaizala group settings.
+Assign Kaizala roles to users.
+View Kaizala user and group settings.
+Edit Kaizala user and group settings.
+Delete Kaizala user and group settings.
+View Kaizala setting history.
+Reset Kaizala settings to default.

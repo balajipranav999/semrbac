@@ -1,0 +1,10 @@
+Create attribute schema for all user flows
+Read and configure attribute schema for all user flows
+Manage attribute schema available to all user flows
+Create custom attributes for all user flows
+Read and configure custom attributes for all user flows
+Manage custom attributes available to all user flows
+Create attribute sets for all user flows
+Read and configure attribute sets for all user flows
+Manage attribute sets available to all user flows
+View attribute schema and custom attributes for all user flows

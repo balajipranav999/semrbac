@@ -1,0 +1,10 @@
+Create custom security attributes.
+Edit existing custom security attributes.
+Delete custom security attributes.
+View all custom security attributes.
+Define attribute data types.
+Define attribute validation rules.
+Define attribute display settings.
+Assign custom security attributes to entities.
+View attribute assignments for entities.
+Revoke custom security attributes from entities.

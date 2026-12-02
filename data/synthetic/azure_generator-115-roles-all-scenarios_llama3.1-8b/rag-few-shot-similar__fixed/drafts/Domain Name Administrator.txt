@@ -1,0 +1,10 @@
+Create and manage domains
+Read and update all domain properties
+Create federation configuration for domains
+Update basic federation configuration for domains
+Delete federation configuration for domains
+Read standard properties of federation configuration for domains
+Create and manage policies that govern external access
+Manage application provisioning secrets and credentials
+Create a multi-tenant organization
+Manage all aspects of network locations

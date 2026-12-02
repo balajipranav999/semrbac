@@ -1,0 +1,2 @@
+Manage all aspects of Microsoft Defender for Cloud Apps
+Create and delete all resources, and read and update standard properties in Microsoft Cloud App Security

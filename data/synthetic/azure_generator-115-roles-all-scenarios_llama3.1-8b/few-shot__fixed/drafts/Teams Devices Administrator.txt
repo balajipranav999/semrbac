@@ -1,0 +1,10 @@
+Manage Teams certified devices
+Read device information for Teams certified devices
+Update device settings for Teams certified devices
+Reset device passwords for Teams certified devices
+Remove Teams certified devices from the organization
+Add new Teams certified devices to the organization
+Read device compliance status for Teams certified devices
+Update device compliance policies for Teams certified devices
+Read device health information for Teams certified devices
+Perform remote wipe on Teams certified devices

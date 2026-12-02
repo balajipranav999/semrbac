@@ -1,0 +1,26 @@
+Create and manage Security groups, excluding role-assignable groups
+Create and manage Microsoft 365 groups, excluding role-assignable groups
+Create and manage role-assignable groups
+Create and manage groups settings, including naming and expiration policies
+View groups activity
+View groups audit reports
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+Read application role assignments of groups
+Read the group memberships on service principals
+Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups
+Read members of Security groups and Microsoft 365 groups, including role-assignable groups
+Read the group memberships of users
+Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups
+View members in administrative units
+Read the memberOf property on Security groups and Microsoft 365 groups, including role-assignable groups
+Read basic properties on role definitions
+Read all properties of role definitions
+Read settings of groups
+Read hidden members of Security groups and Microsoft 365 groups, including role-assignable groups
+Read lifecycle information of users, such as employeeLeaveDateTime
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Read standard properties of application role assignments
+Create Security groups of assigned membership type, excluding role-assignable groups
+Create Security groups
+Create Microsoft 365 groups
+Create access reviews for membership in groups that are assignable to Microsoft Entra roles

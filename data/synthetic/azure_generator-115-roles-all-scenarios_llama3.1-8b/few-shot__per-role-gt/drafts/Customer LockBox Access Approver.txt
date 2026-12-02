@@ -1,0 +1,2 @@
+View and approve Microsoft support requests
+View customer organizational data in Microsoft support requests

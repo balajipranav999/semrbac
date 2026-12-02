@@ -1,0 +1,26 @@
+Create and manage Cloud PCs in the Microsoft 365 admin center
+Read and configure Azure Active Directory (AAD) settings for Cloud PCs
+Read and configure Conditional Access policies for Cloud PCs
+Read and configure Azure AD device settings for Cloud PCs
+Read and configure Windows Update for Business settings for Cloud PCs
+Read and configure Microsoft Intune settings for Cloud PCs
+Read and configure Microsoft Endpoint Manager settings for Cloud PCs
+Read and configure Azure AD device registration settings for Cloud PCs
+Read and configure Azure AD device management settings for Cloud PCs
+Read and configure Azure AD device configuration settings for Cloud PCs
+Read and configure Azure AD device compliance settings for Cloud PCs
+Read and configure Azure AD device security settings for Cloud PCs
+Read and configure Azure AD device monitoring settings for Cloud PCs
+Read and configure Azure AD device reporting settings for Cloud PCs
+Read and configure Azure AD device troubleshooting settings for Cloud PCs
+Read and configure Azure AD device health settings for Cloud PCs
+Read and configure Azure AD device performance settings for Cloud PCs
+Read and configure Azure AD device access settings for Cloud PCs
+Read and configure Azure AD device authentication settings for Cloud PCs
+Read and configure Azure AD device authorization settings for Cloud PCs
+Read and configure Azure AD device policy settings for Cloud PCs
+Read and configure Azure AD device profile settings for Cloud PCs
+Read and configure Azure AD device group settings for Cloud PCs
+Read and configure Azure AD device user settings for Cloud PCs
+Read and configure Azure AD device computer settings for Cloud PCs
+Read and configure Azure AD device mobile device settings for Cloud PCs

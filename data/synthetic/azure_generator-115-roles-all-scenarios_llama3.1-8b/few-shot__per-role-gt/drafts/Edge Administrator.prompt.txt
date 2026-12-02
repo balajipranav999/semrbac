@@ -1,0 +1,26 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Edge Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Manage all aspects of Microsoft Edge."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Search Editor
+Description: "Can create and manage the editorial content such as bookmarks, Q and As, locations, floorplan."
+Permissions:
+- Read messages in Message Center in the Microsoft 365 admin center, excluding security messages
+- Create and delete content, and read and update all properties in Microsoft Search
+- Read basic properties on all resources in the Microsoft 365 admin center
+
+Role: Yammer Administrator
+Description: "Manage all aspects of the Yammer service."
+Permissions:
+- Update the assigned labels property on Microsoft 365 groups of assigned membership type, excluding role-assignable groups
+- Update basic properties on Microsoft 365 groups, excluding role-assignable groups
+- Create Microsoft 365 groups, excluding role-assignable groups
+--- END OF EXAMPLES ---
+
+Rules:
+- Write exactly 3 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

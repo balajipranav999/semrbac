@@ -1,0 +1,7 @@
+Create and manage Microsoft Graph Data Connect connections
+View and manage Microsoft Graph Data Connect service settings
+Configure data retention policies for Microsoft Graph Data Connect
+Monitor and view Microsoft Graph Data Connect service health
+Manage Microsoft Graph Data Connect user assignments
+View and manage Microsoft Graph Data Connect data sources
+Configure data processing and transformation settings for Microsoft Graph Data Connect

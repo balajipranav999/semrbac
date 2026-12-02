@@ -1,0 +1,18 @@
+Read and configure Directory Synchronization settings
+Read all properties of Directory Synchronization tasks
+Read all properties of Directory Synchronization errors
+Read all properties of Directory Synchronization logs
+Read all properties of Directory Synchronization configuration
+Read all properties of Directory Synchronization status
+Read all properties of Directory Synchronization health
+Read all properties of Directory Synchronization diagnostics
+Read all properties of Directory Synchronization events
+Read all properties of Directory Synchronization notifications
+Read all properties of Directory Synchronization alerts
+Read all properties of Directory Synchronization subscriptions
+Read all properties of Directory Synchronization connectors
+Read all properties of Directory Synchronization flows
+Read all properties of Directory Synchronization triggers
+Read all properties of Directory Synchronization actions
+Read all properties of Directory Synchronization policies
+Read all properties of Directory Synchronization rules

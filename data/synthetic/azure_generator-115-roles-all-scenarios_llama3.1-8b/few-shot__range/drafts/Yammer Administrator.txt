@@ -1,0 +1,16 @@
+Manage all aspects of the Yammer service
+Create and manage Yammer groups
+Update basic properties on Yammer groups
+Create and manage Yammer users
+Update basic properties on Yammer users
+Manage Yammer settings and configuration
+View and manage Yammer analytics and insights
+Configure Yammer integrations with other Microsoft services
+Update Yammer branding and customization
+Manage Yammer user roles and permissions
+View and manage Yammer user activity and engagement
+Configure Yammer moderation and content policies
+Update Yammer notification settings and preferences
+Manage Yammer API access and permissions
+View and manage Yammer audit logs and compliance reports
+Configure Yammer data retention and export policies

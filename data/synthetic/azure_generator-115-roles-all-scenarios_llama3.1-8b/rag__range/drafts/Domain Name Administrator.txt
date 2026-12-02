@@ -1,0 +1,12 @@
+Create and delete domains
+Read and update all domain properties
+Manage domain federation configuration
+Update basic federation configuration for domains
+Update federation property of domains
+Delete federation configuration for domains
+Read standard properties of federation configuration for domains
+Create and manage policies that govern external access
+Create and manage Microsoft 365 service requests
+Manage application provisioning secrets and credentials
+Create a multi-tenant organization
+Manage all aspects of network locations

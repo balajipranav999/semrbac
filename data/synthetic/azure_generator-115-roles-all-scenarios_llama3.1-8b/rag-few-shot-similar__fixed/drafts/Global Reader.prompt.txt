@@ -1,0 +1,54 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Global Reader" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can read everything that a Global Administrator can, but not update anything."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Teams Reader
+Description: "Read everything in the Teams admin center, but not update anything."
+Permissions:
+- Read basic properties on all resources in the Microsoft 365 admin center
+- Read all properties of Microsoft Teams
+
+Role: Directory Writers
+Description: "Can read and write basic directory information. For granting access to applications, not intended for users."
+Permissions:
+- Update extension properties on applications
+- Create contacts
+- Update the assigned labels property on groups of assigned membership type, excluding role-assignable groups
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read and update all properties of content understanding in Microsoft 365 admin center
+- Read and update all properties of knowledge network in Microsoft 365 admin center
+- Update resource policy assignments basic properties.
+- Update owners of policies
+- Update members of administrative units
+- Update all properties (including privileged properties) on application policies
+- Update basic policies for users
+- Update basic properties on administrative units
+- Update notes of service principals
+- Update basic properties of the tenant-wide resource policy configuration, such as the privileged-read app ID.
+- Update all properties (including privileged properties) on all types of applications
+- Update permissions of service principals
+- Read members of administrative units
+- Update policies of service principals
+- Update basic properties of all resources in the Security and Compliance centers
+- Update basic properties in Microsoft Entra roles
+- Update all properties of permission grant policies
+- Update owners of service principals
+- Update organization settings of authorization policy
+- Update basic properties on users
+- Update resource policy definitions basic properties.
+- Read all aspects of Windows Update Service
+- Update basic properties of permission grant policies
+- Read basic properties on administrative units
+- Read and update all properties for an organization
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 10 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

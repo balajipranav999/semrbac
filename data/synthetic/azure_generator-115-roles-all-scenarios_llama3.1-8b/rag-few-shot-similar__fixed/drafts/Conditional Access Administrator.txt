@@ -1,0 +1,10 @@
+Create and manage Conditional Access policies
+Read all properties of Conditional Access policies
+Create Conditional Access policy plans
+Update basic properties for Conditional Access policies
+Delete Conditional Access policies
+Update owners for Conditional Access policies
+Read the "applied to" property for Conditional Access policies
+Create and manage policies that govern external access
+Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions
+Delete Conditional Access policy plans

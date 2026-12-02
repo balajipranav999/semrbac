@@ -1,0 +1,10 @@
+Read directory information
+Write directory information
+Create new directory entries
+Update existing directory entries
+Delete directory entries
+Read directory metadata
+Write directory metadata
+Create new directory attributes
+Update existing directory attributes
+Delete directory attributes

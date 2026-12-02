@@ -1,0 +1,7 @@
+Read sign-in reports
+Read audit reports
+View report data in Microsoft Entra ID
+View report data in Office 365
+Read report metadata in Microsoft Entra ID
+Read report metadata in Office 365
+View report filtering and sorting options

@@ -1,0 +1,10 @@
+View and manage custom dashboards in Microsoft Viva Insights
+Run custom queries on Microsoft Viva Insights data
+View and manage data connectors in Microsoft Viva Insights
+Create and manage custom datasets in Microsoft Viva Insights
+View and manage data models in Microsoft Viva Insights
+Run ad-hoc queries on Microsoft Viva Insights data
+View and manage query results in Microsoft Viva Insights
+Create and manage custom visualizations in Microsoft Viva Insights
+View and manage data refresh schedules in Microsoft Viva Insights
+Run scheduled queries on Microsoft Viva Insights data

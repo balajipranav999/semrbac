@@ -1,0 +1,40 @@
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Update the appRoles property on all types of applications
+Read standard properties of authentication methods that do not include personally identifiable information for users
+Read standard properties of applications
+Read resource policy definitions standard properties
+Read resource policy assignments standard properties
+Read standard on-premises directory synchronization information
+Delete resource policy definitions
+Delete resource policy assignments
+Delete authentication methods for users
+Delete software OATH token authentication methods for users
+Delete password authentication methods for users
+Delete email address authentication methods for users
+Delete security question authentication methods for users
+Delete FIDO2 security key authentication methods for users
+Delete temporary access pass authentication methods for users
+Delete SMS number authentication methods for users
+Delete contacts
+Delete Passwordless Microsoft Authenticator authentication methods for users
+Delete phone number authentication methods for users
+Delete users
+Disable users
+Delete access reviews for membership in Security and Microsoft 365 groups
+Delete application policies
+Create resource policy definitions
+Update resource policy definitions
+Read and configure Azure Active Directory
+Manage Azure Active Directory groups
+Read and configure Azure Active Directory users
+Update Azure Active Directory users
+Read and configure Azure Active Directory group membership
+Update Azure Active Directory group membership
+Read and configure Azure Active Directory application permissions
+Update Azure Active Directory application permissions
+Read and configure Azure Active Directory service principals
+Update Azure Active Directory service principals
+Read and configure Azure Active Directory conditional access policies
+Update Azure Active Directory conditional access policies
+Read and configure Azure Active Directory access reviews

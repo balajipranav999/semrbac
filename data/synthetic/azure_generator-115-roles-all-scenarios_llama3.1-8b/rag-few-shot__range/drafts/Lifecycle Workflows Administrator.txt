@@ -1,0 +1,11 @@
+Create and manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Read all properties of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of Agent Registry in Microsoft Entra ID
+Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection
+Update all resources in Microsoft Entra ID Protection
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+Manage access reviews of all reviewable resources in Microsoft Entra ID
+Create and delete Microsoft Entra role templates, and read and update all properties
+Read the eligible members of Microsoft Entra roles
+Manage access reviews of application role assignments in Microsoft Entra ID

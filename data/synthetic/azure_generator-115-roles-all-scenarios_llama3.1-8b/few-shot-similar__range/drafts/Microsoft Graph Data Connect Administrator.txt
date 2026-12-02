@@ -1,0 +1,13 @@
+Manage Microsoft Graph Data Connect service in a tenant
+Create and manage data connectors for Microsoft Graph Data Connect
+Read basic properties on all data connectors in the Microsoft 365 admin center
+Read all data connector performance properties in the Microsoft 365 admin center
+Read all data connector configuration properties in the Microsoft 365 admin center
+Update data connector configuration properties in the Microsoft 365 admin center
+Delete data connectors in the Microsoft 365 admin center
+View data connector activity and audit logs in the Microsoft 365 admin center
+Configure data connector permissions and access control in the Microsoft 365 admin center
+View and manage data connector subscriptions and notifications in the Microsoft 365 admin center
+Read all Microsoft Graph Data Connect service settings and configurations in the Microsoft 365 admin center
+Update Microsoft Graph Data Connect service settings and configurations in the Microsoft 365 admin center
+View and manage Microsoft Graph Data Connect service usage and analytics in the Microsoft 365 admin center

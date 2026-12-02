@@ -1,0 +1,17 @@
+Create and manage Microsoft Search settings
+Read and write Microsoft Search configuration
+View and manage Microsoft Search query logs
+Configure Microsoft Search query suggestions
+Manage Microsoft Search index settings
+Create and manage Microsoft Search content sources
+View and manage Microsoft Search analytics
+Configure Microsoft Search ranking models
+Manage Microsoft Search query rules
+View and manage Microsoft Search crawl schedules
+Configure Microsoft Search crawl settings
+Manage Microsoft Search index partitions
+View and manage Microsoft Search query diagnostics
+Configure Microsoft Search query throttling
+Manage Microsoft Search content types
+View and manage Microsoft Search schema
+Configure Microsoft Search query syntax

@@ -1,0 +1,7 @@
+View and manage external user profiles in the extended directory.
+Create new external user profiles in the extended directory.
+Edit existing external user profiles in the extended directory.
+Delete external user profiles from the extended directory.
+Assign and manage external user licenses in the extended directory.
+View and manage external user group memberships in the extended directory.
+Reset external user passwords in the extended directory.

@@ -1,0 +1,10 @@
+Manage permissions for all users and groups.
+Create and edit permission policies.
+Assign permissions to users and groups.
+Revoke permissions from users and groups.
+View and manage permission requests.
+Approve or deny permission requests.
+View and manage permission assignments.
+Create and manage permission scopes.
+View and manage permission policy settings.
+Export and import permission policies.

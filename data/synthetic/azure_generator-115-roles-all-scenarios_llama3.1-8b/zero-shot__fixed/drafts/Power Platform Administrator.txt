@@ -1,0 +1,10 @@
+Create and manage Dynamics 365 environments.
+Configure and manage Power Apps portals.
+Create and manage Power Automate flows.
+Assign and manage Power Apps licenses.
+Configure and manage Power Automate gateways.
+Create and manage Dynamics 365 security roles.
+Configure and manage Power Apps data sources.
+Create and manage Power Automate triggers.
+Assign and manage Power Apps permissions.
+Configure and manage Power Automate connections.

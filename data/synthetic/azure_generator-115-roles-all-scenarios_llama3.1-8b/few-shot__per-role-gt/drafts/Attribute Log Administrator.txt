@@ -1,0 +1,2 @@
+Read audit logs in the Microsoft 365 admin center
+Configure diagnostic settings for custom security attributes in the Microsoft 365 admin center

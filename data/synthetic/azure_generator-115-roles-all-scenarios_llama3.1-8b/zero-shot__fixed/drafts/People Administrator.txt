@@ -1,0 +1,10 @@
+View and edit profile photos of all users.
+View and edit people settings for all users.
+View list of all users in the organization.
+View list of all user profile photos.
+Delete profile photos of all users.
+Update people settings for all users.
+View and edit user profile information.
+View and edit user contact information.
+View and edit user job title and department.
+View and edit user location and timezone.

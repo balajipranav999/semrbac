@@ -1,0 +1,3 @@
+Create migration jobs to migrate content to Microsoft 365 using Migration Manager
+Read all properties of migration jobs created using Migration Manager
+Manage migration settings for Microsoft 365 using Migration Manager

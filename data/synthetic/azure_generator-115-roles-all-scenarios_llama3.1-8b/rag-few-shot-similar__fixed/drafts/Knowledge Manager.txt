@@ -1,0 +1,10 @@
+Manage all aspects of SharePoint Advanced Management
+Create and manage knowledge network in Microsoft 365 admin center
+Manage topic visibility of knowledge network in Microsoft 365 admin center
+Read all aspects of organizational data in Microsoft 365
+Create and manage administrative units (including members)
+Manage all aspects of Microsoft Intune
+Manage all aspects of Exchange Online
+Manage all resources in Teams
+Create and manage learning sources and all their properties in Learning App
+Manage all aspects of Microsoft Viva Goals

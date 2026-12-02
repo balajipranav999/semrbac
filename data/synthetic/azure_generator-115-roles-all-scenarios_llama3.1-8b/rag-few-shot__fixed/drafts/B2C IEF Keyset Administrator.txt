@@ -1,0 +1,10 @@
+Manage application provisioning secrets and credentials.
+Manage all aspects of federated authentication
+Create and delete federation configuration for domains
+Read and configure identity providers in Azure Active Directory B2C
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Update basic federation configuration for domains
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+Read standard properties of federation configuration for domains
+Create and manage Certificate Authorities configurations for IoT Device trust and authentication
+Manage all aspects of strong authentication properties of an organization

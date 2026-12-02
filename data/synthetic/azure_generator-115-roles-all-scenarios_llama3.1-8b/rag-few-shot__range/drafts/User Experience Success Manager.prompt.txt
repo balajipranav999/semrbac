@@ -1,0 +1,53 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "User Experience Success Manager" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "View product feedback, survey results, and reports to find training and communication opportunities."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Attribute Provisioning Reader
+Description: "Read the provisioning configuration of all active custom security attributes for an application."
+Permissions:
+- Read all custom security attributes in the synchronization schema
+
+Role: Network Administrator
+Description: "Can manage network locations and review enterprise network design insights for Microsoft 365 Software as a Service applications."
+Permissions:
+- Manage all aspects of network locations
+- Read all network performance properties in the Microsoft 365 admin center
+- Read basic properties on all resources in the Microsoft 365 admin center
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read reports of attack simulation, responses, and associated training
+- Read the direct reports for users
+- Read sponsors of applications
+- Read analytics reports of content understanding in Microsoft 365 admin center
+- Manage learning sources and all their properties in Learning App.
+- Read all the agents or applications the user is sponsor of
+- Read sponsors of users
+- Create access reviews for membership in Security and Microsoft 365 groups.
+- Read all aspects of Microsoft 365 Organizational Messages
+- Read all aspects of Microsoft Viva Goals
+- Read purchase services in Microsoft 365 admin center.
+- View reports and dashboard in Insights app
+- Read lifecycle information of users, such as employeeLeaveDateTime
+- Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+- Manage all aspects of Insights app
+- Read all aspects of organizational data in Microsoft 365
+- Update notes of applications
+- Manage access reviews for Microsoft Entra role assignments
+- Read all aspects of Viva Insights
+- List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
+- Read Office 365 usage reports
+- Manage access reviews of all reviewable resources in Microsoft Entra ID
+- Manage all aspects of Exchange Online
+- Read lifecycle information of agent users, such as employeeLeaveDateTime
+- Read all properties of access reviews for Microsoft Entra role assignments
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 5 and 20 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

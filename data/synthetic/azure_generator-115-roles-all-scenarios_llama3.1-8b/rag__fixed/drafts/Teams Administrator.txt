@@ -1,0 +1,10 @@
+Manage all resources in Teams
+Create and manage Microsoft 365 service requests
+Create Security groups and Microsoft 365 groups, excluding role-assignable groups
+Update owners of Microsoft 365 groups, excluding role-assignable groups
+Delete Microsoft 365 groups, excluding role-assignable groups
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+Update cross-cloud Teams meeting settings of the default cross-tenant access policy
+Manage all aspects of Teams-certified devices including configuration policies
+Create Microsoft 365 groups of assigned membership type, excluding role-assignable groups

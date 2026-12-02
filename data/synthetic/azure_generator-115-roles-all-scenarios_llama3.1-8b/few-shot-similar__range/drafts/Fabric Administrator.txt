@@ -1,0 +1,16 @@
+Create and manage Fabric environments
+Create and manage Power BI datasets
+Create and manage Power BI reports
+Create and manage Power BI dashboards
+Configure Power BI data gateways
+Configure Power BI data sources
+Manage Power BI capacity and usage
+Create and manage Power BI workspaces
+Configure Power BI security and access controls
+Create and manage Power BI data models
+Configure Power BI data refresh schedules
+Create and manage Power BI data flows
+Configure Power BI data encryption and security
+Manage Power BI user and group assignments
+Create and manage Power BI content packs
+Configure Power BI integration with other Microsoft products

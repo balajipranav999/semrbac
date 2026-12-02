@@ -1,0 +1,10 @@
+Create and manage Viva Goals goals and objectives
+Configure and manage Viva Goals workflows and tasks
+Assign and manage Viva Goals roles and permissions
+Read and manage Viva Goals user and team information
+Configure and manage Viva Goals integrations with other Microsoft products
+Create and manage Viva Goals dashboards and reports
+Configure and manage Viva Goals data and analytics
+Read and manage Viva Goals settings and preferences
+Configure and manage Viva Goals notifications and alerts
+Manage and configure Viva Goals user experience and interface

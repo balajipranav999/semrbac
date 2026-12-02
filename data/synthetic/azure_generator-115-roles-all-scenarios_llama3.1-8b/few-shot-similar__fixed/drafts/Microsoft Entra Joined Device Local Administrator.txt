@@ -1,0 +1,10 @@
+Add user to local administrators group on Microsoft Entra joined devices
+Remove user from local administrators group on Microsoft Entra joined devices
+View list of users in local administrators group on Microsoft Entra joined devices
+View list of devices with local administrators group on Microsoft Entra joined devices
+Add device to local administrators group on Microsoft Entra joined devices
+Remove device from local administrators group on Microsoft Entra joined devices
+View list of devices with local administrators group membership changed on Microsoft Entra joined devices
+View list of users with local administrators group membership changed on Microsoft Entra joined devices
+View list of devices with local administrators group membership pending on Microsoft Entra joined devices
+View list of users with local administrators group membership pending on Microsoft Entra joined devices

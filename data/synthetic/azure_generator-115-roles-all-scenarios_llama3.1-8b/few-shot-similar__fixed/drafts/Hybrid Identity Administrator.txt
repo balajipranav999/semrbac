@@ -1,0 +1,10 @@
+Configure Active Directory to Microsoft Entra cloud provisioning
+Manage Microsoft Entra Connect settings
+Configure pass-through authentication (PTA) settings
+Configure password hash synchronization (PHS) settings
+Configure seamless single sign-on (seamless SSO) settings
+Manage federation settings
+View and manage Microsoft Entra Connect users
+Configure Microsoft Entra Connect authentication methods
+View and manage Microsoft Entra Connect applications
+View and manage Microsoft Entra Connect groups

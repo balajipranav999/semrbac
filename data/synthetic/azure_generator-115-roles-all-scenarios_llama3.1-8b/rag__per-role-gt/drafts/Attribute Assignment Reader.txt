@@ -1,0 +1,6 @@
+Read custom security attribute keys for Microsoft Entra managed identities
+Read custom security attribute values for Microsoft Entra managed identities
+Read basic properties of Microsoft Entra roles
+Read all resources in Microsoft Entra ID Protection
+Read all properties in Microsoft Entra entitlement management
+Read all properties of access reviews of application role assignments in Microsoft Entra ID

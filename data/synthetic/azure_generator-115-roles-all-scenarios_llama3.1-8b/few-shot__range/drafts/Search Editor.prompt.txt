@@ -1,0 +1,24 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Search Editor" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can create and manage the editorial content such as bookmarks, Q and As, locations, floorplan."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: External ID User Flow Administrator
+Description: "Can create and manage all aspects of user flows."
+Permissions:
+- Read and configure user flow in Azure Active Directory B2C
+
+Role: Microsoft Hardware Warranty Specialist
+Description: "Create and read warranty claims for Microsoft manufactured hardware, like Surface and HoloLens."
+Permissions:
+- Read shipping addresses for Microsoft hardware warranty claims, including existing shipping addresses created by others
+- Read shipping status for open Microsoft hardware warranty claims
+- Read Microsoft hardware warranty claims
+--- END OF EXAMPLES ---
+
+Rules:
+- Write between 5 and 20 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

@@ -1,0 +1,10 @@
+Configure Azure Information Protection policies
+Read and manage Azure Information Protection usage reports
+Create and manage Azure Information Protection labels
+Configure Azure Information Protection data loss prevention rules
+Read and manage Azure Information Protection encryption keys
+Configure Azure Information Protection access reviews
+Create and manage Azure Information Protection access packages
+Configure Azure Information Protection data classification policies
+Read and manage Azure Information Protection audit logs
+Configure Azure Information Protection conditional access policies

@@ -1,0 +1,10 @@
+View reports and dashboards in Insights app
+Share dashboards and insights via the Microsoft 365 Insights app
+Run and manage queries in Viva Insights
+Read tenant-level aggregated Office 365 usage reports
+Read all aspects of organizational data in Microsoft 365
+Read all aspects of Windows 365
+Read all aspects of Microsoft 365 Organizational Messages
+Read all aspects of Microsoft Edge
+Read all aspects of Microsoft 365 Backup
+Read all aspects of Viva Insights

@@ -1,0 +1,10 @@
+Configure knowledge base settings
+Create new knowledge articles
+Update existing knowledge articles
+Delete knowledge articles
+Assign knowledge articles to categories
+Assign knowledge articles to tags
+Configure learning paths for users
+Configure intelligent features for the organization
+Manage knowledge article permissions for users
+Configure analytics and reporting for knowledge articles

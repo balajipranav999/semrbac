@@ -1,0 +1,4 @@
+Read and manage Microsoft Kaizala settings in the Microsoft 365 admin center
+Create and manage Microsoft Kaizala service requests
+Read messages in Message Center in the Microsoft 365 admin center, excluding security messages related to Kaizala
+Configure Kaizala-related settings in the Microsoft 365 admin center

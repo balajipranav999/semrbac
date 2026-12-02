@@ -1,0 +1,6 @@
+Create and manage SharePoint Embedded containers.
+View and edit container settings and configurations.
+Assign and manage access to SharePoint Embedded containers for other users.
+Monitor and troubleshoot container performance and issues.
+Update and patch SharePoint Embedded container software and dependencies.
+Delete and remove SharePoint Embedded containers from the system.

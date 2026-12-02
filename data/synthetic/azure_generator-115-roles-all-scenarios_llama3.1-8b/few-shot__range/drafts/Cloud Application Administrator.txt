@@ -1,0 +1,16 @@
+Create and manage app registrations
+Read and configure app registration properties
+Create and manage enterprise apps
+Read and configure enterprise app properties
+Manage app permissions and consent
+Read and configure app authentication flows
+Create and manage API connections
+Read and configure API connection properties
+Manage app security settings
+Read and configure app security policies
+Create and manage app users and groups
+Read and configure app user and group properties
+Manage app access reviews and approvals
+Read and configure app access review settings
+Create and manage app conditional access policies
+Read and configure app conditional access policy settings

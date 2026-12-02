@@ -1,6 +1,7 @@
 """
 ================================================================================
-config.py  -  every setting of the role generator, with its default
+config.py  -  every setting of the PA generator (role-permission) and the UA
+              generator (user-role), with its default
 
 The defaults run on the released Azure data. To use another platform, point
 the *_FILE settings at your own CSVs (PLATFORM_NAME optionally names the
@@ -8,12 +9,17 @@ platform in the prompt). The web UI and
 test.py change these settings at run time; main.py uses them as they are.
 
 Generation and validation are separate:
-  generation  reads ROLES_FILE and, if the strategy needs them, EXAMPLES_FILE
-              and the knowledge base. It never reads the real permissions. Only
+  generation  (PA generator) reads ROLES_FILE and, if the strategy needs them,
+              EXAMPLES_FILE and the knowledge base. It never reads the real
+              permissions. Only
               PERMISSION_COUNT_MODE "per-role" with PERMISSION_COUNT_SOURCE
               "ground-truth" reads the number of permissions of each role from
               GROUND_TRUTH_FILE, as in the original study.
-  validation  reads the generated role map and GROUND_TRUTH_FILE.
+  validation  (PA validation) reads the generated role map and GROUND_TRUTH_FILE.
+  assignment  (UA generator) gives NUM_USERS users roles from the role map (UA)
+              and builds their permissions (UPA = UA x PA). The result is
+              compared with UA_REFERENCE_FILE, the Azure user-role assignment
+              data.
 ================================================================================
 """
 
@@ -30,6 +36,13 @@ STRATEGIES = {
     "rag": "Adds the knowledge-base permissions closest to the role description.",
     "rag-few-shot": "Both: example roles and knowledge-base permissions.",
 }
+FEW_SHOT_SELECTIONS = {
+    "random": "Example roles drawn at random (seed RANDOM_SEED) from the other roles.",
+    "random-unseeded": "Example roles drawn at random without a seed, so they change on every run (as in the "
+                       "original study); the prompts saved with the drafts show which ones were used.",
+    "similar": "The example roles whose descriptions are closest in meaning (Sentence-BERT) to the description "
+               "of the role being generated.",
+}
 COUNT_MODES = {
     "auto": "The model decides the number of permissions a role needs (at most PERMISSION_COUNT_MAX).",
     "fixed": "Exactly PERMISSION_COUNT permissions per role.",
@@ -41,6 +54,16 @@ COUNT_SOURCES = {
     "ground-truth": "The number of real permissions of each role in GROUND_TRUTH_FILE (counts only), "
                     "as in the original study.",
     "manual": "PERMISSION_COUNTS, given directly (the web UI does this).",
+}
+
+UA_METHODS = {
+    "cluster": "Roles are grouped by similarity in meaning; each user draws roles guided by the groups.",
+    "llm": "The language model assigns the roles to the users.",
+    "random": "Each user draws roles uniformly at random, ignoring their meaning (baseline).",
+}
+UA_CLUSTER_MODES = {
+    "spread": "A user's roles come from different groups first (as in the rbac-project prototype).",
+    "cohesive": "A user's roles come from one group first, like one job area.",
 }
 
 # Back-end -> (default model, environment variable holding the API key)
@@ -66,6 +89,7 @@ class Config:
         self.LLM_MAX_TOKENS = 6144                         # Ollama: output cap (stops runaway answers)
         self.LLM_CONTEXT = 8192                            # Ollama: context window (prompt + answer)
         self.RANDOM_SEED = 42                              # which example roles are shown
+        self.RESUME_DRAFTS = False                         # reuse the drafts of an interrupted run (same prompt)
 
         # --- Permissions per role ---
         self.PERMISSION_COUNT_MODE = "auto"                # one of COUNT_MODES
@@ -77,9 +101,12 @@ class Config:
 
         # --- Few-shot examples (optional): role, permission description ---
         # Any role-permission CSV. The role being generated is never shown as its own example.
-        self.EXAMPLES_FILE = os.path.join(DATA_DIR, "Azure_Permission_Assignment.csv")
+        # Azure_Example_Roles.csv has the same rows as the ground truth (Azure_Permission_Assignment.csv),
+        # kept as its own file so the examples can be replaced without touching the ground truth.
+        self.EXAMPLES_FILE = os.path.join(DATA_DIR, "Azure_Example_Roles.csv")
         self.FEW_SHOT_ROLES = 2                            # example roles per prompt
         self.FEW_SHOT_PERMISSIONS = 3                      # permissions shown per example role
+        self.FEW_SHOT_SELECTION = "random"                 # one of FEW_SHOT_SELECTIONS
 
         # --- Knowledge base (optional, for RAG) ---
         self.KB_SOURCE_FILE = os.path.join(KB_DIR, "entra_resource_actions.csv")   # PDF or CSV catalogue
@@ -100,6 +127,19 @@ class Config:
         self.TOP_N_KEYWORDS = 50
         self.MATCH_THRESHOLD = 0.7                         # a pair counts for the match scores at this similarity
         self.REPORT_HIGHLIGHT_THRESHOLD = 0.6
+
+        # --- User assignment (UA) of the generated roles ---
+        self.NUM_USERS = 671                               # synthetic users; 671 Azure users hold a role
+        self.MIN_ROLES_PER_USER = 1
+        self.MAX_ROLES_PER_USER = 3
+        self.UA_METHOD = "cluster"                         # one of UA_METHODS
+        self.UA_CLUSTER_MODE = "spread"                    # "cluster": one of UA_CLUSTER_MODES
+        self.UA_NUM_CLUSTERS = 0                           # "cluster": role groups; 0 = Affinity Propagation decides
+        self.UA_COVER_ALL_ROLES = True                     # every role goes to at least one user (if the limits allow)
+        self.UA_LLM_BATCH_SIZE = 25                        # "llm": users per prompt
+        self.UA_PROMPT_PERMISSIONS = 10                    # "llm": permissions shown per role; 0 = all
+        # Azure user-role assignment data (UserPrincipalName, DirectoryRoles), for the comparison.
+        self.UA_REFERENCE_FILE = os.path.join(DATA_DIR, "Azure_User_Assignment.csv")
 
         # --- Outputs ---
         self.OUTPUT_DIR = OUTPUT_DIR
@@ -146,6 +186,40 @@ class Config:
     def VALIDATION_REPORT_PDF(self, value):
         self._custom_validation_pdf = value
 
+    @property
+    def ASSIGNMENT_DIR(self):
+        return os.path.join(self.OUTPUT_DIR, "assignment")
+
+    @property
+    def USER_ASSIGNMENT_FILE(self):
+        """UserPrincipalName, DirectoryRoles: the format of data/azure/Azure_User_Assignment.csv."""
+        return os.path.join(self.ASSIGNMENT_DIR, "user_assignment.csv")
+
+    @property
+    def UA_MATRIX_FILE(self):
+        return os.path.join(self.ASSIGNMENT_DIR, "ua_matrix.csv")
+
+    @property
+    def PERMISSION_ASSIGNMENT_FILE(self):
+        """role, permission(action), description: the format of data/azure/Azure_Permission_Assignment.csv."""
+        return os.path.join(self.ASSIGNMENT_DIR, "permission_assignment.csv")
+
+    @property
+    def UPA_FILE(self):
+        return os.path.join(self.ASSIGNMENT_DIR, "user_permission_assignment.csv")
+
+    @property
+    def ROLE_SIMILARITY_FILE(self):
+        return os.path.join(self.ASSIGNMENT_DIR, "role_similarity.csv")
+
+    @property
+    def ROLE_CLUSTERS_FILE(self):
+        return os.path.join(self.ASSIGNMENT_DIR, "role_clusters.csv")
+
+    @property
+    def ASSIGNMENT_SUMMARY_FILE(self):
+        return os.path.join(self.ASSIGNMENT_DIR, "assignment_summary.json")
+
     # --- Helpers ---
 
     @property
@@ -167,8 +241,33 @@ class Config:
             raise ValueError("PERMISSION_COUNT_MIN must not be larger than PERMISSION_COUNT_MAX")
         if self.PERMISSION_COUNT_MODE == "per-role" and self.PERMISSION_COUNT_SOURCE not in COUNT_SOURCES:
             raise ValueError(f"PERMISSION_COUNT_SOURCE must be one of {list(COUNT_SOURCES)}")
+        if self.uses_examples and self.FEW_SHOT_SELECTION not in FEW_SHOT_SELECTIONS:
+            raise ValueError(f"FEW_SHOT_SELECTION must be one of {list(FEW_SHOT_SELECTIONS)}")
         if self.uses_examples and not (self.EXAMPLES_FILE and os.path.exists(self.EXAMPLES_FILE)):
             raise ValueError(f"The '{self.GENERATION_STRATEGY}' strategy needs EXAMPLES_FILE (role-permission CSV).")
+
+    def validate_assignment(self):
+        if self.UA_METHOD not in UA_METHODS:
+            raise ValueError(f"UA_METHOD must be one of {list(UA_METHODS)}")
+        if self.UA_METHOD == "cluster" and self.UA_CLUSTER_MODE not in UA_CLUSTER_MODES:
+            raise ValueError(f"UA_CLUSTER_MODE must be one of {list(UA_CLUSTER_MODES)}")
+        if int(self.NUM_USERS) < 1:
+            raise ValueError("NUM_USERS must be at least 1")
+        if not 0 <= int(self.MIN_ROLES_PER_USER) <= int(self.MAX_ROLES_PER_USER) or int(self.MAX_ROLES_PER_USER) < 1:
+            raise ValueError("Need 0 <= MIN_ROLES_PER_USER <= MAX_ROLES_PER_USER and MAX_ROLES_PER_USER >= 1")
+        if int(self.UA_NUM_CLUSTERS) < 0 or int(self.UA_LLM_BATCH_SIZE) < 1:
+            raise ValueError("UA_NUM_CLUSTERS must be >= 0 and UA_LLM_BATCH_SIZE >= 1")
+
+    def assignment_settings(self):
+        """The settings that shape the user assignment, saved next to it."""
+        keys = ["NUM_USERS", "MIN_ROLES_PER_USER", "MAX_ROLES_PER_USER", "UA_METHOD", "UA_COVER_ALL_ROLES",
+                "RANDOM_SEED", "SBERT_MODEL_NAME"]
+        if self.UA_METHOD == "cluster":
+            keys += ["UA_CLUSTER_MODE", "UA_NUM_CLUSTERS"]
+        elif self.UA_METHOD == "llm":
+            keys += ["LLM_PROVIDER", "LLM_MODEL_NAME", "LLM_TEMPERATURE", "LLM_CONTEXT", "UA_LLM_BATCH_SIZE",
+                     "UA_PROMPT_PERMISSIONS", "PLATFORM_NAME"]
+        return {k: getattr(self, k) for k in keys}
 
     def generation_settings(self):
         """The settings that shape the generated roles, saved next to them."""
@@ -178,7 +277,7 @@ class Config:
         if self.PERMISSION_COUNT_MODE == "per-role":
             keys += ["PERMISSION_COUNT_SOURCE", "PERMISSION_COUNTS"]
         if self.uses_examples:
-            keys += ["EXAMPLES_FILE", "FEW_SHOT_ROLES", "FEW_SHOT_PERMISSIONS"]
+            keys += ["EXAMPLES_FILE", "FEW_SHOT_ROLES", "FEW_SHOT_PERMISSIONS", "FEW_SHOT_SELECTION"]
         if self.uses_knowledge_base:
             keys += ["KNOWLEDGE_BASE_CHUNKS", "RAG_TOP_K"]
         settings = {k: getattr(self, k) for k in keys}

@@ -11,7 +11,7 @@ Requirements:
 - Disk: about 3 GB for the Python packages, 5 GB for `llama3.1:8b`. The Sentence-BERT model (about 90 MB) downloads on first use.
 
 ```bash
-git clone https://github.com/bits-hyd-semrbac/semrbac.git
+git clone https://github.com/balajipranav999/semrbac.git
 cd semrbac
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
@@ -45,7 +45,7 @@ To use a hosted model instead, set `OPENAI_API_KEY` or `GEMINI_API_KEY` before s
 ## Quick start
 
 ```bash
-# Role generator: web UI
+# RBAC generator (PA and UA): web UI
 streamlit run semrbac/generator/app.py
 
 # Semantic role miner (the paper's setting: modified metric, Sentence-BERT)
@@ -71,13 +71,15 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 | Task | Command | Results in |
 |---|---|---|
 | Demo app (no LLM, no key) | `streamlit run demo/app.py` | browser, <http://localhost:8501> |
-| Role generator, web UI | `streamlit run semrbac/generator/app.py` | browser; files in `outputs/generator/app/` |
-| Generate, then validate | `python semrbac/generator/main.py` | `outputs/generator/` |
-| Generate only (reads no ground truth) | `python semrbac/generator/main.py generate` | `outputs/generator/` |
-| Validate saved roles, or your own role map | `python semrbac/generator/main.py validate [--generated my_roles.json]` | `outputs/generator/` (JSON and PDF report) |
+| RBAC generator (PA and UA), web UI | `streamlit run semrbac/generator/app.py` | browser; files in `outputs/generator/app/` |
+| PA generator, then PA validation, then UA generator | `python semrbac/generator/main.py` | `outputs/generator/` |
+| UA generator: give synthetic users the generated roles (UA, UPA) | `python semrbac/generator/main.py assign [--users 671 --method cluster\|llm\|random]` | `outputs/generator/assignment/` |
+| Every UA scenario (role map x UA method) | `python semrbac/generator/run_ua_scenarios.py --scenarios outputs/generator/scenarios` | `outputs/generator/scenarios_ua/`, plus `summary.md` |
+| PA generator only (reads no ground truth) | `python semrbac/generator/main.py generate` | `outputs/generator/` |
+| PA validation of saved roles, or your own role map | `python semrbac/generator/main.py validate [--generated my_roles.json]` | `outputs/generator/` (JSON and PDF report) |
 | Rebuild the knowledge base | `python semrbac/generator/main.py build-kb` | `data/azure/knowledge_base/` |
 | Refresh the Entra action catalogue | `az login`, then `python semrbac/generator/fetch_entra_actions.py`, then `build-kb` | `data/azure/knowledge_base/entra_resource_actions.csv` |
-| Several generator scenarios | `python semrbac/generator/run_scenarios.py --roles 30 --only rag-few-shot__range --out outputs/generator/scenarios` | one folder per scenario, plus `summary.md` |
+| Every PA scenario (strategy x count rule) | `python semrbac/generator/run_scenarios.py --only rag-few-shot__range --out outputs/generator/scenarios` | one folder per scenario, plus `summary.md` |
 | Semantic role miner, modified metric (any embedding: `sbert`, `glove`, `fasttext`, `word2vec`) | `python -m semrbac.miner --run modified_sbert` | `outputs/miner/modified_sbert/` |
 | Semantic role miner, no coverage target | `python -m semrbac.miner --run modified_sbert_no_delta` | `outputs/miner/modified_sbert_no_delta/` |
 | Semantic role miner, unmodified metric (any embedding) | `python -m semrbac.miner --run unmodified_sbert` | `outputs/miner/unmodified_sbert/` |
@@ -87,7 +89,7 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 | Review a role catalogue | `python -m semrbac.annotate --run azure` | `outputs/annotate/azure/` |
 | Tests | `python -m pytest` | terminal |
 
-`--run` takes several run names, run one after the other, or `all`; `--list` prints the runs with a one-line description. `run_scenarios.py` without `--roles` runs all 115 roles and every scenario (about 18 hours on a CPU with `llama3.1:8b`); it resumes if stopped. On a CPU, expect about 30 seconds per role per scenario.
+`--run` takes several run names, run one after the other, or `all`; `--list` prints the runs with a one-line description. `run_scenarios.py` runs all 115 Azure roles; without `--only` it runs every PA scenario (about 18 hours on a CPU with `llama3.1:8b`) and resumes if stopped. On a CPU, expect about 30 seconds per role per scenario.
 
 ## Settings and inputs
 
@@ -99,8 +101,8 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 
 | Component | Purpose | Guide |
 |---|---|---|
-| Role generator | A language model writes the permissions of each role from its description; a separate step validates them against real roles. | [semrbac/generator/](semrbac/generator/README.md) |
-| Semantic role miner | Groups permissions by meaning, then mines roles inside each group (FastMiner, δ-Approx). Three selection metrics: modified (proposed), modified without a coverage target, and unmodified (coverage-only baseline); four embeddings: Sentence-BERT, GloVe, FastText, Word2Vec. | [semrbac/miner/](semrbac/miner/README.md) |
+| RBAC generator: PA generator and UA generator | Synthetic RBAC data. The **PA generator** (role-permission assignment): a language model writes the permissions of each role from its description, with one shared wording per permission, validated against real roles. The **UA generator** (user-role assignment): synthetic users are given the roles (by role groups, the language model, or at random), which gives their permissions (UPA); compared with the Azure user-role assignment data. | [semrbac/generator/](semrbac/generator/README.md) |
+| Semantic role miner | From a UPA with permission descriptions: groups permissions by meaning, then mines roles inside each group (FastMiner, greedy δ-Approx) = PA; each user gets every role whose permissions they all hold = UA. Three selection metrics: modified (proposed), modified without a coverage target, and unmodified (coverage-only baseline); four embeddings: Sentence-BERT, GloVe, FastText, Word2Vec. Scored by coverage, Jaccard overlap with the real roles, and cohesion. | [semrbac/miner/](semrbac/miner/README.md) |
 | Baselines | LLM and LLM-with-UPA role design. All methods are scored against the ground truth, Azure's own roles. | [semrbac/baselines/](semrbac/baselines/README.md) |
 | Evaluation | Coverage, alignment and cohesion for any set of roles. | [semrbac/evaluate/](semrbac/evaluate/README.md) |
 | Role annotator | Flags roles in an existing catalogue that are too broad or off-purpose. | [semrbac/annotate/](semrbac/annotate/README.md) |
@@ -117,16 +119,18 @@ semrbac/
 ├── baselines/         llm.py: LLM and LLM-with-UPA baselines
 ├── evaluate/          coverage, Jaccard mapping to the ground truth, cohesion (any set of roles)
 ├── annotate/          role annotator (scores.py, config.py, command line)
-└── generator/         role generator (scripts, run from the repository root)
-    ├── main.py                 command line: generate, validate, build-kb
+└── generator/         RBAC generator: PA generator and UA generator (scripts, run from the repository root)
+    ├── main.py                 command line: generate (PA), validate (PA), assign (UA), build-kb
     ├── app.py                  web UI
     ├── config.py               all generator settings
     ├── knowledge_base_builder.py   PDF or CSV catalogue -> entries + embeddings
     ├── llm_generator.py        prompts (zero-shot, few-shot, RAG) and LLM calls
-    ├── pipeline_generation.py  drafts -> shared namespace -> role map
-    ├── pipeline_validation.py  matching against the real roles, metrics
+    ├── pipeline_generation.py  PA generator: drafts -> shared namespace -> role map
+    ├── pipeline_validation.py  PA validation: matching against the real roles, metrics
+    ├── pipeline_assignment.py  UA generator (UA, UPA), comparison with the Azure UA data
     ├── report_generator.py     PDF report
-    └── run_scenarios.py        many scenarios in one run
+    ├── run_scenarios.py        every PA scenario in one run
+    └── run_ua_scenarios.py     every UA scenario in one run
 configs/    named runs: miner.json, baselines.json, annotate.json
 data/       Azure, AWS and generated data, with datasheets and checksums
 tests/      pytest suite
@@ -136,7 +140,7 @@ outputs/    everything the commands write (not in git)
 ## Live demos
 
 - <https://rbac-nlp.streamlit.app/>: RBAC-NLP app
-- <https://rbacgenerator.streamlit.app/>: role generator
+- <https://rbacgenerator.streamlit.app/>: RBAC generator (PA and UA)
 
 ## Reproducing the results
 
@@ -150,8 +154,8 @@ python -m semrbac.miner --run \
     unmodified_sbert unmodified_glove unmodified_fasttext unmodified_word2vec \
     modified_sbert_no_delta
 python -m semrbac.baselines --run llm llm_with_upa   # needs Ollama
-python semrbac/generator/run_scenarios.py --roles 30 --only few-shot__range rag__range rag-few-shot__range
-
+python semrbac/generator/run_scenarios.py --out outputs/generator/scenarios      # PA scenarios, all 115 roles
+python semrbac/generator/run_ua_scenarios.py --scenarios outputs/generator/scenarios   # UA scenarios, 671 users
 # The LLM baselines scored from their saved answers (no Ollama needed):
 python -m semrbac.baselines --run llm \
     --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm
@@ -174,6 +178,6 @@ All results (role mining with each embedding, the baselines, and role generation
 
 ## Cite, licence, contact
 
-- Cite: [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+- Cite: [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button). Cite the tagged release you used (for example `v1.0.0`, listed under [Releases](https://github.com/balajipranav999/semrbac/releases)); every release is archived with its own DOI.
 - Licence: code [Apache-2.0](LICENSE), data [CC BY 4.0](LICENSE-DATA); upstream sources keep their terms ([THIRD_PARTY.md](THIRD_PARTY.md)).
 - Maintenance: [GOVERNANCE.md](GOVERNANCE.md). Questions and suggestions through GitHub Issues.

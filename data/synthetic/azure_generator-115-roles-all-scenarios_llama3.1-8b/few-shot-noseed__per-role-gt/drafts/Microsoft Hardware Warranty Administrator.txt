@@ -1,0 +1,6 @@
+Create and manage warranty claims for Microsoft manufactured hardware
+Read and update warranty entitlements for Microsoft manufactured hardware
+View and manage warranty claim status for Microsoft manufactured hardware
+Create and manage warranty claim templates for Microsoft manufactured hardware
+Read and update warranty claim history for Microsoft manufactured hardware
+View and manage warranty claim escalation procedures for Microsoft manufactured hardware

@@ -1,0 +1,74 @@
+Read security information in Microsoft Entra ID
+Read security reports in Microsoft Entra ID
+Read security information in Office 365
+Read security reports in Office 365
+Configure Microsoft Entra ID settings
+Configure Office 365 settings
+Manage Microsoft Entra ID users
+Manage Office 365 users
+Manage Microsoft Entra ID groups
+Manage Office 365 groups
+Manage Microsoft Entra ID roles
+Manage Office 365 roles
+Manage Microsoft Entra ID permissions
+Manage Office 365 permissions
+View Microsoft Entra ID configuration
+View Office 365 configuration
+Edit Microsoft Entra ID configuration
+Edit Office 365 configuration
+Delete Microsoft Entra ID configuration
+Delete Office 365 configuration
+Create Microsoft Entra ID users
+Create Office 365 users
+Create Microsoft Entra ID groups
+Create Office 365 groups
+Create Microsoft Entra ID roles
+Create Office 365 roles
+Create Microsoft Entra ID permissions
+Create Office 365 permissions
+Assign Microsoft Entra ID permissions
+Assign Office 365 permissions
+Revoke Microsoft Entra ID permissions
+Revoke Office 365 permissions
+View Microsoft Entra ID user activity
+View Office 365 user activity
+View Microsoft Entra ID group activity
+View Office 365 group activity
+View Microsoft Entra ID role activity
+View Office 365 role activity
+View Microsoft Entra ID permission activity
+View Office 365 permission activity
+Manage Microsoft Entra ID conditional access
+Manage Office 365 conditional access
+Manage Microsoft Entra ID identity protection
+Manage Office 365 identity protection
+Manage Microsoft Entra ID access reviews
+Manage Office 365 access reviews
+View Microsoft Entra ID access reviews
+View Office 365 access reviews
+Create Microsoft Entra ID access reviews
+Create Office 365 access reviews
+Edit Microsoft Entra ID access reviews
+Edit Office 365 access reviews
+Delete Microsoft Entra ID access reviews
+Delete Office 365 access reviews
+Manage Microsoft Entra ID identity protection policies
+Manage Office 365 identity protection policies
+View Microsoft Entra ID identity protection policies
+View Office 365 identity protection policies
+Create Microsoft Entra ID identity protection policies
+Create Office 365 identity protection policies
+Edit Microsoft Entra ID identity protection policies
+Edit Office 365 identity protection policies
+Delete Microsoft Entra ID identity protection policies
+Delete Office 365 identity protection policies
+Manage Microsoft Entra ID conditional access policies
+Manage Office 365 conditional access policies
+View Microsoft Entra ID conditional access policies
+View Office 365 conditional access policies
+Create Microsoft Entra ID conditional access policies
+Create Office 365 conditional access policies
+Edit Microsoft Entra ID conditional access policies
+Edit Office 365 conditional access policies
+Delete Microsoft Entra ID conditional access policies
+Delete Office 365 conditional access policies

@@ -1,0 +1,6 @@
+View and manage all Insights dashboards
+Create and manage custom data connectors
+Configure data retention and storage policies
+Monitor and troubleshoot Insights app performance
+Manage user access and permissions in Insights
+Configure and manage Insights app settings

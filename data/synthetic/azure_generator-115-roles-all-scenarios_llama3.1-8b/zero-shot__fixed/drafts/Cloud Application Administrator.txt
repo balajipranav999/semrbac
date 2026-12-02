@@ -1,0 +1,10 @@
+Create new app registrations.
+Manage existing app registrations.
+Configure app permissions for users and groups.
+Assign roles to app registrations.
+Create and manage enterprise apps.
+Configure enterprise app permissions.
+Manage enterprise app users and groups.
+View app registration details.
+Delete app registrations.
+Configure app authentication protocols.

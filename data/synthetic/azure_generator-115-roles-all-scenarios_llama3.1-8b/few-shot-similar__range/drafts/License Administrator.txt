@@ -1,0 +1,16 @@
+View and manage product licenses for all users
+View and manage product licenses for all groups
+Assign product licenses to individual users
+Assign product licenses to groups
+Revoke product licenses from individual users
+Revoke product licenses from groups
+View license usage and consumption for all users
+View license usage and consumption for all groups
+Update product license details for all users
+Update product license details for all groups
+View product license entitlements for all users
+View product license entitlements for all groups
+Manage product license quotas for all users
+Manage product license quotas for all groups
+View product license expiration dates for all users
+View product license expiration dates for all groups

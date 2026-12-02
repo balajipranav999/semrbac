@@ -54,7 +54,7 @@ dev = [
 all = ["semrbac[embeddings,llm,generator,demo,dev]"]
 
 [project.urls]
-Repository = "https://github.com/bits-hyd-semrbac/semrbac"
+Repository = "https://github.com/balajipranav999/semrbac"
 
 [tool.setuptools.packages.find]
 include = ["semrbac*"]

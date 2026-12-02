@@ -1,0 +1,16 @@
+Create and manage domain names in cloud
+Create and manage domain names on-premises
+Update domain name records in cloud
+Update domain name records on-premises
+Delete domain names in cloud
+Delete domain names on-premises
+View domain name configuration in cloud
+View domain name configuration on-premises
+Assign and manage domain names to cloud resources
+Assign and manage domain names to on-premises resources
+Monitor and troubleshoot domain name issues in cloud
+Monitor and troubleshoot domain name issues on-premises
+Configure domain name DNS settings in cloud
+Configure domain name DNS settings on-premises
+Create and manage domain name aliases in cloud
+Create and manage domain name aliases on-premises

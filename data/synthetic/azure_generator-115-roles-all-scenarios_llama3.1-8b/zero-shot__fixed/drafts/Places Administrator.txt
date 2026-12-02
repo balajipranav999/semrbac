@@ -1,0 +1,10 @@
+Create new places
+Edit existing places
+Delete places
+View place details
+Manage place categories
+Assign place administrators
+View place analytics
+Configure place settings
+Manage place notifications
+View place audit logs

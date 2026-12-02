@@ -1,0 +1,18 @@
+Create new security events
+View all security events
+Edit existing security events
+Delete security events
+Assign tags to security events
+Assign categories to security events
+Assign severity levels to security events
+Assign priority levels to security events
+View security event history
+Search security events by keyword
+Search security events by date range
+Export security events to CSV
+Export security events to JSON
+View security event details
+Reopen closed security events
+Close security events
+Assign security events to teams
+Assign security events to users

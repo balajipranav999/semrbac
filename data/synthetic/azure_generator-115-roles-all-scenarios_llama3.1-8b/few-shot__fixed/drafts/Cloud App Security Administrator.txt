@@ -1,0 +1,10 @@
+Configure Defender for Cloud Apps policies
+View Defender for Cloud Apps activity and audit reports
+Create and manage Defender for Cloud Apps alerts
+Read Defender for Cloud Apps settings and configuration
+Update Defender for Cloud Apps settings and configuration
+Manage Defender for Cloud Apps users and roles
+View Defender for Cloud Apps resource usage and billing
+Create and manage Defender for Cloud Apps service requests
+Read Defender for Cloud Apps resource properties and metadata
+Configure Defender for Cloud Apps data retention and export

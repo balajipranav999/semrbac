@@ -1,0 +1,11 @@
+Manage meetings including meeting policies, configurations, and conference bridges
+Read all properties of Microsoft Teams
+Manage voice including calling policies and phone number inventory and assignment
+Manage all aspects of Teams-certified devices including configuration policies
+Create and manage Microsoft 365 service requests
+Manage all aspects of the Microsoft Places service
+Manage all aspects of Microsoft Edge
+Manage all resources in Teams
+Create and manage Microsoft 365 groups, excluding role-assignable groups
+Update members of Microsoft 365 groups, excluding role-assignable groups
+Manage all aspects of Skype for Business Online

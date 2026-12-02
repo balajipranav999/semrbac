@@ -1,0 +1,18 @@
+View Teams communication logs
+Access advanced troubleshooting tools
+Restart Teams services
+View user communication settings
+Modify Teams meeting settings
+View network connectivity for Teams users
+Troubleshoot audio and video issues
+View Teams client configuration
+Restart Teams servers
+View user device information
+Access Teams diagnostic logs
+Modify Teams network settings
+View Teams usage metrics
+Troubleshoot connectivity issues
+View Teams user permissions
+Restart Teams applications
+View Teams server status
+Access Teams advanced settings

@@ -1,0 +1,9 @@
+Reset password for non-administrators.
+Reset password for Helpdesk Administrators.
+View user account information.
+Edit user account information.
+View user account permissions.
+Edit user account permissions.
+View user account status.
+Edit user account status.
+View user account history.

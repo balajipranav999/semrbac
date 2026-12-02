@@ -1,0 +1,10 @@
+Create and manage Microsoft Teams service instances
+Configure and manage Microsoft Teams service settings
+Assign and manage Microsoft Teams licenses
+Create and manage Microsoft Teams groups and channels
+Configure and manage Microsoft Teams app permissions
+Read and manage Microsoft Teams service usage reports
+Configure and manage Microsoft Teams service policies
+Assign and manage Microsoft Teams user roles
+Configure and manage Microsoft Teams service integrations
+Monitor and troubleshoot Microsoft Teams service issues

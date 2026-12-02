@@ -1,0 +1,16 @@
+Read all custom security attributes in the synchronization schema
+Read provisioning settings associated with the application object
+Read all properties of custom security attribute definitions
+Update custom security attribute values for users
+Update custom security attribute values for devices
+Update custom security attribute values for service principals
+Update custom security attribute values for Microsoft Entra managed identities
+Update custom security attribute mappings in the synchronization schema
+Read custom security attribute values for users
+Read custom security attribute values for devices
+Read custom security attribute values for service principals
+Read custom security attribute values for Microsoft Entra managed identities
+Read all properties of attribute sets
+Update custom security attribute values for all types of applications
+Read all properties for Cloud app security
+Update basic properties of the tenant-wide resource policy configuration, such as the privileged-read app ID.

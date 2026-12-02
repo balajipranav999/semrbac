@@ -1,0 +1,13 @@
+Create and manage Azure Information Protection policies
+Read and update standard properties of Azure Information Protection resources
+Create and manage Azure Information Protection labels
+Create and manage Azure Information Protection templates
+Read and update Azure Information Protection usage reports
+Configure Azure Information Protection settings for Microsoft 365
+Configure Azure Information Protection settings for Azure AD
+Create and manage Azure Information Protection data loss prevention policies
+Read and update Azure Information Protection data classification settings
+Configure Azure Information Protection integration with Microsoft 365 services
+Read and update Azure Information Protection audit logs
+Create and manage Azure Information Protection user and group assignments
+Configure Azure Information Protection settings for on-premises environments

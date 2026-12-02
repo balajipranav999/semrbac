@@ -1,0 +1,18 @@
+Create and manage Windows Update deployment packages
+Read and update Windows Update deployment settings
+Create and manage Windows Update deployment schedules
+View and manage Windows Update deployment reports
+Read and update Windows Update deployment status
+Create and manage Windows Update deployment groups
+Assign Windows Update deployment packages to groups
+View and manage Windows Update deployment history
+Read and update Windows Update deployment notifications
+Create and manage Windows Update deployment approval workflows
+View and manage Windows Update deployment compliance reports
+Read and update Windows Update deployment settings for devices
+Create and manage Windows Update deployment settings for groups
+View and manage Windows Update deployment settings for users
+Read and update Windows Update deployment settings for applications
+Create and manage Windows Update deployment settings for services
+View and manage Windows Update deployment settings for features
+Read and update Windows Update deployment settings for updates

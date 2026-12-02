@@ -1,0 +1,18 @@
+Create attribute schema for user flows.
+View attribute schema for all user flows.
+Edit attribute schema for user flows.
+Delete attribute schema for user flows.
+View attribute schema history for user flows.
+Restore deleted attribute schema for user flows.
+Create new attribute schema for user flows.
+Update existing attribute schema for user flows.
+View attribute schema settings for user flows.
+Manage attribute schema permissions for user flows.
+View user flow attribute schema mappings.
+Edit user flow attribute schema mappings.
+Delete user flow attribute schema mappings.
+Create new user flow attribute schema mappings.
+Update existing user flow attribute schema mappings.
+View attribute schema validation rules for user flows.
+Edit attribute schema validation rules for user flows.
+Delete attribute schema validation rules for user flows.

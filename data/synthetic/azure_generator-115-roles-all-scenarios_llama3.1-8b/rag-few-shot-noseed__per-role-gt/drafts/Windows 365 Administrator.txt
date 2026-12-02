@@ -1,0 +1,26 @@
+Manage all aspects of Windows 365
+Create and manage Cloud PCs
+Start, restart, and pause Cloud PC provisioning
+Read and configure Cloud PC settings
+Manage Cloud PC images and templates
+Create and manage Cloud PC deployment settings
+Update Cloud PC configuration policies
+Read and configure Cloud PC monitoring and reporting
+Manage Cloud PC user assignments and licenses
+Start, restart, and pause Cloud PC synchronization jobs
+Read and configure Cloud PC application and feature settings
+Manage Cloud PC device management and enrollment
+Create and manage Cloud PC security and compliance settings
+Update Cloud PC software updates and patches
+Read and configure Cloud PC backup and restore
+Manage Cloud PC user and group settings
+Create and manage Cloud PC access and permissions
+Update Cloud PC network and connectivity settings
+Read and configure Cloud PC performance and troubleshooting
+Manage Cloud PC security and threat protection
+Create and manage Cloud PC data loss prevention
+Update Cloud PC compliance and regulatory settings
+Read and configure Cloud PC audit and logging
+Manage Cloud PC user and device activity reports
+Create and manage Cloud PC security and risk management
+Update Cloud PC incident response and management

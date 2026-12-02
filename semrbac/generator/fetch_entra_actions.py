@@ -12,9 +12,14 @@ namespace from Microsoft Graph:
     GET /roleManagement/directory/resourceNamespaces
     GET /roleManagement/directory/resourceNamespaces/{id}/resourceActions
 
-Read-only. The list is Microsoft's global catalogue (the same in every tenant);
-no role definitions, role assignments or tenant data are read, so the file
-holds no information about which role has which action.
+Read-only. The list is Microsoft's global catalogue, with one exception: the
+actions managePermissionGrantsForAll.{policy} and
+managePermissionGrantsForSelf.{policy} are listed once per permission grant
+policy of the signed-in tenant, including the tenant's own custom policies,
+whose ids can name the organisation. Only Microsoft's built-in policies (ids
+starting with "microsoft-") are kept, so the file is the same from every tenant.
+No role definitions or role assignments are read, so the file holds no
+information about which role has which action.
 
 The access token comes from GRAPH_TOKEN, else from the Azure CLI
 (`az account get-access-token --resource-type ms-graph`).
@@ -28,6 +33,7 @@ Then rebuild the knowledge base: python semrbac/generator/main.py build-kb
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import urllib.parse
@@ -39,6 +45,12 @@ from config import KB_DIR
 
 GRAPH = "https://graph.microsoft.com/v1.0/roleManagement/directory/resourceNamespaces"
 DEFAULT_OUT = os.path.join(KB_DIR, "entra_resource_actions.csv")
+# Actions on a tenant-defined permission grant policy (built-in policy ids start with "microsoft-").
+TENANT_POLICY = re.compile(r"managePermissionGrantsFor(All|Self)\.(?!microsoft-)")
+
+
+def is_tenant_specific(action):
+    return bool(TENANT_POLICY.search(action or ""))
 
 
 def access_token():
@@ -73,6 +85,7 @@ def fetch(token):
                          "namespace": namespace["id"], "privileged": action.get("isPrivileged")})
     table = pd.DataFrame(rows).dropna(subset=["action"])
     table = table[table["description"] != ""].drop_duplicates("action")
+    table = table[~table["action"].map(is_tenant_specific)]
     return table.sort_values("action").reset_index(drop=True)
 
 

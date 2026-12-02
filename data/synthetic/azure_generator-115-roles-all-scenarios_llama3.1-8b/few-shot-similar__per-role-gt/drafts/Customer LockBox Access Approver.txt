@@ -1,0 +1,2 @@
+Approve Microsoft support requests to access customer organizational data
+View details of pending Microsoft support requests to access customer organizational data

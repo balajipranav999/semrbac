@@ -1,0 +1,10 @@
+Configure calling policies
+Manage meeting settings
+Create and manage meeting recordings
+Read and configure audio conferencing settings
+Configure phone numbers and dial plans
+Manage meeting policies
+Read and configure meeting webhooks
+Configure PSTN conferencing settings
+Manage Teams meetings and calling features
+Read and configure Teams meeting settings

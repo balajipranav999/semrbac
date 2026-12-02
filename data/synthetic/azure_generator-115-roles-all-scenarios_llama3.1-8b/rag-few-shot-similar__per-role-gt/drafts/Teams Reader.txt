@@ -1,0 +1,2 @@
+Read all properties of Microsoft Teams
+Read basic organization profile information

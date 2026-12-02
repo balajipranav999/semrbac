@@ -1,0 +1,12 @@
+Invite guest users to the organization
+View guest user invitations
+Cancel guest user invitations
+View guest user invitation history
+Manage guest user invitation settings
+View organization's guest user invitation settings
+Update organization's guest user invitation settings
+View guest user invitation status
+Cancel pending guest user invitations
+View pending guest user invitations
+View guest user invitation details
+Delete guest user invitations

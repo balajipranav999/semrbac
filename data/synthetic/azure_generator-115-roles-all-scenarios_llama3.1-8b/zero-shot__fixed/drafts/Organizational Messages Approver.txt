@@ -1,0 +1,10 @@
+Review new organizational messages in the Microsoft 365 admin center.
+Approve new organizational messages for delivery to users.
+Reject new organizational messages and prevent them from being sent.
+View the status of pending organizational message approvals.
+Edit the content of new organizational messages before approval.
+Cancel the approval process for new organizational messages.
+View the history of all organizational message approvals and rejections.
+Send organizational messages to users after approval.
+Delete organizational messages that have been approved for delivery.
+View the list of all organizational messages awaiting approval.

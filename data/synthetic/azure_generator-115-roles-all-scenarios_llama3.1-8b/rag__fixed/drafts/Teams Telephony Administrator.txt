@@ -1,0 +1,10 @@
+Manage voice including calling policies and phone number inventory and assignment
+Read all properties of Microsoft Teams
+Manage voice and telephony features
+Manage meetings including meeting policies, configurations, and conference bridges
+Manage all resources in Teams
+Manage all aspects of Skype for Business Online
+Troubleshoot communication issues in Microsoft Teams
+Configure Teams-certified devices including configuration policies
+Manage phone number inventory and assignment
+Manage Teams meeting policies and configurations

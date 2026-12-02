@@ -1,0 +1,6 @@
+Review new organizational messages for delivery in the Microsoft 365 admin center.
+Approve new organizational messages for delivery in the Microsoft 365 admin center.
+Reject new organizational messages for delivery in the Microsoft 365 admin center.
+Read all aspects of Microsoft 365 Organizational Messages.
+Read messages in Message Center in the Microsoft 365 admin center, excluding security messages.
+Read security messages in Message Center in the Microsoft 365 admin center.

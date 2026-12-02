@@ -1,0 +1,15 @@
+Manage network locations
+Review enterprise network design insights for Microsoft 365 Software as a Service applications
+Read all network performance properties in the Microsoft 365 admin center
+Manage all aspects of Windows 365
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Microsoft 365 migrations
+Manage all aspects of organizational data in Microsoft 365
+Create and manage Microsoft 365 service requests
+Manage all aspects of Microsoft Edge
+Manage all aspects of Dynamics 365
+Manage all aspects of the Microsoft Places service
+Manage all aspects of Insights app
+Manage aspects of Microsoft Graph Data Connect
+Manage all aspects of Microsoft 365 Backup
+Manage all authoring aspects of Microsoft 365 Organizational Messages

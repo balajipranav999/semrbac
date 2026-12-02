@@ -1,0 +1,17 @@
+Create new warranty claims for Microsoft manufactured hardware
+Read existing warranty claims for Microsoft manufactured hardware
+Update warranty claim status for Microsoft manufactured hardware
+Cancel or close warranty claims for Microsoft manufactured hardware
+View warranty claim details for Microsoft manufactured hardware
+Add or update shipping addresses for Microsoft hardware warranty claims
+View shipping status for open Microsoft hardware warranty claims
+View warranty entitlements for Microsoft manufactured hardware
+Update warranty entitlements for Microsoft manufactured hardware
+View warranty claim history for Microsoft manufactured hardware
+Export warranty claim data for Microsoft manufactured hardware
+View Microsoft hardware warranty claim statistics
+Create and manage warranty claim templates for Microsoft manufactured hardware
+Assign warranty administrators to specific Microsoft hardware products
+View warranty claim assignments for Microsoft manufactured hardware
+Update warranty claim assignment for Microsoft manufactured hardware
+View warranty claim escalation history for Microsoft manufactured hardware

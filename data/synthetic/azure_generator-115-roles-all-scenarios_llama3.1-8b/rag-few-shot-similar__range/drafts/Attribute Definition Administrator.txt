@@ -1,0 +1,9 @@
+Define custom security attribute definitions
+Update custom security attribute definitions
+Read all properties of custom security attribute definitions
+Read custom security attribute values for users
+Update custom security attribute values for users
+Read all custom security attributes in the synchronization schema
+Update custom security attribute mappings in the synchronization schema
+Read audit logs related to custom security attributes
+Manage all aspects of custom security attribute definitions

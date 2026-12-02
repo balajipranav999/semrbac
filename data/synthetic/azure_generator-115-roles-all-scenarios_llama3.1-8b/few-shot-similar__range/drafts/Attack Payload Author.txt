@@ -1,0 +1,12 @@
+Create new attack payloads
+Edit existing attack payloads
+Delete attack payloads
+View all attack payloads
+Initiate an attack payload
+View details of an initiated attack payload
+Cancel an initiated attack payload
+View logs of initiated attack payloads
+Manage attack payload templates
+Create new attack payload templates
+Edit existing attack payload templates
+Delete attack payload templates

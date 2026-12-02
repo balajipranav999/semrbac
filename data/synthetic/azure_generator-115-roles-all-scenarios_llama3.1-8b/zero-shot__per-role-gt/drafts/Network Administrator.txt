@@ -1,0 +1,3 @@
+Create and manage network locations for Microsoft 365 applications.
+View and analyze enterprise network design insights for Microsoft 365 Software as a Service applications.
+Review and update network settings for Microsoft 365 applications.

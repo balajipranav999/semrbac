@@ -1,0 +1,53 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Teams Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can manage the Microsoft Teams service."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Viva Glint Tenant Administrator
+Description: "Manage and configure Microsoft Viva Glint settings in the Microsoft 365 admin center."
+Permissions:
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Read messages in Message Center in the Microsoft 365 admin center, excluding security messages
+
+Role: Directory Synchronization Accounts
+Description: "Only used by Microsoft Entra Connect service."
+Permissions:
+- Read standard on-premises directory synchronization information
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read all properties of Microsoft Teams
+- Manage all aspects of Teams-certified devices including configuration policies
+- Manage all resources in Teams
+- Create Security groups and Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner.
+- Create and manage Microsoft 365 service requests
+- Create Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner.
+- Manage all aspects of Dynamics 365 Business Central
+- Manage all aspects of the Microsoft Places service
+- Manage all aspects of Windows 365
+- Manage all aspects of Microsoft Edge
+- Manage all aspects of organizational data in Microsoft 365
+- Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+- Manage all aspects of Microsoft Dragon admin center
+- Read the eligible members of Microsoft Entra roles
+- Update owners of Microsoft 365 groups, excluding role-assignable groups
+- Delete Microsoft 365 groups, excluding role-assignable groups
+- Create Microsoft 365 groups, excluding role-assignable groups
+- Create access reviews for membership in Security and Microsoft 365 groups.
+- Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+- Create Microsoft 365 groups of assigned membership type, excluding role-assignable groups. Creator is added as the first owner.
+- Update members of Microsoft 365 groups, excluding role-assignable groups
+- Update cross-cloud Teams meeting settings of the default cross-tenant access policy
+- Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+- Add members to Microsoft 365 groups, excluding role-assignable groups
+- Manage all aspects of Microsoft Intune
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 33 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

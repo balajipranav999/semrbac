@@ -1,0 +1,16 @@
+Configure voice routing policies for Microsoft Teams
+Manage call queue settings for Microsoft Teams
+Assign and manage phone numbers for users in Microsoft Teams
+Configure call analytics and reporting for Microsoft Teams
+Troubleshoot communication issues for Microsoft Teams users
+Manage Microsoft Teams meeting policies
+Configure audio conferencing settings for Microsoft Teams
+Assign and manage SIP domains for Microsoft Teams
+Configure call recording policies for Microsoft Teams
+Manage Microsoft Teams phone number assignments
+Configure call forwarding settings for Microsoft Teams
+View and manage Microsoft Teams call logs
+Configure emergency calling settings for Microsoft Teams
+Manage Microsoft Teams audio conferencing settings
+Assign and manage Microsoft Teams phone numbers for users
+Configure call park settings for Microsoft Teams

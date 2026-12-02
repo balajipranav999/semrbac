@@ -1,0 +1,6 @@
+View service health information in the Microsoft 365 admin center
+View service health information in Azure Service Health
+Create new support tickets
+View and manage existing support tickets
+View details of service principals, including their owners and group memberships
+View and update notes on service principals

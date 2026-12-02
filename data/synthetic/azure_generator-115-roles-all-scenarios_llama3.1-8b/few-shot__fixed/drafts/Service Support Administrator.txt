@@ -1,0 +1,10 @@
+View service health dashboard
+Read service performance metrics
+Create new support tickets
+Update existing support tickets
+Close resolved support tickets
+Assign support tickets to team members
+View support ticket history
+Read service configuration settings
+Manage support ticket notifications
+View service incident reports

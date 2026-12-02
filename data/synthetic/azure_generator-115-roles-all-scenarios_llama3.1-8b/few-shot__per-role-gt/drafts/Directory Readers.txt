@@ -1,0 +1,50 @@
+Read directory information
+Read directory objects
+Read directory attributes
+Read directory permissions
+Read directory group membership
+Read directory user information
+Read directory group information
+Read directory contact information
+Read directory organizational unit information
+Read directory site information
+Read directory domain information
+Read directory forest information
+Read directory schema information
+Read directory configuration information
+Read directory replication information
+Read directory trust information
+Read directory authentication information
+Read directory authorization information
+Read directory auditing information
+Read directory security information
+Read directory access control information
+Read directory group policy information
+Read directory software update information
+Read directory device information
+Read directory user account information
+Read directory group account information
+Read directory computer account information
+Read directory service account information
+Read directory application information
+Read directory service information
+Read directory resource information
+Read directory quota information
+Read directory disk space information
+Read directory file system information
+Read directory network information
+Read directory printer information
+Read directory share information
+Read directory folder information
+Read directory file information
+Read directory document information
+Read directory email information
+Read directory calendar information
+Read directory task information
+Read directory note information
+Read directory journal information
+Read directory workflow information
+Read directory approval information
+Read directory request information
+Read directory catalog information
+Read directory knowledge base information

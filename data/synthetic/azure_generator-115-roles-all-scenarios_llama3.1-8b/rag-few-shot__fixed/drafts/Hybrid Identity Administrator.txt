@@ -1,0 +1,10 @@
+Configure pass-through authentication (PTA) settings
+Configure password hash synchronization (PHS) settings
+Configure seamless single sign-on (seamless SSO) settings
+Configure federation settings
+Read and configure Microsoft Entra cloud provisioning service settings
+Manage Microsoft Entra Connect settings
+Enable and disable devices in Microsoft Entra ID
+Read and manage Microsoft Entra roles and their members
+Update Microsoft Entra B2B collaboration settings for cross-tenant access policies
+Read and manage Microsoft Entra Connect Health settings (no, wait, this is not allowed)

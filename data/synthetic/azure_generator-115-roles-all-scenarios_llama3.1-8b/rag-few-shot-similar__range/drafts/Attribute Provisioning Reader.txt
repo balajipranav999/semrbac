@@ -1,0 +1,8 @@
+Read provisioning settings associated with the application object
+Read all custom security attributes in the synchronization schema
+Read all properties of custom security attribute definitions
+Read custom security attribute values for users
+Read custom security attribute values for devices
+Read custom security attribute values for service principals
+Read provisioning settings associated with your service principal
+Read all properties for Cloud app security

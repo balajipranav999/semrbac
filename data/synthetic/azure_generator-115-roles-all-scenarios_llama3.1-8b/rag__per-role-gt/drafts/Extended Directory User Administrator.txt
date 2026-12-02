@@ -1,0 +1,7 @@
+Create external user profiles in the extended directory for Teams
+Update basic properties of external user profiles in the extended directory for Teams
+Delete external user profiles in the extended directory for Teams
+Read standard properties of external user profiles in the extended directory for Teams
+Convert external user to internal user
+Create and manage policies that govern external access
+Read all aspects of Entra Permissions Management

@@ -1,0 +1,7 @@
+Manage Skype for Business user accounts
+Configure Skype for Business policies
+Create and manage Skype for Business meeting policies
+Create and manage Skype for Business dial-in conferencing policies
+Create and manage Skype for Business PSTN conferencing policies
+Configure Skype for Business online meeting settings
+Manage Skype for Business hybrid configuration

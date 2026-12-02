@@ -1,0 +1,54 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Microsoft 365 Backup Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Back up and restore content across supported services (SharePoint, OneDrive, and Exchange Online) in Microsoft 365 Backup."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Microsoft Hardware Warranty Specialist
+Description: "Create and read warranty claims for Microsoft manufactured hardware, like Surface and HoloLens."
+Permissions:
+- Read shipping addresses for Microsoft hardware warranty claims, including existing shipping addresses created by others
+- Read shipping status for open Microsoft hardware warranty claims
+- Read Microsoft hardware warranty claims
+
+Role: External Identity Provider Administrator
+Description: "Can configure identity providers for use in direct federation."
+Permissions:
+- Update federation property of domains
+- Read and configure identity providers in Azure Active Directory B2C
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read all aspects of Microsoft 365 Backup
+- Manage all aspects of Microsoft 365 Backup
+- Read and configure restore session for SharePoint in Microsoft 365 Backup
+- Read and configure restore session for OneDrive in Microsoft 365 Backup
+- Create and manage Exchange Online protection policy in Microsoft 365 Backup
+- Manage all aspects of Microsoft 365 migrations
+- Create a Microsoft Entra recovery operation that allows a user to recover the contents of a backup snapshot.
+- Read and configure restore session for Exchange Online in Microsoft 365 Backup
+- Create and manage SharePoint protection policy in Microsoft 365 Backup
+- Manage all aspects of Windows 365
+- Create and manage OneDrive protection policy in Microsoft 365 Backup
+- Read all aspects of Windows 365
+- Manage sites added to restore session for SharePoint in Microsoft 365 Backup
+- Manage mailboxes added to Exchange Online protection policy in Microsoft 365 Backup
+- Manage mailboxes added to restore session for Exchange Online in Microsoft 365 Backup
+- Manage sites added to SharePoint protection policy in Microsoft 365 Backup
+- Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
+- Manage all aspects of organizational data in Microsoft 365
+- List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
+- Update all resources in Microsoft 365 Security and Compliance Center
+- Manage all restore points associated with selected OneDrive accounts in M365 Backup
+- Create and manage Microsoft 365 service requests
+- Manage all aspects of Dynamics 365
+- Read all aspects of organizational data in Microsoft 365
+- Manage accounts added to OneDrive protection policy in Microsoft 365 Backup
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 8 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

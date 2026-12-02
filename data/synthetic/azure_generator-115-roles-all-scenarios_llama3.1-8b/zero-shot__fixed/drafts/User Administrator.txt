@@ -1,0 +1,10 @@
+Create new user accounts
+Edit existing user accounts
+Delete user accounts
+Reset passwords for all users
+Create new groups
+Edit existing groups
+Delete groups
+Assign users to groups
+Remove users from groups
+Reset passwords for limited admins

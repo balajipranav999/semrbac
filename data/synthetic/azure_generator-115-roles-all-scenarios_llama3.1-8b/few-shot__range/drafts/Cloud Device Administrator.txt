@@ -1,0 +1,13 @@
+Create and manage device groups in Microsoft Entra ID
+Read device properties in Microsoft Entra ID
+Update device properties in Microsoft Entra ID
+Delete devices in Microsoft Entra ID
+View device inventory in Microsoft Entra ID
+Assign and manage device tags in Microsoft Entra ID
+View device compliance status in Microsoft Entra ID
+Update device compliance policies in Microsoft Entra ID
+Read device audit logs in Microsoft Entra ID
+View device health in Microsoft Entra ID
+Update device health settings in Microsoft Entra ID
+View device configuration in Microsoft Entra ID
+Update device configuration settings in Microsoft Entra ID

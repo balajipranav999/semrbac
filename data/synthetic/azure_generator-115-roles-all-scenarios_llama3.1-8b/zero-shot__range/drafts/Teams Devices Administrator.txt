@@ -1,0 +1,18 @@
+Manage Teams certified devices
+View device inventory
+Assign Teams certified devices to users
+Remove Teams certified devices from users
+Update Teams certified device settings
+Reset Teams certified device passwords
+Monitor Teams certified device usage
+Configure Teams certified device security policies
+Enforce Teams certified device compliance
+View Teams certified device logs
+Export Teams certified device data
+Import Teams certified device data
+Manage Teams certified device certificates
+Update Teams certified device firmware
+Monitor Teams certified device health
+Configure Teams certified device network settings
+Assign Teams certified devices to groups
+Remove Teams certified devices from groups

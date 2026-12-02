@@ -1,0 +1,16 @@
+Read all aspects of Microsoft 365 Backup
+Manage all aspects of Microsoft 365 Backup
+Read and configure restore session for SharePoint in Microsoft 365 Backup
+Read and configure restore session for OneDrive in Microsoft 365 Backup
+Read and configure restore session for Exchange Online in Microsoft 365 Backup
+Create and manage Exchange Online protection policy in Microsoft 365 Backup
+Create and manage SharePoint protection policy in Microsoft 365 Backup
+Create and manage OneDrive protection policy in Microsoft 365 Backup
+Manage sites added to restore session for SharePoint in Microsoft 365 Backup
+Manage mailboxes added to Exchange Online protection policy in Microsoft 365 Backup
+Manage mailboxes added to restore session for Exchange Online in Microsoft 365 Backup
+Manage sites added to SharePoint protection policy in Microsoft 365 Backup
+Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
+Manage all restore points associated with selected OneDrive accounts in M365 Backup
+List Microsoft Entra backups, view difference reports, and list recovery jobs and their associated properties
+Create a Microsoft Entra recovery operation that allows a user to recover the contents of a backup snapshot.

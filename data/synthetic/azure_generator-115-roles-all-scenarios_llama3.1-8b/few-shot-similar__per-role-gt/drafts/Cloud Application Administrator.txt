@@ -1,0 +1,13 @@
+Create and manage all aspects of app registrations
+Create and manage all aspects of enterprise apps
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Manage admin consent request policies in Microsoft Entra ID
+Create and manage app registration permissions
+Create and manage app registration API permissions
+Create and manage app registration delegated permissions
+Create and manage app registration exposed API permissions
+Create and manage app registration exposed delegated permissions
+Create and manage app registration exposed permission scopes
+Create and manage app registration exposed permission grants
+Create and manage app registration exposed permission settings

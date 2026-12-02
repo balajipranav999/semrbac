@@ -1,0 +1,10 @@
+Create and delete domains
+Read and update all domain properties
+Create federation configuration for domains
+Update federation property of domains
+Delete federation configuration for domains
+Read standard properties of federation configuration for domains
+Create and manage domain names in cloud
+Create and manage domain names on-premises
+Manage domain names in cloud and on-premises
+Update basic federation configuration for domains

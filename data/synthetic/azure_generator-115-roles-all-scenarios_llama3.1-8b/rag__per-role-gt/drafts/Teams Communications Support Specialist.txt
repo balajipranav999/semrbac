@@ -1,0 +1,6 @@
+Read all properties of Microsoft Teams
+Read all aspects of Entra Network Access
+Read standard properties of external user profiles in the extended directory for Teams
+Read all aspects of Microsoft 365 Organizational Messages
+Read reports of attack simulation, responses, and associated training
+Read basic organization profile information

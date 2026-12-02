@@ -1,0 +1,17 @@
+Create new user flows
+Edit existing user flows
+Delete user flows
+View all user flows
+Assign user flows to external ID users
+Unassign user flows from external ID users
+View user flow assignments for external ID users
+Update user flow settings
+View user flow settings
+Manage user flow triggers
+Manage user flow actions
+View user flow logs
+Export user flow data
+Import user flow configurations
+Reset user flow configurations to default
+View user flow history
+Delete user flow history entries

@@ -1,0 +1,2 @@
+Update Customer Lockbox requests for Microsoft Entra resources
+Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups

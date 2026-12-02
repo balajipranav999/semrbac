@@ -1,0 +1,10 @@
+Manage Virtual Visits information and metrics from admin centers
+Read all aspects of Virtual Visits
+Share Virtual Visits information and metrics from the Virtual Visits app
+Read Virtual Visits metrics from admin centers
+Manage Virtual Visits sharing settings
+Read Virtual Visits usage reports
+Manage Virtual Visits settings from admin centers
+Read Virtual Visits analytics reports
+Share Virtual Visits information and metrics with other users
+Manage Virtual Visits access control settings

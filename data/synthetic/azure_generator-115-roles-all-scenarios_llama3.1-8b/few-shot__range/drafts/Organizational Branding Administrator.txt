@@ -1,0 +1,12 @@
+Create and manage organizational branding templates
+View and edit organizational branding settings
+Manage organizational branding assets (images, logos, etc.)
+Update organizational branding information (name, tagline, etc.)
+Configure organizational branding for different regions or languages
+Assign organizational branding to specific teams or departments
+View and manage organizational branding analytics and reports
+Create and manage organizational branding workflows and approval processes
+Configure organizational branding notifications and alerts
+Update organizational branding permissions and access controls
+View and manage organizational branding audit logs and history
+Integrate organizational branding with other tenant features (e.g. Microsoft 365)

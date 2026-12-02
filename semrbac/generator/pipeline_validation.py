@@ -1,6 +1,6 @@
 """
 ================================================================================
-pipeline_validation.py  -  validation pipeline (the only step that reads the ground truth)
+pipeline_validation.py  -  PA validation (the only step that reads the ground truth)
 
 Compares a generated role map (JSON {role: [permissions]}) with the real
 role-permission file (GROUND_TRUTH_FILE). Works for the LLM output or any role
@@ -154,3 +154,4 @@ class ValidationPipeline:
                 "ground_truth_reuse": gt_reuse,
                 "generated_total_assignments": gen_total, "generated_unique_permissions": gen_unique,
                 "generated_reuse": gen_reuse}
+

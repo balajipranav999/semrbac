@@ -1,0 +1,10 @@
+Read provisioning configuration of active custom security attributes for an application.
+Edit provisioning configuration of active custom security attributes for an application.
+View list of all active custom security attributes for an application.
+View details of a specific active custom security attribute for an application.
+Edit details of a specific active custom security attribute for an application.
+Delete a specific active custom security attribute for an application.
+View history of changes made to provisioning configuration of active custom security attributes.
+View audit logs of changes made to provisioning configuration of active custom security attributes.
+Export provisioning configuration of active custom security attributes for an application.
+Import provisioning configuration of active custom security attributes for an application.

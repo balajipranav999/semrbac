@@ -1,0 +1,11 @@
+Manage meetings including meeting policies, configurations, and conference bridges
+Manage voice including calling policies and phone number inventory and assignment
+Create and manage Microsoft 365 service requests
+Manage all resources in Teams
+Create and manage Microsoft 365 groups, excluding role-assignable groups
+Update members of Microsoft 365 groups, excluding role-assignable groups
+Add members to Microsoft 365 groups, excluding role-assignable groups
+Manage all aspects of Teams-certified devices including configuration policies
+Manage meeting policies
+Manage calling policies
+Update cross-cloud Teams meeting settings of cross-tenant access policy for partners

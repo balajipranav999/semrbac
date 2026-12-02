@@ -1,0 +1,10 @@
+Manage product licenses on users
+Manage product licenses on groups
+View product license details for users
+View product license details for groups
+Assign product licenses to users
+Assign product licenses to groups
+Revoke product licenses from users
+Revoke product licenses from groups
+View product license usage reports
+Update product license settings for the organization

@@ -1,0 +1,10 @@
+Create and manage bookmarks in Microsoft Search
+Create and manage Q and As in Microsoft Search
+Create and manage locations in Microsoft Search
+Create and manage floorplans in Microsoft Search
+Read and update all properties of content in Microsoft Search
+Manage all aspects of Microsoft Places service
+Update notes of applications related to editorial content
+Create and manage application provisioning synchronization jobs and schema for editorial content
+Manage access reviews of all reviewable resources in Microsoft Search
+Manage all aspects of organizational data in Microsoft Search

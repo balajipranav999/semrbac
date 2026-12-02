@@ -1,0 +1,3 @@
+Create and manage lifecycle workflows in Microsoft Entra ID
+View and manage task assignments associated with lifecycle workflows
+Configure and manage lifecycle workflow settings and properties in Microsoft Entra ID

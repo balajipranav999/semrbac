@@ -1,0 +1,809 @@
+Permission Description
+Create trust framework policies in the Identity Experience Framework (IEF).
+Read custom security attribute keys for Microsoft Entra users.
+Delete warranty claims for Microsoft manufactured hardware.
+Configure conditional access policies.
+Add user to local administrators group on Microsoft Entra joined devices
+View authentication method information for any user.
+Reset password for non-administrators.
+Read custom security attribute provisioning configuration for an application.
+Reset Viva Glint user settings.
+View custom security attributes in audit logs.
+List all custom security attributes.
+View log entries for Microsoft Entra Internet Access.
+Manage Skype for Business meeting settings
+Create and manage Microsoft Graph Data Connect connectors.
+Delete encryption secrets in the IEF.
+Create new app registrations.
+Create and manage Exchange distribution groups
+Delete Microsoft Search settings.
+Create new attribute for user flows.
+Manage Viva Pulse app settings.
+Reset authentication method information for any user.
+Set authentication method information for any user.
+Uninstall Edge browser extensions.
+View Office 365 security alerts.
+Read Microsoft Entra ID security alerts.
+Manage Kaizala settings.
+Manage Viva Goals data and content.
+Rotate federation secrets in the IEF.
+Create new Global Secure Private Access policies.
+Edit compliance configuration in Microsoft Entra ID.
+Edit group settings
+Manage Microsoft Entra ID
+Configure Microsoft Entra Connect
+Share dashboards with groups in the Microsoft 365 Insights app.
+View customer organizational data access request status.
+View device status in Microsoft Entra ID.
+View guest user invitations.
+Update custom security attribute keys for Microsoft Entra objects.
+View password reset history for non-administrators.
+Manage Microsoft Entra identity policies
+Read security updates in Office 365 Message Center.
+View dashboards in the Microsoft 365 Insights app.
+View custom security attribute definitions.
+Assign Microsoft Search settings to users or groups.
+Manage Microsoft Entra identities
+Reset password for Helpdesk Administrators.
+Configure Azure Information Protection settings.
+Manage Edge browser settings.
+Configure Microsoft Entra Connect service authentication.
+Create new Exchange Online mailboxes.
+Create new IoT device templates.
+Create new enterprise apps.
+Create custom security attributes.
+Delete external user profiles from the extended directory.
+Delete identity providers for direct federation.
+Configure Defender for Cloud Apps policies.
+Manage Office apps cloud services settings.
+Manage role assignments in Microsoft Entra ID.
+Read attribute provisioning configuration for a specific application.
+Update support ticket status.
+View Defender for Cloud Apps alerts and incidents.
+See message center message history.
+View all Windows Update deployments
+View all events in audit logs.
+View compliance reports in Microsoft 365.
+View customer billing summaries.
+View partner account information.
+View support ticket details.
+View team activity data in Viva Insights.
+View and manage custom security attribute values for Microsoft Entra objects.
+View custom security attribute keys for Microsoft Entra groups in the Azure portal.
+View and manage Viva Glint integrations.
+Filter audit logs by custom security attribute.
+Manage Global Secure Private Access policy settings.
+Edit existing app registrations.
+Delete attribute schema for user flows.
+View Kaizala user and group settings.
+Assign policies to devices in Microsoft Entra ID.
+Delete custom security attribute keys from Microsoft Entra objects.
+Access Office 365 security settings.
+Read message center alerts.
+View Microsoft support requests for customer organizational data access.
+Manage Teams certified devices
+Unassign administrator from attack payload
+Assign and manage phone numbers for Teams users.
+Create and manage access packages in Privileged Identity Management.
+Assign custom authentication extensions to user groups.
+Assign domain names to cloud resources.
+Assign roles to app registrations.
+Assign product licenses to groups.
+Assign product licenses to users.
+Cancel guest user invitations.
+Cancel ongoing migration jobs in Migration Manager.
+Create and manage Dynamics 365 security roles.
+Configure Yammer settings and policies.
+Configure and manage Dynamics 365 Business Central environments.
+Manage Privileged Identity Management settings.
+Configure authorization protocols for identity providers.
+Configure federation settings
+Manage Teams meeting settings.
+Configure public endpoint access controls.
+Configure sign in experience for custom authentication extensions.
+Update tenant-wide MFA settings.
+Create new authentication methods policy.
+Create and manage network locations for Microsoft 365 applications.
+Create custom authentication extensions.
+Create new Azure AD B2C tenants.
+Create new Exchange Online mail contacts.
+Create new Windows Update deployments
+Create new attack simulation campaigns
+Create new domain names in the cloud.
+Create new lifecycle workflows.
+Create new places
+Create new organizational messages.
+Create new printer configurations.
+Create new user flows.
+Delete insights in the Microsoft 365 Insights app.
+Delete existing Cloud PCs.
+Delete groups
+Delete existing teams
+Delete places
+Promote topics to featured status
+Edit 'what's new' feature content selection status.
+Edit existing places
+Edit password protection policy.
+Filter Message Center security updates by category.
+Filter audit logs by attribute-based access control (ABAC) configuration changes.
+Manage Microsoft Graph Data Connect data refresh schedules.
+Monitor Global Secure Private Access policy usage.
+Monitor printer performance metrics
+View Azure AD security reports in Microsoft Entra ID.
+Read Message Center security update details.
+Read Microsoft Entra Connect service user data.
+Read attribute-based access control (ABAC) configuration.
+Read directory entries
+Read directory object attributes
+Read directory permissions
+Read updates in Office 365 Message Center.
+Resolve partner account issues.
+Revoke product licenses from users.
+Run ad-hoc queries in Viva Insights.
+Select 'what's new' feature content for end-users.
+Send guest user invitations via email.
+Set authentication method history retention period for any non-admin user.
+Share Virtual Visits metrics with other users.
+Update billing address for a customer.
+Update device settings for Teams certified devices
+Update payment terms for a customer.
+Update people settings for all users.
+Update printer firmware.
+Update product license expiration dates for users.
+View Microsoft Entra Connect service logs.
+View reports
+View Teams call logs.
+View Virtual Visits metrics from admin centers.
+View account lockout status for non-administrators.
+View all attack payloads
+View security event history
+View and manage Azure DevOps organization users.
+View and manage Conditional Access policy history.
+View migration job history in Migration Manager.
+View attribute definition details.
+View history of changes made to provisioning configuration of active custom security attributes.
+View list of administrators assigned to attack payloads
+View product license details for users.
+View team membership and roles.
+View the status of pending organizational message approvals.
+Access Desktop management tools.
+Access Teams chat history.
+Access Teams user account settings.
+Access Viva Insights analytical capabilities.
+Access all system documentation and guides.
+Access all system settings and configuration.
+Access and analyze Teams call records.
+Access and manage Teams user accounts.
+Access network design and topology for Microsoft 365 applications.
+Access partner account activity logs.
+Access partner-specific knowledge base articles.
+Access partner-specific support tickets.
+Add and remove Yammer administrators.
+Add new payment method for a customer.
+Approve new organizational messages for delivery to users.
+Approve or deny permission requests.
+Assign Azure Information Protection labels to users and groups.
+Assign Desktop management tool roles.
+Assign IoT device templates to new instances.
+Assign Kaizala roles to users.
+Assign Skype for Business licenses to users
+Assign Skype for Business roles to users
+Assign Windows Update deployments to devices
+Assign Windows Update deployments to groups
+Assign and manage AI-related service licenses.
+Assign and manage Azure DevOps organization roles.
+Assign and manage Conditional Access policy assignments.
+Assign and manage Dynamics 365 licenses.
+Assign and manage Fabric product roles.
+Assign and manage Intune apps and their settings.
+Assign and manage Power Apps licenses.
+Assign and manage Power Apps permissions.
+Assign and manage Power BI product roles.
+Assign and manage Teams phone numbers for auto-attendants.
+Assign and manage Viva Glint roles for users.
+Assign and manage access to container resources.
+Assign and manage calling and meeting features for specific users.
+Assign and manage external user roles and permissions.
+Assign and manage licenses for users and companies.
+Assign and manage permissions for SharePoint sites.
+Assign and manage user licenses for Intune.
+Assign assets to attack simulation campaigns
+Assign calling and meeting policies to teams and channels.
+Assign compliance content to specific roles
+Assign compliance content to users or groups
+Assign custom security attributes to entities.
+Assign knowledge items to topics
+Assign or reassign warranty claims to other administrators.
+Assign or reassign warranty claims to other specialists.
+Assign organizational messages to specific user groups.
+Assign permissions to Viva Pulse app users.
+Assign permissions to knowledge articles
+Assign permissions to users and groups.
+Assign place administrators
+Assign printer roles to users.
+Assign roles to users for identity governance.
+Assign security event categories
+Assign security event severity levels
+Assign security event tags
+Assign tasks to users within lifecycle workflows.
+Assign team owners
+Assign teams to attack simulation campaigns
+Assign topics to categories
+Assign user flows to applications.
+Assign users to Cloud PCs.
+Assign users to attack simulation campaigns
+Assign users to groups
+Back up Exchange Online content.
+Back up OneDrive content.
+Back up SharePoint content.
+Back up and restore Desktop management data.
+Cancel ongoing Windows Update deployments
+Cancel or close warranty claims for Microsoft manufactured hardware.
+Cancel or pause running attack simulation campaigns
+Cancel pending Azure AD B2C tenant creations.
+Cancel pending Microsoft Entra tenant creations.
+Cancel the approval process for new organizational messages.
+Close support tickets.
+Collaborate with partner account managers.
+Configure AI model training and deployment.
+Configure AI-related service data retention and compliance policies.
+Configure AI-related service integrations with other Microsoft 365 services.
+Configure Azure Information Protection access control lists (ACLs).
+Configure Azure Information Protection data classification policies.
+Configure Azure Information Protection data loss prevention (DLP) policies.
+Configure Cloud PC security settings.
+Configure Conditional Access policy remediation settings.
+Configure Defender for Cloud Apps data connectors.
+Configure Defender for Cloud Apps data retention and export.
+Configure Desktop management service settings.
+Configure Exchange auditing and logging
+Configure Exchange databases
+Configure Exchange security settings
+Configure Power BI product settings.
+Configure SharePoint permissions inheritance.
+Configure SharePoint search settings.
+Configure SharePoint site collections.
+Configure Viva Goals settings and preferences.
+Configure Viva Pulse app data export options.
+Configure Viva Pulse app data retention policies.
+Configure access reviews in Privileged Identity Management.
+Configure and manage Dynamics 365 audit and logging settings.
+Configure and manage Dynamics 365 data encryption.
+Configure and manage Dynamics 365 integration with other services.
+Configure and manage Intune enrollment settings.
+Configure and manage Intune policies.
+Configure and manage IoT device certificates.
+Configure and manage Microsoft Entra identity authentication methods
+Configure and manage Power Apps data sources.
+Configure and manage Power Apps portals.
+Configure and manage Power Automate connections.
+Configure and manage Power Automate gateways.
+Configure and manage Viva Goals integrations with other Microsoft services.
+Configure and manage Viva Goals security and compliance settings.
+Configure and manage call analytics for Teams users.
+Configure and manage call forwarding settings for Teams users.
+Configure and manage call recording settings for Teams users.
+Configure and manage data encryption and access.
+Configure and manage tenant-wide accessibility settings.
+Configure and manage tenant-wide font styles.
+Configure and manage tenant-wide layout and design.
+Configure app authentication protocols.
+Configure app permissions for users and groups.
+Configure audio conferencing settings for meetings.
+Configure backup schedules for Exchange Online.
+Configure backup schedules for OneDrive.
+Configure backup schedules for SharePoint.
+Configure call queues and call queue settings.
+Configure conditional access policies in Office 365.
+Configure data encryption for organizational data sources.
+Configure data mapping for organizational data sources.
+Configure data refresh schedules.
+Configure data retention policies.
+Configure data security settings for Microsoft Graph Data Connect connectors.
+Configure diagnostic settings for all events.
+Configure diagnostic settings for custom security attributes.
+Configure enterprise app permissions.
+Configure identity governance scenarios.
+Configure intelligent search
+Configure knowledge bases
+Configure knowledge sharing settings
+Configure meeting settings for all users in the organization.
+Configure migration settings in Migration Manager.
+Configure network settings for Microsoft 365 applications.
+Configure organizational message delivery settings.
+Configure pass-through authentication (PTA)
+Configure password expiration policy.
+Configure password hash synchronization (PHS)
+Configure place settings
+Configure seamless single sign-on (seamless SSO)
+Configure source and target locations in Migration Manager.
+Create and edit Azure DevOps organization settings.
+Create and edit Virtual Visits sessions.
+Create and edit dashboards.
+Create and edit knowledge articles
+Create and edit learning plans
+Create and edit permission policies.
+Create and manage AI-related service policies.
+Create and manage Azure DevOps organization groups.
+Create and manage Azure DevOps organization repositories.
+Create and manage Cloud PC images.
+Create and manage Dynamics 365 environments.
+Create and manage Dynamics 365 teams and their roles.
+Create and manage Exchange mailboxes
+Create and manage Fabric product users.
+Create and manage Intune device groups.
+Create and manage Power Automate flows.
+Create and manage Power Automate triggers.
+Create and manage Power BI product users.
+Create and manage SharePoint Embedded containers.
+Create and manage SharePoint groups.
+Create and manage SharePoint sites.
+Create and manage Skype for Business policies
+Create and manage Yammer channels and conversations.
+Create and manage Yammer groups.
+Create and manage calling and meeting policies.
+Create and manage company settings and configurations.
+Create and manage container backup and restore.
+Create and manage container policies.
+Create and manage container roles and permissions.
+Create and manage custom branding templates.
+Create and manage custom metrics.
+Create and manage custom themes for the tenant.
+Create and manage customizations and extensions.
+Create and manage data sources for organizational data ingestion.
+Create and manage permission scopes.
+Create and manage users and their roles.
+Create and manage voice routes for Teams users.
+Create application registrations for any organization.
+Create application registrations for any tenant.
+Create application registrations with any grant types.
+Create application registrations with any redirect URIs.
+Create application registrations with any response types.
+Create application registrations without user approval.
+Create attribute schema for user flows.
+Create channels within teams
+Create migration jobs in Migration Manager.
+Create new IoT device instances.
+Create new Microsoft Entra tenants.
+Create new Q and As
+Create new attack payload
+Create new bookmarks
+Create new compliance content
+Create new devices in Microsoft Entra ID.
+Create new directory attributes
+Create new directory entries
+Create new domain names on-premises.
+Create new groups
+Create new knowledge items
+Create new security events
+Create new support tickets.
+Create new teams
+Create new topics
+Create new user accounts
+Define attribute data types.
+Define attribute display settings.
+Define attribute validation rules.
+Delete 'what's new' feature content from selection.
+Delete Q and As
+Delete Virtual Visits sessions.
+Delete Windows Update deployments
+Delete a specific active custom security attribute for an application.
+Delete and remove container resources.
+Delete app registrations.
+Delete attack payload
+Delete attack simulation campaigns
+Delete bookmarks
+Delete channels within teams
+Delete compliance content
+Delete custom authentication extensions.
+Delete customer organizational data access request history.
+Delete devices in Microsoft Entra ID.
+Delete directory attributes
+Delete directory entries
+Delete existing IoT device instances.
+Delete existing IoT device templates.
+Delete existing authentication methods policy.
+Delete existing domain names on-premises.
+Delete existing enterprise apps.
+Delete group settings
+Delete knowledge items
+Delete lifecycle workflows.
+Delete organizational messages that have been approved for delivery.
+Delete printer configurations.
+Delete profile photos of all users.
+Delete published organizational messages.
+Delete security events
+Delete topics
+Delete unused Azure AD B2C tenant creation templates.
+Delete unused Microsoft Entra tenant creation templates.
+Delete user accounts
+Delete user flows.
+Diagnose and resolve audio and video issues.
+Edit details of a specific active custom security attribute for an application.
+Edit existing Q and As
+Edit existing attack payload
+Edit existing bookmarks
+Edit existing compliance content
+Edit existing knowledge items
+Edit existing topics
+Edit existing user accounts
+Edit security event details
+Edit the content of new organizational messages before approval.
+Enable or disable devices in Microsoft Entra ID.
+Enforce access policies across the organization.
+Escalate partner account issues to Tier 1 support.
+Escalate support requests to management.
+Escalate support tickets to Tier 2 support.
+Export Microsoft Search settings for auditing or backup.
+Export Virtual Visits metrics and information.
+Export and import permission policies.
+Export audit logs for all events.
+Export audit reports to CSV.
+Export compliance content reports
+Export custom security attribute keys and values for Microsoft Entra objects.
+Export data from Viva Insights for analysis.
+Export insights data for analysis.
+Export network design and topology reports for Microsoft 365 applications.
+Export network traffic logs for further analysis.
+Export security event data
+Export sign-in reports to CSV.
+Export user flow data.
+Filter audit reports by date.
+Filter network traffic logs by date and time.
+Filter network traffic logs by user or device.
+Filter sign-in reports by date.
+Grant or revoke warranty entitlements for Microsoft manufactured hardware.
+Identify and resolve issues with Teams meetings.
+Identify and troubleshoot connectivity problems.
+Import Microsoft Search settings from a backup or export.
+"Initiate attack payload (this one is not allowed, only administrators can initiate)"
+Integrate Yammer with other Microsoft services.
+Invite guest users to the organization.
+Issue or revoke verifiable credentials.
+List attribute definitions by category.
+List directory contents
+List directory object children
+Lock/unlock Teams certified devices remotely
+Manage AI-related service user access and permissions.
+Manage Active Directory to Microsoft Entra cloud provisioning
+Manage Azure Active Directory (AAD) configuration in Microsoft Entra ID.
+Manage Azure DevOps organization feature flags.
+Manage Azure DevOps organization policies.
+Manage Azure Information Protection keys and certificates.
+Manage Azure Information Protection policies.
+Manage Cloud PC network and connectivity.
+Manage Cloud PC user permissions.
+Manage Defender for Cloud Apps data sources.
+Manage Desktop management tool users.
+Manage Dynamics 365 customizations and solutions.
+Manage Dynamics 365 users and their permissions.
+Manage Edge browser user profiles.
+Manage Exchange mobile device policies
+Manage Exchange servers
+Manage Exchange transport rules
+Manage Fabric product settings.
+Manage Insights app settings.
+Manage Intune devices and their settings.
+Manage Just-In-Time (JIT) access in Privileged Identity Management.
+Manage Kaizala group settings.
+Manage Microsoft 365 Copilot settings.
+Manage Microsoft Entra Connect service user synchronization.
+Manage Microsoft Entra tenant creation settings.
+Manage Microsoft Graph Data Connect data retention policies.
+Manage Office apps cloud services feature toggles.
+Manage SharePoint service settings.
+Manage SharePoint site templates.
+Manage SharePoint user profiles.
+Manage Skype for Business servers
+Manage Skype for Business user settings
+Manage Virtual Visits user access and permissions.
+Manage Viva Pulse app user roles.
+Manage Yammer content and moderation.
+Manage Yammer user accounts and permissions.
+Manage and configure integration with other Microsoft services.
+Manage calling features for all users in the organization.
+Manage data retention policies for organizational data.
+Manage enterprise app users and groups.
+Manage external user profile attributes and settings.
+Manage knowledge categories
+Manage knowledge tags
+Manage learning paths
+Manage meeting recording settings for all users.
+Manage migration job schedules in Migration Manager.
+Manage organizational logo and icon.
+Manage organizational message templates.
+Manage partner account settings.
+Manage partner support contacts.
+Manage permissions for all users and groups.
+Manage place categories
+Manage place notifications
+Manage printer connector connections.
+Manage team membership
+Manage team permissions
+Manage user access and permissions to Viva Goals.
+Manage user access and permissions.
+Manage voice policies for Teams users.
+Map identity providers to specific applications.
+Map identity providers to specific user groups.
+Monitor Cloud PC usage and performance.
+Monitor Desktop management tool performance.
+Monitor Edge browser performance metrics.
+Monitor and analyze AI-related service usage and performance.
+Monitor and analyze Yammer usage and analytics.
+Monitor and report on Azure Information Protection usage.
+Monitor and report on identity governance compliance.
+Monitor and troubleshoot AI-related service issues.
+Monitor and troubleshoot Dynamics 365 performance.
+Monitor and troubleshoot Fabric product performance.
+Monitor and troubleshoot Power BI product performance.
+Monitor and troubleshoot SharePoint service performance.
+Monitor and troubleshoot Viva Goals performance and issues.
+Monitor and troubleshoot data ingestion for organizational data.
+Monitor and troubleshoot data ingestion.
+Monitor and troubleshoot system performance and issues.
+Monitor and view Intune device compliance.
+Monitor and view Intune security and threat analytics.
+Monitor device health for Teams certified devices
+Monitor identity governance activity logs.
+Monitor migration job progress in Migration Manager.
+Monitor network performance and health for Microsoft 365 applications.
+Pause or resume lifecycle workflows.
+Perform AI-related service backups and disaster recovery.
+Perform data validation checks in Migration Manager.
+Provide support to partner customers.
+Provision new Cloud PCs.
+Publish 'what's new' feature content to end-users.
+Publish compliance content
+Publish floorplan updates
+Publish organizational messages to end-users.
+Read all application data and content.
+Read all system announcements and messages.
+Read all system reports and analytics.
+Read all user profiles and contact information.
+Read attribute definition documentation.
+Read attribute definition metadata.
+Read audit report details.
+Read compliance configuration in Microsoft 365.
+Read directory metadata
+Read message center notifications for organization.
+Read sign-in report details.
+Reassign tasks to other users within lifecycle workflows.
+Reboot or restart printers remotely.
+Receive notifications for printer issues
+Register new printers
+Reject Microsoft support requests to access customer organizational data.
+Reject and unpublish organizational messages.
+Reject new organizational messages and prevent them from being sent.
+Remove Teams certified devices from users
+Remove device from local administrators group on Microsoft Entra joined devices
+Remove existing payment method for a customer.
+Remove users from groups
+Reset Kaizala settings to default.
+Reset Teams user account passwords.
+Reset Yammer passwords and account access.
+Reset passwords for all users
+Reset passwords for limited admins
+Restart Desktop management service.
+Restart Teams certified devices remotely
+Restore Exchange Online content.
+Restore OneDrive content.
+Restore SharePoint content.
+Restrict printer access to specific users.
+Review and approve access requests.
+Review and approve organizational messages for publication.
+Review enterprise network design insights for Microsoft 365 applications.
+Review network security settings and configurations for Microsoft 365 applications.
+Review new organizational messages in the Microsoft 365 admin center.
+Revoke access to sensitive resources.
+Revoke custom security attributes from entities.
+Revoke permissions from app registrations.
+Revoke permissions from users and groups.
+Revoke security event access for users
+Revoke user flow access for users.
+Schedule attack simulation campaigns to run at specific times
+Schedule compliance content updates
+Schedule compliance report generation in Microsoft 365.
+Schedule data ingestion for organizational data sources.
+Search audit reports.
+Search directory for objects
+Search for security updates in Office 365 Message Center.
+Search for warranty claims by product or customer.
+Search sign-in reports.
+Send organizational messages to users after approval.
+Set group expiration policies
+Set group naming policies
+Set up Exchange calendar settings
+Set up Exchange email policies
+Set up and manage Dynamics 365 data retention policies.
+Set up and manage security roles and permissions.
+Set up data quality checks for organizational data.
+Set up data transformation rules for organizational data.
+Set up knowledge analytics
+Synchronize external user profiles with external identity providers.
+Test custom authentication extensions in a sandbox environment.
+Test identity provider connections for direct federation.
+Troubleshoot Teams connectivity issues.
+Troubleshoot and resolve Teams app issues.
+Troubleshoot and resolve communication issues for Teams users.
+Troubleshoot network issues for Microsoft 365 applications.
+Unassign user flows from applications.
+Unlock user account for non-administrators.
+Unpublish compliance content
+Unregister existing printers
+Update Cloud PC settings.
+Update Desktop management tool software.
+Update IoT device instance configurations.
+Update and manage tenant-wide branding guidelines.
+Update and manage tenant-wide imagery and graphics.
+Update and manage tenant-wide language and locale settings.
+Update channel settings
+Update customer organizational data access request status.
+Update data source credentials for organizational data ingestion.
+Update device attributes in Microsoft Entra ID.
+Update domain name records in the cloud.
+Update domain name records on-premises.
+Update existing Exchange Online mailboxes.
+Update existing directory attributes
+Update existing directory entries
+Update external identity information for existing user profiles.
+Update federation secret permissions in the IEF.
+Update guest user invitation settings.
+Update printer configuration settings
+Update printer status
+Update team settings
+Update tenant-wide color scheme and typography.
+Use advanced diagnostic tools for Teams infrastructure.
+Use advanced monitoring and analytics tools.
+Use advanced network troubleshooting tools.
+View Adoption Score
+View Azure AD B2C tenant creation history.
+View Defender for Cloud Apps data usage and analytics.
+View Desktop management service status.
+View Desktop management tool logs.
+View IoT device instance lifecycle status.
+View Kaizala setting history.
+View Microsoft Entra tenant creation history.
+View Office 365 user permissions.
+View Report Charts
+View Report Drill-Down Data
+View Report Export Options
+View Report Filters
+View Report Tables
+View Report Time Ranges
+View Report Time Zones
+View Teams channel settings.
+View Teams organization settings.
+View Teams user presence information.
+View Usage Summary Reports
+View Virtual Visits session history.
+View Viva Insights dashboard and reports.
+View Windows Update deployment history
+View a list of all configured identity providers.
+View all attack simulation campaigns
+View all custom authentication extensions.
+View all external user profiles in the extended directory.
+View all lifecycle workflows.
+View all system dashboards and metrics.
+View all system logs and audit trails.
+View all system notifications and alerts.
+View all user flows.
+View all users and their roles.
+View and analyze insights reports.
+View and edit Microsoft Entra identity attributes
+View and edit Viva Pulse app security settings.
+View and edit container settings.
+View and edit meeting settings for specific users.
+View and edit profile photos of all users.
+View and edit user contact information.
+View and edit user job title and department.
+View and edit user location and timezone.
+View and edit user profile information.
+View and edit verifiable credentials.
+View and manage Azure DevOps organization pipelines.
+View and manage Azure DevOps organization project collections.
+View and manage Fabric product logs.
+View and manage Intune user and device reports.
+View and manage Microsoft Entra Connect settings
+View and manage Microsoft Entra cloud provisioning settings
+View and manage Microsoft Entra identity access reviews
+View and manage Microsoft Graph Data Connect service usage metrics.
+View and manage Power BI product logs.
+View and manage Privileged Identity Management audit logs.
+View and manage Virtual Visits user lists.
+View and manage Viva Glint analytics data.
+View and manage Viva Goals analytics and reporting.
+View and manage calling and meeting usage reports.
+View and manage container audit logs.
+View and manage container performance metrics.
+View and manage container security settings.
+View and manage data sources.
+View and manage external user profile permissions and access.
+View and manage network device connections for Microsoft 365 applications.
+View and manage permission assignments.
+View and manage permission policy settings.
+View and manage permission requests.
+View app registration details.
+View attribute assignments for entities.
+View attribute definition audit logs.
+View attribute definition history.
+View attribute definition permissions.
+View attribute mapping for user flows.
+View attribute schema for all user flows.
+View audit reports.
+View backup and restore history for all supported services.
+View communication opportunities
+View compliance content history
+View compliance reports in Microsoft Entra ID.
+View customer data for Tier 1 partners.
+View customer feedback
+View customer information associated with warranty claims.
+View customer organizational data access request rejections.
+View customer payment schedules.
+View customer satisfaction scores
+View data ingestion history for organizational data sources.
+View detailed logs of identity provider configuration changes.
+View detailed network traffic logs for analysis.
+View details of Microsoft manufactured hardware products.
+View device inventory
+View device logs for Teams certified devices
+View directory attributes
+View directory object relationships
+View domain name records in the cloud.
+View domain name records on-premises.
+View enterprise app details.
+View group activity logs
+View group audit reports
+View insights in the Microsoft 365 Insights app.
+View list of Password Administrators.
+View list of all environments with custom security attributes.
+View list of all user profile photos.
+View list of all users in the organization.
+View list of all users with authentication method information.
+View list of non-administrators.
+View log entries for Microsoft Entra Private Access.
+View meeting and event data in Viva Insights.
+View message center dashboard.
+View message center settings.
+View message center update history.
+View organization's message center activity.
+View organizational message analytics and metrics.
+View partner performance metrics.
+View place analytics
+View place audit logs
+View place details
+View printer configuration settings.
+View printer inventory and asset management
+View printer registration status
+View printer status history
+View product feature adoption rates
+View product feedback
+View product usage data
+View security reports in Microsoft Entra ID.
+View service incident history.
+View service status and performance metrics.
+View sign-in reports.
+View simulation campaign results and analytics
+View support request history for Tier 1 partners.
+View support request queue for Tier 1 partners.
+View survey results
+View task assignments and status within lifecycle workflows.
+View team activity and engagement metrics.
+View team analytics and insights.
+View team calendar and scheduling information.
+View team communication settings.
+View team files and storage.
+View team meetings and events.
+View team membership requests.
+View team settings and configuration.
+View the history of all organizational message approvals and rejections.
+View training opportunities
+View user account information for Helpdesk Administrators.
+View user account information for non-administrators.
+View user activity data in Viva Insights.
+View user engagement metrics
+View user flow assignments.
+View user flow logs.
+"View user profile details, including external identity information."
+View workflow history and audit logs.
+Write directory information
+Write directory metadata

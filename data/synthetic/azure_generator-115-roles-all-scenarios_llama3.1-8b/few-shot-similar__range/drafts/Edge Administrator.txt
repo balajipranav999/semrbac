@@ -1,0 +1,17 @@
+Manage all aspects of Microsoft Edge settings
+Configure and manage Microsoft Edge browser extensions
+Install and manage Microsoft Edge browser updates
+Configure and manage Microsoft Edge browser policies
+Manage all aspects of Microsoft Edge browser security settings
+Configure and manage Microsoft Edge browser data storage
+Configure and manage Microsoft Edge browser sync settings
+Configure and manage Microsoft Edge browser user experience settings
+Manage all aspects of Microsoft Edge browser user interface
+Configure and manage Microsoft Edge browser accessibility settings
+Configure and manage Microsoft Edge browser performance settings
+Configure and manage Microsoft Edge browser compatibility settings
+Configure and manage Microsoft Edge browser debugging settings
+Configure and manage Microsoft Edge browser developer tools
+Configure and manage Microsoft Edge browser enterprise features
+Configure and manage Microsoft Edge browser group policies
+Configure and manage Microsoft Edge browser registry settings

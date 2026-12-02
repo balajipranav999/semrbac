@@ -1,0 +1,18 @@
+Create new attack simulation campaigns
+Edit existing attack simulation campaigns
+Delete attack simulation campaigns
+View all attack simulation campaigns
+Assign users to attack simulation campaigns
+Assign teams to attack simulation campaigns
+Assign assets to attack simulation campaigns
+Configure simulation settings for campaigns
+Configure simulation scenarios for campaigns
+Configure simulation schedules for campaigns
+Configure simulation notifications for campaigns
+Start and stop attack simulation campaigns
+Pause and resume attack simulation campaigns
+View simulation campaign results and analytics
+Export simulation campaign results and analytics
+View and manage simulation campaign participants
+View and manage simulation campaign assets
+Configure simulation campaign access controls

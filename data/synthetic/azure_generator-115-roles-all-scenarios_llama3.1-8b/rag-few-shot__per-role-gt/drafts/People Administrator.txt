@@ -1,0 +1,5 @@
+Update profile photo of user
+Update people settings for users, such as pronouns, name pronunciation, and profile card settings
+Read people settings for users, such as pronouns, name pronunciation, and profile card settings
+Update photo of users
+Read profile photo of user

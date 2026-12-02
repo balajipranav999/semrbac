@@ -1,0 +1,12 @@
+Read and update profile photos of all users
+Read and update people settings for all users
+View user list with profile photos and people settings
+Update profile photos for all users
+Update people settings for all users
+Delete profile photos for all users
+Delete people settings for all users
+View user profile photos and people settings in bulk
+Export user profile photos and people settings
+Import user profile photos and people settings
+Reset profile photos to default for all users
+Reset people settings to default for all users

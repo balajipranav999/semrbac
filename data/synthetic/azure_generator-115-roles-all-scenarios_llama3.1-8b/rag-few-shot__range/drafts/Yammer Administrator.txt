@@ -1,0 +1,18 @@
+Manage all aspects of Yammer
+Read all aspects of Yammer
+Manage all aspects of Insights app
+Manage all aspects of Entra Permissions Management
+Manage all aspects of organizational data in Microsoft 365
+Manage all tasks in message tracking in Exchange Online
+Manage all resources in Teams
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Power BI
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Skype for Business Online
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of the Microsoft Places service
+Manage all aspects of Exchange Online
+Manage all aspects of Dynamics 365
+Manage all aspects of Microsoft Intune
+Manage all aspects of Entra Network Access
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID

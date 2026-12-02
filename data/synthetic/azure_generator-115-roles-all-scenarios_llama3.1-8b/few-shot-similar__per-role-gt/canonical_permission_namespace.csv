@@ -1,0 +1,735 @@
+Permission Description
+Read all properties of Microsoft Entra identity protection users
+Read all properties of Microsoft Entra identity risk
+Delete all aspects of Microsoft Entra identity risk
+Read all properties on directory access reviews
+Configure Microsoft Entra Connect
+Update all properties of Microsoft Entra identity risk
+Create and manage app registration permissions
+Write all properties of Microsoft Entra identity protection
+Create all aspects of Microsoft Entra identity access
+Create and manage enterprise app permissions
+Read all properties of the Microsoft 365 admin center
+Read security reports in Microsoft Entra ID
+Read custom security attribute definitions
+View authentication method information for any user
+Write all properties of Microsoft Entra identity risk
+Create all aspects of Microsoft Entra identity insights
+Create and manage Intune device settings
+Update warranty claims for Microsoft manufactured hardware
+Create new roles in Microsoft Entra ID
+Create all aspects of Microsoft Entra identity risk management
+Read all properties of Microsoft Entra access reviews
+Read and manage Teams meeting policies
+Update device access policy settings in Microsoft Entra ID
+Reset authentication method settings for all users
+Create all aspects of Microsoft Entra identity security management
+Create and manage app registration owner roles
+Create and manage enterprise app owner roles
+Create and manage group policies
+Read security reports in Office 365
+Read user properties in the Microsoft 365 admin center
+Read and configure Microsoft Teams apps
+Create all aspects of Microsoft Entra identity governance
+Create custom security attribute definitions
+Edit authentication methods policy settings
+Edit verifiable credentials settings
+Manage all user settings for the Microsoft Viva Pulse app
+Manage Privileged Identity Management access reviews
+Read and configure Azure Service Health
+Read and edit group policy settings
+View and manage partner organization details
+Create all aspects of Microsoft Entra entitlements
+Create all aspects of Microsoft Entra identity intelligence
+Create and manage app registration exposed API permissions
+Read all properties of the Microsoft 365 Azure Active Directory Domain Services
+Access and manage partner organization settings
+Edit password protection policy settings
+Create and manage Microsoft Teams apps
+Configure Skype for Business policies
+Remove group policies from groups
+Reset passwords for limited admins
+Create all aspects of Microsoft Entra conditional access
+Update all properties of Microsoft Entra identity audit
+Create all aspects of Microsoft Entra identity incident management management
+Create all aspects of Microsoft Entra identity audit
+Read all properties on directory objects
+Set authentication method settings for all users
+Read security settings in Office 365
+Create and manage Microsoft Teams calling settings
+Create and manage enterprise app service principal permissions
+Read all properties of Microsoft Entra ID
+Read all properties on directory roles
+View and manage compliance settings in Microsoft Entra ID
+Review new organizational messages for delivery in the Microsoft 365 admin center
+Assign Cloud PC policies to users
+Assign group account locks to groups
+Assign users to Global Secure Private Access policies
+Configure Conditional Access access reviews
+Configure Microsoft Entra Connect access insights
+Edit tenant-wide MFA settings
+Create and manage Azure support tickets
+Manage Privileged Identity Management settings
+Edit the provisioning configuration of all active custom security attributes for an application
+Manage access to public endpoints
+View dashboards in the Microsoft 365 Insights app
+Manage the organizational messages for end-users through Microsoft product surfaces
+Manage partner Azure billing settings
+View Cloud PC settings
+View and manage compliance settings in Microsoft 365
+Read and edit group permissions
+Read and edit group membership
+Read and manage device tags in Microsoft Entra ID
+Read members of application policies
+View Message Center in the Microsoft 365 admin center
+Update group expiration policies
+Read all properties of Microsoft Entra identity protection policies
+Update all properties of Microsoft Entra identity audit management management
+Create all aspects of Microsoft Entra identity analytics management management
+Write all properties of Microsoft Entra identity incident management management
+Create all aspects of Microsoft Entra identity threat management management
+"Read all properties on directory access review responses, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes, custom security attributes"
+Create all aspects of Microsoft Entra identity incident management
+Read all properties of Microsoft Entra identity incident management management
+Create and manage app registration API permissions
+Create and manage enterprise app API permissions
+Create and manage app registration user requests
+View Microsoft Entra Connect configuration
+Read all properties on directory custom attributes
+Read and manage compliance reports in Microsoft Entra ID
+Create and manage app registration user membership
+Read all properties on directory properties
+View authentication method history for all users
+Set authentication method settings for non-admin users
+Write all properties of Microsoft Entra role assignments
+Create and manage Intune device security policies
+Create and manage Intune device security restrictions
+Create and manage Microsoft Teams calling policies
+Assign group policies to groups
+Create all aspects of Microsoft Entra access reviews
+Assign user group policies to users
+Update device security settings in Microsoft Entra ID
+View and edit Privileged Identity Management approvals
+Update and manage partner organization settings
+Configure Microsoft Entra Connect user provisioning
+Create and manage Microsoft Teams messaging settings
+Create and manage enterprise app user membership
+Manage Privileged Identity Management approvals
+Delete roles in Microsoft Entra ID
+Update device authentication method settings in Microsoft Entra ID
+View and edit Privileged Identity Management policy properties
+Read all properties of Microsoft Entra role assignments
+Configure and manage security policies for Global Secure Private Access
+Create all aspects of Microsoft Entra ID
+View password reset history for non-administrators
+Manage all aspects of Dynamics 365 Business Central
+Remove users from groups
+Approve Microsoft support requests to access customer organizational data
+Assign and manage IoT device certificates
+Create and delete device groups in Microsoft Entra ID
+Assign custom security attribute keys to Microsoft Entra managed identities
+Assign product licenses to groups
+Assign user account locks to users
+Back up content from OneDrive
+Configure Azure Information Protection settings
+Configure Conditional Access policies
+Configure Kaizala-related settings in the Microsoft 365 admin center
+Configure Microsoft Entra Connect access reports
+Configure Yammer settings and policies
+Create and manage SharePoint search scopes
+Create and manage Microsoft Search settings
+Manage compliance data storage and retention policies
+Configure authentication method notifications for all users
+Configure authentication methods for Global Secure Private Access
+Configure federation settings
+Configure pass-through authentication (PTA)
+Configure password hash synchronization (PHS)
+Configure seamless single sign-on (seamless SSO)
+Create and manage Exchange mailboxes
+Create and manage Intune device enrollment policies
+Create and manage Microsoft Graph Data Connect connectors
+Create and manage Microsoft Teams external access
+Create and manage Microsoft Teams guest access
+Create and manage Microsoft Teams user licenses
+Create and manage PSTN conferencing
+Create and manage PSTN usage records
+Create and manage groups
+Create and manage Yammer custom apps and integrations
+Create and manage enterprise app certificates
+Create and manage attack simulation campaigns in Attack Simulator
+Create and manage meeting policies
+Create and manage meeting settings
+Create and manage meeting webhooks
+Manage partner application permissions
+Create new support tickets
+Delete existing group settings
+Delete group activity logs
+Delete group audit reports
+Edit people settings for all users in the organization
+View Cloud PC user assignments
+Manage Dynamics 365 environments
+Manage all aspects of Microsoft 365 Copilot
+Manage partner Azure access reviews
+Manage partner Azure conditional access policies
+Manage partner Azure identity providers
+Manage partner Azure monitoring settings
+Manage partner Azure security settings
+Monitor and troubleshoot Global Secure Private Access connections
+Read all properties of Microsoft Entra access packages
+Read all properties of the Microsoft 365 Azure Active Directory Self-Service Password Reset admin center
+Read all properties on applications
+Read all properties on assigned labels property on groups of assigned membership type
+Read and configure Teams settings
+Read and edit user role assignments
+Read attribute sets for supported Microsoft Entra objects
+Read audit logs related to custom security attributes
+Read basic properties of administrative units
+Read custom security attribute keys for supported Microsoft Entra objects
+View report data in Microsoft Entra ID
+Revoke product licenses from users
+Run custom queries in Microsoft Viva Insights
+Select 'what's new' feature content for end-users
+Set authentication method information for users in a specific directory
+Set authentication method information for users in a specific location
+Update and manage partner organization roles
+Update group naming policies
+Update group settings
+Update partner Azure security policies
+Update the appRoles property on partner applications
+View printer status updates
+View and edit Global Secure Private Access settings
+View and manage access to sensitive resources in Global Secure Private Access
+View and manage network traffic logs for Global Secure Private Access
+View reports in the Microsoft 365 Insights app
+View group audit reports
+View license usage and consumption for users
+View security alerts in Microsoft Entra ID
+View the details of a guest user
+View the list of invited guest users
+Access analytical capabilities in Microsoft Viva Insights
+Access and manage Desktop Analytics tools
+Access and manage partner organization audit logs
+Access and manage partner organization network resources
+Access and manage partner organization role permissions
+Access and manage partner organization storage accounts
+Access and manage partner support requests
+Add user to local administrators group on Microsoft Entra joined devices
+Assign Cloud PC images to users
+Assign and manage Yammer roles and permissions
+Assign and manage permissions for SharePoint sites and site collections
+Assign custom security attribute keys to attribute sets
+Assign group roles to groups
+Assign permissions to groups
+Assign permissions to topics and knowledge items
+Assign permissions to users
+Assign product licenses to users
+Assign user roles to users
+Assign users to groups
+Back up content from Exchange Online
+Back up content from SharePoint
+Bypass 'Users can register applications' setting for application registrations
+Cancel pending guest invitations
+Configure 'what's new' feature content publishing schedule
+Configure Conditional Access access packages
+Configure Conditional Access application restrictions
+Configure Conditional Access authentication conditions
+Configure Conditional Access device compliance
+Configure Conditional Access network controls
+Configure Conditional Access session controls
+Configure Conditional Access user and group conditions
+Configure Directory Synchronization accounts for Microsoft Entra Connect service.
+Configure Exchange calendar settings
+Configure Exchange data loss prevention
+Configure Exchange high availability settings
+Configure Exchange message encryption
+Configure Exchange message tracking
+Configure Exchange security settings
+Configure Exchange server settings
+Configure Exchange transport rules
+Configure Microsoft Entra Connect access consoles
+Configure Microsoft Entra Connect access dashboards
+Configure Microsoft Entra Connect access exceptions
+Configure Microsoft Entra Connect access recommendations
+Configure Microsoft Entra Connect access reviews
+Configure Microsoft Entra Connect authentication methods
+Configure Microsoft Entra Connect group provisioning
+Configure Skype for Business online meeting settings
+Configure Viva Glint integration with other Microsoft 365 services
+Configure Viva Glint notifications and alerts in the Microsoft 365 admin center
+Configure Yammer mobile and desktop app settings
+Configure Yammer notification and alert settings
+Configure all settings for Microsoft Viva Goals
+Configure and manage AI models in Microsoft 365
+Configure and manage AI-related compliance and governance in Microsoft 365
+Configure and manage AI-related data ingestion in Microsoft 365
+Configure and manage AI-related security settings in Microsoft 365
+Configure and manage Azure Service Health for Business Central environments
+Configure and manage Business Central settings and options
+Configure and manage Dynamics 365 integrations
+Configure and manage Dynamics 365 security settings
+Configure and manage IoT device settings
+Configure and manage Microsoft Edge policies
+Configure and manage Power Apps portals
+Configure and manage Power BI workspaces
+Configure and manage SharePoint audit log settings
+Configure and manage SharePoint content type fields
+Configure and manage SharePoint list and library settings
+Configure and manage SharePoint permissions inheritance
+Configure and manage SharePoint security settings
+Configure and manage SharePoint site collections
+Configure and manage SharePoint site column settings
+Configure and manage SharePoint workflow settings
+Configure and manage intelligent search and filtering
+Configure and manage knowledge analytics and reporting
+Configure and manage knowledge integrations with other systems
+Configure and manage knowledge permissions and access control
+Configure and manage workflow triggers and notifications in Microsoft Entra ID
+Configure auto-attendant settings
+Configure backup policies for Exchange Online
+Configure backup policies for OneDrive
+Configure backup policies for SharePoint
+Configure call forwarding rules
+Configure call queues
+Configure calling policies
+Configure data mapping and transformation for organizational data
+Configure data retention and storage for organizational data
+Configure device settings for Teams certified devices
+Configure diagnostic settings for events related to custom security attributes
+Configure identity providers for direct federation
+Configure knowledge topics and categories
+Configure migration settings for Microsoft 365
+Configure search index settings
+Configure settings in the Microsoft 365 Insights app
+Configure user settings in the Microsoft 365 admin center
+Configure voice routing policies
+Create Exchange Online recipients
+Create all aspects of Microsoft Entra access packages
+Create all aspects of Microsoft Entra identity reporting
+Create all aspects of Microsoft Entra identity risk
+Create and assign compliance tags to resources
+Create and delete device registrations in Microsoft Entra ID
+Create and manage Azure Information Protection labels
+Create and manage Azure Information Protection templates
+Create and manage Azure support tickets for AI-related issues
+Create and manage Azure support tickets for Fabric and Power BI
+Create and manage Cloud PC backup and restore
+Create and manage Cloud PC images
+Create and manage Cloud PC reports
+Create and manage Cloud PCs
+Create and manage Desktop management policies
+Create and manage Dynamics 365 users and roles
+Create and manage Exchange access control lists
+Create and manage Exchange audit logs
+Create and manage Exchange backup and restore
+Create and manage Exchange distribution groups
+Create and manage Exchange mail contacts
+Create and manage Exchange retention policies
+Create and manage Fabric environments
+Create and manage Global Secure Private Access policies
+Create and manage Int
+Create and manage IoT device groups
+Create and manage IoT device templates
+Create and manage Microsoft Kaizala service requests
+Create and manage Microsoft Teams channels
+Create and manage Microsoft Teams meeting settings
+Create and manage Microsoft Viva Glint settings in the Microsoft 365 admin center
+Create and manage Power Apps custom connectors
+Create and manage Power Apps environments
+Create and manage Power Automate flows
+Create and manage Power Automate gateways
+Create and manage Power BI reports
+Create and manage Q and As
+Create and manage SharePoint Embedded containers
+Create and manage SharePoint audit logs
+Create and manage SharePoint content types
+Create and manage SharePoint lists and libraries
+Create and manage SharePoint site columns
+Create and manage SharePoint sites
+Create and manage SharePoint workflows
+Create and manage Windows Update deployments
+Create and manage Yammer channels
+Create and manage Yammer content and posting policies
+Create and manage all aspects of app registrations
+Create and manage all aspects of enterprise apps
+Create and manage all users and groups in Microsoft Viva Goals
+Create and manage app registration API connections
+Create and manage app registration authentication flows
+Create and manage app registration credentials
+Create and manage app registration keys
+Create and manage app registration properties
+Create and manage app registration reader roles
+Create and manage app registration secrets
+Create and manage app registration tokens
+Create and manage custom Viva Glint dashboards and reports
+Create and manage data sources for organizational data ingestion
+Create and manage domain names in cloud
+Create and manage domain names on-premises
+Create and manage enterprise app API connections
+Create and manage enterprise app authentication flows
+Create and manage enterprise app contributor roles
+Create and manage enterprise app credentials
+Create and manage enterprise app keys
+Create and manage enterprise app properties
+Create and manage enterprise app reader roles
+Create and manage enterprise app role requests
+Create and manage enterprise app secrets
+Create and manage enterprise app service principal membership
+Create and manage enterprise app tokens
+Create and manage enterprise app user requests
+"Create and manage knowledge assets, including documents and videos"
+Create and manage knowledge communities and forums
+Create and manage knowledge templates and blueprints
+Create and manage learning paths and courses
+Create and manage lifecycle workflows in Microsoft Entra ID
+Create and manage locations and floorplan
+Create and manage network locations in Microsoft 365
+Create and manage partner organization custom roles
+Create and manage partner organization subscriptions
+Create and manage partner organization virtual networks
+Create and manage partner organization web applications
+Create and manage partner support cases
+Create and manage phone numbers
+Create and manage search result sources
+Create and manage security event dashboards
+Create and manage security event rules and conditions
+Create and manage security event training and awareness programs
+Create and manage security events in the Security Event Log
+Create and manage user accounts
+Create and manage user flow in Azure Active Directory B2C
+Create and manage user roles
+Create and publish compliance reports
+Create and update partner support tickets
+Create application registrations
+Create attribute schema for all user flows
+Create bookmarks
+Create custom authentication extensions
+Create custom security event alerts and notifications
+Create group naming policies
+Create new Microsoft Entra or Azure AD B2C tenants.
+Create new Privileged Identity Management sessions
+Create new attack payloads
+Create new group settings
+Create new groups
+Create new knowledge items
+Create new topics
+Create trust framework policies in the Identity Experience Framework (IEF)
+Delete IoT devices permanently
+Delete Privileged Identity Management sessions
+Delete a guest invitation
+Delete a guest user
+Delete all aspects of Microsoft Entra ID
+Delete all aspects of Microsoft Entra access packages
+Delete all aspects of Microsoft Entra access reviews
+Delete all aspects of Microsoft Entra conditional access
+Delete all aspects of Microsoft Entra entitlements
+Delete and remove Microsoft Graph Data Connect connectors
+Delete custom security attribute keys and values from attribute sets
+Delete domain names in cloud and on-premises
+Delete existing Cloud PCs
+Delete existing groups
+Delete knowledge items
+Delete profile photos of users in the organization
+Delete support tickets
+Delete topics
+Demote featured topics
+Deploy and manage programs in the Microsoft 365 Insights app
+Export compliance reports from Microsoft Entra ID
+Initiate attack payloads created by the Attack Payload Author role
+Invite guest users to the organization
+Manage Active Directory to Microsoft Entra cloud provisioning
+Manage Azure DevOps policies
+Manage Cloud PC groups
+Manage Cloud PC monitoring
+Manage Cloud PC troubleshooting
+Manage Dynamics 365 data and backups
+Manage Exchange authentication methods
+Manage Exchange compliance policies
+Manage Exchange data encryption
+Manage Exchange database storage
+Manage Exchange disaster recovery settings
+Manage Exchange journaling
+Manage Exchange public folders
+Manage Exchange user permissions
+Manage Microsoft Entra Connect configuration (excluding health)
+Manage Microsoft Graph Data Connect service in a tenant
+Manage Office apps cloud services policies
+Manage Office apps cloud services settings
+Manage Skype for Business hybrid configuration
+Manage Skype for Business user accounts
+Manage Teams certified device inventory
+Manage Teams phone numbers
+Manage Teams voice channels
+Manage Yammer groups and their membership
+Manage Yammer service health and performance monitoring
+Manage Yammer user accounts and profiles
+Manage access to sensitive resources using access reviews in Microsoft Entra ID
+Manage admin consent request policies in Microsoft Entra ID
+Manage all aspects of Microsoft 365 AI-related enterprise services
+Manage all aspects of Microsoft Edge settings
+Manage all aspects of Microsoft Entra Permissions Management
+Manage all aspects of Microsoft services that use Microsoft Entra identities
+Manage all aspects of Power Automate
+Manage all aspects of Power BI datasets
+Manage all aspects of SharePoint Embedded container configuration
+Manage all aspects of SharePoint Embedded container security
+Manage all aspects of SharePoint search
+Manage all aspects of SharePoint security
+Manage all aspects of the Defender for Cloud Apps product
+Manage all aspects of the SharePoint service
+Manage billing notifications and alerts
+Manage compliance data export and import
+Manage data access and permissions for organizational data
+Manage organizational branding settings
+Manage partner Azure Active Directory groups
+Manage partner Azure cost management
+Manage partner Azure policy assignments
+Manage partner Azure resource access
+Manage partner Azure subscription access
+Manage password reset policies for non-administrators
+Manage search analytics and reporting
+Manage security event filtering and aggregation
+Manage user access and permissions for Business Central environments
+Manage user access to Viva Glint features and settings
+Manage users and roles in the Microsoft 365 Insights app
+Manage verifiable credentials issuance
+Migrate content to Microsoft 365 using Migration Manager
+Monitor and troubleshoot Business Central environments
+Monitor and troubleshoot Desktop management services
+Monitor and troubleshoot SharePoint Embedded container performance
+Monitor and troubleshoot migration processes in Microsoft 365
+Monitor and troubleshoot organizational data ingestion
+Organize topics into categories
+Perform all administrative tasks on Business Central environments
+Promote topics to featured status
+Provision new Cloud PCs
+Provision new IoT devices
+Publish 'what's new' feature content to end-users
+Read Adoption Score
+Read Microsoft Entra Connect health reports
+Read Usage Summary Reports
+Read all aspects of the Teams admin center
+Read all connector configurations and settings
+"Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups"
+Read all properties of attribute keys
+Read all properties of attribute sets
+Read all properties of audit logs in Office 365
+Read all properties of conditional access policies in Microsoft Entra ID
+Read all properties of conditional access policies in Office 365
+Read all properties of identity protection in Office 365
+Read all properties of the Azure Active Directory (AAD) portal
+Read all properties of the Azure portal
+Read all properties of the Microsoft 365 Azure Active Directory External Identities admin center
+Read all properties of the Microsoft 365 Data Loss Prevention admin center
+Read all properties of the Microsoft 365 Device Management admin center
+Read all properties of the Microsoft 365 Teams admin center
+Read all properties of the Microsoft Intune admin center
+Read all properties on contacts
+Read all properties on groups
+Read all properties on role-assignable groups
+Read all properties on users
+Read all settings and configurations of Microsoft Graph Data Connect service
+Read and analyze compliance audit logs
+Read and analyze security event data
+Read and analyze security event threat intelligence
+Read and configure Azure Active Directory for partners
+Read and configure Azure Service Health for Fabric and Power BI
+Read and configure Azure cost estimates for partners
+Read and configure Azure policies for partners
+Read and configure Azure resources for partners
+Read and configure Defender for Cloud Apps settings
+Read and configure Dynamics 365 system settings
+Read and configure Microsoft Teams messaging settings
+Read and configure Microsoft Teams user permissions
+Read and configure Service Health in the Microsoft 365 admin center
+Read and configure Teams communication settings
+Read and configure Yammer analytics and reporting
+Read and configure Yammer audit and logging settings
+Read and configure Yammer search and discovery settings
+Read and configure call analytics
+"Read and configure campaign settings, including simulation targets and schedules"
+Read and configure identity provider settings in Azure Active Directory
+Read and configure search query rules
+Read and configure security event data export
+Read and edit group account lock settings
+Read and edit group account status
+Read and edit group properties
+Read and edit user account lock settings
+Read and edit user account status
+Read and edit user permissions
+Read and edit user properties
+Read and manage AI-related audit logs in Microsoft 365
+Read and manage Conditional Access reports
+Read and manage access packages in Microsoft Entra ID
+Read and manage all analytics and reports for the Microsoft Viva Pulse app
+Read and manage all data and reports in Microsoft Viva Goals
+Read and manage compliance reports in Microsoft 365
+Read and manage extended directory resources
+Read and manage secrets for federation and encryption in the Identity Experience Framework (IEF)
+Read and manage user profile attributes
+Read and manage user profile membership
+Read and manage user profile permissions
+Read and report on compliance data metrics
+Read and troubleshoot Teams telephony issues
+Read and troubleshoot communication issues
+Read and update Azure Information Protection usage reports
+Read and update Azure Information Protection user and group assignments
+Read and update external user profiles
+Read and update knowledge item properties
+Read and update partner application configuration
+Read and update topic properties
+Read audit reports
+Read basic
+Read basic properties on all resources in the Microsoft 365 admin center related to Viva Glint
+Read members of administrative units
+"Read messages in Message Center in the Microsoft 365 admin center, excluding security messages related to Kaizala"
+Read network traffic logs in Microsoft Entra Internet Access
+Read product feedback comments
+Read report metadata in Office 365
+Read security access reviews in Microsoft Entra ID
+Read security access reviews in Office 365
+Read security messages in Office 365 Message Center
+Read security risk assessments in Office 365
+Read service health information
+Read sign-in reports
+Read standard properties of authorization policy
+Read survey result analysis
+Read updates in Office 365 Message Center
+Register a new printer
+Register printers in Microsoft Print
+Remove group roles from groups
+Remove permissions from groups
+Remove permissions from users
+Remove user account locks from users
+Remove user from local administrators group on Microsoft Entra joined devices
+Remove user roles from users
+Reset and remove all Microsoft Edge data and settings
+Reset authentication method information for users in a specific directory
+Reset authentication method information for users with a specific role
+Reset passwords for all users
+Reset passwords for users in a specific domain
+Reset passwords for users in a specific organization
+Restore content from SharePoint backups
+Review network design configurations for Microsoft 365 Software as a Service applications
+Set authentication method information for admin users
+Set authentication method information for users in a specific organization
+Set authentication method information for users with a specific role
+Set up and manage data connectors for organizational data sources
+Set up and manage data refresh schedules for organizational data
+Share Virtual Visits metrics with other users or teams
+Troubleshoot Teams communication issues using advanced tools
+Unassign Cloud PC images from users
+Unregister an existing printer
+Update Cloud PC images
+Update Cloud PC policies
+Update Exchange Online recipients
+Update all aspects of Microsoft Entra ID
+Update all properties of Microsoft Entra access packages
+Update and delete existing IoT devices
+Update and manage knowledge content and assets
+Update and manage knowledge taxonomy and metadata
+Update and manage knowledge workflows and approval processes
+Update and manage partner contact information
+Update and manage partner organization access controls
+Update and manage partner organization billing information
+Update and manage partner organization database servers
+Update and manage partner organization network security groups
+Update and manage partner organization resource groups
+Update and manage partner organization web application settings
+Update and manage user profile external identities
+Update and manage user profile settings
+Update basic properties on knowledge assets
+Update billing contact information
+Update device group membership in Microsoft Entra ID
+Update device registration status in Microsoft Entra ID
+Update group membership
+Update partner Azure Active Directory roles
+Update partner Azure access review settings
+Update partner Azure billing notifications
+Update partner Azure cost allocation
+Update partner Azure identity configurations
+Update partner Azure monitoring alerts
+Update partner Azure resource permissions
+Update partner Azure subscription limits
+Update partner application security settings
+Update payment information in the billing system
+Update payment method for a specific subscription
+Update product license entitlements for users and groups
+Update profile photos of users in the organization
+Update the details of a guest invitation
+Update the details of a guest user
+Update the guest user's permissions and roles
+View Cloud PC backup and restore data
+View Cloud PC groups
+View Cloud PC monitoring data
+View Cloud PC policy assignments
+View Cloud PC reports
+View Cloud PC troubleshooting data
+View all properties of Usage Summary Reports
+View all support tickets
+View all users in the organization
+View and configure Desktop management settings
+View and configure security event retention policies
+View and edit Privileged Identity Management session properties
+View and edit Privileged Identity Management settings
+View and edit role properties in Microsoft Entra ID
+View and manage 'what's new' feature content
+View and manage Azure Information Protection audit logs
+View and manage IoT device inventory
+View and manage IoT device lifecycle
+View and manage Microsoft Graph Data Connect service usage and analytics
+View and manage Teams user permissions
+View and manage Virtual Visits information from admin centers
+View and manage Viva Glint usage and analytics
+View and manage application registration settings
+View and manage billing subscriptions
+View and manage partner organization activity logs
+View and manage partner organization compliance reports
+View and manage partner organization members
+View and manage partner organization network traffic
+View and manage partner organization role definitions
+View and manage partner organization usage reports
+View and manage partner support tickets
+View and manage product licenses assigned to users
+View and manage security event audit logs
+View and manage security event incident response plans
+View and manage security event subscriptions
+View and manage task assignments for lifecycle workflows in Microsoft Entra ID
+View and manage user access to public endpoints
+View and manage warranty entitlements for Microsoft manufactured hardware
+View and resolve Teams communication issues
+View and troubleshoot Teams user connections
+View attribute assignment history for supported Microsoft Entra objects
+View attribute assignment permissions for supported Microsoft Entra objects
+View attribute set definitions
+View authentication method information for users with a specific role
+View authentication method logs for all users
+View billing history and transaction records
+View billing reports and analytics
+View communication opportunities
+View enterprise network design insights for Microsoft 365 Software as a Service applications
+View group activity for a specific group
+View group activity logs
+View group membership
+View group settings
+View knowledge item and topic analytics
+View list of all Microsoft manufactured hardware products covered by warranty
+View printer registration history
+View product feedback
+View report data in Office 365
+View report filtering and sorting options
+View reports
+View security access packages in Microsoft Entra ID
+View security access packages in Office 365
+View security alerts in Office 365
+View security audit logs in Microsoft Entra ID
+View security audit logs in Office 365
+View security threat intelligence in Office 365
+View shipping addresses and shipping status for open warranty claims
+View support ticket history
+View survey results
+View the details of a guest invitation
+View the guest user's activity history
+View the guest user's login history
+View the guest user's permissions and roles
+View the status of guest invitations
+View training opportunities

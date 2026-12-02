@@ -1,0 +1,17 @@
+Create and manage topics in the knowledge network.
+Organize topics and knowledge in the knowledge network.
+Promote topics and knowledge in the knowledge network.
+Manage topic visibility in the knowledge network.
+Create and manage learning sources in the Learning App.
+Manage all aspects of SharePoint Advanced Management.
+Manage all aspects of organizational data in Microsoft 365.
+Manage meetings including meeting policies, configurations, and conference bridges.
+Manage all aspects of Microsoft Intune.
+Create and manage administrative units (including members).
+Manage all aspects of Exchange Online.
+Manage all resources in Teams.
+Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app.
+Manage all aspects of Microsoft Viva Goals.
+Manage all aspects of the Security and Compliance centers.
+Manage all aspects of Yammer.
+Manage all aspects of Office 365 Compliance Manager.

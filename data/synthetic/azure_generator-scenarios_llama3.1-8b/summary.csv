@@ -1,4 +1,0 @@
-scenario,strategy,count_rule,roles,alignment,precision,recall,match_f1,generated_per_role,real_per_role,keyword_jaccard,js_divergence
-few-shot__range,few-shot,range,30,0.5824,0.5697,0.8433,0.1295,9.5,11.4,0.3514,0.2489
-rag__range,rag,range,30,0.7142,0.5137,0.8492,0.2093,10.63,11.4,0.4925,0.1496
-rag-few-shot__range,rag-few-shot,range,30,0.7284,0.541,0.8601,0.2399,9.63,11.4,0.5625,0.133

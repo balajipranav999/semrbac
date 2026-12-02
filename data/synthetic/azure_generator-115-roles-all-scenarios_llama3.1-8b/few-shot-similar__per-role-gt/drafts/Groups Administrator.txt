@@ -1,0 +1,24 @@
+Create new groups
+Delete existing groups
+Update group settings
+View group settings
+Create group naming policies
+Update group naming policies
+Create group expiration policies
+Update group expiration policies
+View group activity logs
+View group audit reports
+Delete group activity logs
+Delete group audit reports
+View group membership
+Update group membership
+Create new group settings
+Delete existing group settings
+Update group naming policy settings
+Update group expiration policy settings
+View group activity for a specific group
+View group audit reports for a specific group
+Delete group activity logs for a specific group
+Delete group audit reports for a specific group
+Update group settings for a specific group
+Delete group settings for a specific group

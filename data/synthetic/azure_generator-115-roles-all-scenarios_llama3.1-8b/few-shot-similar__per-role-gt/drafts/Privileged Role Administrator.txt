@@ -1,0 +1,26 @@
+Manage role assignments in Microsoft Entra ID
+View and edit role assignments in Microsoft Entra ID
+Create new roles in Microsoft Entra ID
+Delete roles in Microsoft Entra ID
+View and edit role properties in Microsoft Entra ID
+Create new role assignments in Microsoft Entra ID
+Delete role assignments in Microsoft Entra ID
+View and edit role assignment properties in Microsoft Entra ID
+Manage Privileged Identity Management settings
+View and edit Privileged Identity Management settings
+Create new Privileged Identity Management policies
+Delete Privileged Identity Management policies
+View and edit Privileged Identity Management policy properties
+Create new Privileged Identity Management sessions
+Delete Privileged Identity Management sessions
+View and edit Privileged Identity Management session properties
+Manage Privileged Identity Management approvals
+View and edit Privileged Identity Management approvals
+Create new Privileged Identity Management approval requests
+Delete Privileged Identity Management approval requests
+View and edit Privileged Identity Management approval request properties
+Manage Privileged Identity Management access reviews
+View and edit Privileged Identity Management access reviews
+Create new Privileged Identity Management access review requests
+Delete Privileged Identity Management access review requests
+View and edit Privileged Identity Management access review request properties

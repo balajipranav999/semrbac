@@ -1,0 +1,13 @@
+Manage Active Directory to Microsoft Entra cloud provisioning settings.
+Configure pass-through authentication (PTA) settings.
+Configure password hash synchronization (PHS) settings.
+Configure seamless single sign-on (seamless SSO) settings.
+Configure federation settings.
+Manage Microsoft Entra Connect settings.
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password.
+Read the eligible members of Microsoft Entra roles.
+Read and configure all properties of Microsoft Entra cloud provisioning service.
+Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect.
+Manage hybrid authentication policy in Microsoft Entra ID.
+Read basic properties of Microsoft Entra roles.
+Read all members of Microsoft Entra roles.

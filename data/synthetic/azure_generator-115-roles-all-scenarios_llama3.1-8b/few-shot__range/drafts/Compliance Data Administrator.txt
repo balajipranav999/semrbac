@@ -1,0 +1,15 @@
+Create new compliance content
+Update existing compliance content
+Delete compliance content
+View compliance content metadata
+Assign compliance content to specific policies
+Unassign compliance content from policies
+Export compliance content for auditing purposes
+Import compliance content from external sources
+Manage compliance content categories
+Create new compliance content categories
+Update existing compliance content categories
+Delete compliance content categories
+View compliance content category metadata
+Assign compliance content categories to policies
+Unassign compliance content categories from policies

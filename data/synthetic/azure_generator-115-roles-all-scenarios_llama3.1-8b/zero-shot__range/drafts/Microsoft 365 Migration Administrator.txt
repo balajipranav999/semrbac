@@ -1,0 +1,18 @@
+Create migration jobs in Migration Manager.
+View migration job status in Migration Manager.
+Cancel ongoing migration jobs in Migration Manager.
+Configure migration settings in Migration Manager.
+Select source and target locations in Migration Manager.
+Migrate content from on-premises to Microsoft 365 using Migration Manager.
+Migrate content from Exchange to Microsoft 365 using Migration Manager.
+Migrate content from SharePoint to Microsoft 365 using Migration Manager.
+Migrate content from OneDrive to Microsoft 365 using Migration Manager.
+View migration job logs in Migration Manager.
+Configure data retention policies in Migration Manager.
+Configure data loss prevention policies in Migration Manager.
+Configure data encryption policies in Migration Manager.
+Configure data access policies in Migration Manager.
+View migration job metrics in Migration Manager.
+Configure migration scheduling in Migration Manager.
+Configure migration notifications in Migration Manager.
+View migration job history in Migration Manager.

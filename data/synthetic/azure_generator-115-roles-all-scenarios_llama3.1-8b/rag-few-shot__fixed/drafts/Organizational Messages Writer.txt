@@ -1,0 +1,10 @@
+Read all aspects of Microsoft 365 Organizational Messages
+Manage all authoring aspects of Microsoft 365 Organizational Messages
+Approve or reject new organizational messages for delivery in the Microsoft 365 admin center
+Read all aspects of organizational data in Microsoft 365
+Manage all aspects of organizational data in Microsoft 365
+Publish organizational messages for end-users through Microsoft product surfaces
+Review organizational messages for end-users through Microsoft product surfaces
+Manage organizational messages for end-users through Microsoft product surfaces
+Write and edit organizational messages for end-users through Microsoft product surfaces
+View and manage organizational message history in the Microsoft 365 admin center

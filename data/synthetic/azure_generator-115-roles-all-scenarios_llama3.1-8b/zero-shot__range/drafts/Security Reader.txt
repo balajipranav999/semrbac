@@ -1,0 +1,18 @@
+View security information in Microsoft Entra ID.
+View security reports in Microsoft Entra ID.
+View security settings in Microsoft Entra ID.
+View security alerts in Microsoft Entra ID.
+View security audit logs in Microsoft Entra ID.
+View Office 365 security information.
+View Office 365 security reports.
+View Office 365 security settings.
+View Office 365 security alerts.
+View Office 365 security audit logs.
+View Microsoft Entra ID user information.
+View Microsoft Entra ID group information.
+View Microsoft Entra ID application information.
+View Office 365 user information.
+View Office 365 group information.
+View Office 365 application information.
+View Microsoft Entra ID access reviews.
+View Office 365 access reviews.

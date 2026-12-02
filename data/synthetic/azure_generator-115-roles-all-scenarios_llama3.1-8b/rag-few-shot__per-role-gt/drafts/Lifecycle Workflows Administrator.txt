@@ -1,0 +1,3 @@
+Create and manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Read all properties of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of Agent Registry in Microsoft Entra ID

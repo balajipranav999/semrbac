@@ -1,0 +1,9 @@
+Create new compliance content
+Update existing compliance content
+Delete compliance content
+View compliance content metadata
+Assign compliance content to specific policies
+Unassign compliance content from policies
+View compliance content usage and history
+Export compliance content for auditing purposes
+Configure compliance content retention policies

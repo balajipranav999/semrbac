@@ -1,0 +1,12 @@
+View Virtual Visits information and metrics from admin centers.
+Share Virtual Visits information and metrics with others.
+Read all aspects of Virtual Visits.
+View Virtual Visits usage reports.
+View analytics reports of Virtual Visits.
+Manage Virtual Visits settings from admin centers.
+Configure Virtual Visits sharing options.
+View user lifecycle information, including leave dates.
+View user manager information.
+Create and manage Virtual Visits policies for external access.
+View Virtual Visits billing information.
+Run and manage Virtual Visits queries.

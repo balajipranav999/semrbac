@@ -1,0 +1,19 @@
+Create authentication methods policy
+Update authentication methods policy
+Delete authentication methods policy
+View authentication methods policy
+Create tenant-wide MFA settings
+Update tenant-wide MFA settings
+Delete tenant-wide MFA settings
+View tenant-wide MFA settings
+Create password protection policy
+Update password protection policy
+Delete password protection policy
+View password protection policy
+Create verifiable credentials
+Update verifiable credentials
+Delete verifiable credentials
+View verifiable credentials
+Export authentication methods policy
+Import authentication methods policy
+Export tenant-wide MFA settings

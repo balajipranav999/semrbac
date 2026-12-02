@@ -1,0 +1,18 @@
+Configure Microsoft Edge settings.
+Manage Edge extensions.
+Install Edge browser updates.
+Uninstall Edge browser updates.
+Configure Edge browser policies.
+Manage Edge browser profiles.
+Create new Edge browser profiles.
+Delete Edge browser profiles.
+Configure Edge browser homepage.
+Configure Edge browser search engine.
+Configure Edge browser default search provider.
+Configure Edge browser startup settings.
+Configure Edge browser shutdown settings.
+Configure Edge browser power management settings.
+Configure Edge browser network settings.
+Configure Edge browser security settings.
+Configure Edge browser privacy settings.
+Configure Edge browser data management settings.

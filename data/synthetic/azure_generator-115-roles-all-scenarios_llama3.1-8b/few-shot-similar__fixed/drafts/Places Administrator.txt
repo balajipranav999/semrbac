@@ -1,0 +1,10 @@
+Create and manage Microsoft Places locations
+Read and configure Azure Service Health for Microsoft Places
+Create and manage Azure support tickets for Microsoft Places
+Manage all aspects of Microsoft Places service settings
+Create and manage Microsoft Places user roles and permissions
+Manage all aspects of Microsoft Places data and analytics
+Create and manage Microsoft Places integrations with other services
+Read and configure Microsoft Places security and compliance settings
+Manage all aspects of Microsoft Places billing and subscription
+Create and manage Microsoft Places custom policies and rules

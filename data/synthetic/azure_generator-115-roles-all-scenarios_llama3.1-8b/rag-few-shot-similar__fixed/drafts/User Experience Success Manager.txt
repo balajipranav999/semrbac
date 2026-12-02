@@ -1,0 +1,10 @@
+View product feedback from users
+Read survey results and analysis
+View reports on user engagement and activity
+Read lifecycle information of users, such as employeeLeaveDateTime
+View training opportunities for users
+Read communication plans and strategies
+View reports on user adoption and usage
+Read analytics reports of content understanding in Microsoft 365 admin center
+View dashboard in Insights app
+Read all aspects of Microsoft 365 Organizational Messages

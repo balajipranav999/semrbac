@@ -1,0 +1,10 @@
+Read Usage Summary Reports
+View Adoption Score
+Read Usage Summary Reports configuration
+View Usage Summary Reports history
+View Adoption Score history
+Read Usage Summary Reports filters
+View Usage Summary Reports data
+Read Usage Summary Reports time range
+View Adoption Score data
+Read Usage Summary Reports schedule

@@ -1,0 +1,10 @@
+View authentication method information for any non-admin user
+Set authentication method information for any non-admin user
+Reset authentication method information for any non-admin user
+Delete authentication methods for any non-admin user
+Update authentication method information for any non-admin user
+Read standard properties of authentication methods for any non-admin user
+Read masked standard properties of authentication methods for any non-admin user
+Update basic properties of authentication methods for any non-admin user
+Read temporary access pass authentication methods for any non-admin user
+Reset temporary access pass authentication methods for any non-admin user

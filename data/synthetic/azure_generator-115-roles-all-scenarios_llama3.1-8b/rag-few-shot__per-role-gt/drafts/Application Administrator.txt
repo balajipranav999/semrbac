@@ -1,0 +1,53 @@
+Create and manage all types of application registrations
+Create and manage enterprise app registrations
+Update basic properties on application registrations
+Update notes of application registrations
+Read owners of application registrations
+Create and manage application policies
+Update basic properties on application policies
+Read standard properties on application policies
+Update notes of application policies
+Create and manage application provisioning secrets and credentials
+Manage application provisioning secrets and credentials
+Create and manage application provisioning synchronization jobs and schema
+Start, restart, and pause application provisioning synchronization jobs
+Read standard properties on application provisioning synchronization jobs
+Update basic properties on application provisioning synchronization jobs
+Update notes of application provisioning synchronization jobs
+Read all the applications the user is sponsor of
+Read all the agents or applications the user is sponsor of
+Create and manage all types of applications, and creator is added as the first owner
+Create all types of applications
+Update basic properties on enterprise apps
+Update notes of enterprise apps
+Read owners of enterprise apps
+Read standard properties on enterprise apps
+Update basic properties on enterprise app policies
+Update notes of enterprise app policies
+Read standard properties on enterprise app policies
+Create and manage enterprise app policies
+Create and manage application provisioning
+Update basic properties on application provisioning
+Update notes of application provisioning
+Read standard properties on application provisioning
+Create and manage application registration
+Update basic properties on application registration
+Update notes of application registration
+Read owners of application registration
+Read standard properties on application registration
+Update basic properties on enterprise app registration
+Update notes of enterprise app registration
+Read owners of enterprise app registration
+Read standard properties on enterprise app registration
+Create and manage enterprise app registration
+Create and manage application registration policies
+Update basic properties on application registration policies
+Update notes of application registration policies
+Read standard properties on application registration policies
+Create and manage application registration secrets and credentials
+Manage application registration secrets and credentials
+Create and manage application registration synchronization jobs and schema
+Start, restart, and pause application registration synchronization jobs
+Read standard properties on application registration synchronization jobs
+Update basic properties on application registration synchronization jobs
+Update notes of application registration synchronization jobs

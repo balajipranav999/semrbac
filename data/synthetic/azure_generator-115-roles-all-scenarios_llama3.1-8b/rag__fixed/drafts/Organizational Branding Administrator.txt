@@ -1,0 +1,10 @@
+Create tenant governance policy templates
+Update tenant governance policy templates
+Read all properties for your organization's branded sign-in page
+Create tenant governance requests
+Update the status of tenant governance requests
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Office 365 billing
+Update basic properties of a tenant participating in a multi-tenant organization
+Delete a tenant participating in a multi-tenant organization

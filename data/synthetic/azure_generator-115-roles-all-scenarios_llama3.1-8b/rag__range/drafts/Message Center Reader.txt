@@ -1,0 +1,7 @@
+Read messages in Message Center in the Microsoft 365 admin center, excluding security messages
+Read all aspects of Microsoft 365 Organizational Messages
+Read all aspects of organizational data in Microsoft 365
+Read Service Health in the Microsoft 365 admin center
+Read Office 365 usage reports
+Read mail of users
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups

@@ -1,0 +1,10 @@
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of Office 365 billing
+Manage all aspects of SharePoint service settings
+Create and manage SharePoint site collections
+Manage all aspects of SharePoint user permissions
+Manage all aspects of SharePoint content and data
+Manage all aspects of SharePoint search and indexing
+Manage all aspects of SharePoint site and web settings
+Manage all aspects of SharePoint content deployment

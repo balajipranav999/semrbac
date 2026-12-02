@@ -2400,14 +2400,6 @@
   "text": "Read password single sign-on credentials on service principals"
  },
  {
-  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.MITT_API-app-permissions-AppWithAppRoles",
-  "text": "Grant consent to delegated permissions on behalf of any user or all users"
- },
- {
-  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.micron-application-admin",
-  "text": "Grant consent to delegated permissions on behalf of any user or all users"
- },
- {
   "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForAll.microsoft-all-application-permissions",
   "text": "Grant consent to delegated permissions on behalf of any user or all users"
  },
@@ -2486,14 +2478,6 @@
  {
   "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForResource.microsoft-pre-approval-apps-for-team",
   "text": "Grant resource specific consent to application permissions on behalf of all users"
- },
- {
-  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.MITT_API-app-permissions-AppWithAppRoles",
-  "text": "Grant consent to delegated permissions on behalf of themselves"
- },
- {
-  "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.micron-application-admin",
-  "text": "Grant consent to delegated permissions on behalf of themselves"
  },
  {
   "name": "microsoft.directory/servicePrincipals/managePermissionGrantsForSelf.microsoft-all-application-permissions",

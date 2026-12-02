@@ -1,0 +1,20 @@
+Create and manage Intune device enrollment policies
+Create and manage Intune device configuration profiles
+Create and manage Intune device compliance policies
+Create and manage Intune device security baselines
+Create and manage Intune device restrictions
+Create and manage Intune device settings
+Create and manage Intune endpoint protection policies
+Create and manage Intune endpoint protection settings
+Create and manage Intune endpoint protection reports
+Create and manage Intune endpoint protection alerts
+Create and manage Intune endpoint protection notifications
+Create and manage Intune endpoint protection policies for macOS
+Create and manage Intune endpoint protection policies for Windows
+Create and manage Intune endpoint protection policies for iOS
+Create and manage Intune endpoint protection policies for Android
+Create and manage Intune endpoint protection policies for Linux
+Create and manage Intune endpoint protection policies for Chrome OS
+Create and manage Intune endpoint protection policies for Android Enterprise
+Create and manage Intune endpoint protection policies for Android for Work
+Create and manage Intune endpoint protection policies for iOS/iPadOS

@@ -1,0 +1,15 @@
+View Teams service health
+Create and manage Azure support tickets for Teams issues
+Read and configure Teams service settings
+View and manage Teams user permissions
+Troubleshoot Teams connectivity issues
+View and manage Teams meeting settings
+Read and configure Teams app permissions
+View and manage Teams chat settings
+Create and manage Teams user groups
+View and manage Teams channel settings
+Read and configure Teams meeting policies
+View and manage Teams user licenses
+Troubleshoot Teams audio and video issues
+Read and configure Teams app permissions for specific users
+View and manage Teams meeting recordings

@@ -1,0 +1,19 @@
+Create new compliance content
+Edit existing compliance content
+Delete compliance content
+Publish compliance content
+Unpublish compliance content
+Assign compliance content to users or groups
+Assign compliance content to roles
+View compliance content metadata
+View compliance content history
+Export compliance content
+Import compliance content
+Manage compliance content categories
+Manage compliance content tags
+View compliance content analytics
+Create custom compliance content reports
+Schedule compliance content updates
+Notify users of compliance content updates
+Approve or reject compliance content submissions
+View compliance content submission history

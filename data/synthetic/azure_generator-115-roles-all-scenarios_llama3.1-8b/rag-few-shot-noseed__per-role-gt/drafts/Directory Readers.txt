@@ -1,0 +1,43 @@
+Read basic properties on single-directory applications
+Read owners on single-directory applications
+Read all properties of directory roles
+Read all aspects of Entra Permissions Management
+Read standard on-premises directory synchronization information
+Read basic properties on users
+Read manager of users
+Read owners of applications
+Read all properties (including privileged properties) on single-directory applications
+Read owned devices of users
+Read the owners of Conditional Access policies
+Read standard properties of permission grant policies
+Read application role assignments for users
+Can perform the "enable directory feature" service action
+Read members of administrative units
+Read owned objects of users
+Read license details of users
+Read device memberships
+Read all properties of directory role templates
+Read basic profile of users
+Read standard properties of application role assignments
+Update audience on single-directory applications
+Read basic properties on devices
+Read all properties in the Security and Compliance centers
+Read all aspects of Microsoft 365 Backup
+Read all aspects of Windows 365
+Read all aspects of Azure Service Health
+Read all properties of directory role assignments
+Read all properties of permission grant policy assignments
+Read all properties of application role assignments
+Read all properties of user role assignments
+Read all properties of group role assignments
+Read all properties of service principal role assignments
+Read all properties of device role assignments
+Read all properties of application permissions
+Read all properties of API permissions
+Read all properties of delegated permissions
+Read all properties of permission grant policy templates
+Read all properties of application role templates
+Read all properties of user role templates
+Read all properties of group role templates
+Read all properties of service principal role templates
+Read all properties of device role templates

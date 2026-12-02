@@ -1,0 +1,5 @@
+Register printers in Microsoft Print
+Unregister printers in Microsoft Print
+Update printer status in Microsoft Print
+Read all properties of printers in Microsoft Print
+Update basic properties of printers in Microsoft Print

@@ -1,0 +1,17 @@
+Read audit logs for custom security attributes.
+View attribute values in audit logs.
+Filter audit logs by custom security attribute.
+Search audit logs for specific attribute values.
+View attribute changes in audit logs.
+Read attribute-related audit log events.
+Filter audit logs by attribute type.
+Search audit logs for attribute-related errors.
+View attribute access history in audit logs.
+Read attribute modification audit logs.
+Filter audit logs by attribute owner.
+Search audit logs for attribute-related security incidents.
+View attribute-related audit log summaries.
+Read attribute access control audit logs.
+Filter audit logs by attribute category.
+Search audit logs for attribute-related compliance issues.
+View attribute-related audit log details.

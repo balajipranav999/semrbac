@@ -1,17 +1,22 @@
-# Role generator
+# RBAC generator: PA generator and UA generator
 
-The generator asks a language model to write the permissions of each role from its name and description. It works for any platform: give it a roles CSV and, if you want, example roles and a permission reference. **Generation and validation are separate.** Generation reads no ground-truth permissions (only the optional `per-role` mode can take the number of permissions of each role from it). Validation is an optional second step that compares the result with real roles.
+Two generators of synthetic RBAC data:
+
+- **PA generator** (role-permission assignment): a language model writes the permissions of each role from its name and description. It works for any platform: give it a roles CSV and, if you want, example roles and a permission reference. **Generation and validation are separate.** The PA generator reads no ground-truth permissions (only the `per-role` mode can take the number of permissions of each role from it). PA validation is a separate step that compares the result with real roles.
+- **UA generator** (user-role assignment): gives synthetic users roles from a role map (the generated one, or any other) and builds the permissions each user holds (UPA = UA x PA). The result is compared with the Azure user-role assignment data.
 
 Install with `pip install -e ".[generator]"` and run from the repository root:
 
 | Command | Purpose |
 |---|---|
-| `streamlit run semrbac/generator/app.py` | Web UI: generate, validate, inspect or build the knowledge base |
-| `python semrbac/generator/main.py` | Generate, then validate, with the settings in `config.py` |
-| `python semrbac/generator/main.py generate` | Generation only (reads no ground truth) |
-| `python semrbac/generator/main.py validate` | Validate the saved role maps; `--generated my_roles.json` validates any role map |
+| `streamlit run semrbac/generator/app.py` | Web UI: PA generator, PA validation, UA generator, inspect or build the knowledge base |
+| `python semrbac/generator/main.py` | PA generator, PA validation, then UA generator, with the settings in `config.py` |
+| `python semrbac/generator/main.py generate` | PA generator only (reads no ground truth) |
+| `python semrbac/generator/main.py validate` | PA validation of the saved role maps; `--generated my_roles.json` validates any role map |
+| `python semrbac/generator/main.py assign` | UA generator: give synthetic users the generated roles (UA, UPA); `--generated`, `--users`, `--method cluster\|llm\|random`, `--reference file\|none` |
 | `python semrbac/generator/main.py build-kb` | (Re)build the knowledge base from `KB_SOURCE_FILE` |
-| `python semrbac/generator/run_scenarios.py` | Every scenario (4 strategies x 4 count rules), generated and validated; `--roles`, `--model`, `--only`, `--out` |
+| `python semrbac/generator/run_scenarios.py` | Every PA scenario (strategy x count rule), generated and validated; `--roles`, `--model`, `--only`, `--out`, `--revalidate` |
+| `python semrbac/generator/run_ua_scenarios.py --scenarios <run_scenarios folder>` | Every UA scenario (role map x UA method, below), several seeds, compared with the Azure user-role assignment data; the role miner runs on the synthetic users |
 | `python semrbac/generator/test.py` | Several models x several runs (`MODELS_TO_TEST`) |
 | `python semrbac/generator/analyse_test_results.py` | Mean and spread per model |
 
@@ -30,7 +35,7 @@ Results go to `outputs/generator/` (the web UI uses one folder per browser sessi
 
 Column names are matched case-insensitively (`role`, `role name`, `description`, `permission description`, ...); otherwise the first column is the role and the last the description. `PLATFORM_NAME` (e.g. `AWS IAM`) optionally names the platform in the prompt; by default it is empty, so the prompt names no platform or vendor.
 
-## Generation (no ground truth)
+## PA generator (no ground truth)
 
 | Step | Action | Code |
 |---|---|---|
@@ -84,7 +89,7 @@ Rules:
 ```
 
 - The prompt names no vendor or organisation. `PLATFORM_NAME`, if set, adds "The roles are for [platform]." to the first line. The released runs in `data/synthetic/` were made with the earlier opening "You are an access-control expert for Microsoft Entra ID (Azure)."; their exact prompts are saved next to each draft.
-- Example roles (`FEW_SHOT_ROLES`, default 2, with up to `FEW_SHOT_PERMISSIONS` permissions each) are drawn at random (seed `RANDOM_SEED`) from `EXAMPLES_FILE`; the role being generated is never one of them.
+- Example roles (`FEW_SHOT_ROLES`, default 2, with up to `FEW_SHOT_PERMISSIONS` permissions each) come from `EXAMPLES_FILE`; the role being generated is never one of them. `FEW_SHOT_SELECTION` decides which: `random` (default) draws them at random (seed `RANDOM_SEED`); `random-unseeded` draws them without a seed, so they change on every run (as in the original study; the prompts saved next to the drafts show which were used); `similar` takes the roles whose descriptions are closest in meaning (Sentence-BERT cosine similarity) to the description of the role being generated.
 - The reference holds the `RAG_TOP_K` (default 25) knowledge-base entries closest to the role description, as plain text, without action names.
 - The count line is "Write exactly N permissions." (`fixed`, `per-role`), "Write between MIN and MAX permissions." (`range`) or "Write as many permissions as the role needs, and no more than MAX. Do not pad the list." (`auto`).
 - The exact prompt of every role is saved as `drafts/<role>.prompt.txt`; the web UI shows it under **Preview prompt** before anything is sent.
@@ -135,11 +140,11 @@ A list of permission entries `{"name", "text"}` with one Sentence-BERT vector ea
 
 `KB_PAGES` (e.g. `"1-336"`) limits the pages read. The prompt shows only each entry's text, not its name, and asks the model not to copy identifiers.
 
-**Bundled knowledge base** (`data/azure/knowledge_base/`, `KB_SOURCE_FILE`): the 917 Microsoft Entra resource actions, read from the Microsoft Graph API by `fetch_entra_actions.py` (`az login` first, or set `GRAPH_TOKEN`). It lists the operations available on the platform, not the roles that perform them, so it holds no ground truth. Its wording is the platform's own, which is also the wording of the ground truth: RAG contributes that shared vocabulary. The earlier knowledge base (765 Graph permissions from `graph-api.pdf`, pages 1-336) is kept; its wording is that of Graph API scopes, and RAG with it scored below few-shot.
+**Bundled knowledge base** (`data/azure/knowledge_base/`, `KB_SOURCE_FILE`): the 913 Microsoft Entra resource actions, read from the Microsoft Graph API by `fetch_entra_actions.py` (`az login` first, or set `GRAPH_TOKEN`). It lists the operations available on the platform, not the roles that perform them, so it holds no ground truth. Its wording is the platform's own, which is also the wording of the ground truth: RAG contributes that shared vocabulary. The earlier knowledge base (765 Graph permissions from `graph-api.pdf`, pages 1-336) is kept; its wording is that of Graph API scopes, and RAG with it scored below few-shot.
 
 Do not build a knowledge base from the ground-truth file, or from documentation that lists each role's permissions: the model would see the answers.
 
-## Validation (reads the ground truth)
+## PA validation (reads the ground truth)
 
 For each role in both the role map and the ground truth, the generated and the real permissions are embedded with Sentence-BERT and every pair is compared by cosine similarity. The Hungarian method (linear sum assignment) picks the one-to-one pairing with the highest total similarity. The results go to `validation_results_<strategy>.json`, with a PDF report.
 
@@ -152,6 +157,44 @@ For each role in both the role map and the ground truth, the generated and the r
 | Keyword Jaccard | Overlap of the top `TOP_N_KEYWORDS` TF-IDF words of all generated vs all real permissions |
 | JS divergence | Jensen-Shannon divergence of the word distributions (lower = closer) |
 | Reuse rate | Role-permission assignments / distinct permissions |
+
+`run_scenarios.py --revalidate` validates the saved role maps again without calling the model.
+
+## UA generator
+
+The UA part of the rbac-project prototype. It gives `NUM_USERS` synthetic users (default 671, as many as the Azure users who hold a role) roles from a role map (by default the generated one) and builds the permissions each user holds. Code: `pipeline_assignment.py`; results in `outputs/generator/assignment/`.
+
+| Step | Action | Output |
+|---|---|---|
+| Similarity | Every permission is embedded with Sentence-BERT; two roles are as similar as the mean cosine similarity of all pairs of their permissions | `role_similarity.csv` |
+| Groups | Roles are grouped by that similarity: Affinity Propagation (`UA_NUM_CLUSTERS = 0`, as in the prototype) or average-linkage clustering into `UA_NUM_CLUSTERS` groups | `role_clusters.csv` |
+| Assign | Each user gets `MIN_ROLES_PER_USER` to `MAX_ROLES_PER_USER` roles (`UA_METHOD`, below). With `UA_COVER_ALL_ROLES` every role then goes to at least one user, if the limits allow | `user_assignment.csv`, `ua_matrix.csv` |
+| UPA | UA x PA: a user holds a permission if one of their roles grants it | `user_permission_assignment.csv` |
+
+| `UA_METHOD` | Users get their roles |
+|---|---|
+| `cluster` (default) | at random, guided by the groups. `UA_CLUSTER_MODE` `spread` (default, the prototype): from different groups first; `cohesive`: from one group first, like one job area |
+| `llm` | from the language model, which reads the roles with up to `UA_PROMPT_PERMISSIONS` permissions each and assigns `UA_LLM_BATCH_SIZE` users per prompt, under the prototype's rules (at least / at most N roles, every role used, only listed names). Unknown names are dropped and the limits enforced; the fixes are counted in the summary. If the roles do not fit in the model's context (`LLM_CONTEXT`), fewer permissions per role are shown (down to the names only). Prompts and answers are saved in `assignment/llm/` |
+| `random` | uniformly at random, ignoring meaning: the baseline for the other two |
+
+`user_assignment.csv` (`UserPrincipalName`, `DirectoryRoles`) and `permission_assignment.csv` (`role`, `permission(action)`, `description`) have the format of `data/azure/`, so the role miner runs on the synthetic users: add a run with `"USERS_FILE": "outputs/generator/assignment/user_assignment.csv"` and `"PERMISSIONS_FILE": "outputs/generator/assignment/permission_assignment.csv"` to `configs/miner.json`.
+
+**Comparison with the Azure user-role assignment data** (`UA_REFERENCE_FILE`, default `data/azure/Azure_User_Assignment.csv`). As in the prototype: the Hamming similarity, Jaccard and cosine of the two UA matrices over the roles found in both files, user 1 vs real user 1 and so on (so it depends on the order of the users). Written to `assignment_summary.json`.
+
+Changes from the prototype: the role similarity is the same number, computed without the pair-by-pair loop; Affinity Propagation is given the similarity (the prototype passed 1 - similarity); the order of the groups is shuffled for every user (the prototype always started with the first group); and a fixed number of groups is honoured.
+
+### UA scenarios
+
+As the PA generator has scenarios (strategy x count rule), the UA generator has scenarios: **role map x UA method**, run by `run_ua_scenarios.py`.
+
+| Part | Values |
+|---|---|
+| Role map | every PA scenario's `final_role_permission_map.json` in the `--scenarios` folder, plus `ground-truth` (the real permissions of the same roles) |
+| UA method | `random`, `cluster-spread`, `cluster-cohesive`, `llm` |
+| Users | 671 (as many as the Azure users who hold one of the roles), 1 to 3 roles each (`--users`, `--min-roles`, `--max-roles`) |
+| Seeds | 42-46 for `random` and the cluster methods (averaged); `llm` once (seed 42) |
+
+Every UA scenario is compared with the Azure user-role assignment data (Hamming similarity, Jaccard, cosine), and the semantic role miner runs on its synthetic users (coverage, Jaccard to the planted roles, cohesion). Results: one folder per `<role map>/<method>/seed_<n>/`, and `summary.md`.
 
 ## Hosting the web UI (Streamlit Community Cloud)
 
@@ -173,16 +216,19 @@ Ollama cannot run on Community Cloud; use OpenAI or Gemini there. Every browser 
 semrbac/generator/
 ├── app.py                      web UI (Streamlit)
 ├── config.py                   every setting, with its default
-├── main.py                     command line: generate, validate, build-kb
+├── main.py                     command line: generate, validate, assign, build-kb
 ├── llm_generator.py            prompts and the Ollama / OpenAI / Gemini back-ends
-├── pipeline_generation.py      drafts, namespace, standardisation
-├── pipeline_validation.py      Hungarian matching and metrics
+├── pipeline_generation.py      PA generator: drafts, namespace, standardisation
+├── pipeline_validation.py      PA validation: Hungarian matching and metrics
+├── pipeline_assignment.py      UA generator (UA, UPA) and the comparison with the Azure UA data
 ├── report_generator.py         PDF report
 ├── knowledge_base_builder.py   knowledge base from a PDF or CSV
 ├── utils_data.py               reading CSVs, the knowledge base and model replies
 ├── requirements.txt            packages of the web UI, for hosting
 ├── test.py                     several models x several runs
-└── analyse_test_results.py     summary of test.py
+├── analyse_test_results.py     summary of test.py
+├── run_scenarios.py            every PA scenario (strategy x count rule)
+└── run_ua_scenarios.py         every UA scenario (role map x UA method)
 ```
 
-The original scripts are kept unchanged in [legacy/RBAC_Generator/](../../legacy/RBAC_Generator/). There, generation and validation were one step, and the model was told the real number of permissions of each role. By default, the few-shot examples here still come from the Azure role-permission file (never the role being generated); for fully independent generation, point `EXAMPLES_FILE` at another source or use `zero-shot` / `rag`.
+The original scripts are kept unchanged in [legacy/RBAC_Generator/](../../legacy/RBAC_Generator/). There, generation and validation were one step, and the model was told the real number of permissions of each role. By default, the few-shot examples come from `data/azure/Azure_Example_Roles.csv`, which has the same rows as the ground truth (never the role being generated); for fully independent generation, replace that file with roles from another source or use `zero-shot` / `rag`.

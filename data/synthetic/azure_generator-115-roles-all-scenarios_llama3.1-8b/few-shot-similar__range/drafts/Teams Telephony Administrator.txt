@@ -1,0 +1,20 @@
+Configure voice routing policies
+Configure call analytics
+Configure call recording policies
+Configure meeting policies
+Configure phone numbers
+Configure PSTN usage
+Configure Teams apps
+Create and manage call queues
+Create and manage call flows
+Create and manage call analytics reports
+Create and manage call recording policies
+Create and manage meeting policies
+Create and manage phone numbers
+Create and manage PSTN usage
+Delete and manage call queues
+Delete and manage call flows
+Delete and manage call analytics reports
+Delete and manage call recording policies
+Delete and manage meeting policies
+Delete and manage phone numbers

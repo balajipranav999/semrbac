@@ -1,0 +1,3 @@
+Create new attack simulation campaigns
+Update settings for existing attack simulation campaigns
+View results and analytics for all attack simulation campaigns

@@ -1,0 +1,15 @@
+Create and manage attack simulation campaigns in Attack Simulator
+Read and manage all properties of attack simulation campaigns in Attack Simulator
+Create and manage attack simulation templates in Attack Simulator
+Read reports of attack simulation, responses, and associated training
+Create and manage attack payloads in Attack Simulator
+Read all properties of attack payloads in Attack Simulator
+Create and manage all aspects of attack simulation campaigns, including scheduling and execution
+Update basic properties of attack simulation campaigns
+Read standard properties of attack simulation campaigns
+Manage all aspects of attack simulation campaign settings and configurations
+Create and manage custom attack simulation scenarios
+Read and manage all aspects of attack simulation campaign results and analytics
+Update advanced properties of attack simulation campaigns
+Create and manage attack simulation campaign templates
+Read and manage all aspects of attack simulation campaign history and logs

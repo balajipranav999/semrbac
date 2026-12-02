@@ -1,0 +1,4 @@
+Access Desktop management tools
+Manage Desktop management services
+View and edit Desktop management settings
+Monitor Desktop management tool usage and performance
