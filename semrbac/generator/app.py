@@ -661,7 +661,13 @@ def roles_table(cfg, roles, sample):
     if source == "roles-file":
         prefill = file_counts
     elif source == "ground-truth":
-        counts_file = input_file("Permission counts (CSV): role, count", "gt_counts", DEFAULTS.COUNTS_FILE,
+        counts_file_default = getattr(
+            DEFAULTS, "COUNTS_FILE",
+            os.path.join(os.path.dirname(DEFAULTS.GROUND_TRUTH_FILE), "Azure_Role_Permission_Counts.csv"))
+        if not hasattr(DEFAULTS, "COUNTS_FILE"):
+            st.warning("The running configuration is missing `COUNTS_FILE`; using the bundled permission-counts "
+                       "path. Redeploy the latest app code if this keeps happening.")
+        counts_file = input_file("Permission counts (CSV): role, count", "gt_counts", counts_file_default,
                                  ("csv",), "One row per role with its number of real permissions. The file has "
                                            "no permissions, only the numbers.", sample)
         format_example("counts")
