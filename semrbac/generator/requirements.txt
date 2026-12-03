@@ -1,4 +1,4 @@
-# Dependencies of the role generator web app (app.py), for hosts that install from
+# Dependencies of the RBAC Role Permission Generator web app (app.py), for hosts that install from
 # a requirements file next to the entry point, such as Streamlit Community Cloud.
 # Locally, `pip install -e ".[generator]"` from the repository root installs the same.
 # The CPU build of PyTorch keeps the install small.

@@ -1,8 +1,8 @@
 # Run card: azure_generator-115-roles-all-scenarios_llama3.1-8b
 
-All 115 roles of `data/azure/Azure_Roles_Description.csv`. The **PA generator** (role-permission assignment) wrote and validated every role in 20 scenarios (strategy x count rule) with [run_scenarios.py](../../../semrbac/generator/run_scenarios.py). The **UA generator** (user-role assignment) can give synthetic users the roles of any of these role maps with [run_ua_scenarios.py](../../../semrbac/generator/run_ua_scenarios.py). Defaults in `config.py`.
+All 115 roles of `data/azure/Azure_Roles_Description.csv`. The **RBAC Role Permission Generator** (role-permission assignment) wrote and validated every role in 20 scenarios (strategy x count rule) with [run_scenarios.py](../../../semrbac/generator/run_scenarios.py). The **UA generator** (user-role assignment) can give synthetic users the roles of any of these role maps with [run_ua_scenarios.py](../../../semrbac/generator/run_ua_scenarios.py). Defaults in `config.py`.
 
-## PA generator (role-permission)
+## RBAC Role Permission Generator (role-permission)
 
 | Setting | Value |
 |---|---|
@@ -19,7 +19,7 @@ All 115 roles of `data/azure/Azure_Roles_Description.csv`. The **PA generator** 
 
 One sub-folder per scenario (`<strategy>__<count rule>`), each with `drafts/` (prompt and answer per role), `canonical_permission_namespace.csv`, `final_role_permission_map.json`, `generation_settings.json`, and the validation JSON and PDF. [summary.md](summary.md) and `summary.csv` list the 20 scenarios.
 
-## UA generator (user-role)
+## Optional: UA generator (user-role)
 
 A UA scenario is one role map x one UA method. Not run for this release; run it with:
 
@@ -36,4 +36,4 @@ python semrbac/generator/run_ua_scenarios.py --scenarios data/synthetic/azure_ge
 | Comparison | with the Azure user-role assignment data: Hamming similarity, Jaccard and cosine |
 | Mining | semantic role miner on each synthetic UPA, scored against the role map's own roles |
 
-The PA numbers are in [docs/results.md](../../../docs/results.md#rbac-generator).
+The PA numbers are in [docs/results.md](../../../docs/results.md#rbac-role-permission-generator).

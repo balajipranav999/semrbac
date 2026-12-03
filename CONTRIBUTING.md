@@ -23,7 +23,7 @@ python -m pytest                                    # all tests should pass befo
 | The LLM baselines | `semrbac/baselines/` |
 | A new selection metric | a new module in `semrbac/miner/`, an entry in `METRICS` in `semrbac/miner/__init__.py`, plus a run in `configs/miner.json` |
 | An evaluation check | `semrbac/evaluate/`, and call it from `report.py` under `"extra"` so every method gets it |
-| The LLM role generator | `semrbac/generator/` |
+| The RBAC Role Permission Generator | `semrbac/generator/` |
 | Experiments | one run per result in the component's file in `configs/` (`miner.json`, `baselines.json`, `annotate.json`): a name, a one-line `about`, and the settings that differ from the defaults in the `Config` class |
 | Documentation | the `README.md` of the folder you change |
 | Reference copies | `legacy/` is read-only |

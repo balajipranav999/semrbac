@@ -1,17 +1,17 @@
-# RBAC generator: PA generator and UA generator
+# RBAC Role Permission Generator
 
-Two generators of synthetic RBAC data:
+Synthetic RBAC data from role descriptions:
 
-- **PA generator** (role-permission assignment): a language model writes the permissions of each role from its name and description. It works for any platform: give it a roles CSV and, if you want, example roles and a permission reference. **Generation and validation are separate.** The PA generator reads no ground-truth permissions (only the `per-role` mode can take the number of permissions of each role from it). PA validation is a separate step that compares the result with real roles.
-- **UA generator** (user-role assignment): gives synthetic users roles from a role map (the generated one, or any other) and builds the permissions each user holds (UPA = UA x PA). The result is compared with the Azure user-role assignment data.
+- **RBAC Role Permission Generator** (PA, role-permission assignment): a language model writes the permissions of each role from its name and description. It works for any platform: give it a roles CSV and, if you want, example roles and a permission reference. **Generation and validation are separate.** The RBAC Role Permission Generator reads no ground-truth permissions (only the `per-role` mode can take the number of permissions of each role from it). PA validation is a separate step that compares the result with real roles.
+- Optional add-on, the **UA generator** (user-role assignment): gives synthetic users roles from a role map (the generated one, or any other) and builds the permissions each user holds (UPA = UA x PA). The result is compared with the Azure user-role assignment data.
 
 Install with `pip install -e ".[generator]"` and run from the repository root:
 
 | Command | Purpose |
 |---|---|
-| `streamlit run semrbac/generator/app.py` | Web UI: PA generator, PA validation, UA generator, inspect or build the knowledge base |
-| `python semrbac/generator/main.py` | PA generator, PA validation, then UA generator, with the settings in `config.py` |
-| `python semrbac/generator/main.py generate` | PA generator only (reads no ground truth) |
+| `streamlit run semrbac/generator/app.py` | Web UI: RBAC Role Permission Generator, PA validation, UA generator, inspect or build the knowledge base |
+| `python semrbac/generator/main.py` | RBAC Role Permission Generator, PA validation, then UA generator, with the settings in `config.py` |
+| `python semrbac/generator/main.py generate` | RBAC Role Permission Generator only (reads no ground truth) |
 | `python semrbac/generator/main.py validate` | PA validation of the saved role maps; `--generated my_roles.json` validates any role map |
 | `python semrbac/generator/main.py assign` | UA generator: give synthetic users the generated roles (UA, UPA); `--generated`, `--users`, `--method cluster\|llm\|random`, `--reference file\|none` |
 | `python semrbac/generator/main.py build-kb` | (Re)build the knowledge base from `KB_SOURCE_FILE` |
@@ -36,7 +36,7 @@ Results go to `outputs/generator/` (the web UI uses one folder per browser sessi
 
 Column names are matched case-insensitively (`role`, `role name`, `description`, `permission description`, ...); otherwise the first column is the role and the last the description. `PLATFORM_NAME` (e.g. `AWS IAM`) optionally names the platform in the prompt; by default it is empty, so the prompt names no platform or vendor.
 
-## PA generator (no ground truth)
+## RBAC Role Permission Generator (no ground truth)
 
 | Step | Action | Code |
 |---|---|---|
@@ -161,7 +161,7 @@ For each role in both the role map and the ground truth, the generated and the r
 
 `run_scenarios.py --revalidate` validates the saved role maps again without calling the model.
 
-## UA generator
+## Optional: UA generator (synthetic users)
 
 The UA part of the rbac-project prototype. It gives `NUM_USERS` synthetic users (default 671, as many as the Azure users who hold a role) roles from a role map (by default the generated one) and builds the permissions each user holds. Code: `pipeline_assignment.py`; results in `outputs/generator/assignment/`.
 
@@ -186,7 +186,7 @@ Changes from the prototype: the role similarity is the same number, computed wit
 
 ### UA scenarios
 
-As the PA generator has scenarios (strategy x count rule), the UA generator has scenarios: **role map x UA method**, run by `run_ua_scenarios.py`.
+As the RBAC Role Permission Generator has scenarios (strategy x count rule), the UA generator has scenarios: **role map x UA method**, run by `run_ua_scenarios.py`.
 
 | Part | Values |
 |---|---|
@@ -219,7 +219,7 @@ semrbac/generator/
 ├── config.py                   every setting, with its default
 ├── main.py                     command line: generate, validate, assign, build-kb
 ├── llm_generator.py            prompts and the Ollama / OpenAI / Gemini back-ends
-├── pipeline_generation.py      PA generator: drafts, namespace, standardisation
+├── pipeline_generation.py      RBAC Role Permission Generator: drafts, namespace, standardisation
 ├── pipeline_validation.py      PA validation: Hungarian matching and metrics
 ├── pipeline_assignment.py      UA generator (UA, UPA) and the comparison with the Azure UA data
 ├── report_generator.py         PDF report

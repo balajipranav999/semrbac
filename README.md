@@ -7,7 +7,7 @@ SemRBAC brings natural language processing into Role-Based Access Control (RBAC)
 Requirements:
 
 - Python 3.10 or newer (tested with 3.12) and Git.
-- For the role generator and the LLM baselines only: [Ollama](https://ollama.com) (free, runs on your machine), or an OpenAI / Gemini API key.
+- For the RBAC Role Permission Generator and the LLM baselines only: [Ollama](https://ollama.com) (free, runs on your machine), or an OpenAI / Gemini API key.
 - Disk: about 3 GB for the Python packages, 5 GB for `llama3.1:8b`. The Sentence-BERT model (about 90 MB) downloads on first use.
 
 ```bash
@@ -28,12 +28,12 @@ On Windows PowerShell, if activation is blocked, run `Set-ExecutionPolicy -Scope
 | `pip install -e .` | numpy, pandas, scipy, scikit-learn | Data loading and evaluation (`semrbac.evaluate`). |
 | `pip install -e ".[embeddings]"` | sentence-transformers, torch (CPU), gensim | The miner, the unmodified-metric baseline and the annotator with Sentence-BERT (the paper's setting), GloVe, FastText or Word2Vec. |
 | `pip install -e ".[llm]"` | ollama, openai | The LLM baselines (`semrbac.baselines --run llm llm_with_upa`). |
-| `pip install -e ".[generator]"` | `embeddings` and `llm`, plus google-genai, streamlit, pymupdf, fpdf, nltk, matplotlib | The role generator, its web UI, PDF knowledge bases and PDF reports. |
+| `pip install -e ".[generator]"` | `embeddings` and `llm`, plus google-genai, streamlit, pymupdf, fpdf, nltk, matplotlib | The RBAC Role Permission Generator, its web UI (with optional synthetic users), PDF knowledge bases and PDF reports. |
 | `pip install -e ".[demo]"` | streamlit | The demo app (`demo/app.py`). |
 | `pip install -e ".[dev]"` | pytest | The tests and the data checksum check. |
 | `pip install -e ".[all]"` | all of the above | Everything in this repository. |
 
-### Language model (role generator and LLM baselines only)
+### Language model (RBAC Role Permission Generator and LLM baselines only)
 
 ```bash
 ollama pull llama3.1:8b     # once, about 5 GB
@@ -45,7 +45,7 @@ To use a hosted model instead, set `OPENAI_API_KEY` or `GEMINI_API_KEY` before s
 ## Quick start
 
 ```bash
-# RBAC generator (PA and UA): web UI
+# RBAC Role Permission Generator: web UI
 streamlit run semrbac/generator/app.py
 
 # Semantic role miner (the paper's setting: modified metric, Sentence-BERT)
@@ -71,11 +71,11 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 | Task | Command | Results in |
 |---|---|---|
 | Demo app (no LLM, no key) | `streamlit run demo/app.py` | browser, <http://localhost:8501> |
-| RBAC generator (PA and UA), web UI | `streamlit run semrbac/generator/app.py` | browser; files in `outputs/generator/app/` |
-| PA generator, then PA validation, then UA generator | `python semrbac/generator/main.py` | `outputs/generator/` |
+| RBAC Role Permission Generator (permissions of given roles), web UI (optional synthetic users) | `streamlit run semrbac/generator/app.py` | browser; files in `outputs/generator/app/` |
+| RBAC Role Permission Generator, then PA validation, then UA generator | `python semrbac/generator/main.py` | `outputs/generator/` |
 | UA generator: give synthetic users the generated roles (UA, UPA) | `python semrbac/generator/main.py assign [--users 671 --method cluster\|llm\|random]` | `outputs/generator/assignment/` |
 | Every UA scenario (role map x UA method) | `python semrbac/generator/run_ua_scenarios.py --scenarios outputs/generator/scenarios` | `outputs/generator/scenarios_ua/`, plus `summary.md` |
-| PA generator only (reads no ground truth) | `python semrbac/generator/main.py generate` | `outputs/generator/` |
+| RBAC Role Permission Generator only (reads no ground truth) | `python semrbac/generator/main.py generate` | `outputs/generator/` |
 | PA validation of saved roles, or your own role map | `python semrbac/generator/main.py validate [--generated my_roles.json]` | `outputs/generator/` (JSON and PDF report) |
 | Rebuild the knowledge base | `python semrbac/generator/main.py build-kb` | `data/azure/knowledge_base/` |
 | Refresh the Entra action catalogue | `az login`, then `python semrbac/generator/fetch_entra_actions.py`, then `build-kb` | `data/azure/knowledge_base/entra_resource_actions.csv` |
@@ -101,7 +101,7 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 
 | Component | Purpose | Guide |
 |---|---|---|
-| RBAC generator: PA generator and UA generator | Synthetic RBAC data. The **PA generator** (role-permission assignment): a language model writes the permissions of each role from its description, with one shared wording per permission, validated against real roles. The **UA generator** (user-role assignment): synthetic users are given the roles (by role groups, the language model, or at random), which gives their permissions (UPA); compared with the Azure user-role assignment data. | [semrbac/generator/](semrbac/generator/README.md) |
+| RBAC Role Permission Generator | Synthetic RBAC data. The **RBAC Role Permission Generator** (PA, role-permission assignment): a language model writes the permissions of each role from its description, with one shared wording per permission, validated against real roles. Optional add-on, the **UA generator** (user-role assignment): synthetic users are given the roles (by role groups, the language model, or at random), which gives their permissions (UPA); compared with the Azure user-role assignment data. | [semrbac/generator/](semrbac/generator/README.md) |
 | Semantic role miner | From a UPA with permission descriptions: groups permissions by meaning, then mines roles inside each group (FastMiner, greedy δ-Approx) = PA; each user gets every role whose permissions they all hold = UA. Three selection metrics: modified (proposed), modified without a coverage target, and unmodified (coverage-only baseline); four embeddings: Sentence-BERT, GloVe, FastText, Word2Vec. Scored by coverage, Jaccard overlap with the real roles, and cohesion. | [semrbac/miner/](semrbac/miner/README.md) |
 | Baselines | LLM and LLM-with-UPA role design. All methods are scored against the ground truth, Azure's own roles. | [semrbac/baselines/](semrbac/baselines/README.md) |
 | Evaluation | Coverage, alignment and cohesion for any set of roles. | [semrbac/evaluate/](semrbac/evaluate/README.md) |
@@ -119,13 +119,13 @@ semrbac/
 ├── baselines/         llm.py: LLM and LLM-with-UPA baselines
 ├── evaluate/          coverage, Jaccard mapping to the ground truth, cohesion (any set of roles)
 ├── annotate/          role annotator (scores.py, config.py, command line)
-└── generator/         RBAC generator: PA generator and UA generator (scripts, run from the repository root)
+└── generator/         RBAC Role Permission Generator (scripts, run from the repository root)
     ├── main.py                 command line: generate (PA), validate (PA), assign (UA), build-kb
     ├── app.py                  web UI
     ├── config.py               all generator settings
     ├── knowledge_base_builder.py   PDF or CSV catalogue -> entries + embeddings
     ├── llm_generator.py        prompts (zero-shot, few-shot, RAG) and LLM calls
-    ├── pipeline_generation.py  PA generator: drafts -> shared namespace -> role map
+    ├── pipeline_generation.py  RBAC Role Permission Generator: drafts -> shared namespace -> role map
     ├── pipeline_validation.py  PA validation: matching against the real roles, metrics
     ├── pipeline_assignment.py  UA generator (UA, UPA), comparison with the Azure UA data
     ├── report_generator.py     PDF report
@@ -140,7 +140,7 @@ outputs/    everything the commands write (not in git)
 ## Live demos
 
 - <https://rbac-nlp.streamlit.app/>: RBAC-NLP app
-- <https://rbacgenerator.streamlit.app/>: RBAC generator (PA and UA)
+- <https://rbacgenerator.streamlit.app/>: RBAC Role Permission Generator
 
 ## Reproducing the results
 
@@ -171,7 +171,7 @@ All results (role mining with each embedding, the baselines, and role generation
 
 ## Guidance
 
-- **Ollama**: start the Ollama app or `ollama serve` before the role generator or the LLM baselines.
+- **Ollama**: start the Ollama app or `ollama serve` before the RBAC Role Permission Generator or the LLM baselines.
 - **Offline use**: run once online so the Sentence-BERT model is cached, then set `HF_HUB_OFFLINE=1`.
 - **Faster generation**: use `--roles 5` for a quick try, a smaller Ollama model, or a hosted model.
 - **Original data files**: `git checkout -- data/` restores the released data, so the checksum test matches again.

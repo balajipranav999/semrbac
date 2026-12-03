@@ -1,6 +1,6 @@
-# Role generator
+# RBAC Role Permission Generator
 
-The generator uses a language model to draft permissions for every role, builds a shared permission vocabulary (the namespace), and validates the result against real roles. The scripts are in [semrbac/generator/](../semrbac/generator/). Install with `pip install -e ".[generator]"` and run from the repository root:
+The RBAC Role Permission Generator uses a language model to draft the permissions of every given role, builds a shared permission vocabulary (the namespace), and validates the result against real roles. The scripts are in [semrbac/generator/](../semrbac/generator/). Install with `pip install -e ".[generator]"` and run from the repository root:
 
 | Command | What it does |
 |---|---|

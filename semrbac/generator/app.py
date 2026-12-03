@@ -1,22 +1,23 @@
 """
 ================================================================================
-app.py  -  web UI of the RBAC generator (PA and UA)
+app.py  -  web UI of the RBAC Role Permission Generator (the permissions of given roles)
 
     streamlit run semrbac/generator/app.py
 
-The page shows three steps, one below the other:
+The page shows two steps, one below the other:
 
-  Generation pipeline        PA, role-permission assignment: role descriptions
+  Generation pipeline        role-permission assignment (PA): role descriptions
                              -> permissions, written by a language model.
                              Never reads the real permissions.
-  Validation pipeline        compares the generated roles with a real
+  Validation pipeline        compares the generated permissions with a real
                              role-permission file.
-  User assignment pipeline   UA, user-role assignment: gives users the generated
-                             roles and builds their permissions (UPA = UA x PA);
-                             compared with the Azure user-role assignment data.
 
-Below them, tabs show the generated roles, the validation results, the user
-assignments and the knowledge base. The method overview and the disclaimer are at the bottom of the page.
+The roles themselves are given by the user; only their permissions are generated.
+Below them, tabs show the generated permissions, the validation results and the
+knowledge base. An optional add-on at the end, off by default, gives synthetic
+users the roles (user-role assignment, UA; UPA = UA x PA) for role
+mining, compared with the Azure user-role assignment data. The method overview
+and the disclaimer are at the bottom of the page.
 Settings are in the sidebar. Inputs are uploaded; the bundled Azure files are
 used only when "Use the sample data" is on.
 
@@ -30,7 +31,6 @@ sidebar that is kept for the session only.
 """
 
 import copy
-import io
 import os
 import shutil
 import time
@@ -73,7 +73,7 @@ UA_MODE_LABELS = {"spread": "Spread over groups", "cohesive": "Mostly one group"
 UA_MODE_HELP = {"spread": "Roles from different groups first, as in the original prototype.",
                 "cohesive": "Roles from one group first, like one job area."}
 
-st.set_page_config(page_title="RBAC generator: PA and UA", layout="wide")
+st.set_page_config(page_title="RBAC Role Permission Generator", layout="wide")
 
 DISCLAIMER_SHORT = ("Research prototype. Generated permissions are suggestions from a language model and can be "
                     "incomplete or wrong. Review them before you assign them to anyone.")
@@ -137,37 +137,29 @@ order of the users.
 
 
 
-# What each uploaded file looks like: an explanation, a small example (shown as a table and offered as a
-# template download). The rows are from the bundled Azure sample data.
+# Each uploaded file: the help of its upload field (what it contains and its columns) and an example file
+# (shown as it is and offered as a download). The rows are from the bundled Azure sample data.
 FILE_FORMATS = {
     "roles": {
-        "title": "Role descriptions (CSV)",
-        "what": "The roles you want permissions for: **one row per role**, with its name and a one- or two-sentence "
-                "description of what the role is for. This is the only file every strategy needs.",
-        "columns": "- `role`: the role name (also accepted: `role name`, `role_name`).\n"
-                   "- `description`: what a person in this role does.\n"
-                   "- `count` (optional): how many permissions the role should get. Used only with the count "
-                   "rule *Per role*; leave it out otherwise.",
-        "tips": "Write the description in plain language, as in a job description. Unnamed columns: the first "
-                "is read as the name, the second as the description.",
-        "csv": "role,description,count\n"
-               "Billing Administrator,Can perform common billing related tasks like updating payment information.,7\n"
-               "Helpdesk Administrator,Can reset passwords for non-administrators and Helpdesk Administrators.,9\n"
-               "Security Reader,Can read security information and reports in Microsoft Entra ID and Office 365.,32\n"
-               "Printer Administrator,Can manage all aspects of printers and printer connectors.,1\n",
+        "help": "The roles to generate permissions for, one row per role.\n\n"
+                "- `role`: the role name (also `role name`, `role_name`).\n"
+                "- `description`: what a person in this role does, in plain language.\n"
+                "- `count` (optional): its number of permissions, for *Per role*.\n\n"
+                "The permissions of every role of the file are generated.",
+        "content": "role,description\n"
+                   "Billing Administrator,Can perform common billing related tasks like updating payment information.\n"
+                   "Helpdesk Administrator,Can reset passwords for non-administrators and Helpdesk Administrators.\n"
+                   "Security Reader,Can read security information and reports in Microsoft Entra ID and Office 365.\n"
+                   "Printer Administrator,Can manage all aspects of printers and printer connectors.\n",
         "file": "example_role_descriptions.csv",
     },
     "examples": {
-        "title": "Example roles (CSV), for few-shot",
-        "what": "A few **finished roles with their permissions**, to show the model the style and level of detail "
-                "you expect: **one row per role-permission pair**. Two or three roles are shown in each prompt; "
-                "the role being generated is never shown.",
-        "columns": "- `role`: the role name.\n"
-                   "- `permission(action)` (optional): the permission identifier.\n"
-                   "- `description`: what the permission allows. This is the text the model imitates.",
-        "tips": "Use real roles of the same platform, ideally not the ones you generate. A handful of roles with "
-                "3-10 permissions each is enough. No examples? Choose the *Zero-shot* or *RAG* strategy.",
-        "csv": "role,permission(action),description\n"
+        "help": "Finished roles that show the model the expected style, one row per role-permission pair.\n\n"
+                "- `role`: the role name.\n"
+                "- `permission(action)` (optional): the permission identifier.\n"
+                "- `description`: what the permission allows; the text the model imitates.\n\n"
+                "A few roles are shown per prompt; the role being worked on never is.",
+        "content": "role,permission(action),description\n"
                "Application Developer,microsoft.directory/applications/createAsOwner,"
                "\"Create all types of applications, and creator is added as the first owner\"\n"
                "Application Developer,microsoft.directory/oAuth2PermissionGrants/createAsOwner,"
@@ -183,18 +175,11 @@ FILE_FORMATS = {
         "file": "example_few_shot_roles.csv",
     },
     "kb": {
-        "title": "Knowledge base source (CSV or PDF)",
-        "what": "The **catalogue of permissions that exist on your platform**: one row per permission with its "
-                "description, and **no roles**. For each role, RAG looks up the entries closest to the role "
-                "description and puts them in the prompt, so the model writes permissions that really exist.",
-        "columns": "CSV:\n"
-                   "- `action` (or `name`, `permission`): the permission identifier.\n"
-                   "- `description`: what it allows. Required; other columns are ignored.\n\n"
-                   "PDF: permission documentation, e.g. the Microsoft Graph permissions reference. Permission "
-                   "tables are read when found; otherwise the text is cut into passages.",
-        "tips": "Do **not** upload the role-permission file (ground truth) here: it says which role holds which "
-                "permission, so the results would no longer be independent of it.",
-        "csv": "action,description\n"
+        "help": "The permissions that exist on your platform, used by RAG: one row per permission, no roles.\n\n"
+                "- `action` (or `name`, `permission`): the permission identifier.\n"
+                "- `description`: what it allows (required).\n\n"
+                "Or a PDF, e.g. the Microsoft Graph permissions reference. Do not use the ground-truth file.",
+        "content": "action,description\n"
                "microsoft.directory/applications/createAsOwner,"
                "\"Create all types of applications, and creator is added as the first owner\"\n"
                "microsoft.directory/users/password/update,Reset passwords for all users\n"
@@ -205,14 +190,12 @@ FILE_FORMATS = {
         "file": "example_knowledge_base.csv",
     },
     "gt": {
-        "title": "Ground truth (CSV)",
-        "what": "The **real permissions of the same roles**, to score the generated ones: one row per "
-                "role-permission pair, in the same format as the example roles.",
-        "columns": "- `role`: must match the generated role names exactly.\n"
-                   "- `permission(action)` (optional): the permission identifier.\n"
-                   "- `description`: what the permission allows; this text is compared.",
-        "tips": "Roles that are not in both files are skipped.",
-        "csv": "role,permission(action),description\n"
+        "help": "The real permissions of the same roles, one row per role-permission pair.\n\n"
+                "- `role`: must match the role names of the roles file.\n"
+                "- `permission(action)` (optional): the permission identifier.\n"
+                "- `description`: what the permission allows; this text is compared.\n\n"
+                "Roles not in both files are skipped.",
+        "content": "role,permission(action),description\n"
                "Desktop Analytics Administrator,microsoft.azure.serviceHealth/allEntities/allTasks,"
                "Read and configure Azure Service Health\n"
                "Desktop Analytics Administrator,microsoft.azure.supportTickets/allEntities/allTasks,"
@@ -224,52 +207,41 @@ FILE_FORMATS = {
         "file": "example_ground_truth.csv",
     },
     "counts": {
-        "title": "Permission counts (CSV)",
-        "what": "**How many permissions each real role has**: one row per role with a number, and no "
-                "permissions. The model is told to write exactly that many for the role.",
-        "columns": "- `role`: must match the role names of the roles file.\n"
-                   "- `count`: the number of permissions (also accepted: `permissions`, `permission_count`).",
-        "tips": "Roles not in the file: the model decides. To make it from a ground-truth file, count its "
-                "rows per role.",
-        "csv": "role,count\n"
-               "Billing Administrator,7\n"
-               "Helpdesk Administrator,9\n"
-               "Security Reader,32\n"
-               "Printer Administrator,1\n",
+        "help": "The number of real permissions of each role, one row per role; no permissions.\n\n"
+                "- `role`: as in the roles file.\n"
+                "- `count`: the number (also `permissions`, `permission_count`).\n\n"
+                "Roles not in the file: the model decides.",
+        "content": "role,count\n"
+                   "Billing Administrator,7\n"
+                   "Helpdesk Administrator,9\n"
+                   "Security Reader,32\n"
+                   "Printer Administrator,1\n",
         "file": "example_permission_counts.csv",
     },
     "ua_ref": {
-        "title": "Real user assignments (CSV)",
-        "what": "Which **users hold which roles** (for Azure: the Azure user-role assignment data): one row per "
-                "user with the roles comma-separated. The generated users are compared with it.",
-        "columns": "- `UserPrincipalName`: any user identifier (an anonymous number is enough).\n"
-                   "- `DirectoryRoles`: the user's roles, comma-separated, in quotes if more than one.\n\n"
-                   "Also accepted: one row per user-role pair (user, role), or a 0/1 matrix with one column per role.",
-        "tips": "Role names must match the role map. Remove names and other personal data first.",
-        "csv": "UserPrincipalName,DirectoryRoles\n"
-               "1,Insights Analyst\n"
-               "2,\"Security Reader, Knowledge Manager\"\n"
-               "3,\"Exchange Administrator, Global Reader, Insights Analyst\"\n"
-               "4,Intune Administrator\n",
+        "help": "Which users hold which roles, one row per user.\n\n"
+                "- `UserPrincipalName`: any user identifier (an anonymous number is enough).\n"
+                "- `DirectoryRoles`: the user's roles, comma-separated, in quotes if more than one.\n\n"
+                "Also accepted: one row per user-role pair, or a 0/1 matrix. Role names must match the role map.",
+        "content": "UserPrincipalName,DirectoryRoles\n"
+                   "1,Insights Analyst\n"
+                   "2,\"Security Reader, Knowledge Manager\"\n"
+                   "3,\"Exchange Administrator, Global Reader, Insights Analyst\"\n"
+                   "4,Intune Administrator\n",
         "file": "example_user_assignments.csv",
     },
     "map": {
-        "title": "Role map (JSON)",
-        "what": "Roles with their permissions, as written by the generation pipeline (*Role map (JSON)* download) "
-                "or by any other method: **one key per role**, its value the list of permission descriptions.",
-        "columns": "- key: the role name; must match the role names of the other file.\n"
-                   "- value: a list of permission descriptions (text).",
-        "tips": "Use the role map of an earlier run to validate it or to give its roles to users without "
-                "generating again.",
-        "json": '{\n'
-                '  "Helpdesk Administrator": [\n'
-                '    "Reset passwords for non-administrator users",\n'
-                '    "Read standard properties of users"\n'
-                '  ],\n'
-                '  "Printer Administrator": [\n'
-                '    "Create and manage printers and printer connectors"\n'
-                '  ]\n'
-                '}\n',
+        "help": "Roles with their permissions: one key per role, its value the list of permission descriptions, "
+                "e.g. the *Role map (JSON)* download of an earlier run.",
+        "content": '{\n'
+                   '  "Helpdesk Administrator": [\n'
+                   '    "Reset passwords for non-administrator users",\n'
+                   '    "Read standard properties of users"\n'
+                   '  ],\n'
+                   '  "Printer Administrator": [\n'
+                   '    "Create and manage printers and printer connectors"\n'
+                   '  ]\n'
+                   '}\n',
         "file": "example_role_map.json",
     },
 }
@@ -360,21 +332,14 @@ def input_file(label, key, sample_path, types, help_text, sample):
 
 
 def format_example(key, suffix=""):
-    """Example-file button under an upload field: what the file contains, its columns, a preview
-    and a template to download."""
+    """Example-file button under an upload field: the file as it is, and a download. The columns are
+    explained in the help of the upload field."""
     fmt = FILE_FORMATS[key]
+    is_json = fmt["file"].endswith(".json")
     with st.popover("Example file", icon=":material/description:", width="stretch"):
-        st.markdown(f"**{fmt['title']}**")
-        st.markdown(fmt["what"])
-        st.markdown(("**Format**\n\n" if "json" in fmt else "**Columns**\n\n") + fmt["columns"])
-        if "json" in fmt:
-            st.code(fmt["json"], language="json")
-            data, mime = fmt["json"], "application/json"
-        else:
-            st.dataframe(pd.read_csv(io.StringIO(fmt["csv"])), hide_index=True, width="stretch")
-            data, mime = fmt["csv"], "text/csv"
-        st.caption(fmt["tips"])
-        st.download_button("Download this example", data.encode("utf-8"), fmt["file"], mime,
+        st.code(fmt["content"], language="json" if is_json else None)
+        st.download_button(f"Download {fmt['file']}", fmt["content"].encode("utf-8"), fmt["file"],
+                           "application/json" if is_json else "text/csv",
                            key=f"{key}{suffix}_example_download", icon=":material/download:", width="stretch")
 
 
@@ -495,6 +460,7 @@ def sidebar_settings(sample):
     else:
         cfg.PERMISSION_COUNT_MAX = sb.number_input("Maximum", 1, 100, DEFAULTS.PERMISSION_COUNT_MAX)
 
+    cfg.NUM_ROLES = 0  # every role of the roles file
     with sb.expander("Advanced"):
         cfg.LLM_TEMPERATURE = st.slider("Temperature", 0.0, 1.0, DEFAULTS.LLM_TEMPERATURE, 0.05,
                                         help="Lower = more repeatable answers.")
@@ -509,7 +475,7 @@ def sidebar_settings(sample):
                                    "similar": "Most similar description"}[s],
             help="At random: drawn with the random seed below. At random, no seed: different examples on "
                  "every run. Most similar description: the roles whose descriptions are closest in meaning "
-                 "to the role being generated.")
+                 "to the role being worked on.")
         cfg.RANDOM_SEED = st.number_input("Random seed (which examples are shown)", 0, 10_000, DEFAULTS.RANDOM_SEED)
         cfg.SBERT_MODEL_NAME = st.text_input("Similarity model", DEFAULTS.SBERT_MODEL_NAME,
                                              help="Sentence-embedding model that measures the closeness in meaning "
@@ -560,13 +526,13 @@ def generation_pipeline(cfg, llm, sample):
     """-> {role: description} of the roles file."""
     with st.container(border=True):
         st.subheader("Generation pipeline")
-        st.caption("Writes the permissions of each role from its description. Never sees the real permissions.")
+        st.caption("Your roles are given (name and description); the model writes the permissions of each role. "
+                   "It never sees the real permissions.")
 
         files = st.columns(3, gap="medium")
         with files[0]:
             roles_file = input_file("Role descriptions (CSV)", "roles", DEFAULTS.ROLES_FILE, ("csv",),
-                                    "Columns: role name, description, and optionally the number of permissions "
-                                    "(a column named count).", sample)
+                                    FILE_FORMATS["roles"]["help"], sample)
             format_example("roles")
         cfg.ROLES_FILE = roles_file
         roles = {}
@@ -581,8 +547,7 @@ def generation_pipeline(cfg, llm, sample):
             if cfg.uses_examples:
                 cfg.EXAMPLES_FILE = input_file(
                     "Example roles (CSV), for few-shot", "examples", DEFAULTS.EXAMPLES_FILE, ("csv",),
-                    "Role and permission-description columns. A few roles are shown per prompt to set the style; "
-                    "the role being generated is never shown.", sample)
+                    FILE_FORMATS["examples"]["help"], sample)
                 format_example("examples")
             else:
                 cfg.EXAMPLES_FILE = None
@@ -591,19 +556,13 @@ def generation_pipeline(cfg, llm, sample):
             if cfg.uses_knowledge_base:
                 source = input_file(
                     "Knowledge base source (PDF or CSV)", "kb", DEFAULTS.KB_SOURCE_FILE, ("pdf", "csv"),
-                    "Permission documentation, used by RAG. Only the permission "
-                    "entries are kept. Do not use the ground-truth file.", sample)
+                    FILE_FORMATS["kb"]["help"], sample)
                 format_example("kb")
             else:
                 source = None
                 st.text_input("Knowledge base", "Not used by this strategy", disabled=True, key="kb_off")
             use_knowledge_base(cfg, source, sample)
 
-        if len(roles) > 1:
-            cfg.NUM_ROLES = st.slider("Number of roles to generate", 1, len(roles), min(DEFAULTS.NUM_ROLES, len(roles)),
-                                      help="The first N roles of the file.")
-        else:
-            cfg.NUM_ROLES = len(roles)
         count_problems = roles_table(cfg, roles, sample) if roles else []
 
         missing = [name for name, needed, value in [
@@ -623,7 +582,7 @@ def generation_pipeline(cfg, llm, sample):
         b1, b2, _ = st.columns([1, 2, 3])
         if b1.button("Preview prompt", disabled=bool(missing), width="stretch"):
             prompt_dialog(cfg, roles)
-        start = b2.button("Run generation", type="primary", width="stretch",
+        start = b2.button("Generate permissions", type="primary", width="stretch",
                           disabled=bool(missing) or not llm["ready"])
         if start:
             run_generation_step(cfg, llm, roles)
@@ -633,18 +592,18 @@ def generation_pipeline(cfg, llm, sample):
             llm_map = gen["llm"]
             assignments = sum(map(len, llm_map.values()))
             m = st.columns(3)
-            m[0].metric("Roles generated", len(llm_map))
+            m[0].metric("Roles with permissions", len(llm_map))
             m[1].metric("Permissions per role", f"{assignments / max(len(llm_map), 1):.1f}")
             m[2].metric("Distinct permissions", len({p for perms in llm_map.values() for p in perms}))
     return roles
 
 
 def roles_table(cfg, roles, sample):
-    """The roles that will be generated, with the number of permissions of each. In "per-role" mode the
+    """The roles whose permissions will be generated, with the number of permissions of each. In "per-role" mode the
     numbers can be edited, starting from the roles file, the ground truth or empty. -> missing inputs."""
     selected = list(roles.items())[:cfg.NUM_ROLES or None]
     table = pd.DataFrame(selected, columns=["Role", "Description"])
-    st.markdown("**Roles to generate**")
+    st.markdown(f"**Your roles** (all {len(selected)} of the file): the model writes the permissions of each")
     if cfg.PERMISSION_COUNT_MODE != "per-role":
         table["Permissions"] = count_cell(cfg)
         st.dataframe(table, hide_index=True, width="stretch", height=min(38 + 35 * len(table), 250),
@@ -661,15 +620,8 @@ def roles_table(cfg, roles, sample):
     if source == "roles-file":
         prefill = file_counts
     elif source == "ground-truth":
-        counts_file_default = getattr(
-            DEFAULTS, "COUNTS_FILE",
-            os.path.join(os.path.dirname(DEFAULTS.GROUND_TRUTH_FILE), "Azure_Role_Permission_Counts.csv"))
-        if not hasattr(DEFAULTS, "COUNTS_FILE"):
-            st.warning("The running configuration is missing `COUNTS_FILE`; using the bundled permission-counts "
-                       "path. Redeploy the latest app code if this keeps happening.")
-        counts_file = input_file("Permission counts (CSV): role, count", "gt_counts", counts_file_default,
-                                 ("csv",), "One row per role with its number of real permissions. The file has "
-                                           "no permissions, only the numbers.", sample)
+        counts_file = input_file("Permission counts (CSV): role, count", "gt_counts", DEFAULTS.COUNTS_FILE,
+                                 ("csv",), FILE_FORMATS["counts"]["help"], sample)
         format_example("counts")
         if counts_file:
             cfg.COUNTS_FILE = counts_file
@@ -749,7 +701,8 @@ def run_generation_step(cfg, llm, roles):
     st.session_state["generated"] = {"cfg": cfg, "llm": llm_map, "roles": roles}
     st.session_state.pop("validated", None)
     st.session_state.pop("assigned", None)
-    st.session_state["toast"] = f"Generated {len(llm_map)} roles. See the Generated roles tab below."
+    st.session_state["toast"] = (f"Generated the permissions of {len(llm_map)} roles. "
+                                 "See the Generated permissions tab below.")
     st.rerun()
 
 
@@ -760,13 +713,13 @@ def run_generation_step(cfg, llm, roles):
 def validation_pipeline(cfg, sample):
     with st.container(border=True):
         st.subheader("Validation pipeline")
-        st.caption("Compares the generated roles with real roles and scores their closeness in meaning.")
+        st.caption("Compares the generated permissions with the real permissions of the same roles and scores "
+                   "their closeness in meaning.")
 
         inputs, roles_col, run_col = st.columns(3, gap="medium")
         with inputs:
             gt_file = input_file("Ground truth (CSV)", "gt", DEFAULTS.GROUND_TRUTH_FILE, ("csv",),
-                                 "Role and permission-description columns. Role names must match the generated "
-                                 "roles.", sample)
+                                 FILE_FORMATS["gt"]["help"], sample)
             format_example("gt")
         gen = st.session_state.get("generated")
         uploaded_map = None
@@ -778,7 +731,7 @@ def validation_pipeline(cfg, sample):
                 source = "upload"
             if source == "upload":
                 up = st.file_uploader("Role map (JSON)", type="json", key="map_upload",
-                                      help='{"role": ["permission", ...], ...}. Or run the generation pipeline first.')
+                                      help=FILE_FORMATS["map"]["help"] + " Or run the generation pipeline first.")
                 format_example("map", "_validation")
                 uploaded_map = save_upload(up, "role_map.json") if up else None
             else:
@@ -834,9 +787,10 @@ def run_validation_step(cfg, gt_file, uploaded_map, with_report):
 
 def assignment_pipeline(cfg, llm, sample):
     with st.container(border=True):
-        st.subheader("User assignment pipeline")
-        st.caption("Gives users roles from the role map (UA) and builds the permissions each user holds (UPA). "
-                   "The result is compared with the Azure user-role assignment data.")
+        st.subheader("Synthetic users (optional)")
+        st.caption("Gives made-up users roles from the role map (UA) and builds the permissions each user holds "
+                   "(UPA), e.g. as input for role mining. The result can be compared with the Azure user-role "
+                   "assignment data.")
 
         roles_col, method_col, run_col = st.columns(3, gap="medium")
         gen = st.session_state.get("generated")
@@ -850,7 +804,7 @@ def assignment_pipeline(cfg, llm, sample):
                 source = "upload"
             if source == "upload":
                 up = st.file_uploader("Role map (JSON)", type="json", key="ua_map_upload",
-                                      help='{"role": ["permission", ...], ...}. Or run the generation pipeline first.')
+                                      help=FILE_FORMATS["map"]["help"] + " Or run the generation pipeline first.")
                 format_example("map", "_ua")
                 uploaded_map = save_upload(up, "ua_role_map.json") if up else None
             else:
@@ -884,9 +838,7 @@ def assignment_pipeline(cfg, llm, sample):
             compare = st.checkbox("Compare with user-role assignments", sample, key=f"ua_compare_{sample}",
                                   help="For Azure: the Azure user-role assignment data.")
             ref_file = input_file("User-role assignments (CSV)", "ua_ref", DEFAULTS.UA_REFERENCE_FILE, ("csv",),
-                                  "One row per user with the roles comma-separated (user, roles), one row per "
-                                  "user-role pair, or a 0/1 matrix. Role names must match the role map.",
-                                  sample) if compare else None
+                                  FILE_FORMATS["ua_ref"]["help"], sample) if compare else None
             problems = []
             if not (uploaded_map or source == "session"):
                 problems.append("a role map (run the generation pipeline or upload one)")
@@ -939,8 +891,7 @@ def run_assignment_step(cfg, llm, role_map, uploaded_map, reference_file):
     if bar:
         bar.empty()
     st.session_state["assigned"] = {"cfg": run_cfg, "result": result, "role_map": role_map}
-    st.session_state["toast"] = (f"Assigned roles to {result['stats']['users']} users. "
-                                 "See the User assignments tab below.")
+    st.session_state["toast"] = f"Assigned roles to {result['stats']['users']} users. See the results below."
     st.rerun()
 
 
@@ -951,11 +902,12 @@ def run_assignment_step(cfg, llm, role_map, uploaded_map, reference_file):
 def tab_generated():
     gen = st.session_state.get("generated")
     if not gen:
-        st.info("Run the generation pipeline to see the roles here.")
+        st.info("Run the generation pipeline to see the permissions of your roles here.")
         return
     cfg, llm_map = gen["cfg"], gen["llm"]
     descriptions = gen.get("roles", {})
-    st.caption(":material/info: Suggestions from a language model. Review every role before you use it.")
+    st.caption(":material/info: Suggestions from a language model. Review the permissions of every role "
+               "before you use them.")
 
     nav, body = st.columns([1, 3], gap="large")
     with nav:
@@ -1068,7 +1020,7 @@ def tab_validated():
 def tab_assigned():
     state = st.session_state.get("assigned")
     if not state:
-        st.info("Run the user assignment pipeline to see the users here.")
+        st.info("Run the assignment to see the users here.")
         return
     cfg, result, role_map = state["cfg"], state["result"], state["role_map"]
     assignments, stats = result["assignments"], result["stats"]
@@ -1229,7 +1181,7 @@ def method_overview():
         st.markdown(METRICS_HELP)
     left, right = st.columns(2, gap="large")
     with left:
-        st.markdown("#### User assignment pipeline (UA: users → roles)")
+        st.markdown("#### Optional: synthetic users (UA: users → roles)")
         st.markdown(ASSIGNMENT_STEPS)
         st.markdown("**Methods**")
         st.markdown("\n".join(f"- **{UA_METHOD_LABELS[k]}**: {UA_METHOD_HELP[k]}" for k in UA_METHODS))
@@ -1247,10 +1199,9 @@ def method_overview():
 # =============================================================================
 
 head, toggle = st.columns([4, 1], vertical_alignment="bottom")
-head.title("RBAC generator: PA and UA")
-head.caption("Generation pipeline: writes the permissions of roles from their descriptions with a language model, "
-             "for any platform. Validation pipeline: compares them with real roles. User assignment pipeline: "
-             "assigns the roles to synthetic users.")
+head.title("RBAC Role Permission Generator")
+head.caption("You give the roles, each with a name and a description. A language model writes the permissions of "
+             "each role, for any platform, and they are compared with the real permissions.")
 head.caption(f":material/info: {DISCLAIMER_SHORT} See the disclaimer at the bottom of the page.")
 sample_data = toggle.toggle("Use the sample data", False, key="sample",
                             help="Azure roles and permissions and the Microsoft Graph permissions reference, "
@@ -1262,17 +1213,22 @@ if "toast" in st.session_state:
 
 generation_pipeline(config, llm_settings, sample_data)
 validation_pipeline(config, sample_data)
-assignment_pipeline(config, llm_settings, sample_data)
 
-t1, t2, t3, t4 = st.tabs(["Generated roles", "Validation results", "User assignments", "Knowledge base"])
+t1, t2, t3 = st.tabs(["Generated permissions", "Validation results", "Knowledge base"])
 with t1:
     tab_generated()
 with t2:
     tab_validated()
 with t3:
-    tab_assigned()
-with t4:
     tab_knowledge_base(config)
+
+# Optional add-on, off by default: synthetic users for the roles (UA), e.g. for role mining.
+st.divider()
+if st.toggle("Optional: assign the roles to synthetic users", False, key="show_ua",
+             help="Not needed for generating or validating permissions. Gives made-up users the roles (UA), "
+                  "so that a role miner has user data to run on."):
+    assignment_pipeline(config, llm_settings, sample_data)
+    tab_assigned()
 
 st.divider()
 method_overview()

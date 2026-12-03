@@ -7,7 +7,7 @@ repository-code: "https://github.com/balajipranav999/semrbac"
 abstract: >-
   SemRBAC is a resource for semantically-aware role-based access control.
   It releases an Azure RBAC dataset with permission descriptions, a semantic
-  role miner, and an LLM-based role generator with validation.
+  role miner, and an LLM-based RBAC Role Permission Generator with validation.
 keywords:
   - RBAC
   - role mining

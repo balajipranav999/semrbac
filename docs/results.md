@@ -2,14 +2,14 @@
 
 All numbers come from the code in this repository, run on the Azure data on one CPU-only machine with `llama3.1:8b` (Ollama, seed 42). The generated files are in [data/synthetic/](../data/synthetic/DATASHEET.md), so every number can be checked without running a model.
 
-## RBAC generator
+## RBAC Role Permission Generator
 
-Two generators of synthetic RBAC data:
+Synthetic RBAC data from role descriptions:
 
-- the **PA generator** (role-permission assignment): a language model writes the permissions of each role from its description;
-- the **UA generator** (user-role assignment): synthetic users are given the roles, and their permissions follow (UPA = UA x PA).
+- the **RBAC Role Permission Generator** (role-permission assignment): a language model writes the permissions of each role from its description;
+- optional add-on, the **UA generator** (user-role assignment): synthetic users are given the roles, and their permissions follow (UPA = UA x PA).
 
-### PA generator (role-permission): every scenario on all 115 roles
+### RBAC Role Permission Generator (role-permission): every scenario on all 115 roles
 
 A PA scenario is one prompting strategy x one count rule: 20 scenarios, each run on all 115 Azure roles and compared with their real permissions. Files: [data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/](../data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/README.md).
 
@@ -49,7 +49,7 @@ Real roles: 13.9 permissions on average (up to 213).
 - **Precision without the ground truth.** 48 of the 115 roles have fewer than 5 real permissions but get at least 5 in `range`, so their precision is 26-28% (rag-few-shot, rag-few-shot-similar). On the 67 roles with 5 or more real permissions, precision is 86-87%.
 - **The hardest roles.** With the best setting (rag-few-shot-similar + range), 27 of the 115 roles have alignment below 0.5; the weakest are small or support roles (e.g. B2C IEF Policy Administrator, Directory Synchronization Accounts, SharePoint Administrator). Many real roles also hold generic permissions that their description does not suggest (read the Microsoft 365 admin center, manage service requests, read and configure service health).
 
-### UA generator (user-role): scenarios
+### Optional UA generator (user-role): scenarios
 
 A UA scenario is one role map x one UA method. [run_ua_scenarios.py](../semrbac/generator/run_ua_scenarios.py) runs them on any PA run folder (see Reproducing).
 
@@ -109,7 +109,7 @@ Cohesion is measured with the embedding of the same row, so compare it only with
 ## Reproducing
 
 ```bash
-# PA generator: every PA scenario on all 115 roles (about 18 hours on CPU; resumes if interrupted)
+# RBAC Role Permission Generator: every PA scenario on all 115 roles (about 18 hours on CPU; resumes if interrupted)
 python semrbac/generator/run_scenarios.py --out outputs/generator/scenarios
 # one PA scenario only (about 1 hour)
 python semrbac/generator/run_scenarios.py --only rag-few-shot-similar__range --out outputs/generator/scenarios

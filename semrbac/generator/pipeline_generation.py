@@ -1,6 +1,6 @@
 """
 ================================================================================
-pipeline_generation.py  -  PA generator: role-permission assignment (reads no ground truth)
+pipeline_generation.py  -  RBAC Role Permission Generator: role-permission assignment (reads no ground truth)
 
 GenerationPipeline, for the roles in ROLES_FILE:
   1. Draft        the language model writes permissions for every role

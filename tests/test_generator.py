@@ -1,4 +1,4 @@
-"""Role generator: knowledge-base extraction, prompts, and the separation of
+"""RBAC Role Permission Generator: knowledge-base extraction, prompts, and the separation of
 generation (no ground truth) from validation. Uses a fake language model and a
 word-hashing embedder, so no model is downloaded and no LLM is called."""
 

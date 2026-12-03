@@ -1,16 +1,17 @@
-# RBAC generator (PA and UA): step-by-step guide to the web UI
+# RBAC Role Permission Generator: step-by-step guide to the web UI
 
-This guide walks a new user through every screen of the web UI, from starting the app to reading the validation results and giving the roles to users.
+This guide walks a new user through every screen of the web UI, from starting the app to reading the validation results.
 
-The UI does three things, one after the other:
+The UI does two things, one after the other:
 
-1. **Generation pipeline** (PA, role-permission assignment). You give it a list of roles with a short description each. A language model writes the permissions each role needs.
-2. **Validation pipeline.** You give it the real permissions of the same roles. It scores the closeness in meaning of the generated roles.
-3. **User assignment pipeline** (UA, user-role assignment). It gives synthetic users the roles and lists the permissions each user holds. The result is compared with the Azure user-role assignment data.
+1. **Generation pipeline** (PA, role-permission assignment). You give it a list of roles with a short description each. A language model writes the permissions each role needs. The roles are yours; only their permissions are generated.
+2. **Validation pipeline.** You give it the real permissions of the same roles. It scores the closeness in meaning of the generated permissions.
+
+An **optional add-on** at the end of the page, off by default, gives synthetic users the roles (UA, user-role assignment), for example as input for role mining (Steps 12-13).
 
 > The bundled sample data (Azure roles) lets you try every step without preparing files. Your results depend on the model and the settings you choose.
 
-**Video walkthrough** (5 min, no sound): [videos/generator_walkthrough.mp4](videos/generator_walkthrough.mp4). It goes through every sidebar setting, the example files, the sample data, typed and ground-truth permission counts, the prompt preview, a 10-role generation with Ollama (llama3.1:8b, sped up), the generated roles, the validation results and the user assignments.
+**Video walkthrough** (5 min, no sound): [videos/generator_walkthrough.mp4](videos/generator_walkthrough.mp4). It goes through every sidebar setting, the example files, the sample data, typed and ground-truth permission counts, the prompt preview, a generation of all 115 roles with Ollama (llama3.1:8b; the wait of about two hours on a laptop CPU is sped up), the generated permissions, the validation results and the optional synthetic users.
 
 **Contents**
 
@@ -23,11 +24,11 @@ The UI does three things, one after the other:
 - [Step 6. Check the prompt before you run](#step-6-check-the-prompt-before-you-run)
 - [Step 7. Optional: a number of permissions for each role](#step-7-optional-a-number-of-permissions-for-each-role)
 - [Step 8. Run the generation](#step-8-run-the-generation)
-- [Step 9. Review the generated roles](#step-9-review-the-generated-roles)
+- [Step 9. Review the generated permissions](#step-9-review-the-generated-permissions)
 - [Step 10. Validate against real roles](#step-10-validate-against-real-roles)
 - [Step 11. Read the validation results](#step-11-read-the-validation-results)
-- [Step 12. Give the roles to users (user assignment pipeline)](#step-12-give-the-roles-to-users-user-assignment-pipeline)
-- [Step 13. Read the user assignments](#step-13-read-the-user-assignments)
+- [Step 12. Optional: give the roles to synthetic users](#step-12-optional-give-the-roles-to-synthetic-users)
+- [Step 13. Optional: read the user assignments](#step-13-optional-read-the-user-assignments)
 - [Step 14. Explore the knowledge base](#step-14-explore-the-knowledge-base)
 - [Step 15. Method overview and disclaimer](#step-15-method-overview-and-disclaimer)
 - [Troubleshooting](#troubleshooting)
@@ -59,7 +60,7 @@ The UI does three things, one after the other:
 
 ## Step 1. The page at a glance
 
-![The start page of the RBAC generator](images/ui_page.png)
+![The start page of the RBAC Role Permission Generator](images/ui_page.png)
 
 | # | Part | Purpose |
 |---|---|---|
@@ -67,11 +68,11 @@ The UI does three things, one after the other:
 | 2 | **Use the sample data** switch | Off: you upload your own files. On: the bundled Azure files are used, so you can try the app without preparing anything. |
 | 3 | **Short disclaimer** | The generated permissions are suggestions. The full disclaimer is at the bottom of the page. |
 | 4 | **Generation pipeline** | Upload role descriptions and write their permissions with the language model. |
-| 5 | **Validation pipeline** | Compare the generated roles with real roles. |
-| 6 | **User assignment pipeline** | Give synthetic users the roles and compare with the Azure user-role assignment data. |
-| 7 | **Result tabs** | *Generated roles*, *Validation results*, *User assignments* and *Knowledge base*. They fill in after you run the steps. |
+| 5 | **Validation pipeline** | Compare the generated permissions with the real permissions of the roles. |
+| 6 | **Result tabs** | *Generated permissions*, *Validation results* and *Knowledge base*. They fill in after you run the steps. |
+| 7 | **Optional: assign the roles to synthetic users** switch | Off by default. Shows the synthetic-users step and its results (Steps 12-13). |
 
-Work from top to bottom: **settings → generation pipeline → validation pipeline → user assignment pipeline → results**.
+Work from top to bottom: **settings → generation pipeline → validation pipeline → results**.
 
 ---
 
@@ -81,7 +82,7 @@ Work from top to bottom: **settings → generation pipeline → validation pipel
 2. **Model name.** The default is filled in for each provider (for Ollama `llama3.1:8b`). For Ollama, the model must already be pulled (`ollama pull <name>`).
 3. **Platform (optional).** For example `AWS IAM` or `Google Cloud IAM`. It is named in the prompt. Leave it empty for a platform-neutral prompt.
 
-If Ollama is not running, a yellow box in the sidebar says so, and the **Run generation** button stays disabled. Start `ollama serve` and refresh the page, or switch to OpenAI or Gemini.
+If Ollama is not running, a yellow box in the sidebar says so, and the **Generate permissions** button stays disabled. Start `ollama serve` and refresh the page, or switch to OpenAI or Gemini.
 
 **Using OpenAI or Gemini:**
 
@@ -114,7 +115,7 @@ If Ollama is not running, a yellow box in the sidebar says so, and the **Run gen
 
 ## Step 4. Upload your files
 
-With **Use the sample data** off, the generation pipeline asks for your files. Under every upload field, the **Example file** button explains what the file contains and its columns, shows a small example from the Azure sample data, and lets you download it as a template.
+With **Use the sample data** off, the generation pipeline asks for your files. Hover over the **?** of an upload field to see what the file contains and its columns. The **Example file** button under it shows a small example file from the Azure sample data, exactly as it is, and lets you download it as a template.
 
 ![The upload fields of the generation pipeline](images/ui_upload_fields.png)
 
@@ -146,7 +147,7 @@ With **Use the sample data** off, the generation pipeline asks for your files. U
 
 4. **Missing inputs.** This line lists the files you still need to upload. Fields that the chosen strategy does not need are greyed out.
 
-5. **Run generation** becomes clickable once everything needed is there.
+5. **Generate permissions** becomes clickable once everything needed is there.
 
 Column names are matched without regard to upper or lower case (`role`, `role name`, `description`, `permission description`, ...).
 
@@ -156,15 +157,14 @@ Column names are matched without regard to upper or lower case (`role`, `role na
 
 Switch **Use the sample data** on to fill everything in with the bundled Azure files:
 
-![The generation pipeline with the sample data, 3 roles](images/ui_sample_data.png)
+![The generation pipeline with the sample data](images/ui_sample_data.png)
 
 1. **Sample data on.** The switch at the top right.
 2. **Files filled in.** The fields now show the bundled files, marked *(sample)*.
-3. **Number of roles to generate.** Generate only the first *N* roles of the file. Start small (5–10) for a quick first run.
-4. **Roles to generate.** The roles that will be generated, with their descriptions and the number of permissions that will be asked for.
-5. **Settings summary.** Strategy, provider, model and count rule at a glance.
-6. **Preview prompt.** See the exact model input (Step 6).
-7. **Run generation.** Start (Step 8).
+3. **Your roles.** Every role of the file, with its description and the number of permissions that will be asked for.
+4. **Settings summary.** Strategy, provider, model and count rule at a glance.
+5. **Preview prompt.** See the exact model input (Step 6).
+6. **Generate permissions.** Start (Step 8).
 
 ---
 
@@ -207,24 +207,24 @@ The prompt of each role then says *Write exactly N permissions*. Check it with *
 
 ## Step 8. Run the generation
 
-Click **Run generation**. A progress bar shows which role is being written (*Role 3 of 10: ...*). With a local model this takes a few seconds to a minute per role; the first run also prepares the knowledge base.
+Click **Generate permissions**. A progress bar shows which role is being written (*Role 3 of 115: ...*). With a local model this takes a few seconds to a minute per role; the first run also prepares the knowledge base.
 
 ![The generation pipeline after a run](images/ui_generation_done.png)
 
-1. **Run generation**: click it again at any time to start over with the current settings.
-2. **Roles generated.**
+1. **Generate permissions**: click it again at any time to start over with the current settings.
+2. **Roles with permissions**: the roles that got permissions.
 3. **Average per role**: the average number of permissions per role.
 4. **Distinct permissions**: permissions that mean the same thing are given the same wording in every role, so this counts each permission once.
 
 ---
 
-## Step 9. Review the generated roles
+## Step 9. Review the generated permissions
 
-Open the **Generated roles** tab below the three steps.
+Open the **Generated permissions** tab below the two steps.
 
-![The Generated roles tab](images/ui_generated_roles.png)
+![The Generated permissions tab](images/ui_generated_roles.png)
 
-1. **Tab**: *Generated roles*.
+1. **Tab**: *Generated permissions*.
 2. **Find a role**: type part of a role name.
 3. **Pick a role** from the list.
 4. **Model's permissions**: the permissions the language model wrote for the role, with the model and strategy used.
@@ -257,7 +257,7 @@ You need the real permissions of (some of) the same roles.
    Helpdesk Administrator,microsoft.directory/users/password/update,Reset passwords of non-administrators
    ```
 
-   Role names must match the generated roles exactly. Only roles in both files are compared.
+   Role names must match the roles file exactly. Only roles in both files are compared.
 2. **Roles to validate.** *From the generation pipeline* (the roles you just generated) or *Upload a role map* (a JSON file `{"role": ["permission", ...]}` from an earlier run or any other source; see its **Example file**).
 3. **PDF report**: also write a detailed PDF report (slower).
 4. **Run validation.**
@@ -290,9 +290,9 @@ Reading tip: a high alignment with a low recall usually means the model wrote fe
 
 ---
 
-## Step 12. Give the roles to users (user assignment pipeline)
+## Step 12. Optional: give the roles to synthetic users
 
-The **User assignment pipeline** box makes synthetic users and gives them the roles (UA), then lists the permissions each user holds (UPA = UA × PA). The result is compared with the Azure user-role assignment data.
+Not needed for generating or validating roles. Switch on **Optional: assign the roles to synthetic users** near the bottom of the page. The **Synthetic users (optional)** box makes synthetic users and gives them the roles (UA), then lists the permissions each user holds (UPA = UA × PA), for example as input for role mining. The result can be compared with the Azure user-role assignment data.
 
 1. **Roles to assign.** *From the generation pipeline* (the roles you just generated) or *Upload a role map* (JSON `{"role": ["permission", ...]}`; see its **Example file**).
 2. **Users.** The number of synthetic users (`User_1`, `User_2`, ...). Default 671, as many as the Azure users who hold a role.
@@ -316,11 +316,11 @@ When it finishes, the main numbers appear in the box:
 
 ---
 
-## Step 13. Read the user assignments
+## Step 13. Optional: read the user assignments
 
-Open the **User assignments** tab.
+The results appear below the box.
 
-1. **Tab**: *User assignments*.
+1. **Synthetic users**: a note that the users are made up.
 2. **Summary line**: users, roles, method, roles per user and the number of role groups.
 3. **Find a user or role**: type part of a user or role name.
 4. **Pick a user** from the list.
@@ -366,7 +366,7 @@ Scroll to the bottom of the page.
 
 1. **Generation pipeline**: the path from the role descriptions to the permissions, the strategies and the count options.
 2. **Validation pipeline**: the pairing and scoring of generated and real permissions, and the meaning of each number.
-3. **User assignment pipeline**: the role groups, the assignment methods and the comparison numbers.
+3. **Optional: synthetic users**: the role groups, the assignment methods and the comparison numbers.
 4. **Disclaimer**: please read it before you share or use any result. In short: this is a research prototype, the permissions are suggestions that a person who knows the platform must review, a high score is not an approval, and with OpenAI or Gemini your role descriptions are sent to that provider.
 
 ---
@@ -375,14 +375,14 @@ Scroll to the bottom of the page.
 
 | Symptom | Fix |
 |---|---|
-| *Ollama is not running* in the sidebar; Run generation is disabled | Start `ollama serve`, refresh the page. Or choose OpenAI or Gemini. |
+| *Ollama is not running* in the sidebar; Generate permissions is disabled | Start `ollama serve`, refresh the page. Or choose OpenAI or Gemini. |
 | *Upload role descriptions, ...* under the generation pipeline | Upload the files listed; the chosen strategy needs them. Or switch the strategy (Step 3). |
 | *Enter your OpenAI API key in the sidebar* | Paste the key (Step 2). |
 | *The model returned nothing*, or *Error from ollama: model ... not found* in the progress box | For Ollama run `ollama pull <model name>` (check with `ollama list`); for OpenAI and Gemini check the model name, the API key and its quota. |
 | *No role name appears in both files* after validation | Role names must be written the same way in the roles file and the ground truth. |
 | *None of these roles appears in that file* (Per role mode) | The role names in the ground truth or roles file do not match. |
 | The page shows an error after the code was updated | Stop the app (Ctrl+C in its terminal) and start it again. |
-| Generation is slow | Generate fewer roles first (Step 5, *Number of roles to generate*), or use a smaller or a cloud model. |
+| Generation is slow | Each role takes one call to the model (about 30 s to a minute per role with llama3.1:8b on a laptop CPU, one to two hours for the 115 sample roles; a role with a long answer can take much longer). For a test, upload a roles file with fewer roles, or use a smaller or a cloud model. |
 
 Every run is saved in `outputs/generator/app/<session>/`, one folder per browser session. Folders older than a day are removed.
 
@@ -394,7 +394,7 @@ Every run is saved in `outputs/generator/app/<session>/`, one folder per browser
 2. Choose the **strategy** and the **number of permissions** (Step 3).
 3. Upload the **files** the strategy needs, or switch on the **sample data** (Steps 4–5).
 4. Optionally check the **prompt** (Step 6) and set **per-role numbers** (Step 7).
-5. **Run generation** and **review** every role (Steps 8–9).
+5. **Generate permissions** and **review** them for every role (Steps 8–9).
 6. Upload the **real roles** and **run validation** (Steps 10–11).
-7. Give the roles to **users** and read the **user assignments** (Steps 12–13).
-8. **Download** the role map, the settings used and the user assignments.
+7. Optionally, give the roles to **synthetic users** and read the **user assignments** (Steps 12–13).
+8. **Download** the role map and the settings used.

@@ -13,6 +13,18 @@ first experiments to the current release.
   example of its format.
 - **Docs**: a 5-minute walkthrough video of the generator web UI
   (`docs/videos/generator_walkthrough.mp4`), linked from the UI guide.
+- **Name**: the generator is called *RBAC Role Permission Generator* everywhere in
+  the repository (READMEs, docs, datasheet, citation, package metadata); the UA
+  generator (synthetic users) is described as an optional add-on, not in titles.
+- **Generator web UI**: renamed *RBAC Role Permission Generator*, since the roles are
+  given and only their permissions are generated (tab *Generated permissions*,
+  button *Generate permissions*). Synthetic users (UA)
+  are an optional add-on at the end of the page, off by default. The permissions
+  of every role of the roles file are generated (`NUM_ROLES` now defaults to 0 = all); the
+  number-of-roles slider is gone.
+  *Example file* shows the example file exactly as it is, with a download; the
+  columns are explained in the help of each upload field. The role-descriptions
+  example has only `role,description`.
 
 ## [1.0.0] - 2026-11-30
 

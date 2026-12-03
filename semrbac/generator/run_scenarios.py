@@ -1,6 +1,6 @@
 """
 ================================================================================
-run_scenarios.py  -  every PA generator scenario (role-permission), generated
+run_scenarios.py  -  every RBAC Role Permission Generator scenario (role-permission), generated
 and validated with the same code as main.py and the web UI.
 
     python semrbac/generator/run_scenarios.py                     # all 115 roles

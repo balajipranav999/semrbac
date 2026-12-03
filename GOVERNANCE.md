@@ -37,6 +37,6 @@ team member.
 | App | Link |
 |---|---|
 | RBAC-NLP | <https://rbac-nlp.streamlit.app/> |
-| RBAC generator (PA and UA) | <https://rbacgenerator.streamlit.app/> |
+| RBAC Role Permission Generator | <https://rbacgenerator.streamlit.app/> |
 
 The local demo (`demo/app.py`) works without these apps.

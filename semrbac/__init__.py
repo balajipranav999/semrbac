@@ -7,7 +7,7 @@ SemRBAC: semantically-aware role mining, role annotation and role generation.
     semrbac.evaluate    coverage, Jaccard and cohesion for any set of roles
 
     Role generation (generator side):
-    semrbac/generator/  the LLM role generator scripts (run as scripts, not imported)
+    semrbac/generator/  the RBAC Role Permission Generator scripts (run as scripts, not imported)
 
     Other:
     semrbac.baselines   LLM and LLM-with-UPA baselines

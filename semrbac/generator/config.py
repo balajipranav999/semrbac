@@ -1,7 +1,7 @@
 """
 ================================================================================
-config.py  -  every setting of the PA generator (role-permission) and the UA
-              generator (user-role), with its default
+config.py  -  every setting of the RBAC Role Permission Generator (role-permission) and its
+              optional UA generator (synthetic users), with its default
 
 The defaults run on the released Azure data. To use another platform, point
 the *_FILE settings at your own CSVs (PLATFORM_NAME optionally names the
@@ -9,7 +9,7 @@ platform in the prompt). The web UI and
 test.py change these settings at run time; main.py uses them as they are.
 
 Generation and validation are separate:
-  generation  (PA generator) reads ROLES_FILE and, if the strategy needs them,
+  generation  (RBAC Role Permission Generator) reads ROLES_FILE and, if the strategy needs them,
               EXAMPLES_FILE and the knowledge base. It never reads the real
               permissions and never reads GROUND_TRUTH_FILE. Only
               PERMISSION_COUNT_MODE "per-role" with PERMISSION_COUNT_SOURCE
@@ -80,7 +80,7 @@ class Config:
         # --- Roles to generate ---
         self.PLATFORM_NAME = ""                             # optional, e.g. "AWS IAM"; named in the prompt
         self.ROLES_FILE = os.path.join(DATA_DIR, "Azure_Roles_Description.csv")  # role name, description[, count]
-        self.NUM_ROLES = 10                                 # first N roles of ROLES_FILE; 0 = all
+        self.NUM_ROLES = 0                                  # 0 = all roles of ROLES_FILE (the web UI always uses 0)
 
         # --- Generation method ---
         self.GENERATION_STRATEGY = "rag-few-shot"          # one of STRATEGIES

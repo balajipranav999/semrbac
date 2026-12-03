@@ -29,12 +29,12 @@ embeddings = [
     "torch==2.14.0",
     "gensim==4.4.0",
 ]
-# LLM back-ends (Ollama, OpenAI) for the role generator.
+# LLM back-ends (Ollama, OpenAI) for the RBAC Role Permission Generator.
 llm = [
     "ollama==0.6.3",
     "openai==3.52.0",
 ]
-# Role generator: Streamlit app, RAG, PDF reports, Gemini backend.
+# RBAC Role Permission Generator: Streamlit app, RAG, PDF reports, Gemini backend.
 generator = [
     "semrbac[embeddings,llm]",
     "google-genai==3.4.0",

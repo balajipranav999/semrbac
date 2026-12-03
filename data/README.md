@@ -6,7 +6,7 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 |---|---|---|
 | [azure/](azure/) | Microsoft Entra (Azure AD) built-in roles: 115 roles, 571 permissions with descriptions, and which of 673 users hold which roles | [azure/DATASHEET.md](azure/DATASHEET.md) |
 | [aws/](aws/) | 20 AWS managed policies (used as roles), 2,506 IAM actions with descriptions. No user data. | [aws/DATASHEET.md](aws/DATASHEET.md) |
-| [synthetic/](synthetic/) | Saved LLM outputs (`llama3.1:8b`) behind the reported numbers: the PA generator on all 115 Azure roles in every scenario, and the two LLM baselines of the miner, with every prompt and answer | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
+| [synthetic/](synthetic/) | Saved LLM outputs (`llama3.1:8b`) behind the reported numbers: the RBAC Role Permission Generator on all 115 Azure roles in every scenario, and the two LLM baselines of the miner, with every prompt and answer | [synthetic/DATASHEET.md](synthetic/DATASHEET.md) |
 
 ## The files
 
@@ -38,7 +38,7 @@ Used by: the annotator (run `aws`). The miner needs user data, so it runs on Azu
 
 ### synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/
 
-All 115 Azure roles. **PA generator** (role-permission): every prompting strategy under the `fixed`, `range` and `per-role-gt` count rules, 20 scenarios, one sub-folder each (`<strategy>__<count rule>`). Each is a role map the **UA generator** (user-role) can give to synthetic users (`run_ua_scenarios.py`). These are the PA generator numbers in [docs/results.md](../docs/results.md); the run card lists every setting. Each scenario sub-folder has:
+All 115 Azure roles. **RBAC Role Permission Generator** (role-permission): every prompting strategy under the `fixed`, `range` and `per-role-gt` count rules, 20 scenarios, one sub-folder each (`<strategy>__<count rule>`). Each is a role map the **UA generator** (user-role) can give to synthetic users (`run_ua_scenarios.py`). These are the RBAC Role Permission Generator numbers in [docs/results.md](../docs/results.md); the run card lists every setting. Each scenario sub-folder has:
 
 | File | Contents |
 |---|---|

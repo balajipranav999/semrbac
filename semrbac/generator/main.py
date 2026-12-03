@@ -1,10 +1,10 @@
 """
 ================================================================================
-main.py  -  command line for the PA generator (role-permission) and the UA
-            generator (user-role)
+main.py  -  command line for the RBAC Role Permission Generator (role-permission) and its
+            optional UA generator (synthetic users)
 
-    python semrbac/generator/main.py              PA generator, PA validation, then UA generator
-    python semrbac/generator/main.py generate     PA generator only (reads no real permissions)
+    python semrbac/generator/main.py              RBAC Role Permission Generator, PA validation, then UA generator
+    python semrbac/generator/main.py generate     RBAC Role Permission Generator only (reads no real permissions)
     python semrbac/generator/main.py validate     PA validation of the saved role maps
     python semrbac/generator/main.py validate --generated my_roles.json
     python semrbac/generator/main.py assign       UA generator: give synthetic users the generated roles (UA, UPA)
@@ -64,7 +64,7 @@ def permission_counts(cfg, log=print):
 
 
 def run_generation(cfg, sbert_model, roles=None, log=print, progress=None, api_key=None):
-    """PA generator (role-permission). api_key overrides the provider's environment variable.
+    """RBAC Role Permission Generator (role-permission). api_key overrides the provider's environment variable.
     -> {role: [permissions]}."""
     from llm_generator import LLMGenerator
     from pipeline_generation import GenerationPipeline
@@ -144,7 +144,7 @@ def print_assignment(result):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="RBAC generator: PA and UA")
+    parser = argparse.ArgumentParser(description="RBAC Role Permission Generator (PA), with optional synthetic users (UA)")
     parser.add_argument("step", nargs="?", default="all", choices=["all", "generate", "validate", "assign", "build-kb"])
     parser.add_argument("--generated", help="validate / assign this role map (JSON {role: [permissions]}) instead")
     parser.add_argument("--users", type=int, help=f"assign: number of users (default {config.NUM_USERS})")
