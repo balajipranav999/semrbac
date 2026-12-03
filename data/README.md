@@ -16,6 +16,7 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 |---|---|---|
 | `Azure_Permission_Assignment.csv` | one permission in one role | `role`, `permission(action)`, `description`. The ground truth |
 | `Azure_Example_Roles.csv` | one permission in one example role | Same rows as `Azure_Permission_Assignment.csv`; the generator's few-shot examples, a separate file so they can be replaced without touching the ground truth |
+| `Azure_Role_Permission_Counts.csv` | one role | `role`, `count`: the number of rows of each role in `Azure_Permission_Assignment.csv`, without the permissions. The generator's per-role counts |
 | `Azure_Roles_Description.csv` | one role | `Role`, `Description` (the empty trailing columns are in the source) |
 | `Azure_User_Assignment.csv` | one user | `UserPrincipalName` (an anonymous number), `DirectoryRoles` (comma-separated roles) |
 | `knowledge_base/entra_resource_actions.csv` | one Entra action | `action`, `description`, `namespace`, `privileged`; read from the Graph API, no role column. Source of the generator's default knowledge base |

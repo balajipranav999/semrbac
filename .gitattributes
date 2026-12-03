@@ -10,6 +10,7 @@
 *.npy binary
 *.png binary
 *.jpg binary
+*.mp4 binary
 
 # Released data and results are stored byte-for-byte so SHA256SUMS match on every OS
 data/** -text

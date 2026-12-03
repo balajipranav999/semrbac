@@ -4,6 +4,16 @@ SemRBAC has been developed over roughly a year of work on semantically-aware
 role-based access control. This file summarises the growth of the project, from the
 first experiments to the current release.
 
+## [Unreleased]
+
+- **Generator**: per-role counts "from the ground truth" are read from a
+  separate counts file (`COUNTS_FILE`, `role,count`;
+  `data/azure/Azure_Role_Permission_Counts.csv`), so generation never opens
+  the ground-truth permissions. The web UI asks for this file and shows an
+  example of its format.
+- **Docs**: a 5-minute walkthrough video of the generator web UI
+  (`docs/videos/generator_walkthrough.mp4`), linked from the UI guide.
+
 ## [1.0.0] - 2026-11-30
 
 First tagged release (`v1.0.0`), published at

@@ -10,6 +10,8 @@ The UI does three things, one after the other:
 
 > The bundled sample data (Azure roles) lets you try every step without preparing files. Your results depend on the model and the settings you choose.
 
+**Video walkthrough** (5 min, no sound): [videos/generator_walkthrough.mp4](videos/generator_walkthrough.mp4). It goes through every sidebar setting, the example files, the sample data, typed and ground-truth permission counts, the prompt preview, a 10-role generation with Ollama (llama3.1:8b, sped up), the generated roles, the validation results and the user assignments.
+
 **Contents**
 
 - [Step 0. Start the app](#step-0-start-the-app)
@@ -192,9 +194,9 @@ Use this if you know the number of permissions each role should have.
 
 1. **Source of the numbers:**
    - *From my roles file*: the `count` column of your roles CSV (appears only if the file has one).
-   - *From the ground truth*: the number of real permissions of each role. Only the counts are read; the permissions themselves are never shown to the model.
-   - *Type them in*: start with an empty column.
-2. **Ground truth (counts only)**: shown for *From the ground truth*. Upload the real role-permission file (the same format as in Step 10).
+   - *From the ground-truth counts*: the number of real permissions of each role, from a counts file (`role,count`). The file holds only the numbers, no permissions.
+   - *Type them in*: start with an empty column and enter a number for each role yourself. No file is needed.
+2. **Permission counts (CSV)**: shown for *From the ground-truth counts*. Upload a file with a `role` and a `count` column; **Example file** shows the format. With the sample data on, `Azure_Role_Permission_Counts.csv` is used.
 3. **Note.** When the counts come from the ground truth, the model knows the number of real permissions of each role, as in the original study. The results are then not fully independent of the ground truth. The saved settings file records this.
 4. **Edit any number.** Double-click a cell in the *Permissions* column to change it, or clear it to let the model decide for that role.
 5. **Roles with a number.** The count of roles that have a number, and the rule for the others.

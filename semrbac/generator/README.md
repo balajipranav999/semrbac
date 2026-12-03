@@ -32,6 +32,7 @@ Results go to `outputs/generator/` (the web UI uses one folder per browser sessi
 | Example roles (`EXAMPLES_FILE`) | `few-shot`, `rag-few-shot` | CSV: role, permission description. A few roles are shown per prompt to set the style; the role being generated is never shown as its own example. |
 | Knowledge base (`KB_SOURCE_FILE`) | `rag`, `rag-few-shot` | PDF documentation or a CSV permission catalogue (name, description) |
 | Ground truth (`GROUND_TRUTH_FILE`) | validation only | CSV: role, permission description. Role names must match the roles file. |
+| Permission counts (`COUNTS_FILE`) | `per-role` mode with source `ground-truth` | CSV: role, count. Only the number of permissions of each real role; no permissions. |
 
 Column names are matched case-insensitively (`role`, `role name`, `description`, `permission description`, ...); otherwise the first column is the role and the last the description. `PLATFORM_NAME` (e.g. `AWS IAM`) optionally names the platform in the prompt; by default it is empty, so the prompt names no platform or vendor.
 
@@ -108,10 +109,10 @@ In `per-role` mode the numbers come from `PERMISSION_COUNT_SOURCE`:
 | Source | Numbers |
 |---|---|
 | `roles-file` (default) | the `count` column of the roles file |
-| `ground-truth` | the number of permissions of each role in `GROUND_TRUTH_FILE` (counts only, as in the original study) |
+| `ground-truth` | the number of permissions of each real role, from `COUNTS_FILE` (`role,count`; `data/azure/Azure_Role_Permission_Counts.csv` by default), as in the original study |
 | `manual` | `PERMISSION_COUNTS`, a `{role: count}` dict |
 
-If `PERMISSION_COUNTS` is set it is used as given; the web UI does this after you edit the numbers in its roles table. With `ground-truth` the model is told the number of real permissions of each role, so the run is not fully independent of the ground truth; `generation_settings.json` records this as `USES_GROUND_TRUTH_COUNTS`. In every other mode generation reads nothing from the ground truth.
+If `PERMISSION_COUNTS` is set it is used as given; the web UI does this after you edit the numbers in its roles table. With `ground-truth` the model is told the number of real permissions of each role, so the run is not fully independent of the ground truth; `generation_settings.json` records this as `USES_GROUND_TRUTH_COUNTS`. Generation never opens `GROUND_TRUTH_FILE`: the numbers come from the separate counts file, which holds no permissions.
 
 Longer replies are cut at the maximum (or at N).
 

@@ -18,7 +18,8 @@ sys.path.insert(0, os.path.abspath(GENERATOR_DIR))
 import knowledge_base_builder as kb  # noqa: E402
 from config import Config  # noqa: E402
 from llm_generator import LLMGenerator  # noqa: E402
-from utils_data import clean_llm_response, load_role_descriptions, load_role_permissions  # noqa: E402
+from utils_data import (clean_llm_response, ground_truth_counts, load_role_counts,  # noqa: E402
+                        load_role_descriptions, load_role_permissions)
 
 DATA = os.path.join(os.path.dirname(__file__), "..", "data", "azure")
 
@@ -288,13 +289,20 @@ def test_count_sources(tmp_path):
     roles.write_text("role,description,count\nA,Does a,3\nB,Does b,\n")
     gt = tmp_path / "gt.csv"
     gt.write_text("role,permission,description\nA,p1,x\nA,p2,y\nB,p3,z\n")
-    cfg = make_config(tmp_path, PERMISSION_COUNT_MODE="per-role", ROLES_FILE=str(roles), GROUND_TRUTH_FILE=str(gt))
+    counts = tmp_path / "counts.csv"
+    counts.write_text("role,count\nA,2\nB,1\n")
+    cfg = make_config(tmp_path, PERMISSION_COUNT_MODE="per-role", ROLES_FILE=str(roles), COUNTS_FILE=str(counts),
+                      GROUND_TRUTH_FILE=str(tmp_path / "does_not_exist.csv"))   # generation never opens it
 
     cfg.PERMISSION_COUNT_SOURCE = "roles-file"
     assert main.permission_counts(cfg, log=lambda *_: None) == {"A": 3}
     cfg.PERMISSION_COUNT_SOURCE = "ground-truth"
-    assert main.permission_counts(cfg, log=lambda *_: None) == {"A": 2, "B": 1}
+    assert main.permission_counts(cfg, log=lambda *_: None) == {"A": 2, "B": 1} == ground_truth_counts(gt)
     assert cfg.generation_settings()["USES_GROUND_TRUTH_COUNTS"]
+    assert cfg.generation_settings()["COUNTS_FILE"] == str(counts)
+    cfg.COUNTS_FILE = str(gt)                             # a permissions file has no count column
+    with pytest.raises(ValueError, match="COUNTS_FILE"):
+        main.permission_counts(cfg, log=lambda *_: None)
     cfg.PERMISSION_COUNTS = {"B": 6}                      # edited in the web UI: used as given
     assert main.permission_counts(cfg, log=lambda *_: None) == {"B": 6}
     cfg.PERMISSION_COUNT_MODE = "fixed"
@@ -306,6 +314,13 @@ def test_count_sources(tmp_path):
                       ROLES_FILE=str(no_counts))
     with pytest.raises(ValueError, match="count column"):
         main.permission_counts(cfg)
+
+
+def test_bundled_counts_file_matches_ground_truth():
+    cfg = Config()
+    counts = load_role_counts(cfg.COUNTS_FILE)
+    assert counts == ground_truth_counts(cfg.GROUND_TRUTH_FILE)
+    assert set(counts) == set(load_role_descriptions(cfg.ROLES_FILE))
 
 
 # --- generation and validation are separate ----------------------------------

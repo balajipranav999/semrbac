@@ -64,7 +64,7 @@ python -m semrbac.evaluate --roles my_roles.json
 python -m semrbac.annotate
 ```
 
-Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-step guide](docs/generator_ui_guide.md).
+Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-step guide](docs/generator_ui_guide.md) or watch the [5-minute walkthrough video](docs/videos/generator_walkthrough.mp4).
 
 ## Commands
 

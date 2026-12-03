@@ -11,10 +11,11 @@ test.py change these settings at run time; main.py uses them as they are.
 Generation and validation are separate:
   generation  (PA generator) reads ROLES_FILE and, if the strategy needs them,
               EXAMPLES_FILE and the knowledge base. It never reads the real
-              permissions. Only
+              permissions and never reads GROUND_TRUTH_FILE. Only
               PERMISSION_COUNT_MODE "per-role" with PERMISSION_COUNT_SOURCE
-              "ground-truth" reads the number of permissions of each role from
-              GROUND_TRUTH_FILE, as in the original study.
+              "ground-truth" reads COUNTS_FILE: the number of permissions of
+              each real role (role, count; no permissions), as in the
+              original study.
   validation  (PA validation) reads the generated role map and GROUND_TRUTH_FILE.
   assignment  (UA generator) gives NUM_USERS users roles from the role map (UA)
               and builds their permissions (UPA = UA x PA). The result is
@@ -51,8 +52,8 @@ COUNT_MODES = {
 }
 COUNT_SOURCES = {
     "roles-file": "A count column in ROLES_FILE (e.g. role,description,count).",
-    "ground-truth": "The number of real permissions of each role in GROUND_TRUTH_FILE (counts only), "
-                    "as in the original study.",
+    "ground-truth": "The number of real permissions of each role, from COUNTS_FILE (role, count; no "
+                    "permissions), as in the original study.",
     "manual": "PERMISSION_COUNTS, given directly (the web UI does this).",
 }
 
@@ -98,6 +99,9 @@ class Config:
         self.PERMISSION_COUNT_MAX = 20                     # "range", and the cap for "auto"
         self.PERMISSION_COUNT_SOURCE = "roles-file"        # "per-role": one of COUNT_SOURCES
         self.PERMISSION_COUNTS = None                      # "per-role": {role: count}; if set, used as is
+        # "ground-truth" source: role, count. Only the number of real permissions of each role, taken from
+        # the ground truth; the permissions themselves are not in this file.
+        self.COUNTS_FILE = os.path.join(DATA_DIR, "Azure_Role_Permission_Counts.csv")
 
         # --- Few-shot examples (optional): role, permission description ---
         # Any role-permission CSV. The role being generated is never shown as its own example.
@@ -276,6 +280,8 @@ class Config:
                 "PERMISSION_COUNT", "PERMISSION_COUNT_MIN", "PERMISSION_COUNT_MAX", "SBERT_MODEL_NAME", "DEDUPLICATION_THRESHOLD"]
         if self.PERMISSION_COUNT_MODE == "per-role":
             keys += ["PERMISSION_COUNT_SOURCE", "PERMISSION_COUNTS"]
+            if self.uses_ground_truth_counts:
+                keys.append("COUNTS_FILE")
         if self.uses_examples:
             keys += ["EXAMPLES_FILE", "FEW_SHOT_ROLES", "FEW_SHOT_PERMISSIONS", "FEW_SHOT_SELECTION"]
         if self.uses_knowledge_base:

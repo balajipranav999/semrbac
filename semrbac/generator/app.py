@@ -45,7 +45,7 @@ import knowledge_base_builder
 from config import (COUNT_MODES, FEW_SHOT_SELECTIONS, OUTPUT_DIR, PROVIDERS, STRATEGIES, UA_CLUSTER_MODES,
                     UA_METHODS, Config)
 from main import run_assignment, run_generation, run_validation
-from utils_data import (ground_truth_counts, knowledge_base_exists, load_knowledge_base, load_role_counts,
+from utils_data import (knowledge_base_exists, load_knowledge_base, load_role_counts,
                         load_role_descriptions, load_role_map, load_role_permissions, safe_filename, top_k_entries)
 
 DEFAULTS = Config()
@@ -62,7 +62,7 @@ COUNT_HELP = {"auto": "As many as the role needs, up to a maximum.",
               "fixed": "The same number for every role.",
               "range": "Between a minimum and a maximum.",
               "per-role": "Each role gets its own number. You see and edit them next to the roles."}
-COUNT_SOURCE_LABELS = {"roles-file": "From my roles file", "ground-truth": "From the ground truth",
+COUNT_SOURCE_LABELS = {"roles-file": "From my roles file", "ground-truth": "From the ground-truth counts",
                        "manual": "Type them in"}
 METHOD_LABELS = {"llm": "Language model"}
 UA_METHOD_LABELS = {"cluster": "Role groups + random draw", "llm": "Language model", "random": "Random (baseline)"}
@@ -94,7 +94,7 @@ GENERATION_STEPS = """
 4. **The model writes the permissions** of each role from its description.
 5. **One wording per permission.** Permissions that mean the same thing get the same wording in every role.
 
-The generation pipeline never sees the real permissions. Only *Per role, from the ground truth* uses their number, as the original study did. The settings file records this.
+The generation pipeline never sees the real permissions. Only *Per role, from the ground-truth counts* uses their number (a file with just a role and a count), as the original study did. The settings file records this.
 """
 
 VALIDATION_STEPS = """
@@ -222,6 +222,21 @@ FILE_FORMATS = {
                "Desktop Analytics Administrator,microsoft.office365.desktopAnalytics/allEntities/allTasks,"
                "Manage all aspects of Desktop Analytics\n",
         "file": "example_ground_truth.csv",
+    },
+    "counts": {
+        "title": "Permission counts (CSV)",
+        "what": "**How many permissions each real role has**: one row per role with a number, and no "
+                "permissions. The model is told to write exactly that many for the role.",
+        "columns": "- `role`: must match the role names of the roles file.\n"
+                   "- `count`: the number of permissions (also accepted: `permissions`, `permission_count`).",
+        "tips": "Roles not in the file: the model decides. To make it from a ground-truth file, count its "
+                "rows per role.",
+        "csv": "role,count\n"
+               "Billing Administrator,7\n"
+               "Helpdesk Administrator,9\n"
+               "Security Reader,32\n"
+               "Printer Administrator,1\n",
+        "file": "example_permission_counts.csv",
     },
     "ua_ref": {
         "title": "Real user assignments (CSV)",
@@ -646,13 +661,17 @@ def roles_table(cfg, roles, sample):
     if source == "roles-file":
         prefill = file_counts
     elif source == "ground-truth":
-        gt_file = input_file("Ground truth (CSV), only the counts are read", "gt_counts", DEFAULTS.GROUND_TRUTH_FILE,
-                             ("csv",), "Role and permission-description columns. Only the number of rows per role "
-                                       "is used; the permissions themselves are not shown to the model.", sample)
-        if gt_file:
-            prefill = ground_truth_counts(gt_file)
+        counts_file = input_file("Permission counts (CSV): role, count", "gt_counts", DEFAULTS.COUNTS_FILE,
+                                 ("csv",), "One row per role with its number of real permissions. The file has "
+                                           "no permissions, only the numbers.", sample)
+        format_example("counts")
+        if counts_file:
+            cfg.COUNTS_FILE = counts_file
+            prefill = load_role_counts(counts_file)
+            if not prefill:
+                st.caption(":orange[No count column found. The file needs a `role` and a `count` column.]")
         else:
-            problems.append("the ground truth for the counts")
+            problems.append("the permission counts file")
         st.caption(":orange[As in the original study: the model is told the number of real permissions of each role. "
                    "The results are then not fully independent of the ground truth; the settings file records this.]")
     if source != "manual" and prefill and not any(r in prefill for r, _ in selected):
@@ -1195,9 +1214,9 @@ def method_overview():
         st.markdown("\n".join(f"- **{STRATEGY_LABELS[k]}**: {STRATEGY_HELP[k]}" for k in STRATEGIES))
         st.markdown("**Permissions per role**")
         st.markdown("\n".join(f"- **{COUNT_LABELS[k]}**: {COUNT_HELP[k]}" for k in COUNT_MODES))
-        st.markdown("*Per role* numbers can come from your roles file (a count column), from the ground truth "
-                    "(only the number of permissions of each real role), or be typed in. Any of them can be edited "
-                    "in the roles table.")
+        st.markdown("*Per role* numbers can come from your roles file (a count column), from a counts file "
+                    "(role and number of permissions of each real role, no permissions), or be typed in. Any of "
+                    "them can be edited in the roles table.")
     with right:
         st.markdown("#### Validation pipeline")
         st.markdown(VALIDATION_STEPS)

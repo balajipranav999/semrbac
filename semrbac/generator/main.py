@@ -21,7 +21,7 @@ import argparse
 import os
 
 from config import config
-from utils_data import (ground_truth_counts, knowledge_base_exists, load_knowledge_base, load_role_counts,
+from utils_data import (knowledge_base_exists, load_knowledge_base, load_role_counts,
                         load_role_descriptions, load_role_map, load_role_permissions, load_user_assignments)
 
 
@@ -48,8 +48,12 @@ def permission_counts(cfg, log=print):
     if cfg.PERMISSION_COUNTS is not None:              # given directly (the web UI); the source is only recorded
         return dict(cfg.PERMISSION_COUNTS)
     if cfg.PERMISSION_COUNT_SOURCE == "ground-truth":
-        log("Counts per role: the number of real permissions in the ground truth (counts only).")
-        return ground_truth_counts(cfg.GROUND_TRUTH_FILE)
+        log(f"Counts per role: the number of real permissions of each role, from {cfg.COUNTS_FILE}.")
+        counts = load_role_counts(cfg.COUNTS_FILE)
+        if not counts:
+            raise ValueError("PERMISSION_COUNT_SOURCE 'ground-truth' needs COUNTS_FILE with a role and a count "
+                             "column (e.g. role,count).")
+        return counts
     if cfg.PERMISSION_COUNT_SOURCE == "roles-file":
         counts = load_role_counts(cfg.ROLES_FILE)
         if not counts:
