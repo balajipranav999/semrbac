@@ -1,3 +1,0 @@
-Create and manage attack simulation templates in Attack Simulator
-Create and manage attack payloads in Attack Simulator
-Create and manage all aspects of attack simulation campaigns

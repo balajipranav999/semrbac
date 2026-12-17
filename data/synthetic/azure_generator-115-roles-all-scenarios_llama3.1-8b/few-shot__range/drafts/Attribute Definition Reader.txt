@@ -1,8 +1,0 @@
-Read the definition of custom security attributes
-View the list of custom security attributes
-Read the attribute definition for a specific custom security attribute
-View the attribute definition history for a custom security attribute
-Read the attribute definition metadata for a custom security attribute
-View the attribute definition permissions for a custom security attribute
-Read the attribute definition settings for a custom security attribute
-View the attribute definition audit logs for a custom security attribute

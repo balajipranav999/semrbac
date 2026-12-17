@@ -1,4 +1,0 @@
-Access and manage Desktop Analytics tools
-View and configure Desktop management settings
-Manage Desktop management service connections
-Monitor Desktop management tool performance and health

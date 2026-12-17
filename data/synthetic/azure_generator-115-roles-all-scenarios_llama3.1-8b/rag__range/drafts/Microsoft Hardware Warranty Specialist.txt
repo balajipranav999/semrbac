@@ -1,6 +1,0 @@
-Create and manage Microsoft hardware warranty claims
-Read Microsoft hardware warranty claims
-Create Microsoft hardware warranty claims
-Read shipping status for open Microsoft hardware warranty claims
-Read shipping addresses for Microsoft hardware warranty claims
-Update shipping addresses for Microsoft hardware warranty claims

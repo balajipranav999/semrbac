@@ -1,2 +1,0 @@
-Define custom security attributes
-Update the definition of existing custom security attributes

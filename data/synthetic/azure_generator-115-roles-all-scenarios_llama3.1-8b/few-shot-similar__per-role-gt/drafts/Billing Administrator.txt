@@ -1,7 +1,0 @@
-Update payment information in the billing system
-View billing history and transaction records
-Manage billing notifications and alerts
-Update billing contact information
-View and manage billing subscriptions
-Update payment method for a specific subscription
-View billing reports and analytics

@@ -1,9 +1,0 @@
-Reset passwords for non-administrators
-Reset passwords for Helpdesk Administrators
-View user account information
-Update user account information
-Change user account status
-Unlock user accounts
-View password reset history
-Manage password reset policies
-View Helpdesk Administrator role membership

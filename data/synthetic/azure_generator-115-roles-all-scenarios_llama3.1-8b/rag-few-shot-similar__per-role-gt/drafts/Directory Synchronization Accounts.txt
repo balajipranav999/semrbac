@@ -1,1 +1,0 @@
-Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect

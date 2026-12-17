@@ -1,3 +1,0 @@
-Create new lifecycle workflows.
-Manage existing lifecycle workflows, including editing and deleting them.
-Assign and manage tasks associated with lifecycle workflows.

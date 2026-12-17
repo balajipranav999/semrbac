@@ -1,3 +1,0 @@
-Configure Viva Goals settings
-Manage Viva Goals users and teams
-View and manage Viva Goals analytics and reports

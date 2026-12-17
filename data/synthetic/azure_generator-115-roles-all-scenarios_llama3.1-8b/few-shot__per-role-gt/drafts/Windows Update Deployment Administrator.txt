@@ -1,1 +1,0 @@
-Create Windows Update deployments through the Windows Update for Business deployment service

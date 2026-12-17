@@ -1,3 +1,0 @@
-Manage all aspects of Microsoft 365 migrations
-Manage all tasks related to migration of recipients in Exchange Online
-Create and manage Microsoft 365 service requests

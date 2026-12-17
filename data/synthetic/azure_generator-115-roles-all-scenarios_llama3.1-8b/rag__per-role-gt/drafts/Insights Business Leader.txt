@@ -1,2 +1,0 @@
-View reports and dashboard in Insights app
-View and share dashboards and insights via the Microsoft 365 Insights app

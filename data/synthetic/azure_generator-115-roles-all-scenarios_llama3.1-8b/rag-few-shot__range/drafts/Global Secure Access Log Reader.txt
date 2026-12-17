@@ -1,7 +1,0 @@
-Read all aspects of Entra Network Access
-Read the eligible members of Microsoft Entra roles
-Read all properties of access reviews of application role assignments in Microsoft Entra ID
-Read all properties of access reviews for Microsoft Entra role assignments
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
-Read all properties of consent requests for applications registered with Microsoft Entra ID
-List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.

@@ -1,6 +1,0 @@
-Read all properties of Microsoft Teams
-Manage meetings including meeting policies, configurations, and conference bridges
-Read all aspects of Entra Network Access
-Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
-Read reports of attack simulation, responses, and associated training
-Manage all aspects of Teams-certified devices including configuration policies

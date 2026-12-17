@@ -1,8 +1,0 @@
-Create and manage all aspects of Microsoft Dynamics 365, including configuration, data, and security settings
-Create and manage all aspects of Power Apps, including environments, apps, and data connections
-Create and manage all aspects of Power Automate, including flows, triggers, and actions
-Create and manage users and groups in Power Platform
-Assign and manage licenses for Power Platform users
-Create and manage environments in Power Platform, including configuration and security settings
-Read and write data in Power Platform, including Dynamics 365, Power Apps, and Power Automate
-Manage security and access settings for Power Platform, including role-based access control and data loss prevention

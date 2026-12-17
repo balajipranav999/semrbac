@@ -1,9 +1,0 @@
-Read all properties of Microsoft Entra Connect.
-Read all aspects of Entra Network Access.
-Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect.
-Read the eligible members of Microsoft Entra roles.
-Read and configure all properties of Microsoft Entra cloud provisioning service.
-List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
-Read all members of Microsoft Entra roles.
-Manage all aspects of pass-through authentication for Microsoft Entra Connect.
-Read all properties of Agent Registry in Microsoft Entra ID.

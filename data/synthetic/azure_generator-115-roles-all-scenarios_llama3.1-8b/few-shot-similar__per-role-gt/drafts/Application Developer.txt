@@ -1,3 +1,0 @@
-Create application registrations
-View and manage application registration settings
-Bypass 'Users can register applications' setting for application registrations

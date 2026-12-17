@@ -1,9 +1,0 @@
-Perform all actions in Microsoft Entra Connect.
-Read all aspects of Entra Network Access
-Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect
-Read the eligible members of Microsoft Entra roles
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
-Manage all aspects of pass-through authentication for Microsoft Entra Connect
-Read all resources in Microsoft Entra ID Protection
-Read all properties of Agent Registry in Microsoft Entra ID
-Read all properties of consent requests for applications registered with Microsoft Entra ID

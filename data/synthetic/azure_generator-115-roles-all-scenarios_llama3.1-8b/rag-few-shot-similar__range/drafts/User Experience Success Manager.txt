@@ -1,8 +1,0 @@
-View product feedback reports
-View survey results
-View training and communication opportunity reports
-Read all aspects of Microsoft 365 Organizational Messages
-Read all aspects of Viva Insights
-Read Office 365 usage reports
-Read lifecycle information of users, such as employeeLeaveDateTime
-Read all properties of access reviews of all reviewable resources in Microsoft Entra ID

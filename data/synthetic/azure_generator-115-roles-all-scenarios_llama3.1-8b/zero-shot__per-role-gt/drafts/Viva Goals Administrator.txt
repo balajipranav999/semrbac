@@ -1,3 +1,0 @@
-Manage Viva Goals settings and configurations.
-Create, edit, and delete Viva Goals goals and objectives.
-Assign and manage Viva Goals permissions for other users.

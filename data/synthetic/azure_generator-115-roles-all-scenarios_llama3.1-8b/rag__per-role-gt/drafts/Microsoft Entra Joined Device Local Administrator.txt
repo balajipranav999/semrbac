@@ -1,2 +1,0 @@
-Add users to the local administrators group on Microsoft Entra joined devices.
-Read the backed up local administrator account credentials for Microsoft Entra joined devices.

@@ -1,1 +1,0 @@
-Manage Microsoft Places service settings.

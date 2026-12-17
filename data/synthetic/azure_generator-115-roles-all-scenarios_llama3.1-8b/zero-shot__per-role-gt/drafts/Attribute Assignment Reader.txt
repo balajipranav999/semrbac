@@ -1,6 +1,0 @@
-Read custom security attribute keys for Microsoft Entra objects.
-Read custom security attribute values for Microsoft Entra objects.
-View custom security attribute key-value pairs for Microsoft Entra objects.
-List all custom security attributes for Microsoft Entra objects.
-Filter custom security attributes by key for Microsoft Entra objects.
-Search for custom security attribute values across Microsoft Entra objects.

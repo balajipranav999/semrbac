@@ -1,7 +1,0 @@
-Reset passwords for non-administrators
-Reset passwords for Helpdesk Administrators
-Read password authentication methods for users
-Update password authentication methods for users
-Update password policies of users
-Delete password authentication methods for users
-Disable users

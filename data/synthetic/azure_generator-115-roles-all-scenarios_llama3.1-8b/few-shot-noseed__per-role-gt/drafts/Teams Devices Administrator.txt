@@ -1,2 +1,0 @@
-Manage Teams certified devices in the Microsoft 365 admin center.
-View device management settings in the Microsoft 365 admin center.

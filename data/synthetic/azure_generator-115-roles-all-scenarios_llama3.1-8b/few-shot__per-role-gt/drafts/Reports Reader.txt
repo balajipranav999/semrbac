@@ -1,7 +1,0 @@
-Read sign-in reports
-Read audit reports
-View report filters and settings
-Export report data
-View report history and logs
-Filter and sort report data
-View report permissions and access

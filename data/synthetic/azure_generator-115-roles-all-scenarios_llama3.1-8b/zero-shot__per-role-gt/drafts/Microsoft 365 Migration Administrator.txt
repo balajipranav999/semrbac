@@ -1,3 +1,0 @@
-Migrate content from on-premises sources to Microsoft 365 using Migration Manager.
-Configure migration settings for Microsoft 365 using Migration Manager.
-Monitor and manage migration jobs initiated using Migration Manager.

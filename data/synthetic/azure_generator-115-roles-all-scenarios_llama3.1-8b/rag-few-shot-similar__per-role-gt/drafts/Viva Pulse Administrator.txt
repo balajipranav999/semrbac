@@ -1,6 +1,0 @@
-Manage all settings for Microsoft Viva Pulse
-Read all aspects of Microsoft Viva Pulse
-Create and manage all settings for Microsoft Viva Pulse
-View and manage user settings in Microsoft Viva Pulse
-Configure and manage Microsoft Viva Pulse integrations
-View and manage Microsoft Viva Pulse analytics and reports

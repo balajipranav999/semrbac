@@ -1,7 +1,0 @@
-Create and manage data sources for organizational data ingestion
-Configure data mapping and transformation for organizational data
-Set up data connectors for organizational data sources
-Schedule and manage data ingestion jobs for organizational data
-Monitor and troubleshoot data ingestion for organizational data
-Configure data retention and storage for organizational data
-Manage access to organizational data sources and ingestion settings

@@ -1,6 +1,0 @@
-Create and manage SharePoint Embedded containers
-Read and configure container settings
-Manage access reviews of container role assignments
-Create and manage container users and groups
-Configure container permissions and access control
-Monitor and troubleshoot container performance and issues

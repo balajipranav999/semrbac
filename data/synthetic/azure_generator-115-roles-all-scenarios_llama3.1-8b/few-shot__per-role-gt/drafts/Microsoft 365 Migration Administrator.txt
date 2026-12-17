@@ -1,3 +1,0 @@
-Create and manage migration plans in Migration Manager
-Configure and execute migrations to Microsoft 365 using Migration Manager
-Monitor and troubleshoot migration progress and status in Migration Manager

@@ -1,2 +1,0 @@
-Configure identity providers in Azure Active Directory
-Read and configure federation settings for direct federation

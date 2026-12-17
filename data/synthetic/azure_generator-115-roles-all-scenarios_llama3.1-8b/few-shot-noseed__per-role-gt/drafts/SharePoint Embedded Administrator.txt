@@ -1,6 +1,0 @@
-Create and delete SharePoint Embedded containers
-Read and update all properties of SharePoint Embedded containers
-Manage access to SharePoint Embedded containers for other users
-Create and manage SharePoint Embedded container connections
-Read and update all settings for SharePoint Embedded containers
-Delete all SharePoint Embedded containers

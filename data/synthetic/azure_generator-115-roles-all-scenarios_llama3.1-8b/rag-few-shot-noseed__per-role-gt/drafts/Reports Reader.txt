@@ -1,7 +1,0 @@
-Read all properties on sign-in reports, including privileged properties
-Read audit logs related to custom security attributes
-Read all properties in the Security and Compliance centers
-Read standard properties of credential policies for users
-Read identities of users
-Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups
-Read all properties of access reviews

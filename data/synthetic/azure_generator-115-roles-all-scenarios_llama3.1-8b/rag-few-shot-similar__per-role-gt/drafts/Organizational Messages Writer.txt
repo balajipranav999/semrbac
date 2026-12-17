@@ -1,3 +1,0 @@
-Manage all authoring aspects of Microsoft 365 Organizational Messages
-Read all aspects of Microsoft 365 Organizational Messages
-Publish organizational messages for end-users through Microsoft product surfaces

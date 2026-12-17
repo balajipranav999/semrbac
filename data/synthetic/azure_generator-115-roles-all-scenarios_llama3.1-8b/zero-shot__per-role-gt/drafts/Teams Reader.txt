@@ -1,2 +1,0 @@
-View team settings in the Teams admin center.
-View team membership in the Teams admin center.

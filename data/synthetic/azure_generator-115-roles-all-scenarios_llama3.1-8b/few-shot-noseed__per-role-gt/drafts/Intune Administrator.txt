@@ -1,8 +1,0 @@
-Create and manage Intune device enrollment policies
-Read and manage Intune device compliance policies
-Create and manage Intune device configuration profiles
-Read and manage Intune device configuration profiles
-Create and manage Intune device enrollment restrictions
-Read and manage Intune device enrollment restrictions
-Create and manage Intune device compliance policies
-Read and manage Intune device enrollment policies

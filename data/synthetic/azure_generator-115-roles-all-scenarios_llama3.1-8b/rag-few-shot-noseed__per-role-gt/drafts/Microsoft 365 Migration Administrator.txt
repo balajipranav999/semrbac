@@ -1,3 +1,0 @@
-Manage all aspects of Microsoft 365 migrations
-Create and manage Microsoft 365 service requests
-Read all aspects of organizational data in Microsoft 365

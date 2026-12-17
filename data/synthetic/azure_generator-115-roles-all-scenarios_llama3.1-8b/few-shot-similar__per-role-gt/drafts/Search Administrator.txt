@@ -1,5 +1,0 @@
-Create and manage Microsoft Search settings
-Read and configure search query rules
-Create and manage search result sources
-Configure search index settings
-Manage search analytics and reporting

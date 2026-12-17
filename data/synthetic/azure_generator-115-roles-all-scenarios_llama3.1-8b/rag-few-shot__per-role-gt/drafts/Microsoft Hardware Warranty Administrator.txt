@@ -1,6 +1,0 @@
-Create and manage all aspects of Microsoft hardware warranty claims
-Create Microsoft hardware warranty claims where the administrator is the owner
-Read Microsoft hardware warranty claims
-Update shipping addresses for Microsoft hardware warranty claims
-Read shipping status for open Microsoft hardware warranty claims
-Manage all aspects of Microsoft Intune

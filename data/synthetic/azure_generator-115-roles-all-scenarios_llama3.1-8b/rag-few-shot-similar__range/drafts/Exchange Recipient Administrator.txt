@@ -1,8 +1,0 @@
-Create and delete all recipients in Exchange Online
-Read and update all properties of recipients in Exchange Online
-Manage all tasks related to migration of recipients in Exchange Online
-Update email address authentication methods for users
-Read and configure restore session for Exchange Online in Microsoft 365 Backup
-Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
-Read email address of users
-Read mail of users

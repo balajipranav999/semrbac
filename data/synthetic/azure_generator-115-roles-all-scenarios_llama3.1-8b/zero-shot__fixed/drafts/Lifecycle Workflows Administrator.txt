@@ -1,9 +1,0 @@
-Create new lifecycle workflows.
-Edit existing lifecycle workflows.
-Delete lifecycle workflows.
-View all lifecycle workflows.
-Assign tasks to users within lifecycle workflows.
-Reassign tasks to other users within lifecycle workflows.
-View task assignments and status within lifecycle workflows.
-Pause or resume lifecycle workflows.
-View workflow history and audit logs.

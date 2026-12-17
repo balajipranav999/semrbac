@@ -1,3 +1,0 @@
-Configure Microsoft Edge settings
-Manage Microsoft Edge extensions
-Reset Microsoft Edge to its default settings

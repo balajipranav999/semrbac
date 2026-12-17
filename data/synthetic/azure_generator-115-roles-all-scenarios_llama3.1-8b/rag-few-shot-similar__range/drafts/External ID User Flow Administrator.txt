@@ -1,6 +1,0 @@
-Create and manage user flows in Azure Active Directory B2C
-Read and configure user flow in Azure Active Directory B2C
-Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
-Create and manage application provisioning synchronization jobs and schema
-Read lifecycle information of users, such as employeeLeaveDateTime
-Manage all aspects of authorization policy

@@ -1,6 +1,0 @@
-Manage Microsoft 365 Insights app settings.
-View and edit dashboards in the Microsoft 365 Insights app.
-Create and manage users in the Microsoft 365 Insights app.
-Configure data sources for the Microsoft 365 Insights app.
-View and manage data retention policies in the Microsoft 365 Insights app.
-Monitor and troubleshoot Microsoft 365 Insights app performance.

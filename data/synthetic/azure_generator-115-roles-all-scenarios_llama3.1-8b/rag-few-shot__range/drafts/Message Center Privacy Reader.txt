@@ -1,6 +1,0 @@
-Read security messages in Message Center in the Microsoft 365 admin center
-Read messages in Message Center in the Microsoft 365 admin center, excluding security messages
-Read all aspects of Microsoft 365 Organizational Messages
-Read all settings for Microsoft 365 Copilot
-Read Office 365 usage reports
-Read all aspects of organizational data in Microsoft 365

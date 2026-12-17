@@ -1,1 +1,0 @@
-Manage Directory Synchronization settings for Microsoft Entra Connect service.

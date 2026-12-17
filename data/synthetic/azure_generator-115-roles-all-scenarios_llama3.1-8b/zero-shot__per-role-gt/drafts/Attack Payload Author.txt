@@ -1,2 +1,0 @@
-Create attack payloads.
-Authorize administrators to initiate created attack payloads.

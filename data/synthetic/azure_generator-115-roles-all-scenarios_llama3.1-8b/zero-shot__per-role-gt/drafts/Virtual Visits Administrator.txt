@@ -1,2 +1,0 @@
-Manage Virtual Visits information from admin centers.
-Share Virtual Visits metrics from the Virtual Visits app.

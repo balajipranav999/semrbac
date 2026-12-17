@@ -1,2 +1,0 @@
-Update Customer Lockbox requests for Microsoft Entra resources
-Read all aspects of organizational data in Microsoft 365

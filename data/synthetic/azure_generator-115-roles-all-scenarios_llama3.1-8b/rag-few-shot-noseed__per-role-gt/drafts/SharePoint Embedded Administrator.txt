@@ -1,6 +1,0 @@
-Manage all aspects of SharePoint Embedded containers
-Read entities and permissions of SharePoint Embedded containers
-Create and manage application provisioning synchronization jobs and schema
-Manage application provisioning secrets and credentials
-Manage all aspects of SharePoint Advanced Management
-Instantiate gallery applications from application templates

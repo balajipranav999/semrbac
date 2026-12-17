@@ -1,5 +1,0 @@
-Create and manage Microsoft Search settings
-Read and write Microsoft Search query rules
-Configure Microsoft Search query suggestions
-Manage Microsoft Search result sources
-View and edit Microsoft Search analytics settings

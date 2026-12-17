@@ -1,2 +1,0 @@
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
-Update basic properties in Microsoft Entra roles

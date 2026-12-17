@@ -1,6 +1,0 @@
-Read custom security attribute keys for supported Microsoft Entra objects
-Read custom security attribute values for supported Microsoft Entra objects
-Read basic properties of Microsoft Entra roles that have custom security attributes
-Read all properties in Microsoft Entra entitlement management that relate to custom security attributes
-Read all properties of access reviews of application role assignments in Microsoft Entra ID that relate to custom security attributes
-Read all properties of access reviews for Microsoft Entra role assignments that relate to custom security attributes

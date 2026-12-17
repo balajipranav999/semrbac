@@ -1,6 +1,0 @@
-Read custom security attribute keys for supported Microsoft Entra objects
-Read custom security attribute values for supported Microsoft Entra objects
-Read all properties of attribute sets
-Read the keys and values of custom security attributes for Microsoft Entra managed identities
-Read the keys of custom security attributes for supported Microsoft Entra objects
-Read the values of custom security attributes for supported Microsoft Entra objects

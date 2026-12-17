@@ -1,4 +1,0 @@
-Read all properties of content understanding in Microsoft 365 admin center
-Read all properties of knowledge network in Microsoft 365 admin center
-Read all properties of permission grant policies
-Read all properties of

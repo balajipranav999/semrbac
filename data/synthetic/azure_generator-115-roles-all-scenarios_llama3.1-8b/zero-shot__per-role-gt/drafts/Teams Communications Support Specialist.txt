@@ -1,6 +1,0 @@
-View Teams communication logs.
-Troubleshoot network connectivity issues within Teams.
-Use basic diagnostic tools to identify Teams communication problems.
-Restart Teams services to resolve connectivity issues.
-Access Teams communication settings to configure basic settings.
-Monitor Teams communication performance metrics.

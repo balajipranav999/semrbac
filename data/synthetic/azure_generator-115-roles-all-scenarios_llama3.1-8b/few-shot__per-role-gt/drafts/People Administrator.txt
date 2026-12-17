@@ -1,5 +1,0 @@
-Update profile photos for all users
-View and edit people settings for all users
-Read profile photos for all users
-Delete profile photos for all users
-View and edit user roles and permissions

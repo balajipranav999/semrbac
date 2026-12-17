@@ -1,2 +1,0 @@
-Create and delete all recipients in Exchange Online
-Read and update all properties of recipients in Exchange Online

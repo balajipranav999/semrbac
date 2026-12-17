@@ -1,9 +1,0 @@
-Create and delete custom security attribute definitions
-Read all properties of custom security attribute definitions
-Read all properties of attribute sets
-Update custom security attribute values for Microsoft Entra managed identities
-Update custom security attribute values for users
-Update custom security attribute values for devices
-Update custom security attribute values for service principals
-Create and delete custom security attribute keys and values for supported Microsoft Entra objects
-Read custom security attribute values for Microsoft Entra managed identities

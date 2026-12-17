@@ -1,2 +1,0 @@
-Read messages in the Office 365 Message Center
-View updates for their organization in the Office 365 Message Center

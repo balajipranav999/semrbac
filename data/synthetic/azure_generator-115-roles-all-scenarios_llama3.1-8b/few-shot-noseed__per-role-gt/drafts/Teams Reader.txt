@@ -1,2 +1,0 @@
-Read all Teams settings in the Teams admin center
-View all Teams-related activity and audit logs in the Teams admin center

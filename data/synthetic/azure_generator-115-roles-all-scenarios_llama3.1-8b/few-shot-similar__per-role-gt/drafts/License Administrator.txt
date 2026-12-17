@@ -1,9 +1,0 @@
-View and manage product licenses assigned to users
-View and manage product licenses assigned to groups
-Assign product licenses to users
-Assign product licenses to groups
-Revoke product licenses from users
-Revoke product licenses from groups
-View license usage and consumption for users
-View license usage and consumption for groups
-Update product license entitlements for users and groups

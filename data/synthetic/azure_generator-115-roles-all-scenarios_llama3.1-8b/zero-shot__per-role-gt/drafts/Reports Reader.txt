@@ -1,7 +1,0 @@
-View sign-in reports.
-View audit reports.
-Read sign-in report details.
-Read audit report details.
-Export sign-in reports.
-Export audit reports.
-View report filters and settings.

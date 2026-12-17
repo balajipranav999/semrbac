@@ -1,2 +1,0 @@
-Read the provisioning configuration of all active custom security attributes for an application.
-Edit the provisioning configuration of all active custom security attributes for an application.

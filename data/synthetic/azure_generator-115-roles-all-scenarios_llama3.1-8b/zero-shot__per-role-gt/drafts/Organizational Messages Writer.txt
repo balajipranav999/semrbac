@@ -1,3 +1,0 @@
-Write organizational messages for end-users.
-Publish organizational messages to Microsoft product surfaces.
-Review and manage organizational messages for end-users.

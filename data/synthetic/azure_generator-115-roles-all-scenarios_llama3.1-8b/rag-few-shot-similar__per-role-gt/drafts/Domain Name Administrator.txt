@@ -1,3 +1,0 @@
-Create and delete domains
-Manage all aspects of domain names in cloud and on-premises
-Read and update all properties of domains

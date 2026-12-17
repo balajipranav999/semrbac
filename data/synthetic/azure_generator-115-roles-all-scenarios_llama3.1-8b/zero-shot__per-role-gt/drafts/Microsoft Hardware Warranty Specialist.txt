@@ -1,6 +1,0 @@
-Create new warranty claims for Microsoft manufactured hardware.
-Read existing warranty claims for Microsoft manufactured hardware.
-Update warranty claims for Microsoft manufactured hardware.
-Cancel warranty claims for Microsoft manufactured hardware.
-View warranty claim history for Microsoft manufactured hardware.
-Delete warranty claims for Microsoft manufactured hardware.

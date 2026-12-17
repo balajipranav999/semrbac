@@ -1,9 +1,0 @@
-Read security messages in Office 365 Message Center
-Read updates in Office 365 Message Center
-Read basic properties on all resources in the Office 365 Message Center
-View Message Center settings in the Microsoft 365 admin center
-Read Message Center notifications in the Microsoft 365 admin center
-Read Message Center alerts in the Microsoft 365 admin center
-View Message Center message history in the Microsoft 365 admin center
-Read Message Center message details in the Microsoft 365 admin center
-Read Message Center message attachments in the Microsoft 365 admin center

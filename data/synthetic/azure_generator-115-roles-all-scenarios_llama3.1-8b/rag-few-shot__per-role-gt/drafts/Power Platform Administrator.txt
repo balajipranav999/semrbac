@@ -1,8 +1,0 @@
-Manage all aspects of Dynamics 365
-Manage all aspects of Power Apps
-Manage all aspects of Power Automate
-Create and manage all settings for Microsoft 365 Copilot
-Manage all aspects of Microsoft 365 migrations
-Manage all aspects of Office 365 billing
-Create and delete all resources in the Microsoft 365 Security and Compliance Center
-Manage all aspects of Power BI

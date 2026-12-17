@@ -1,9 +1,0 @@
-Reset passwords for all users
-Change passwords for all users
-Delete password authentication methods for users
-Update password authentication methods for users
-Update password policies of users
-Read password authentication methods for users
-Disable users
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
-Update security question authentication methods for users

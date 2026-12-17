@@ -1,2 +1,0 @@
-Define custom security attributes for users
-Update custom security attribute values for users

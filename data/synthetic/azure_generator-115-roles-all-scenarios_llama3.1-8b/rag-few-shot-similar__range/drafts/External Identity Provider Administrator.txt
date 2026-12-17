@@ -1,9 +1,0 @@
-Create federation configuration for domains
-Read and configure identity providers in Azure Active Directory B2C
-Update basic federation configuration for domains
-Manage all aspects of federated authentication
-Read standard properties of federation configuration for domains
-Delete federation configuration for domains
-Update federation property of domains
-Create and delete all resources, and read and update standard properties in Privileged Identity Management
-Read all resources in Privileged Identity Management

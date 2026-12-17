@@ -1,7 +1,0 @@
-View all product feedback
-View all survey results
-View all reports related to product usage and user experience
-View training opportunities for users based on product feedback and survey results
-View communication opportunities for users based on product feedback and survey results
-View user experience metrics and trends
-View product usage analytics and insights

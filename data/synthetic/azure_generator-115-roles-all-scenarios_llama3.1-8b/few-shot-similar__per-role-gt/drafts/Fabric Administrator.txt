@@ -1,6 +1,0 @@
-Create and manage Fabric environments
-Manage all aspects of Power BI datasets
-Configure and manage Power BI workspaces
-Create and manage Power BI reports
-Read and configure Azure Service Health for Fabric and Power BI
-Create and manage Azure support tickets for Fabric and Power BI

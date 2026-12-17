@@ -1,1 +1,0 @@
-Create tenant governance policy templates

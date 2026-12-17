@@ -1,2 +1,0 @@
-Create attack payloads in Attack Simulator
-Create and manage policies that govern external access.

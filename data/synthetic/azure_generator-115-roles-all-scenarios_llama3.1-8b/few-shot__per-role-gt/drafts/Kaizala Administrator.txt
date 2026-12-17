@@ -1,4 +1,0 @@
-Manage Kaizala settings
-Read and update Kaizala settings
-Create and delete Kaizala settings
-Configure Kaizala user roles and permissions

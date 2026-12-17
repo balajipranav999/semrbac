@@ -1,3 +1,0 @@
-Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
-Create and delete all resources, and read and update standard properties in lifecycle workflows and tasks in Microsoft Entra ID
-Read all properties of lifecycle workflows and tasks in Microsoft Entra ID

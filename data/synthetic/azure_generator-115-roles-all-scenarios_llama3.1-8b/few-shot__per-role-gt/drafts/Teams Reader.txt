@@ -1,2 +1,0 @@
-Read everything in the Teams admin center
-Read basic properties on all resources in the Teams admin center

@@ -1,7 +1,0 @@
-Manage all aspects of Azure Information Protection
-Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
-Create and manage Azure support tickets
-Read and configure Azure Service Health
-Manage all aspects of organizational data in Microsoft 365
-Update all resources in Microsoft 365 Security and Compliance Center
-Manage all aspects of Microsoft 365 Backup

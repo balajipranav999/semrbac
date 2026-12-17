@@ -1,2 +1,0 @@
-Create new attack payloads
-Initiate attack payloads created by the Attack Payload Author role

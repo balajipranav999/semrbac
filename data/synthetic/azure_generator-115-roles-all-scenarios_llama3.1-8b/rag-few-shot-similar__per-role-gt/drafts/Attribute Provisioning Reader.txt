@@ -1,1 +1,0 @@
-Read provisioning settings associated with the application object

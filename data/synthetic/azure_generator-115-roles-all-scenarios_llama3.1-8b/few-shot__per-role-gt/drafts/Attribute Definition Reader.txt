@@ -1,2 +1,0 @@
-Read the definition of custom security attributes
-View the list of custom security attributes defined in the system

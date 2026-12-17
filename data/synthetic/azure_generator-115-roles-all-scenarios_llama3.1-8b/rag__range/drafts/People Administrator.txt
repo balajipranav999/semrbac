@@ -1,9 +1,0 @@
-Update photo of users
-Update profile photo of user
-Update people settings for users, such as pronouns, name pronunciation, and profile card settings
-Read people settings for users, such as pronouns, name pronunciation, and profile card settings
-Read profile photo of user
-Read profile properties of users
-Read basic profile of users
-Update basic profile of users
-Update manager for users

@@ -1,3 +1,0 @@
-Create and manage domain names in cloud
-Create and manage domain names on-premises
-Delete domain names in cloud and on-premises

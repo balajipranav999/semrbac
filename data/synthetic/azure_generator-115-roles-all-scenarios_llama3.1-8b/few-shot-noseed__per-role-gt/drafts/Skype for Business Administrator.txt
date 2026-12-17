@@ -1,7 +1,0 @@
-Manage Skype for Business server settings
-Configure Skype for Business policies
-Assign Skype for Business licenses to users
-Manage Skype for Business user settings
-Configure Skype for Business meeting settings
-Manage Skype for Business conferencing policies
-Monitor Skype for Business usage and analytics

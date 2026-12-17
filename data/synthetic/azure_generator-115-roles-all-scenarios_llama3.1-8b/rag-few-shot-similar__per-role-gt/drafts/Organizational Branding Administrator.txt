@@ -1,1 +1,0 @@
-Update basic properties of a multi-tenant organization

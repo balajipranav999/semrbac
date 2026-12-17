@@ -1,7 +1,0 @@
-Manage all aspects of external user profiles in the extended directory for Teams
-Read and edit all properties of external user profiles in the extended directory
-Create and delete external user profiles in the extended directory
-Assign and manage external user licenses in the extended directory
-View and manage all external user groups in the extended directory
-Reset external user passwords in the extended directory
-View and manage all external user permissions in the extended directory

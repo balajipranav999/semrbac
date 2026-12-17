@@ -1,6 +1,0 @@
-View and manage Teams communication logs
-Troubleshoot and resolve connectivity issues in Teams
-Configure and manage Teams meeting settings
-Reset and reconfigure Teams user settings
-View and manage Teams channel and chat permissions
-Monitor and report on Teams usage and performance

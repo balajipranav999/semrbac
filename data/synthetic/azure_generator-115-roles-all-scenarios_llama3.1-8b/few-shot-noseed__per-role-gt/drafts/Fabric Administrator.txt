@@ -1,6 +1,0 @@
-Manage Fabric product settings
-Configure Power BI product settings
-Read and write Fabric product logs
-Read and write Power BI product logs
-Assign and manage Fabric product licenses
-Assign and manage Power BI product licenses

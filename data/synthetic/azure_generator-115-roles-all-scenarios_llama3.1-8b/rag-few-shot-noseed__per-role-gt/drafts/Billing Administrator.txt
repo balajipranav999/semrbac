@@ -1,7 +1,0 @@
-Manage all aspects of Office 365 billing
-Read all resources of Office 365 billing
-Buy and manage subscriptions and delete subscriptions
-Update payment information for Office 365 subscriptions
-Read purchase services in Microsoft 365 admin center
-Update notes of applications
-Read lifecycle information of users, such as employeeLeaveDateTime

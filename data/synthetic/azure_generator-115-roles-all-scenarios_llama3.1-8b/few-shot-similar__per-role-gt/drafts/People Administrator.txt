@@ -1,5 +1,0 @@
-Update profile photos of users in the organization
-View and edit people settings for all users in the organization
-Delete profile photos of users in the organization
-View all users in the organization
-Edit people settings for all users in the organization

@@ -1,7 +1,0 @@
-Read all properties on sign-in reports, including privileged properties
-Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
-Read all properties on audit logs, excluding custom security attributes audit logs
-Read identities of users
-Read all properties in the Security and Compliance centers
-Read standard properties of credential policies for users
-Read Office 365 usage reports

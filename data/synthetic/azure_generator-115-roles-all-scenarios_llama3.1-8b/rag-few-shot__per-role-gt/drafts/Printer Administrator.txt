@@ -1,1 +1,0 @@
-Create and delete printers and connectors, and read and update all properties in Microsoft Print

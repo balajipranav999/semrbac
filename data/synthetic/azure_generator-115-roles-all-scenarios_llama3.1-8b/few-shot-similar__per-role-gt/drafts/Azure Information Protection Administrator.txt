@@ -1,7 +1,0 @@
-Configure Azure Information Protection settings
-Create and manage Azure Information Protection policies
-Create and manage Azure Information Protection labels
-Create and manage Azure Information Protection templates
-Read and update Azure Information Protection usage reports
-Read and update Azure Information Protection user and group assignments
-View and manage Azure Information Protection audit logs

@@ -1,9 +1,0 @@
-Create and manage all types of applications
-Create application role assignments
-Create and manage application provisioning synchronization jobs and schema
-Create and manage application policies
-Manage application provisioning secrets and credentials
-Create and manage policies that govern external access
-Read and configure Azure Service Health
-Create and manage Azure support tickets
-Manage admin consent request policies in Microsoft Entra ID

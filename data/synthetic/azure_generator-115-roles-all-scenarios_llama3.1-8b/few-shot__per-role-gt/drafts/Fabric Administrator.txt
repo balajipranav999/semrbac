@@ -1,6 +1,0 @@
-Manage all aspects of the Fabric product
-Manage all aspects of the Power BI product
-Read and update all properties of Fabric settings
-Read and update all properties of Power BI settings
-Create and delete content in the Fabric product
-Configure and manage Power BI service settings

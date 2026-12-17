@@ -1,6 +1,0 @@
-Manage Viva Pulse app settings
-Configure Viva Pulse app user settings
-Configure Viva Pulse app organization settings
-Configure Viva Pulse app feature toggles
-View Viva Pulse app analytics
-Update Viva Pulse app notifications

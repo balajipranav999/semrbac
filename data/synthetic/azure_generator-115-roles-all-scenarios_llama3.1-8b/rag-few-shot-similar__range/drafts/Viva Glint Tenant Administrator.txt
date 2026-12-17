@@ -1,5 +1,0 @@
-Read all Microsoft Viva Glint settings in the Microsoft 365 admin center
-Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
-Create and manage Microsoft 365 service requests
-Read and configure Service Health in the Microsoft 365 admin center
-Read messages in Message Center in the Microsoft 365 admin center, excluding security messages

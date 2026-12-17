@@ -1,8 +1,0 @@
-Back up content in SharePoint.
-Restore content from SharePoint backups.
-Back up content in OneDrive.
-Restore content from OneDrive backups.
-Back up content in Exchange Online.
-Restore content from Exchange Online backups.
-Configure backup settings for SharePoint.
-Configure backup settings for OneDrive and Exchange Online.

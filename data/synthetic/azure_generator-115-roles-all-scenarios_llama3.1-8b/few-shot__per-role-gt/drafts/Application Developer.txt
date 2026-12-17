@@ -1,3 +1,0 @@
-Create application registrations
-Create application registrations without user approval
-View application registration settings

@@ -1,2 +1,0 @@
-Manage Defender for Cloud Apps policies.
-Configure Defender for Cloud Apps settings.

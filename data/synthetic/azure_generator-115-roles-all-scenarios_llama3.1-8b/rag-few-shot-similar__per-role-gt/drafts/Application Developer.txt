@@ -1,3 +1,0 @@
-Create application registrations
-Create application policies
-Update whether an application is enabled for users to sign in

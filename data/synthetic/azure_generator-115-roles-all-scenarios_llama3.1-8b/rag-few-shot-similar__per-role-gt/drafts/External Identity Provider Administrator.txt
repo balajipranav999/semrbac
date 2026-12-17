@@ -1,2 +1,0 @@
-Configure identity providers in Azure Active Directory B2C
-Create federation configuration for domains

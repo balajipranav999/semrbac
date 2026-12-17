@@ -1,7 +1,0 @@
-Manage Azure Information Protection policies.
-Configure Azure Information Protection settings.
-Assign Azure Information Protection labels to users and groups.
-Monitor Azure Information Protection usage and activity.
-Configure Azure Information Protection data loss prevention (DLP) policies.
-Manage Azure Information Protection encryption and decryption settings.
-View Azure Information Protection audit logs.

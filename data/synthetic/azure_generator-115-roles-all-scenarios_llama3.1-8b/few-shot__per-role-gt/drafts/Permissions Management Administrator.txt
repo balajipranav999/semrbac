@@ -1,1 +1,0 @@
-Manage all aspects of Microsoft Entra Permissions Management settings

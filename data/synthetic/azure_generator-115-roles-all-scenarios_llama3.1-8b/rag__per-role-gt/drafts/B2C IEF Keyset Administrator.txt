@@ -1,1 +1,0 @@
-Manage application provisioning secrets and credentials.

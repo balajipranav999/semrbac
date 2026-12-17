@@ -1,6 +1,0 @@
-Manage all aspects of Dynamics 365 product configuration
-Read and configure all Dynamics 365 product settings
-Manage all Dynamics 365 product user accounts and permissions
-Configure and manage Dynamics 365 product security settings
-Read and analyze all Dynamics 365 product performance metrics
-Manage all Dynamics 365 product integrations and connections

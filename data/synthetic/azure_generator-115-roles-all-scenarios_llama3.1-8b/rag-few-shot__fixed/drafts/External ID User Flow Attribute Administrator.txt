@@ -1,9 +1,0 @@
-Create and manage attribute sets
-Manage all aspects of custom security attribute definitions
-Update custom security attribute mappings in the synchronization schema
-Read all custom security attributes in the synchronization schema
-Create and manage application provisioning synchronization jobs and schema
-Read and update all properties for an organization
-Read all properties of users
-Read profile properties of users
-Read and configure user flow in Azure Active Directory B2C

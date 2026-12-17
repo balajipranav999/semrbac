@@ -1,7 +1,0 @@
-Configure data sources for organizational data ingestion
-Manage data ingestion schedules for organizational data
-View and manage organizational data ingestion settings
-Create and manage data connectors for organizational data
-Monitor and troubleshoot organizational data ingestion issues
-Set up and manage data retention policies for organizational data
-View and manage organizational data ingestion logs

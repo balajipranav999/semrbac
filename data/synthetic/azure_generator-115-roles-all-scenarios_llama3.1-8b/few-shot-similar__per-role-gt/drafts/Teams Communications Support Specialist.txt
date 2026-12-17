@@ -1,6 +1,0 @@
-Read and configure Teams settings
-View and troubleshoot Teams user connections
-Read and manage Teams meeting policies
-View and resolve Teams communication issues
-Read and configure Teams network settings
-View and manage Teams user permissions

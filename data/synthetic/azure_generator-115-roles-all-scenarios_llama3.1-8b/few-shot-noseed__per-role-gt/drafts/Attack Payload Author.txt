@@ -1,2 +1,0 @@
-Create attack payloads
-Initiate attack payloads created by the role holder

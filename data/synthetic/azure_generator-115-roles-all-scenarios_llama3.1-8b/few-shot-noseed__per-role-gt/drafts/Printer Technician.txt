@@ -1,5 +1,0 @@
-Register a new printer
-Unregister an existing printer
-Update the status of a printer
-View printer registration history
-View printer status details

@@ -1,7 +1,0 @@
-Manage all aspects of Skype for Business Online
-Manage voice including calling policies and phone number inventory and assignment
-Manage meetings including meeting policies, configurations, and conference bridges
-Read and configure all aspects of Skype for Business Online
-Manage all aspects of Microsoft 365 Organizational Messages
-Manage all aspects of Dynamics 365
-Manage all aspects of Power Apps

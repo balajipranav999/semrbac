@@ -1,2 +1,0 @@
-Read all custom security attributes in the synchronization schema
-Update custom security attribute values for users

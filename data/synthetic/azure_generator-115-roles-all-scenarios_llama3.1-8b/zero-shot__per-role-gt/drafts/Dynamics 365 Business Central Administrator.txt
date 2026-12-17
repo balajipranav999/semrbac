@@ -1,8 +1,0 @@
-Access all Dynamics 365 Business Central environments.
-Manage user accounts and permissions.
-Configure system settings and parameters.
-Monitor and analyze system performance and logs.
-Manage and assign licenses to users.
-Perform backups and restores of company data.
-Configure and manage security settings and access controls.
-Monitor and manage system updates and patches.

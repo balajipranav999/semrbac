@@ -1,8 +1,0 @@
-Read all properties of Microsoft Teams
-Read all properties of knowledge network in Microsoft 365 admin center
-Read all properties of content understanding in Microsoft 365 admin center
-Read basic organization profile information
-Read basic properties on all resources in the Microsoft 365 admin center
-Read all Microsoft Viva Glint settings in the Microsoft 365 admin center
-Read all aspects of Microsoft Dragon admin center
-Read and update what's new messages visibility

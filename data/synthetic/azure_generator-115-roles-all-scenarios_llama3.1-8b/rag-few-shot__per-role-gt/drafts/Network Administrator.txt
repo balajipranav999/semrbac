@@ -1,3 +1,0 @@
-Manage all aspects of network locations
-Read all network performance properties in the Microsoft 365 admin center
-Manage all aspects of enterprise network design insights for Microsoft 365 Software as a Service applications

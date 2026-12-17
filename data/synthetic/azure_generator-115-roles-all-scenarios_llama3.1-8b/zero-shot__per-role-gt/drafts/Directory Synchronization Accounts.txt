@@ -1,1 +1,0 @@
-Read Microsoft Entra Connect service configuration.

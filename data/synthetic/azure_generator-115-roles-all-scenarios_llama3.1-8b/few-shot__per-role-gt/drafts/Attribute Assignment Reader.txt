@@ -1,6 +1,0 @@
-Read custom security attribute keys for supported Microsoft Entra objects
-Read custom security attribute values for supported Microsoft Entra objects
-View all custom security attributes for supported Microsoft Entra objects
-Filter custom security attributes by key for supported Microsoft Entra objects
-Filter custom security attributes by value for supported Microsoft Entra objects
-List all supported Microsoft Entra objects with custom security attributes

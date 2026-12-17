@@ -1,1 +1,0 @@
-Create and delete printers and connectors in Microsoft Print.

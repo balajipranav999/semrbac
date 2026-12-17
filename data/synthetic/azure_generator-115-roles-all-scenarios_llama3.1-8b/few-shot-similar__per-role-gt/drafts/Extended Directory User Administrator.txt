@@ -1,7 +1,0 @@
-Read and manage extended directory resources
-Read and update external user profiles
-Read and manage user profile attributes
-Update and manage user profile settings
-Read and manage user profile permissions
-Read and manage user profile membership
-Update and manage user profile external identities

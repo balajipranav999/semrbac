@@ -1,6 +1,0 @@
-Create and manage all settings for the Microsoft Viva Pulse app
-Read and configure all settings for the Microsoft Viva Pulse app
-Manage all user settings for the Microsoft Viva Pulse app
-Configure all integrations for the Microsoft Viva Pulse app
-Read and manage all analytics and reports for the Microsoft Viva Pulse app
-Reset all settings for the Microsoft Viva Pulse app to their default values

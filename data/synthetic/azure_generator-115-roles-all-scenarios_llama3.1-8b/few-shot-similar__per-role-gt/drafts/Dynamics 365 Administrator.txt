@@ -1,6 +1,0 @@
-Manage Dynamics 365 environments
-Configure and manage Dynamics 365 security settings
-Create and manage Dynamics 365 users and roles
-Read and configure Dynamics 365 system settings
-Manage Dynamics 365 data and backups
-Configure and manage Dynamics 365 integrations

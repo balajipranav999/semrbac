@@ -1,2 +1,0 @@
-Read all properties of custom security attribute definitions
-Read all custom security attributes in the synchronization schema

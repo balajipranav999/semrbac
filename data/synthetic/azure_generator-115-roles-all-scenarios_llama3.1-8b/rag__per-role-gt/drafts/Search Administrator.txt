@@ -1,5 +1,0 @@
-Create and manage all aspects of Microsoft Search settings
-Create and delete all resources in Microsoft Search
-Read and update all properties in Microsoft Search
-Create and delete content in Microsoft Search
-Update searchable device keys of users

@@ -1,8 +1,0 @@
-Access and manage all Dynamics 365 Business Central environments
-Configure and manage Azure Service Health for Business Central environments
-Create and manage Azure support tickets for Business Central environments
-Manage all aspects of Dynamics 365 Business Central
-Configure and manage Business Central settings and options
-Monitor and troubleshoot Business Central environments
-Manage user access and permissions for Business Central environments
-Perform all administrative tasks on Business Central environments

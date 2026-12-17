@@ -1,4 +1,0 @@
-Manage all settings for Microsoft Kaizala in the Microsoft 365 admin center
-Read all settings for Microsoft Kaizala in the Microsoft 365 admin center
-Create and manage all settings for Microsoft Kaizala
-Update basic properties on mobile device management and mobile app management policies for Kaizala

@@ -1,7 +1,0 @@
-Read and manage Microsoft Graph Data Connect service settings
-Create and manage data connectors for Microsoft Graph Data Connect
-Configure data mapping and transformation rules for Microsoft Graph Data Connect
-View and manage data processing and storage settings for Microsoft Graph Data Connect
-Read and manage data access policies for Microsoft Graph Data Connect
-Create and manage data refresh schedules for Microsoft Graph Data Connect
-View and manage data quality and validation settings for Microsoft Graph Data Connect

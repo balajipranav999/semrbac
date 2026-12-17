@@ -1,9 +1,0 @@
-Enable devices in Microsoft Entra ID
-Disable devices in Microsoft Entra ID
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
-Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
-Read all resources in Microsoft Entra ID Protection
-Create policies in Microsoft Entra ID
-Delete policies in Microsoft Entra ID
-Manage admin consent request policies in Microsoft Entra ID
-Manage hybrid authentication policy in Microsoft Entra ID

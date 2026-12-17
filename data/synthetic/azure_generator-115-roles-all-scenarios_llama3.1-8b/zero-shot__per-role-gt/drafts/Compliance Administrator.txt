@@ -1,7 +1,0 @@
-Read compliance configuration in Microsoft Entra ID.
-Manage compliance configuration in Microsoft Entra ID.
-View compliance reports in Microsoft Entra ID.
-Generate compliance reports in Microsoft Entra ID.
-Read compliance configuration in Microsoft 365.
-Manage compliance configuration in Microsoft 365.
-View compliance reports in Microsoft 365.

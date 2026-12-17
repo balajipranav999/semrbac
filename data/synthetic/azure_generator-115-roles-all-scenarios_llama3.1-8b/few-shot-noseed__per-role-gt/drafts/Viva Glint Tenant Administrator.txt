@@ -1,7 +1,0 @@
-Configure Microsoft Viva Glint settings in the Microsoft 365 admin center
-Read and manage Microsoft Viva Glint usage reports
-Create and manage Microsoft Viva Glint user groups
-Update Microsoft Viva Glint settings for specific user groups
-Configure Microsoft Viva Glint integrations with other Microsoft 365 services
-Read and manage Microsoft Viva Glint user permissions and roles
-Reset Microsoft Viva Glint settings to their default values

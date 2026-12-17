@@ -1,7 +1,0 @@
-Create and manage data sources for organizational data ingestion.
-Configure data ingestion schedules for organizational data sources.
-Map organizational data to Microsoft 365 entities (e.g. users, groups).
-Set up data validation rules for organizational data ingestion.
-Monitor and troubleshoot organizational data ingestion processes.
-Manage data retention policies for organizational data sources.
-Configure data encryption settings for organizational data ingestion.

@@ -1,7 +1,0 @@
-Update payment method for a customer.
-View customer billing information.
-Change billing address for a customer.
-Update billing contact information.
-View billing history for a customer.
-Update billing cycle for a customer.
-View customer payment status.

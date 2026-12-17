@@ -1,8 +1,0 @@
-Back up content in SharePoint
-Restore content in SharePoint
-Back up content in OneDrive
-Restore content in OneDrive
-Back up content in Exchange Online
-Restore content in Exchange Online
-Configure backup schedules for supported services
-View backup and restore history for supported services

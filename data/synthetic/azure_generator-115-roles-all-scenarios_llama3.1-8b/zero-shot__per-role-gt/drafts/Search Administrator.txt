@@ -1,5 +1,0 @@
-Create and manage Microsoft Search indexes.
-Configure Microsoft Search query rules.
-Set up and manage Microsoft Search connectors.
-Define and manage Microsoft Search content sources.
-Modify Microsoft Search settings and policies.

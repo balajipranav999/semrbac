@@ -1,2 +1,0 @@
-Manage Teams certified devices
-Read device information of Teams certified devices

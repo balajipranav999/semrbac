@@ -1,1 +1,0 @@
-Read all properties of connectors in Microsoft Entra Connect

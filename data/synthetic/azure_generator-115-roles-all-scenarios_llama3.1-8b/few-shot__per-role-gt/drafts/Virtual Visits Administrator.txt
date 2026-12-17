@@ -1,2 +1,0 @@
-View Virtual Visits information and metrics from admin centers
-Share Virtual Visits information and metrics with other users or groups

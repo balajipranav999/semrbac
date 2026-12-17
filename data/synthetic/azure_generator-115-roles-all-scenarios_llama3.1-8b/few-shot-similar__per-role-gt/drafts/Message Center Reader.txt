@@ -1,2 +1,0 @@
-Read messages in Message Center in the Microsoft 365 admin center
-Read updates in Message Center in the Microsoft 365 admin center

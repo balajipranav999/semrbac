@@ -1,6 +1,0 @@
-Read service health information
-View all support tickets
-Create new support tickets
-Update existing support tickets
-Delete support tickets
-View support ticket history

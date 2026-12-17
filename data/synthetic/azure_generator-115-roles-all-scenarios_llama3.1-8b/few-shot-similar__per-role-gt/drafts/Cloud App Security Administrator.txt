@@ -1,2 +1,0 @@
-Manage all aspects of the Defender for Cloud Apps product
-Read and configure Defender for Cloud Apps settings

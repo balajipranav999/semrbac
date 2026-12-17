@@ -1,6 +1,0 @@
-Manage dashboards in the Microsoft 365 Insights app
-View and share insights in the Microsoft 365 Insights app
-Configure settings in the Microsoft 365 Insights app
-Deploy and manage programs in the Microsoft 365 Insights app
-View reports in the Microsoft 365 Insights app
-Manage users and roles in the Microsoft 365 Insights app

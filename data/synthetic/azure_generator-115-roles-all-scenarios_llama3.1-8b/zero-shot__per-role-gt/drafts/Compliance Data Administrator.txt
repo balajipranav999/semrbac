@@ -1,9 +1,0 @@
-Create new compliance content
-Edit existing compliance content
-Delete compliance content
-Publish compliance content
-Unpublish compliance content
-Assign compliance content to specific data sources
-Assign compliance content to specific users or groups
-View compliance content history
-Export compliance content reports

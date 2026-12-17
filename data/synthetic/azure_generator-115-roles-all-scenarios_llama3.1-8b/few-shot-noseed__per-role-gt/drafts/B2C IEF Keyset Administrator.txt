@@ -1,1 +1,0 @@
-Create and manage secrets for federation in the Identity Experience Framework (IEF)

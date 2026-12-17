@@ -1,6 +1,0 @@
-Configure all Viva Pulse settings
-View and manage Viva Pulse user settings
-Create and manage Viva Pulse surveys
-View and manage Viva Pulse analytics
-Configure Viva Pulse integrations
-Manage Viva Pulse user roles and permissions

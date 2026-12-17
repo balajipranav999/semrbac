@@ -1,6 +1,0 @@
-Read all properties of Microsoft Teams
-Manage meetings including meeting policies, configurations, and conference bridges
-Read all aspects of Entra Network Access
-Update basic properties of external user profiles in the extended directory for Teams
-Read reports of attack simulation, responses, and associated training
-Read all aspects of Microsoft 365 Organizational Messages

@@ -1,8 +1,0 @@
-Configure backup policies for SharePoint, OneDrive, and Exchange Online
-Read backup status for supported services in Microsoft 365 Backup
-Back up content in SharePoint, OneDrive, and Exchange Online
-Restore content from backups in SharePoint, OneDrive, and Exchange Online
-Read backup history for supported services in Microsoft 365 Backup
-Configure backup schedules for supported services in Microsoft 365 Backup
-Read backup settings for supported services in Microsoft 365 Backup
-Manage backup storage for supported services in Microsoft 365 Backup

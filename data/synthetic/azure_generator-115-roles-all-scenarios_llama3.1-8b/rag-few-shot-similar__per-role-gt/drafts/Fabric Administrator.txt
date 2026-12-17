@@ -1,6 +1,0 @@
-Manage all aspects of Power BI
-Manage all aspects of Power Apps
-Manage all aspects of Microsoft Power Automate
-Manage all aspects of the Security and Compliance centers
-Read standard properties of all resources in the Security and Compliance centers
-Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID

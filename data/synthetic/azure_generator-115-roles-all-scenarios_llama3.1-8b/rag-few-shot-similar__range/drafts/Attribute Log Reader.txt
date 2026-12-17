@@ -1,6 +1,0 @@
-Read audit logs related to custom security attributes
-Read all properties of custom security attribute definitions
-Read custom security attribute values for users
-Read custom security attribute values for devices
-Read custom security attribute values for service principals
-Read custom security attribute values for Microsoft Entra managed identities

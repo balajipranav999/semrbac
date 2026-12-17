@@ -1,2 +1,0 @@
-Read all aspects of the Teams admin center
-Read and configure Azure Service Health
