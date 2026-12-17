@@ -15,11 +15,10 @@ streamlit run demo/app.py
 
 To start in seconds, the demo uses a download-free vectoriser instead of Sentence-BERT. Its mining tab runs the semantic miner (`semrbac/miner/`) with the K and delta you choose. For the full setting with Sentence-BERT, run `python -m semrbac.miner --run modified_sbert`.
 
-## Hosted demos
+## Hosted demo
 
 | App | Link |
 |---|---|
-| RBAC-NLP | <https://rbac-nlp.streamlit.app/> |
 | RBAC Role Permission Generator | <https://rbacgenerator.streamlit.app/> |
 
 ## Hosting this demo

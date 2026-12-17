@@ -34,11 +34,10 @@ The maintainers keep the repository and the demo working after
 publication. When a student maintainer graduates, they hand over to another
 team member.
 
-## Hosted demos
+## Hosted demo
 
 | App | Link |
 |---|---|
-| RBAC-NLP | <https://rbac-nlp.streamlit.app/> |
 | RBAC Role Permission Generator | <https://rbacgenerator.streamlit.app/> |
 
-The local demo (`demo/app.py`) works without these apps.
+The local demo (`demo/app.py`) works without this app.

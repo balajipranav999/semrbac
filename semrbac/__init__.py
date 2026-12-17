@@ -15,4 +15,4 @@ SemRBAC: semantically-aware role mining, role annotation and role generation.
     semrbac.shared      helpers shared by miner, baselines, evaluate, annotate
 """
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"

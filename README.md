@@ -137,9 +137,8 @@ tests/      pytest suite
 outputs/    everything the commands write (not in git)
 ```
 
-## Live demos
+## Live demo
 
-- <https://rbac-nlp.streamlit.app/>: RBAC-NLP app
 - <https://rbacgenerator.streamlit.app/>: RBAC Role Permission Generator
 
 ## Reproducing the results

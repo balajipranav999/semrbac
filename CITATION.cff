@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use SemRBAC (code or data), please cite it as below."
 title: "SemRBAC: Semantically-Aware Role Mining and Role Generation"
+version: 1.0.1
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/balajipranav999/semrbac"
@@ -15,4 +16,21 @@ keywords:
   - semantic similarity
   - large language models
 authors:
-  - name: "The SemRBAC Authors"
+  - family-names: "Padala"
+    given-names: "Balaji Phani Pranav"
+  - family-names: "Garg"
+    given-names: "Divyansh"
+  - family-names: "Chatterjee"
+    given-names: "Amogh"
+  - family-names: "Saraf"
+    given-names: "Pritish"
+  - family-names: "Suri"
+    given-names: "Viswesh"
+  - family-names: "Barpanda"
+    given-names: "Ishan"
+  - family-names: "Kulkarni"
+    given-names: "Avaneesh"
+  - family-names: "Mitra"
+    given-names: "Barsha"
+  - family-names: "Upadhyay"
+    given-names: "Prajna"
