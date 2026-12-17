@@ -6,7 +6,6 @@ first experiments to the current release.
 
 ## [Unreleased]
 
-- Documentation: list a single hosted demo.
 - **UA comparison by distributions**: `compare_with_reference()` no longer compares
   synthetic `User_i` with real user *i* cell by cell (the users are not paired, so those
   numbers had no meaning). It now reports roles per user, the Jensen-Shannon distance of
