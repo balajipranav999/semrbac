@@ -1,0 +1,2 @@
+Configure identity providers for direct federation.
+View and manage identity provider configurations.

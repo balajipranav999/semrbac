@@ -1,0 +1,50 @@
+Grants permission to create an IAM role that allows an AWS service to perform actions on your behalf
+Grants permission to view whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Grants permission to change whether existing or fine-grained IAM actions will be used to control authorization to Billing, Cost Management, and Account consoles
+Grants permission to create an alias for your AWS account
+Grants permission to enable an account access manager instance and create an AWS account access application in the associated IAM Identity Center instance
+Grants permission to update the IAM role of an Amazon S3 integration
+Grants permission to list the account alias that is associated with the AWS account
+Grants permission to retrieve the password policy for the AWS account
+Grants permission to retrieve a credential report for the AWS account
+Grants permission to list information about the IAM OpenID Connect (OIDC) provider resource objects that are defined in the AWS account
+Grants permission to generate a credential report for the AWS account
+Allow or deny IAM users permission to view account settings
+Grants permission to disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+Grants permission to authenticate to the AWS Management Console
+Grants permission to retrieve an AWS Organizations access report
+Grants permission to associate an AWS Identity and Access Management (IAM) role with a DB instance
+Grants permission to retrieve information about the specified instance profile, including the instance profile's path, GUID, ARN, and role
+Grants permission to disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+Grants permission to replace an IAM instance profile for an instance
+Grants permission to retrieve information about the specified IAM user, including the user's creation date, path, unique ID, and ARN
+Grants permission to obtain the regions where your organization has enabled AWS IAM Identity Center
+Grants permission to associate an AWS Identity and Access Management (IAM) service role with a specified resource to enable AWS service integration
+Allow or deny IAM users permission to view AWS usage reports
+Allow or deny IAM users permission to modify Account Settings
+Grants permission to describe an IAM policy that enables cross-account sharing
+Grants permission to describe the IAM instance profile associations
+Grants permission to delete the specified AWS account alias
+Grants permission to delete an IAM role that is linked to a specific AWS service, if the service is no longer using it
+Grants permission to get information about an AWS Payments Manager integration
+Grants permission to modify the ARN and resource ID format of a resource type for all IAM users on an account for which no individual account setting has been set
+Grants permission to delete an account access manager instance and its AWS account access application in the associated IAM Identity Center instance
+Grants permission to repair the studio's AWS IAM Identity Center configuration
+Grants permission to add an IAM role to the specified instance profile
+Grants permission to retrieve details about the directory connected to AWS IAM Identity Center
+Grants permission to disassociate an AWS Identity and Access Management (IAM) service role from a specified resource to disable AWS service integration
+Grants permission to attach an IAM policy that enables cross-account sharing to a resource
+Grants permission to remove an IAM role from the specified EC2 instance profile
+Grants permission to register the IAM role that Amazon Inspector uses to list your EC2 instances at the start of the assessment run or when you call the PreviewAgents action
+Grants permission to set whether all AWS Identity and Access Management (IAM) users in the AWS account can view a cluster
+Grants permission to an owner of a profile to share with other AWS accounts and IAM users
+Grants permission to create AWS IAM Identity center Trusted Token Issuer based DataAccessor to the application
+Grants permission to retrieve the list of the AWS services for which you enabled integration with your organization
+Grants permission to associate an IAM instance profile with a running or stopped instance
+Grants permission to remove the permissions boundary from the specified IAM user
+Grants permission to remove an IAM policy that enables cross-account sharing from a resource
+Grants permission to update the password policy settings for the AWS account
+Grants permission to generate an access report for an AWS Organizations entity
+Accepts a delegation request resource, granting the requested temporary access
+Grants permission to disassociate an IAM instance profile from a running or stopped instance
+Grants permission to delete the password policy for the AWS account

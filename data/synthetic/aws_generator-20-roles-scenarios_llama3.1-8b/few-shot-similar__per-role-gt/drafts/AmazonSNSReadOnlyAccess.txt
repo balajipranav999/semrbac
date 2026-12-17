@@ -1,0 +1,22 @@
+Grants permission to list topics
+Grants permission to describe a topic
+Grants permission to list subscriptions
+Grants permission to describe a subscription
+Grants permission to list platforms
+Grants permission to describe a platform
+Grants permission to list SMS configurations
+Grants permission to describe an SMS configuration
+Grants permission to list SMS sender IDs
+Grants permission to describe an SMS sender ID
+Grants permission to list SMS signatures
+Grants permission to describe an SMS signature
+Grants permission to list endpoints
+Grants permission to describe an endpoint
+Grants permission to list endpoint types
+Grants permission to describe an endpoint type
+Grants permission to list endpoint configurations
+Grants permission to describe an endpoint configuration
+Grants permission to list endpoint batch policies
+Grants permission to describe an endpoint batch policy
+Grants permission to list endpoint batch policy applications
+Grants permission to describe an endpoint batch policy application

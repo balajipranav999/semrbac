@@ -1,0 +1,10 @@
+Manage all aspects of Defender for Cloud Apps
+Read and configure Defender for Cloud Apps settings
+Create and manage Defender for Cloud Apps policies
+Create and manage Defender for Cloud Apps alerts
+Create and manage Defender for Cloud Apps users and groups
+Configure Defender for Cloud Apps data retention and export
+Configure Defender for Cloud Apps data collection and monitoring
+View Defender for Cloud Apps activity and audit logs
+Create and manage Defender for Cloud Apps custom alerts and rules
+Configure Defender for Cloud Apps integration with other Microsoft services

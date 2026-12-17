@@ -1,0 +1,26 @@
+Grants permission to list all functions in the AWS account
+Grants permission to describe a function
+Grants permission to get function execution history
+Grants permission to list all function versions
+Grants permission to get function version
+Grants permission to list all function aliases
+Grants permission to get function alias
+Grants permission to list all event sources
+Grants permission to describe an event source
+Grants permission to list all event source mappings
+Grants permission to get event source mapping
+Grants permission to list all layers
+Grants permission to describe a layer
+Grants permission to list all layer versions
+Grants permission to get layer version
+Grants permission to list all layer aliases
+Grants permission to get layer alias
+Grants permission to list all code signing configurations
+Grants permission to describe a code signing configuration
+Grants permission to list all code signing profiles
+Grants permission to describe a code signing profile
+Grants permission to list all code signing public keys
+Grants permission to describe a code signing public key
+Grants permission to list all code signing public key pairs
+Grants permission to describe a code signing public key pair
+Grants permission to

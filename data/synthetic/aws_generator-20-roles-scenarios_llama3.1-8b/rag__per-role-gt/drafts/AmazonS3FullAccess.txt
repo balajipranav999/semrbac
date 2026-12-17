@@ -1,0 +1,3 @@
+Create a new bucket
+Delete the bucket named in the URI
+Delete the bucket named in

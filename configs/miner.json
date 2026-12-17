@@ -37,6 +37,26 @@
     "about": "Modified metric with no coverage target: mining stops when the best candidate role adds 1 user-permission pair or fewer (DELTA is ignored). Embedding: Sentence-BERT.",
     "METRIC": "modified_no_delta", "EMBEDDING": "sbert"
   },
+  "modified_sbert_noclust": {
+    "about": "Modified metric without the K-Means step: candidate roles are mined from the full UPA (not per cluster) and picked by the same greedy selection as the global strategy. Embedding: Sentence-BERT.",
+    "METRIC": "modified", "EMBEDDING": "sbert", "STRATEGIES": ["noclust"]
+  },
+  "modified_word2vec_noclust": {
+    "about": "Modified metric without the K-Means step (as modified_sbert_noclust). Embedding: Word2Vec word vectors.",
+    "METRIC": "modified", "EMBEDDING": "word2vec", "STRATEGIES": ["noclust"]
+  },
+  "modified_glove_noclust": {
+    "about": "Modified metric without the K-Means step (as modified_sbert_noclust). Embedding: GloVe word vectors.",
+    "METRIC": "modified", "EMBEDDING": "glove", "STRATEGIES": ["noclust"]
+  },
+  "modified_fasttext_noclust": {
+    "about": "Modified metric without the K-Means step (as modified_sbert_noclust). Embedding: FastText word vectors.",
+    "METRIC": "modified", "EMBEDDING": "fasttext", "STRATEGIES": ["noclust"]
+  },
+  "unmodified_sbert_noclust": {
+    "about": "Unmodified metric (coverage only) without the K-Means step: the classic delta-approx RMP over candidates mined from the full UPA. The embedding only scores cohesion.",
+    "METRIC": "unmodified", "EMBEDDING": "sbert", "STRATEGIES": ["noclust"]
+  },
   "quickstart_tfidf": {
     "about": "Install check, runs in seconds: the modified metric with TF-IDF word counts instead of Sentence-BERT, so no model is downloaded. Not a paper setting.",
     "METRIC": "modified", "EMBEDDING": "tfidf"

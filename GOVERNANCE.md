@@ -2,9 +2,11 @@
 
 ## Maintainers
 
-SemRBAC is maintained by the SemRBAC team (faculty and student members). At
-least one faculty member is always a maintainer, so the project does not depend
-on students who graduate. Contact the team through GitHub Issues.
+SemRBAC is maintained by the SemRBAC team (faculty and student members) at
+BITS Pilani, Hyderabad Campus. The faculty maintainers are Barsha Mitra and
+Prajna Upadhyay. At least one faculty member is always a maintainer, so the
+project does not depend on students who graduate. Contact the team through
+GitHub Issues.
 
 ## Decision process
 

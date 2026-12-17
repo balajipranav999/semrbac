@@ -1,0 +1,39 @@
+Grants permission to list all buckets in the AWS account
+Grants permission to view the properties of a bucket
+Grants permission to list all objects in a bucket
+Grants permission to view the properties of an object
+Grants permission to get the ACL of an object
+Grants permission to get the ACL of a bucket
+Grants permission to get the policy of a bucket
+Grants permission to get the policy of an object
+Grants permission to get the versioning configuration of a bucket
+Grants permission to get the versioning configuration of an object
+Grants permission to get the bucket's logging configuration
+Grants permission to get the bucket's replication configuration
+Grants permission to get the bucket's lifecycle configuration
+Grants permission to get the bucket's notification configuration
+Grants permission to get the bucket's requester pays configuration
+Grants permission to get the bucket's server-side encryption configuration
+Grants permission to get the bucket's website configuration
+Grants permission to get the bucket's analytics configuration
+Grants permission to get the bucket's inventory configuration
+Grants permission to get the bucket's bucket policy
+Grants permission to get the bucket's access control list (ACL)
+Grants permission to get the bucket's policy
+Grants permission to get the object's ACL
+Grants permission to get the object's policy
+Grants permission to get the object's versioning configuration
+Grants permission to get the object's lifecycle configuration
+Grants permission to get the object's notification configuration
+Grants permission to get the object's requester pays configuration
+Grants permission to get the object's server-side encryption configuration
+Grants permission to get the object's website configuration
+Grants permission to get the object's analytics configuration
+Grants permission to get the object's inventory configuration
+Grants permission to get the object's bucket policy
+Grants permission to get the object's access control list (ACL)
+Grants permission to list all bucket policies
+Grants permission to list all object policies
+Grants permission to list all ACLs
+Grants permission to list all bucket ACLs
+Grants permission to list all object ACLs

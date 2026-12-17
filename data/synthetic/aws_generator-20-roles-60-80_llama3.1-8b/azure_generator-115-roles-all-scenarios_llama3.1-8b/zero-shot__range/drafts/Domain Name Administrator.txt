@@ -1,0 +1,20 @@
+Create new domain names in the cloud.
+Delete existing domain names in the cloud.
+Update domain name records in the cloud.
+View all domain names in the cloud.
+Create new domain names on-premises.
+Delete existing domain names on-premises.
+Update domain name records on-premises.
+View all domain names on-premises.
+Assign IP addresses to domain names in the cloud.
+Unassign IP addresses from domain names in the cloud.
+Assign IP addresses to domain names on-premises.
+Unassign IP addresses from domain names on-premises.
+Create new DNS zones in the cloud.
+Delete existing DNS zones in the cloud.
+Update DNS zone settings in the cloud.
+View all DNS zones in the cloud.
+Create new DNS zones on-premises.
+Delete existing DNS zones on-premises.
+Update DNS zone settings on-premises.
+View all DNS zones on-premises.

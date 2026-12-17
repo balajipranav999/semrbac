@@ -1,0 +1,60 @@
+Grants permission to view the IAM dashboard
+Grants permission to view the IAM users list
+Grants permission to view the IAM groups list
+Grants permission to view the IAM roles list
+Grants permission to view the IAM policies list
+Grants permission to view the IAM users details
+Grants permission to view the IAM groups details
+Grants permission to view the IAM roles details
+Grants permission to view the IAM policies details
+Grants permission to view the IAM service-specific permissions
+Grants permission to view the IAM service-specific roles
+Grants permission to view the IAM service-specific policies
+Grants permission to view the IAM service-specific users
+Grants permission to view the IAM service-specific groups
+Grants permission to view the IAM service-specific resources
+Grants permission to view the IAM service-specific quotas
+Grants permission to view the IAM service-specific limits
+Grants permission to view the IAM service-specific metrics
+Grants permission to view the IAM service-specific logs
+Grants permission to view the IAM service-specific events
+Grants permission to view the IAM service-specific configuration
+Grants permission to view the IAM service-specific credentials
+Grants permission to view the IAM service-specific access keys
+Grants permission to view the IAM service-specific secret access keys
+Grants permission to view the IAM service-specific session tags
+Grants permission to view the IAM service-specific password policies
+Grants permission to view the IAM service-specific account settings
+Grants permission to view the IAM service-specific resource-based policies
+Grants permission to view the IAM service-specific resource-based roles
+Grants permission to view the IAM service-specific resource-based users
+Grants permission to view the IAM service-specific resource-based groups
+Grants permission to view the IAM service-specific resource-based quotas
+Grants permission to view the IAM service-specific resource-based limits
+Grants permission to view the IAM service-specific resource-based metrics
+Grants permission to view the IAM service-specific resource-based logs
+Grants permission to view the IAM service-specific resource-based events
+Grants permission to view the IAM service-specific resource-based configuration
+Grants permission to view the IAM service-specific resource-based credentials
+Grants permission to view the IAM service-specific resource-based access keys
+Grants permission to view the IAM service-specific resource-based secret access keys
+Grants permission to view the IAM service-specific resource-based session tags
+Grants permission to view the IAM service-specific resource-based password policies
+Grants permission to view the IAM service-specific resource-based account settings
+Grants permission to view the IAM service-specific resource-based resource-based policies
+Grants permission to view the IAM service-specific resource-based resource-based roles
+Grants permission to view the IAM service-specific resource-based resource-based users
+Grants permission to view the IAM service-specific resource-based resource-based groups
+Grants permission to view the IAM service-specific resource-based resource-based quotas
+Grants permission to view the IAM service-specific resource-based resource-based limits
+Grants permission to view the IAM service-specific resource-based resource-based metrics
+Grants permission to view the IAM service-specific resource-based resource-based logs
+Grants permission to view the IAM service-specific resource-based resource-based events
+Grants permission to view the IAM service-specific resource-based resource-based configuration
+Grants permission to view the IAM service-specific resource-based resource-based credentials
+Grants permission to view the IAM service-specific resource-based resource-based access keys
+Grants permission to view the IAM service-specific resource-based resource-based secret access keys
+Grants permission to view the IAM service-specific resource-based resource-based session tags
+Grants permission to view the IAM service-specific resource-based resource-based password policies
+Grants permission to view the IAM service-specific resource-based resource-based account settings
+Grants permission to view the IAM service-specific resource-based resource-based resource-based policies

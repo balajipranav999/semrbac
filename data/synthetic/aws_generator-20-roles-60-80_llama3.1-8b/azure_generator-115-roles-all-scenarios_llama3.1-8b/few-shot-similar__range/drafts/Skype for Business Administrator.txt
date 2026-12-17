@@ -1,0 +1,20 @@
+Configure and manage Skype for Business Online settings
+Create and manage Skype for Business Online policies
+Create and manage Skype for Business Online user settings
+Create and manage Skype for Business Online meeting policies
+Create and manage Skype for Business Online dial-in conferencing policies
+Create and manage Skype for Business Online PSTN conferencing policies
+Create and manage Skype for Business Online audio conferencing policies
+Create and manage Skype for Business Online video conferencing policies
+Create and manage Skype for Business Online dial-out policies
+Create and manage Skype for Business Online PSTN usage reports
+Create and manage Skype for Business Online call analytics reports
+Create and manage Skype for Business Online meeting recording policies
+Create and manage Skype for Business Online meeting recording settings
+Create and manage Skype for Business Online audio conferencing settings
+Create and manage Skype for Business Online video conferencing settings
+Create and manage Skype for Business Online PSTN conferencing settings
+Create and manage Skype for Business Online dial-in conferencing settings
+Read and configure Azure Service Health for Skype for Business
+Create and manage Azure support tickets for Skype for Business
+Create and manage Skype for Business Online protection policy in Microsoft 365 Backup

@@ -1,0 +1,10 @@
+Manage user access to the Microsoft 365 Insights app
+Configure data sources and connections in the Insights app
+Deploy and manage programs in the Insights app
+View and manage dashboards in the Insights app
+Share and export insights and reports from the app
+Configure and manage data retention policies in the app
+Monitor and troubleshoot app performance and issues
+Manage user permissions and roles in the Insights app
+Configure and manage data processing and analytics settings
+View and manage app-wide settings and configuration

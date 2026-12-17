@@ -1,0 +1,10 @@
+Read Office 365 usage reports
+Read Adoption Score
+Read basic organization profile information
+Read all properties of access reviews
+Read owners of applications
+Read lifecycle information of users, such as employeeLeaveDateTime
+Read basic properties on users
+Read user principal name of users
+Read registered users of devices
+Read purchase services in Microsoft 365 admin center

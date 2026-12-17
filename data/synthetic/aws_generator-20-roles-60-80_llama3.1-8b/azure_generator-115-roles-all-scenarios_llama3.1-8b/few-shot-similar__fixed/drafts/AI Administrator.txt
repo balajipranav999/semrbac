@@ -1,0 +1,10 @@
+Manage all aspects of Microsoft 365 Copilot
+Configure and manage AI models in Microsoft 365
+Read and configure Azure Service Health for AI services
+Create and manage Azure support tickets for AI-related issues
+Manage all aspects of Microsoft 365 AI-related enterprise services
+Configure and manage AI-related data ingestion in Microsoft 365
+Read and manage AI-related audit logs in Microsoft 365
+Configure and manage AI-related security settings in Microsoft 365
+Manage all aspects of Microsoft 365 Copilot deployment and scaling
+Configure and manage AI-related compliance and governance in Microsoft 365

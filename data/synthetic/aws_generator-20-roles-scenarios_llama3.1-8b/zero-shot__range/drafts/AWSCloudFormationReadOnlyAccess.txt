@@ -1,0 +1,29 @@
+List CloudFormation stacks.
+View CloudFormation stack sets.
+Read CloudFormation stack policies.
+View CloudFormation stack instances.
+Read CloudFormation stack outputs.
+View CloudFormation stack resources.
+Read CloudFormation stack tags.
+View CloudFormation stack drift detection status.
+Read CloudFormation stack drift detection history.
+View CloudFormation stack resource types.
+Read CloudFormation stack resource properties.
+View CloudFormation stack resource links.
+Read CloudFormation stack resource tags.
+View CloudFormation stack resource drift detection status.
+Read CloudFormation stack resource drift detection history.
+Read CloudFormation stack sets.
+View CloudFormation stack policies.
+Read CloudFormation stack instances.
+View CloudFormation stack outputs.
+Read CloudFormation stack resources.
+View CloudFormation stack tags.
+Read CloudFormation stack drift detection status.
+View CloudFormation stack drift detection history.
+Read CloudFormation stack resource types.
+View CloudFormation stack resource properties.
+Read CloudFormation stack resource links.
+View CloudFormation stack resource tags.
+Read CloudFormation stack resource drift detection status.
+View CloudFormation stack resource drift detection history.

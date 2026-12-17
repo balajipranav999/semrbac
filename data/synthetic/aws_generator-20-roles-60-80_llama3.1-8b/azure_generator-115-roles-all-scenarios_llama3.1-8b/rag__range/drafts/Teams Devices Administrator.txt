@@ -1,0 +1,14 @@
+Configure policies for Teams-certified devices
+Manage all aspects of Teams
+Update mobile device management policies
+Read mobile device management policies
+Manage Security and Compliance centers
+Manage Office 365 Compliance Manager
+Read all properties of Microsoft Teams
+Create Certificate Authorities configurations for IoT Device trust and authentication
+Manage devices (enroll in Microsoft Entra ID)
+Update registered users of devices
+Update registered owners of devices
+Manage lifecycle workflows and tasks in Microsoft Entra ID
+Read device information for users
+Update cross-cloud Teams meeting settings

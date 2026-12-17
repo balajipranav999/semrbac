@@ -9,6 +9,7 @@ from semrbac.evaluate.report import evaluate_roles, ground_truth_roles, user_per
 from semrbac.miner import embeddings, metric_module, modified, modified_no_delta, unmodified
 from semrbac.miner.common import (calculate_role_cohesion, cluster_permissions, create_reconstructed_upa,
                                   fast_miner, load_data, perform_jaccard_mapping)
+from semrbac.miner.noclust import semantic_role_miner_noclust
 
 R = frozenset
 
@@ -82,6 +83,29 @@ def test_full_miner_with_tfidf(csv_files, metric):
         roles = function(UPA_built, PD, num_clusters=2, **kwargs)
         recon = create_reconstructed_upa(UPA_built, roles)
         assert recon.sum().sum() == UPA_built.sum().sum()   # 100% coverage
+    roles = semantic_role_miner_noclust(UPA_built, PD, metric, deltal=0.0)
+    assert create_reconstructed_upa(UPA_built, roles).sum().sum() == UPA_built.sum().sum()
+
+
+def test_noclust_candidates_can_span_clusters(monkeypatch):
+    """Global mines candidates inside each K-Means cluster, so no candidate mixes clusters;
+    noclust mines them from the full UPA, so {a,b,c,d} (held by u3) is a candidate."""
+    import semrbac.miner.noclust as noclust
+    seen = []
+    real = modified.delta_approx_rmp_global
+
+    def spy(upa, candidates, *args, **kwargs):
+        seen.append(set(candidates))
+        return real(upa, candidates, *args, **kwargs)
+
+    monkeypatch.setattr(modified, "delta_approx_rmp_global", spy)
+    monkeypatch.setattr(modified, "generate_permission_vectors", lambda _: VECTORS)
+    monkeypatch.setattr(noclust, "generate_permission_vectors", lambda _: VECTORS)
+    modified.semantic_role_miner_global(UPA_DF, None, num_clusters=2, deltal=0.0)
+    roles = noclust.semantic_role_miner_noclust(UPA_DF, None, "modified", deltal=0.0)
+    global_candidates, noclust_candidates = seen
+    assert R("abcd") not in global_candidates and R("abcd") in noclust_candidates
+    assert set(roles) == {R("ab"), R("cd")}
 
 
 def test_unknown_metric_and_embedding_raise():

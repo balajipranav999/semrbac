@@ -1,0 +1,49 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to publish messages to an Amazon SNS topic
+Grants permission to subscribe to an Amazon SNS topic
+Grants permission to unsubscribe from an Amazon SNS topic
+Grants permission to create an Amazon SNS subscription filter
+Grants permission to delete an Amazon SNS subscription filter
+Grants permission to list all Amazon SNS topics
+Grants permission to list all Amazon SNS subscriptions
+Grants permission to list all Amazon SNS subscription filters
+Grants permission to list all Amazon SNS topics by ARN
+Grants permission to list all Amazon SNS subscriptions by ARN
+Grants permission to list all Amazon SNS subscription filters by ARN
+Grants permission to get the settings for an Amazon SNS topic
+Grants permission to set the settings for an Amazon SNS topic
+Grants permission to get the settings for an Amazon SNS subscription
+Grants permission to set the settings for an Amazon SNS subscription
+Grants permission to get the settings for an Amazon SNS subscription filter
+Grants permission to set the settings for an Amazon SNS subscription filter
+Grants permission to get the settings for an Amazon SNS topic attribute
+Grants permission to set the settings for an Amazon SNS topic attribute
+Grants permission to get the settings for an Amazon SNS subscription attribute
+Grants permission to set the settings for an Amazon SNS subscription attribute
+Grants permission to get the settings for an Amazon SNS subscription filter attribute
+Grants permission to set the settings for an Amazon SNS subscription filter attribute
+Grants permission to get the settings for an Amazon SNS topic policy
+Grants permission to set the settings for an Amazon SNS topic policy
+Grants permission to get the settings for an Amazon SNS subscription policy
+Grants permission to set the settings for an Amazon SNS subscription policy
+Grants permission to get the settings for an Amazon SNS subscription filter policy
+Grants permission to set the settings for an Amazon SNS subscription filter policy
+Grants permission to get the settings for an Amazon SNS topic policy ARN
+Grants permission to set the settings for an Amazon SNS topic policy ARN
+Grants permission to get the settings for an Amazon SNS subscription policy ARN
+Grants permission to set the settings for an Amazon SNS subscription policy ARN
+Grants permission to get the settings for an Amazon SNS subscription filter policy ARN
+Grants permission to set the settings for an Amazon SNS subscription filter policy ARN
+Grants permission to get the settings for an Amazon SNS topic policy document
+Grants permission to set the settings for an Amazon SNS topic policy document
+Grants permission to get the settings for an Amazon SNS subscription policy document
+Grants permission to set the settings for an Amazon SNS subscription policy document
+Grants permission to get the settings for an Amazon SNS subscription filter policy document
+Grants permission to set the settings for an Amazon SNS subscription filter policy document
+Grants permission to get the settings for an Amazon SNS topic policy name
+Grants permission to set the settings for an Amazon SNS topic policy name
+Grants permission to get the settings for an Amazon SNS subscription policy name
+Grants permission to set the settings for an Amazon SNS subscription policy name
+Grants permission to get the settings for an Amazon SNS subscription filter policy name
+Grants permission to set the settings for an Amazon SNS subscription filter policy name

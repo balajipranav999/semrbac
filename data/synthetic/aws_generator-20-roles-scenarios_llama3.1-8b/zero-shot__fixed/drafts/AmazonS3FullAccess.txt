@@ -1,0 +1,50 @@
+Create bucket
+Delete bucket
+List buckets
+Update bucket policy
+Get bucket policy
+Put bucket policy
+Delete bucket policy
+Get bucket ACL
+Put bucket ACL
+Delete bucket ACL
+Get bucket logging
+Put bucket logging
+Delete bucket logging
+Get bucket notification
+Put bucket notification
+Delete bucket notification
+Get bucket versioning
+Put bucket versioning
+Delete bucket versioning
+Get bucket website
+Put bucket website
+Delete bucket website
+Get bucket CORS
+Put bucket CORS
+Delete bucket CORS
+Get bucket tags
+Put bucket tags
+Delete bucket tags
+Get bucket replication
+Put bucket replication
+Delete bucket replication
+Get bucket lifecycle
+Put bucket lifecycle
+Delete bucket lifecycle
+Get bucket inventory
+Put bucket inventory
+Delete bucket inventory
+Get bucket analytics
+Put bucket analytics
+Delete bucket analytics
+Get bucket access logs
+Put bucket access logs
+Delete bucket access logs
+Get bucket metrics
+Put bucket metrics
+Delete bucket metrics
+Get bucket request metrics
+Put bucket request metrics
+Delete bucket request metrics
+Get bucket request metrics configuration

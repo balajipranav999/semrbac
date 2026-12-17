@@ -1,0 +1,46 @@
+View partner tier 2 support requests
+Create new partner tier 2 support requests
+Update existing partner tier 2 support requests
+Delete partner tier 2 support requests
+View partner tier 2 support request history
+View partner tier 2 support request attachments
+Upload new partner tier 2 support request attachments
+Delete partner tier 2 support request attachments
+View partner tier 2 support request comments
+Create new partner tier 2 support request comments
+Update existing partner tier 2 support request comments
+Delete partner tier 2 support request comments
+View partner tier 2 support request tags
+Create new partner tier 2 support request tags
+Update existing partner tier 2 support request tags
+Delete partner tier 2 support request tags
+View partner tier 2 support request custom fields
+Create new partner tier 2 support request custom fields
+Update existing partner tier 2 support request custom fields
+Delete partner tier 2 support request custom fields
+View partner tier 2 support request workflows
+Create new partner tier 2 support request workflows
+Update existing partner tier 2 support request workflows
+Delete partner tier 2 support request workflows
+View partner tier 2 support request approval processes
+Create new partner tier 2 support request approval processes
+Update existing partner tier 2 support request approval processes
+Delete partner tier 2 support request approval processes
+View partner tier 2 support request escalation policies
+Create new partner tier 2 support request escalation policies
+Update existing partner tier 2 support request escalation policies
+Delete partner tier 2 support request escalation policies
+View partner tier 2 support request SLAs
+Create new partner tier 2 support request SLAs
+Update existing partner tier 2 support request SLAs
+Delete partner tier 2 support request SLAs
+View partner tier 2 support request reports
+Generate partner tier 2 support request reports
+View partner tier 2 support request analytics
+View partner tier 2 support request dashboards
+Create new partner tier 2 support request dashboards
+Update existing partner tier 2 support request dashboards
+Delete partner tier 2 support request dashboards
+View partner tier 2 support request notifications
+Create new partner tier 2 support request notifications
+Update existing partner tier 2 support request notifications

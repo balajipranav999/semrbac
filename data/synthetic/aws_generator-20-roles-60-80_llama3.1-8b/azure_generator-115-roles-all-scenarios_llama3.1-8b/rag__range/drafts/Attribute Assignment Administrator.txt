@@ -1,0 +1,11 @@
+Assign custom security attribute keys to supported Microsoft Entra objects
+Assign custom security attribute values to supported Microsoft Entra objects
+Update custom security attribute values for supported Microsoft Entra objects
+Read custom security attribute values for supported Microsoft Entra objects
+Manage all aspects of custom security attribute definitions
+Configure all aspects of custom security attribute diagnostic settings
+Update custom security attribute mappings in the synchronization schema
+Update custom security attribute values for users
+Update custom security attribute values for service principals
+Update custom security attribute values for devices
+Update custom security attribute values for Microsoft Entra managed identities

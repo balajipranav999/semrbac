@@ -1,0 +1,15 @@
+Create new user flows
+Read and update user flow properties
+Delete existing user flows
+Manage user flow triggers and actions
+Configure user flow conditions
+Add and remove user flow steps
+View user flow execution history
+Test user flows in the designer
+Publish user flows for use in applications
+Manage user flow connections to external services
+Update user flow permissions and access control
+View user flow analytics and performance metrics
+Configure user flow notifications and alerts
+Manage user flow custom properties and attributes
+Update user flow authentication and authorization settings

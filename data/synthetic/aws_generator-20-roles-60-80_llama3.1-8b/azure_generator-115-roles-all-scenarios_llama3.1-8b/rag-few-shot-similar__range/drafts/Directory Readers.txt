@@ -1,0 +1,10 @@
+Read basic properties on single-directory applications
+Read owners on single-directory applications
+Read all properties of directory roles
+Read basic properties on users
+Read manager of users
+Read standard on-premises directory synchronization information
+Read basic profile of users
+Read owned devices of users
+Read device memberships
+Read license details of users

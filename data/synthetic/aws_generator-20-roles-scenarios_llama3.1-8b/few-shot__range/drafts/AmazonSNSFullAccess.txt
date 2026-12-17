@@ -1,0 +1,60 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to publish a message to an Amazon SNS topic
+Grants permission to subscribe an endpoint to an Amazon SNS topic
+Grants permission to unsubscribe an endpoint from an Amazon SNS topic
+Grants permission to set up a subscription filter for an Amazon SNS topic
+Grants permission to delete a subscription filter for an Amazon SNS topic
+Grants permission to get the configuration settings for an Amazon SNS topic
+Grants permission to set the configuration settings for an Amazon SNS topic
+Grants permission to get the list of all Amazon SNS topics
+Grants permission to get the list of all subscriptions for an Amazon SNS topic
+Grants permission to get the list of all subscription filters for an Amazon SNS topic
+Grants permission to get the list of all platforms supported by Amazon SNS
+Grants permission to get the list of all protocols supported by Amazon SNS
+Grants permission to get the list of all attributes for an Amazon SNS topic
+Grants permission to set the list of all attributes for an Amazon SNS topic
+Grants permission to get the list of all tags for an Amazon SNS topic
+Grants permission to set the list of all tags for an Amazon SNS topic
+Grants permission to get the list of all policies for an Amazon SNS topic
+Grants permission to set the list of all policies for an Amazon SNS topic
+Grants permission to get the list of all delivery policies for an Amazon SNS topic
+Grants permission to set the list of all delivery policies for an Amazon SNS topic
+Grants permission to get the list of all access control policies for an Amazon SNS topic
+Grants permission to set the list of all access control policies for an Amazon SNS topic
+Grants permission to get the list of all Amazon SNS topics with the specified tag
+Grants permission to get the list of all Amazon SNS topics with the specified policy
+Grants permission to get the list of all Amazon SNS topics with the specified delivery policy
+Grants permission to get the list of all Amazon SNS topics with the specified access control policy
+Grants permission to get the list of all Amazon SNS topics with the specified attribute
+Grants permission to get the list of all Amazon SNS topics with the specified tag key
+Grants permission to get the list of all Amazon SNS topics with the specified tag value
+Grants permission to get the list of all Amazon SNS topics with the specified policy name
+Grants permission to get the list of all Amazon SNS topics with the specified delivery policy name
+Grants permission to get the list of all Amazon SNS topics with the specified access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute value
+Grants permission to get the list of all Amazon SNS topics with the specified tag key and value
+Grants permission to get the list of all Amazon SNS topics with the specified policy name and value
+Grants permission to get the list of all Amazon SNS topics with the specified delivery policy name and value
+Grants permission to get the list of all Amazon SNS topics with the specified access control policy name and value
+Grants permission to get the list of all Amazon SNS topics with the specified attribute name and value
+Grants permission to get the list of all Amazon SNS topics with the specified tag key and policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag key and delivery policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag key and access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag key and attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified tag value and policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag value and delivery policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag value and access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified tag value and attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified policy name and delivery policy name
+Grants permission to get the list of all Amazon SNS topics with the specified policy name and access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified policy name and attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified delivery policy name and access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified delivery policy name and attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified access control policy name and attribute name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute name and policy name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute name and delivery policy name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute name and access control policy name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute value and policy name
+Grants permission to get the list of all Amazon SNS topics with the specified attribute value and delivery policy name

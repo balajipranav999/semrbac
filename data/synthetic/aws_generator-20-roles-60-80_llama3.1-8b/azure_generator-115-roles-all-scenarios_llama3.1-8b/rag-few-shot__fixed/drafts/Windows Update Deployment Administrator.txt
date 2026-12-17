@@ -1,0 +1,10 @@
+Create and manage Windows Update deployments through the Windows Update for Business deployment service
+Read and configure all aspects of Windows Update Service
+Create and manage application provisioning synchronization jobs and schema
+Update policies of applications
+Start, restart, and pause application provisioning synchronization jobs
+Create and manage Windows Update Service settings
+Read and update all properties of Windows Update deployments
+Manage all aspects of Windows Update for Business deployment service
+Update notes of Windows Update deployments
+Deploy and manage Windows Update packages through the Windows Update for Business deployment service

@@ -1,0 +1,19 @@
+Read and manage device properties in Microsoft Entra ID
+Create and manage device groups in Microsoft Entra ID
+Read and manage device policies in Microsoft Entra ID
+Assign and manage device tags in Microsoft Entra ID
+Read and manage device compliance in Microsoft Entra ID
+Create and manage device profiles in Microsoft Entra ID
+Read and manage device enrollment in Microsoft Entra ID
+Reset device passwords in Microsoft Entra ID
+Read and manage device certificates in Microsoft Entra ID
+Create and manage device authentication methods in Microsoft Entra ID
+Read and manage device conditional access in Microsoft Entra ID
+Assign and manage device licenses in Microsoft Entra ID
+Read and manage device usage in Microsoft Entra ID
+Create and manage device alerts in Microsoft Entra ID
+Read and manage device audit logs in Microsoft Entra ID
+Read and manage device configuration in Microsoft Entra ID
+Create and manage device custom settings in Microsoft Entra ID
+Read and manage device security in Microsoft Entra ID
+Assign and manage device administrators in Microsoft Entra ID

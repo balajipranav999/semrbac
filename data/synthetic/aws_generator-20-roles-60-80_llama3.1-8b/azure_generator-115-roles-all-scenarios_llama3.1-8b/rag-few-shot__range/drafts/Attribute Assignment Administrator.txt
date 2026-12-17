@@ -1,0 +1,11 @@
+Update custom security attribute values for Microsoft Entra managed identities
+Create and delete custom security attribute keys for Microsoft Entra objects
+Read custom security attribute values for Microsoft Entra managed identities
+Update custom security attribute values for users
+Update custom security attribute values for devices
+Read custom security attribute values for users
+Read custom security attribute values for devices
+Update custom security attribute mappings in the synchronization schema
+Manage all aspects of custom security attribute definitions
+Read all properties in Microsoft Entra entitlement management
+Read all resources in Microsoft Entra ID Protection

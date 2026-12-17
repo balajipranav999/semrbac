@@ -1,0 +1,10 @@
+Create migration jobs in Migration Manager.
+Configure migration settings in Migration Manager.
+Start and stop migration jobs in Migration Manager.
+Monitor migration job progress in Migration Manager.
+Cancel ongoing migration jobs in Migration Manager.
+View migration job history in Migration Manager.
+Configure source and target locations in Migration Manager.
+Manage migration job schedules in Migration Manager.
+View and manage migration job logs in Migration Manager.
+Perform data validation checks in Migration Manager.

@@ -1,0 +1,213 @@
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Manage all aspects of Agent Registry in Microsoft Entra ID
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Create and delete all resources, and read and update standard properties in Microsoft Entra ID Protection
+Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+Read custom security attribute values for Microsoft Entra managed identities
+Update all resources in Microsoft Entra ID Protection
+Enable devices in Microsoft Entra ID
+Read all resources in Microsoft Entra ID Protection
+Update custom security attribute values for Microsoft Entra managed identities
+Create policies in Microsoft Entra ID
+Create devices (enroll in Microsoft Entra ID)
+Read the eligible members of Microsoft Entra roles
+Read basic properties of Microsoft Entra roles
+Manage admin consent request policies in Microsoft Entra ID
+Disable devices in Microsoft Entra ID
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
+Read all members of Microsoft Entra roles
+Delete devices from Microsoft Entra ID
+Read all properties of consent requests for applications registered with Microsoft Entra ID
+Create new tenants in Microsoft Entra ID
+Read and configure all properties of Microsoft Entra cloud provisioning service
+Read all properties of Agent Registry in Microsoft Entra ID
+Manage all aspects of conditional access in Microsoft Entra ID
+Read all properties of Microsoft Entra ID Protection
+Update all properties of Microsoft Entra ID Protection
+Create and manage all types of Microsoft Entra identities
+Read all properties of Microsoft Entra managed identities
+Update all properties of Microsoft Entra managed identities
+Delete all types of Microsoft Entra identities
+Read all properties of Microsoft Entra roles
+Update all properties of Microsoft Entra roles
+Delete all Microsoft Entra roles
+Create and manage all types of Microsoft Entra groups
+Read all properties of Microsoft Entra groups
+Update all properties of Microsoft Entra groups
+Delete all Microsoft Entra groups
+Create and manage all types of Microsoft Entra applications
+Read all properties of Microsoft Entra applications
+Update all properties of Microsoft Entra applications
+Delete all Microsoft Entra applications
+Create and manage all types of Microsoft Entra service principals
+Read all properties of Microsoft Entra service principals
+Update all properties of Microsoft Entra service principals
+Delete all Microsoft Entra service principals
+Create and manage all types of Microsoft Entra credentials
+Read all properties of Microsoft Entra credentials
+Update all properties of Microsoft Entra credentials
+Delete all Microsoft Entra credentials
+Create and manage all types of Microsoft Entra devices
+Read all properties of Microsoft Entra devices
+Update all properties of Microsoft Entra devices
+Delete all Microsoft Entra devices
+Create and manage all types of Microsoft Entra conditional access policies
+Read all properties of Microsoft Entra conditional access policies
+Update all properties of Microsoft Entra conditional access policies
+Delete all Microsoft Entra conditional access policies
+Create and manage all types of Microsoft Entra authentication policies
+Read all properties of Microsoft Entra authentication policies
+Update all properties of Microsoft Entra authentication policies
+Delete all Microsoft Entra authentication policies
+Create and manage all types of Microsoft Entra authorization policies
+Read all properties of Microsoft Entra authorization policies
+Update all properties of Microsoft Entra authorization policies
+Delete all Microsoft Entra authorization policies
+Create and manage all types of Microsoft Entra access reviews
+Read all properties of Microsoft Entra access reviews
+Update all properties of Microsoft Entra access reviews
+Delete all Microsoft Entra access reviews
+Create and manage all types of Microsoft Entra access packages
+Read all properties of Microsoft Entra access packages
+Update all properties of Microsoft Entra access packages
+Delete all Microsoft Entra access packages
+Create and manage all types of Microsoft Entra access reviews assignments
+Read all properties of Microsoft Entra access reviews assignments
+Update all properties of Microsoft Entra access reviews assignments
+Delete all Microsoft Entra access reviews assignments
+Create and manage all types of Microsoft Entra access reviews settings
+Read all properties of Microsoft Entra access reviews settings
+Update all properties of Microsoft Entra access reviews settings
+Delete all Microsoft Entra access reviews settings
+Create and manage all types of Microsoft Entra access reviews notifications
+Read all properties of Microsoft Entra access reviews notifications
+Update all properties of Microsoft Entra access reviews notifications
+Delete all Microsoft Entra access reviews notifications
+Create and manage all types of Microsoft Entra access reviews reports
+Read all properties of Microsoft Entra access reviews reports
+Update all properties of Microsoft Entra access reviews reports
+Delete all Microsoft Entra access reviews reports
+Create and manage all types of Microsoft Entra access reviews dashboards
+Read all properties of Microsoft Entra access reviews dashboards
+Update all properties of Microsoft Entra access reviews dashboards
+Delete all Microsoft Entra access reviews dashboards
+Create and manage all types of Microsoft Entra access reviews widgets
+Read all properties of Microsoft Entra access reviews widgets
+Update all properties of Microsoft Entra access reviews widgets
+Delete all Microsoft Entra access reviews widgets
+Create and manage all types of Microsoft Entra access reviews charts
+Read all properties of Microsoft Entra access reviews charts
+Update all properties of Microsoft Entra access reviews charts
+Delete all Microsoft Entra access reviews charts
+Create and manage all types of Microsoft Entra access reviews tables
+Read all properties of Microsoft Entra access reviews tables
+Update all properties of Microsoft Entra access reviews tables
+Delete all Microsoft Entra access reviews tables
+Create and manage all types of Microsoft Entra access reviews filters
+Read all properties of Microsoft Entra access reviews filters
+Update all properties of Microsoft Entra access reviews filters
+Delete all Microsoft Entra access reviews filters
+Create and manage all types of Microsoft Entra access reviews views
+Read all properties of Microsoft Entra access reviews views
+Update all properties of Microsoft Entra access reviews views
+Delete all Microsoft Entra access reviews views
+Create and manage all types of Microsoft Entra access reviews queries
+Read all properties of Microsoft Entra access reviews queries
+Update all properties of Microsoft Entra access reviews queries
+Delete all Microsoft Entra access reviews queries
+Create and manage all types of Microsoft Entra access reviews data
+Read all properties of Microsoft Entra access reviews data
+Update all properties of Microsoft Entra access reviews data
+Delete all Microsoft Entra access reviews data
+Create and manage all types of Microsoft Entra access reviews metadata
+Read all properties of Microsoft Entra access reviews metadata
+Update all properties of Microsoft Entra access reviews metadata
+Delete all Microsoft Entra access reviews metadata
+Create and manage all types of Microsoft Entra access reviews logs
+Read all properties of Microsoft Entra access reviews logs
+Update all properties of Microsoft Entra access reviews logs
+Delete all Microsoft Entra access reviews logs
+Create and manage all types of Microsoft Entra access reviews audit logs
+Read all properties of Microsoft Entra access reviews audit logs
+Update all properties of Microsoft Entra access reviews audit logs
+Delete all Microsoft Entra access reviews audit logs
+Create and manage all types of Microsoft Entra access reviews compliance logs
+Read all properties of Microsoft Entra access reviews compliance logs
+Update all properties of Microsoft Entra access reviews compliance logs
+Delete all Microsoft Entra access reviews compliance logs
+Create and manage all types of Microsoft Entra access reviews security logs
+Read all properties of Microsoft Entra access reviews security logs
+Update all properties of Microsoft Entra access reviews security logs
+Delete all Microsoft Entra access reviews security logs
+Create and manage all types of Microsoft Entra access reviews system logs
+Read all properties of Microsoft Entra access reviews system logs
+Update all properties of Microsoft Entra access reviews system logs
+Delete all Microsoft Entra access reviews system logs
+Create and manage all types of Microsoft Entra access reviews network logs
+Read all properties of Microsoft Entra access reviews network logs
+Update all properties of Microsoft Entra access reviews network logs
+Delete all Microsoft Entra access reviews network logs
+Create and manage all types of Microsoft Entra access reviews application logs
+Read all properties of Microsoft Entra access reviews application logs
+Update all properties of Microsoft Entra access reviews application logs
+Delete all Microsoft Entra access reviews application logs
+Create and manage all types of Microsoft Entra access reviews database logs
+Read all properties of Microsoft Entra access reviews database logs
+Update all properties of Microsoft Entra access reviews database logs
+Delete all Microsoft Entra access reviews database logs
+Create and manage all types of Microsoft Entra access reviews file logs
+Read all properties of Microsoft Entra access reviews file logs
+Update all properties of Microsoft Entra access reviews file logs
+Delete all Microsoft Entra access reviews file logs
+Create and manage all types of Microsoft Entra access reviews registry logs
+Read all properties of Microsoft Entra access reviews registry logs
+Update all properties of Microsoft Entra access reviews registry logs
+Delete all Microsoft Entra access reviews registry logs
+Create and manage all types of Microsoft Entra access reviews event logs
+Read all properties of Microsoft Entra access reviews event logs
+Update all properties of Microsoft Entra access reviews event logs
+Delete all Microsoft Entra access reviews event logs
+Create and manage all types of Microsoft Entra access reviews performance logs
+Read all properties of Microsoft Entra access reviews performance logs
+Update all properties of Microsoft Entra access reviews performance logs
+Delete all Microsoft Entra access reviews performance logs
+Create and manage all types of Microsoft Entra access reviews debug logs
+Read all properties of Microsoft Entra access reviews debug logs
+Update all properties of Microsoft Entra access reviews debug logs
+Delete all Microsoft Entra access reviews debug logs
+Create and manage all types of Microsoft Entra access reviews trace logs
+Read all properties of Microsoft Entra access reviews trace logs
+Update all properties of Microsoft Entra access reviews trace logs
+Delete all Microsoft Entra access reviews trace logs
+Create and manage all types of Microsoft Entra access reviews error logs
+Read all properties of Microsoft Entra access reviews error logs
+Update all properties of Microsoft Entra access reviews error logs
+Delete all Microsoft Entra access reviews error logs
+Create and manage all types of Microsoft Entra access reviews warning logs
+Read all properties of Microsoft Entra access reviews warning logs
+Update all properties of Microsoft Entra access reviews warning logs
+Delete all Microsoft Entra access reviews warning logs
+Create and manage all types of Microsoft Entra access reviews information logs
+Read all properties of Microsoft Entra access reviews information logs
+Update all properties of Microsoft Entra access reviews information logs
+Delete all Microsoft Entra access reviews information logs
+Create and manage all types of Microsoft Entra access reviews audit logs for all users
+Read all properties of Microsoft Entra access reviews audit logs for all users
+Update all properties of Microsoft Entra access reviews audit logs for all users
+Delete all Microsoft Entra access reviews audit logs for all users
+Create and manage all types of Microsoft Entra access reviews compliance logs for all users
+Read all properties of Microsoft Entra access reviews compliance logs for all users
+Update all properties of Microsoft Entra access reviews compliance logs for all users
+Delete all Microsoft Entra access reviews compliance logs for all users
+Create and manage all types of Microsoft Entra access reviews security logs for all users
+Read all properties of Microsoft Entra access reviews security logs for all users
+Update all properties of Microsoft Entra access reviews security logs for all users
+Delete all Microsoft Entra access reviews security logs for all users
+Create and manage all types of Microsoft Entra access reviews system logs for all users
+Read all properties of Microsoft Entra access reviews system logs for all users
+Update all properties of Microsoft Entra access reviews system logs for all users
+Delete all Microsoft Entra access reviews system logs for all users
+Create and manage all types of Microsoft Entra access reviews network logs for all users
+Read all properties of Microsoft Entra access reviews network logs for all users

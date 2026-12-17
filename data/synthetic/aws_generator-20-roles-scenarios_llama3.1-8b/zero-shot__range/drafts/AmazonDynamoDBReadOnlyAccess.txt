@@ -1,0 +1,60 @@
+List DynamoDB tables.
+View DynamoDB table attributes.
+Describe DynamoDB tables.
+List DynamoDB table streams.
+View DynamoDB table stream records.
+Describe DynamoDB table streams.
+List DynamoDB backups.
+View DynamoDB backup details.
+Describe DynamoDB backups.
+List DynamoDB continuous backups.
+View DynamoDB continuous backup details.
+Describe DynamoDB continuous backups.
+List DynamoDB global tables.
+View DynamoDB global table details.
+Describe DynamoDB global tables.
+List DynamoDB local secondary indexes.
+View DynamoDB local secondary index details.
+Describe DynamoDB local secondary indexes.
+List DynamoDB streams.
+View DynamoDB stream records.
+Describe DynamoDB streams.
+List DynamoDB tables in a specific region.
+View DynamoDB table details in a specific region.
+Describe DynamoDB tables in a specific region.
+List DynamoDB table streams in a specific region.
+View DynamoDB table stream records in a specific region.
+Describe DynamoDB table streams in a specific region.
+List DynamoDB backups in a specific region.
+View DynamoDB backup details in a specific region.
+Describe DynamoDB backups in a specific region.
+List DynamoDB continuous backups in a specific region.
+View DynamoDB continuous backup details in a specific region.
+Describe DynamoDB continuous backups in a specific region.
+List DynamoDB global tables in a specific region.
+View DynamoDB global table details in a specific region.
+Describe DynamoDB global tables in a specific region.
+List DynamoDB local secondary indexes in a specific region.
+View DynamoDB local secondary index details in a specific region.
+Describe DynamoDB local secondary indexes in a specific region.
+List DynamoDB streams in a specific region.
+View DynamoDB stream records in a specific region.
+Describe DynamoDB streams in a specific region.
+List DynamoDB tables in a specific account.
+View DynamoDB table details in a specific account.
+Describe DynamoDB tables in a specific account.
+List DynamoDB table streams in a specific account.
+View DynamoDB table stream records in a specific account.
+Describe DynamoDB table streams in a specific account.
+List DynamoDB backups in a specific account.
+View DynamoDB backup details in a specific account.
+Describe DynamoDB backups in a specific account.
+List DynamoDB continuous backups in a specific account.
+View DynamoDB continuous backup details in a specific account.
+Describe DynamoDB continuous backups in a specific account.
+List DynamoDB global tables in a specific account.
+View DynamoDB global table details in a specific account.
+Describe DynamoDB global tables in a specific account.
+List DynamoDB local secondary indexes in a specific account.
+View DynamoDB local secondary index details in a specific account.
+Describe DynamoDB local secondary indexes in a specific account.

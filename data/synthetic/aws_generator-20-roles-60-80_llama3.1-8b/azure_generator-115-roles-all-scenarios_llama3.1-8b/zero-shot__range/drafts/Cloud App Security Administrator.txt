@@ -1,0 +1,17 @@
+Manage Defender for Cloud Apps policies.
+Configure cloud app discovery settings.
+View and manage cloud app inventory.
+Create and manage cloud app security policies.
+Configure data loss prevention (DLP) policies.
+View and manage security alerts and incidents.
+Configure cloud app access reviews.
+Manage Defender for Cloud Apps pricing and billing.
+Configure cloud app data retention policies.
+View and manage cloud app security posture.
+Configure cloud app threat detection settings.
+Manage Defender for Cloud Apps users and roles.
+Configure cloud app security alerts and notifications.
+View and manage cloud app compliance reports.
+Configure cloud app data classification policies.
+Manage Defender for Cloud Apps data sources and connectors.
+Configure cloud app security monitoring settings.

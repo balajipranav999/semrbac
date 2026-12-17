@@ -1,0 +1,3 @@
+Configure all settings for Microsoft Viva Goals
+Read and manage all data and reports in Microsoft Viva Goals
+Create and manage all users and groups in Microsoft Viva Goals

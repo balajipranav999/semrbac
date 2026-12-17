@@ -1,0 +1,50 @@
+Grants permission to create a new function
+Grants permission to update an existing function
+Grants permission to delete a function
+Grants permission to publish a function version
+Grants permission to create an alias for a function
+Grants permission to update an existing alias
+Grants permission to delete an alias
+Grants permission to invoke a function
+Grants permission to get function configuration
+Grants permission to get function code signing configuration
+Grants permission to get function version
+Grants permission to get function alias
+Grants permission to get function configuration version
+Grants permission to get function code signing configuration version
+Grants permission to get function version by alias
+Grants permission to get function version by name
+Grants permission to list functions
+Grants permission to list function aliases
+Grants permission to list function versions
+Grants permission to list tags for a function
+Grants permission to tag a function
+Grants permission to untag a function
+Grants permission to create a new event source mapping
+Grants permission to update an existing event source mapping
+Grants permission to delete an event source mapping
+Grants permission to get event source mapping
+Grants permission to list event source mappings
+Grants permission to list tags for an event source mapping
+Grants permission to tag an event source mapping
+Grants permission to untag an event source mapping
+Grants permission to create a new layer
+Grants permission to update an existing layer
+Grants permission to delete a layer
+Grants permission to get layer
+Grants permission to list layers
+Grants permission to list tags for a layer
+Grants permission to tag a layer
+Grants permission to untag a layer
+Grants permission to create a new vpc config
+Grants permission to update an existing vpc config
+Grants permission to delete a vpc config
+Grants permission to get vpc config
+Grants permission to list vpc configs
+Grants permission to list tags for a vpc config
+Grants permission to tag a vpc config
+Grants permission to untag a vpc config
+Grants permission to create a new code signing configuration
+Grants permission to update an existing code signing configuration
+Grants permission to delete a code signing configuration
+Grants permission to get code signing configuration

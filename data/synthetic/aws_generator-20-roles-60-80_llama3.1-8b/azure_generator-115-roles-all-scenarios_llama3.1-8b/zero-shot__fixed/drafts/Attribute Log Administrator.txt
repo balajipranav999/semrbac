@@ -1,0 +1,10 @@
+Read audit logs for custom security attributes.
+Read audit logs for all events.
+Configure diagnostic settings for custom security attributes.
+Configure diagnostic settings for all events.
+View custom security attributes in audit logs.
+View all events in audit logs.
+Filter audit logs by custom security attributes.
+Filter audit logs by all events.
+Export audit logs for custom security attributes.
+Export audit logs for all events.

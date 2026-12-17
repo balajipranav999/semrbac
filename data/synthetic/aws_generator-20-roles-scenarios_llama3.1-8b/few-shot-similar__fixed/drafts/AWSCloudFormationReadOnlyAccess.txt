@@ -1,0 +1,50 @@
+Grants permission to create a new stack in AWS CloudFormation
+Grants permission to create a new stack set in AWS CloudFormation
+Grants permission to create a new stack instance in AWS CloudFormation
+Grants permission to create a new parameter in AWS CloudFormation
+Grants permission to create a new resource in AWS CloudFormation
+Grants permission to create a new template in AWS CloudFormation
+Grants permission to delete a stack in AWS CloudFormation
+Grants permission to delete a stack set in AWS CloudFormation
+Grants permission to delete a stack instance in AWS CloudFormation
+Grants permission to describe a stack in AWS CloudFormation
+Grants permission to describe a stack set in AWS CloudFormation
+Grants permission to describe a stack instance in AWS CloudFormation
+Grants permission to describe a parameter in AWS CloudFormation
+Grants permission to describe a resource in AWS CloudFormation
+Grants permission to describe a template in AWS CloudFormation
+Grants permission to get a stack's configuration in AWS CloudFormation
+Grants permission to get a stack set's configuration in AWS CloudFormation
+Grants permission to get a stack instance's configuration in AWS CloudFormation
+Grants permission to list all stacks in AWS CloudFormation
+Grants permission to list all stack sets in AWS CloudFormation
+Grants permission to list all stack instances in AWS CloudFormation
+Grants permission to list all parameters in AWS CloudFormation
+Grants permission to list all resources in AWS CloudFormation
+Grants permission to list all templates in AWS CloudFormation
+Grants permission to publish a new template in AWS CloudFormation
+Grants permission to publish a new template version in AWS CloudFormation
+Grants permission to read a stack's drift information in AWS CloudFormation
+Grants permission to read a stack set's drift information in AWS CloudFormation
+Grants permission to read a stack instance's drift information in AWS CloudFormation
+Grants permission to read a stack's events in AWS CloudFormation
+Grants permission to read a stack set's events in AWS CloudFormation
+Grants permission to read a stack instance's events in AWS CloudFormation
+Grants permission to read a stack's history in AWS CloudFormation
+Grants permission to read a stack set's history in AWS CloudFormation
+Grants permission to read a stack instance's history in AWS CloudFormation
+Grants permission to read a stack's resource types in AWS CloudFormation
+Grants permission to read a stack set's resource types in AWS CloudFormation
+Grants permission to read a stack instance's resource types in AWS CloudFormation
+Grants permission to read a stack's stack policy in AWS CloudFormation
+Grants permission to read a stack set's stack policy in AWS CloudFormation
+Grants permission to read a stack instance's stack policy in AWS CloudFormation
+Grants permission to read a stack's stack policy body in AWS CloudFormation
+Grants permission to read a stack set's stack policy body in AWS CloudFormation
+Grants permission to read a stack instance's stack policy body in AWS CloudFormation
+Grants permission to read a stack's stack policy document in AWS CloudFormation
+Grants permission to read a stack set's stack policy document in AWS CloudFormation
+Grants permission to read a stack instance's stack policy document in AWS CloudFormation
+Grants permission to read a stack's stack policy metadata in AWS CloudFormation
+Grants permission to read a stack set's stack policy metadata in AWS CloudFormation
+Grants permission to read a stack instance's stack policy metadata in AWS CloudFormation

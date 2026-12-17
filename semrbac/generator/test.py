@@ -24,7 +24,7 @@ MODELS_TO_TEST = ["gemma3:12b", "llama3.1:8b", "llama3:latest", "mistral:7b", "g
                   "gemini-2.5-flash"]
 NUM_RUNS_PER_MODEL = 5
 BASE_RESULTS_DIR = os.path.join(OUTPUT_DIR, "Experiment_Results")
-METRICS = ["avg_alignment_score", "avg_precision", "avg_recall"]
+METRICS = ["avg_precision", "avg_recall", "avg_f1"]
 
 
 def run_experiment():

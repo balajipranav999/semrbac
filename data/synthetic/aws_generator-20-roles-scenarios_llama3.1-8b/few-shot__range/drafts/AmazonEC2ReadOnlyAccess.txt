@@ -1,0 +1,60 @@
+Grants permission to view the list of all EC2 instances
+Grants permission to view the details of a specific EC2 instance
+Grants permission to view the list of all EC2 security groups
+Grants permission to view the details of a specific EC2 security group
+Grants permission to view the list of all EC2 key pairs
+Grants permission to view the details of a specific EC2 key pair
+Grants permission to view the list of all EC2 instances in a specific region
+Grants permission to view the list of all EC2 instances in all regions
+Grants permission to view the list of all EC2 instances in a specific VPC
+Grants permission to view the list of all EC2 instances in all VPCs
+Grants permission to view the list of all EC2 instances in a specific subnet
+Grants permission to view the list of all EC2 instances in all subnets
+Grants permission to view the list of all EC2 instances with a specific tag
+Grants permission to view the list of all EC2 instances with a specific tag in a specific region
+Grants permission to view the list of all EC2 instances with a specific tag in all regions
+Grants permission to view the list of all EC2 instances with a specific tag in a specific VPC
+Grants permission to view the list of all EC2 instances with a specific tag in all VPCs
+Grants permission to view the list of all EC2 instances with a specific tag in a specific subnet
+Grants permission to view the list of all EC2 instances with a specific tag in all subnets
+Grants permission to view the list of all EC2 instances with a specific attribute
+Grants permission to view the list of all EC2 instances with a specific attribute in a specific region
+Grants permission to view the list of all EC2 instances with a specific attribute in all regions
+Grants permission to view the list of all EC2 instances with a specific attribute in a specific VPC
+Grants permission to view the list of all EC2 instances with a specific attribute in all VPCs
+Grants permission to view the list of all EC2 instances with a specific attribute in a specific subnet
+Grants permission to view the list of all EC2 instances with a specific attribute in all subnets
+Grants permission to view the list of all EC2 instances in a specific Availability Zone
+Grants permission to view the list of all EC2 instances in all Availability Zones
+Grants permission to view the list of all EC2 instances in a specific placement group
+Grants permission to view the list of all EC2 instances in all placement groups
+Grants permission to view the list of all EC2 instances in a specific launch template
+Grants permission to view the list of all EC2 instances in all launch templates
+Grants permission to view the list of all EC2 instances in a specific launch configuration
+Grants permission to view the list of all EC2 instances in all launch configurations
+Grants permission to view the list of all EC2 instances in a specific AMI
+Grants permission to view the list of all EC2 instances in all AMIs
+Grants permission to view the list of all EC2 instances in a specific snapshot
+Grants permission to view the list of all EC2 instances in all snapshots
+Grants permission to view the list of all EC2 instances in a specific volume
+Grants permission to view the list of all EC2 instances in all volumes
+Grants permission to view the list of all EC2 instances in a specific instance type
+Grants permission to view the list of all EC2 instances in all instance types
+Grants permission to view the list of all EC2 instances in a specific tenancy
+Grants permission to view the list of all EC2 instances in all tenancies
+Grants permission to view the list of all EC2 instances in a specific network interface
+Grants permission to view the list of all EC2 instances in all network interfaces
+Grants permission to view the list of all EC2 instances in a specific network interface attachment
+Grants permission to view the list of all EC2 instances in all network interface attachments
+Grants permission to view the list of all EC2 instances in a specific elastic IP address
+Grants permission to view the list of all EC2 instances in all elastic IP addresses
+Grants permission to view the list of all EC2 instances in a specific elastic network interface
+Grants permission to view the list of all EC2 instances in all elastic network interfaces
+Grants permission to view the list of all EC2 instances in a specific elastic network interface attachment
+Grants permission to view the list of all EC2 instances in all elastic network interface attachments
+Grants permission to view the list of all EC2 instances in a specific flow log
+Grants permission to view the list of all EC2 instances in all flow logs
+Grants permission to view the list of all EC2 instances in a specific network ACL
+Grants permission to view the list of all EC2 instances in all network ACLs
+Grants permission to view the list of all EC2 instances in a specific route table
+Grants permission to view the list of all EC2 instances in all route tables

@@ -1,0 +1,28 @@
+View information about an Amazon SQS queue
+List all Amazon SQS queues in the account
+View information about a specific Amazon SQS queue
+Retrieve statistical data about Amazon SQS queues
+View information about an Amazon SQS queue's configuration
+List all Amazon SQS queues in a specific region
+View information about an Amazon SQS queue's metrics
+Retrieve information about an Amazon SQS queue's access control
+View information about an Amazon SQS queue's tags
+List all Amazon SQS queues that are enabled for a specific feature
+View information about an Amazon SQS queue's dead-letter queue
+Retrieve information about an Amazon SQS queue's message retention period
+View information about an Amazon SQS queue's visibility timeout
+List all Amazon SQS queues that are associated with a specific Amazon SNS topic
+View information about an Amazon SQS queue's Amazon SNS topic subscription
+Retrieve information about an Amazon SQS queue's Amazon SNS topic subscription filter policy
+View information about an Amazon SQS queue's Amazon SNS topic subscription confirmation
+List all Amazon SQS queues that are associated with a specific Amazon SQS queue
+View information about an Amazon SQS queue's Amazon SQS queue subscription
+Retrieve information about an Amazon SQS queue's Amazon SQS queue subscription filter policy
+View information about an Amazon SQS queue's Amazon SQS queue subscription confirmation
+List all Amazon SQS queues that are enabled for a specific Amazon SQS queue
+View information about an Amazon SQS queue's Amazon SQS queue metrics
+Retrieve information about an Amazon SQS queue's Amazon SQS queue access control
+View information about an Amazon SQS queue's Amazon SQS queue tags
+View information about an Amazon SQS queue's Amazon SQS queue visibility timeout
+Retrieve information about an Amazon SQS queue's Amazon SQS queue message retention period
+View information about an Amazon SQS queue's Amazon SQS queue dead-letter queue

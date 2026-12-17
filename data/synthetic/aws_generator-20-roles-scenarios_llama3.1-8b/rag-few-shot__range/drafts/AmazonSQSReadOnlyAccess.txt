@@ -1,0 +1,15 @@
+View information about an Amazon SQS queue
+View the attributes of an Amazon SQS queue
+View the configuration of an Amazon SQS queue
+View the dead-letter queue of an Amazon SQS queue
+View the permissions of an Amazon SQS queue
+View the policy of an Amazon SQS queue
+View the tags of an Amazon SQS queue
+View the visibility timeout of an Amazon SQS queue
+View the message retention period of an Amazon SQS queue
+View the maximum message size of an Amazon SQS queue
+View the number of messages in an Amazon SQS queue
+View the number of bytes in an Amazon SQS queue
+View the approximate number of messages in an Amazon SQS queue
+View the approximate number of bytes in an Amazon SQS queue
+View the approximate

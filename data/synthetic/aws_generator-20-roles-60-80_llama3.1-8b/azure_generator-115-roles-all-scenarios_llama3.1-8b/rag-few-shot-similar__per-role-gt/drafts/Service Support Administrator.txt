@@ -1,0 +1,6 @@
+Read and configure Service Health in the Microsoft 365 admin center
+Read service health information
+Create and manage Azure support tickets
+Read all properties on support tickets
+Read basic properties of service principals
+Read service principal role assignments

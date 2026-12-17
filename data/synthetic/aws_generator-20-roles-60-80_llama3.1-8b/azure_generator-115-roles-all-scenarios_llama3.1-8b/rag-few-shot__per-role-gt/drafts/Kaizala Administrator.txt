@@ -1,0 +1,4 @@
+Manage all settings for Microsoft Kaizala in the Microsoft 365 admin center
+Read all settings for Microsoft Kaizala in the Microsoft 365 admin center
+Update basic properties on Kaizala settings
+Create and delete all Kaizala resources, and read and update standard properties in the Microsoft 365 admin center

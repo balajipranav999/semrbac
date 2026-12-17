@@ -1,0 +1,10 @@
+Read and configure device settings for Teams certified devices
+Create and manage device policies for Teams certified devices
+Read and configure device health for Teams certified devices
+Create and manage device support tickets for Teams certified devices
+Read standard properties of device authorization policy
+Read and configure device compliance settings for Teams certified devices
+Create and manage device inventory for Teams certified devices
+Read and configure device security settings for Teams certified devices
+Create and manage device software updates for Teams certified devices
+Read and configure device network settings for Teams certified devices

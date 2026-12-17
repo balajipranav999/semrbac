@@ -1,0 +1,9 @@
+Assign custom security attribute keys to supported Microsoft Entra objects
+Assign custom security attribute values to supported Microsoft Entra objects
+Update security attribute keys and values on supported Microsoft Entra objects
+Delete custom security attribute keys and values from supported Microsoft Entra objects
+View all custom security attribute keys and values assigned to supported Microsoft Entra objects
+View all supported Microsoft Entra objects that have custom security attribute keys and values assigned
+View all supported Microsoft Entra object types that can have custom security attribute keys and values assigned
+View all custom security attribute keys and values assigned to a specific supported Microsoft Entra object
+View all supported Microsoft Entra objects that have a specific custom security attribute key and value assigned

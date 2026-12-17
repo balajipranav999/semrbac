@@ -1,0 +1,31 @@
+Grants permission to view the details of all EC2 instances
+Grants permission to view the descriptions of all EC2 security groups
+Grants permission to view the details of all EC2 key pairs
+Grants permission to view the details of all EC2 instances in a specified VPC
+Grants permission to view the details of all EC2 instances in a specified subnet
+Grants permission to view the details of all EC2 instances in a specified Availability Zone
+Grants permission to view the details of all EC2 instances in a specified region
+Grants permission to view the details of all EC2 instances with a specified tag
+Grants permission to view the details of all EC2 instances with a specified tag key
+Grants permission to view the details of all EC2 instances with a specified tag value
+Grants permission to view the details of all EC2 instances with a specified instance type
+Grants permission to view the details of all EC2 instances with a specified operating system
+Grants permission to view the details of all EC2 instances with a specified architecture
+Grants permission to view the details of all EC2 instances with a specified virtualization type
+Grants permission to view the details of all EC2 instances with a specified tenancy
+Grants permission to view the details of all EC2 instances with a specified network interface
+Grants permission to view the details of all EC2 instances with a specified instance storage
+Grants permission to view the details of all EC2 instances with a specified instance storage type
+Grants permission to view the details of all EC2 instances with a specified instance storage size
+Grants permission to view the details of all EC2 instances with a specified instance storage IOPS
+Grants permission to view the details of all EC2 instances with a specified instance storage throughput
+Grants permission to view the details of all EC2 instances with a specified instance storage encryption
+Grants permission to view the details of all EC2 instances with a specified instance storage snapshot
+Grants permission to view the details of all EC2 instances with a specified instance storage volume
+Grants permission to view the details of all EC2 instances with a specified instance storage volume type
+Grants permission to view the details of all EC2 instances with a specified instance storage volume size
+Grants permission to view the details of all EC2 instances with a specified instance storage volume IOPS
+Grants permission to view the details of all EC2 instances with a specified instance storage volume throughput
+Grants permission to view the details of all EC2 instances with a specified instance storage volume encryption
+Grants permission to view the details of all EC2 instances with a specified instance storage volume snapshot
+Grants permission to view the details

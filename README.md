@@ -167,7 +167,7 @@ Set `PYTHONHASHSEED=0` before the miner runs to get the same roles every time.
 
 ## Results
 
-All results (role mining with each embedding, the baselines, and role generation) are in [docs/results.md](docs/results.md).
+All results (role mining with each embedding, the baselines, and role generation on Azure and AWS), with a plain definition of every measure, are in [docs/results.md](docs/results.md).
 
 ## Guidance
 

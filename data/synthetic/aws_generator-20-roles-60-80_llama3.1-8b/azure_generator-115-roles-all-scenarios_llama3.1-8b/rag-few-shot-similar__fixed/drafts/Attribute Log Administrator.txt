@@ -1,0 +1,10 @@
+Read audit logs related to custom security attributes
+Configure diagnostic settings for custom security attributes
+Read all properties of custom security attribute definitions
+Read custom security attribute values for users
+Read custom security attribute values for devices
+Read custom security attribute values for Microsoft Entra managed identities
+Read custom security attribute values for service principals
+Read all properties in the Security and Compliance centers
+Read standard properties in Microsoft 365 Security and Compliance Center
+Configure all aspects of custom security attributes diagnostic settings

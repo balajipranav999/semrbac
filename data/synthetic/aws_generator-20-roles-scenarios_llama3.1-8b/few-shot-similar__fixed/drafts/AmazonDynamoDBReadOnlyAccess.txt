@@ -1,0 +1,50 @@
+Grants permission to describe DynamoDB tables
+Grants permission to describe DynamoDB global tables
+Grants permission to describe DynamoDB tables in a specific region
+Grants permission to describe DynamoDB global tables in a specific region
+Grants permission to describe DynamoDB tables in a specific table name
+Grants permission to describe DynamoDB global tables in a specific table name
+Grants permission to describe DynamoDB tables in a specific table ARN
+Grants permission to describe DynamoDB global tables in a specific table ARN
+Grants permission to describe DynamoDB tables in a specific table ID
+Grants permission to describe DynamoDB global tables in a specific table ID
+Grants permission to describe DynamoDB tables in a specific table name and region
+Grants permission to describe DynamoDB global tables in a specific table name and region
+Grants permission to describe DynamoDB tables in a specific table ARN and region
+Grants permission to describe DynamoDB global tables in a specific table ARN and region
+Grants permission to describe DynamoDB tables in a specific table ID and region
+Grants permission to describe DynamoDB global tables in a specific table ID and region
+Grants permission to describe DynamoDB tables in a specific table name and account ID
+Grants permission to describe DynamoDB global tables in a specific table name and account ID
+Grants permission to describe DynamoDB tables in a specific table ARN and account ID
+Grants permission to describe DynamoDB global tables in a specific table ARN and account ID
+Grants permission to describe DynamoDB tables in a specific table ID and account ID
+Grants permission to describe DynamoDB global tables in a specific table ID and account ID
+Grants permission to describe DynamoDB tables in a specific table name and region and account ID
+Grants permission to describe DynamoDB global tables in a specific table name and region and account ID
+Grants permission to describe DynamoDB tables in a specific table ARN and region and account ID
+Grants permission to describe DynamoDB global tables in a specific table ARN and region and account ID
+Grants permission to describe DynamoDB tables in a specific table ID and region and account ID
+Grants permission to describe DynamoDB global tables in a specific table ID and region and account ID
+Grants permission to describe DynamoDB tables in a specific table name and account ID and region
+Grants permission to describe DynamoDB global tables in a specific table name and account ID and region
+Grants permission to describe DynamoDB tables in a specific table ARN and account ID and region
+Grants permission to describe DynamoDB global tables in a specific table ARN and account ID and region
+Grants permission to describe DynamoDB tables in a specific table ID and account ID and region
+Grants permission to describe DynamoDB global tables in a specific table ID and account ID and region
+Grants permission to describe DynamoDB tables in a specific table name and account ID and region and table name
+Grants permission to describe DynamoDB global tables in a specific table name and account ID and region and table name
+Grants permission to describe DynamoDB tables in a specific table ARN and account ID and region and table name
+Grants permission to describe DynamoDB global tables in a specific table ARN and account ID and region and table name
+Grants permission to describe DynamoDB tables in a specific table ID and account ID and region and table name
+Grants permission to describe DynamoDB global tables in a specific table ID and account ID and region and table name
+Grants permission to describe DynamoDB tables in a specific table name and account ID and region and table ARN
+Grants permission to describe DynamoDB global tables in a specific table name and account ID and region and table ARN
+Grants permission to describe DynamoDB tables in a specific table ARN and account ID and region and table ARN
+Grants permission to describe DynamoDB global tables in a specific table ARN and account ID and region and table ARN
+Grants permission to describe DynamoDB tables in a specific table ID and account ID and region and table ARN
+Grants permission to describe DynamoDB global tables in a specific table ID and account ID and region and table ARN
+Grants permission to describe DynamoDB tables in a specific table name and account ID and region and table ID
+Grants permission to describe DynamoDB global tables in a specific table name and account ID and region and table ID
+Grants permission to describe DynamoDB tables in a specific table ARN and account ID and region and table ID
+Grants permission to describe DynamoDB global tables in a specific table ARN and account ID and region and table ID

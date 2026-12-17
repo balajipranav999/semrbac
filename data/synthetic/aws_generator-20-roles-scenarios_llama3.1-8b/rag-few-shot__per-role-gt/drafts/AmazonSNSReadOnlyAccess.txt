@@ -1,0 +1,22 @@
+Grants permission to list all Amazon SNS topics
+Grants permission to view details of an Amazon SNS topic
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to add tags to the specified Amazon SNS topic
+Grants permission to remove tags from the specified Amazon SNS topic
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to list gateways owned by an AWS account in a region specified in the request
+Grants permission to delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic
+Grants permission to list all Amazon EKS access entries
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to retrieve descriptive information about an Amazon EKS add-on
+Grants permission to retrieve descriptive information about an Amazon EKS cluster
+Grants permission to return detailed information about an Amazon Managed Blockchain network
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to view detailed information about an AWS KMS key
+Grants permission to return the CORS configuration information set for an Amazon S3 bucket
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to view the security keys of an existing Amazon Connect instance

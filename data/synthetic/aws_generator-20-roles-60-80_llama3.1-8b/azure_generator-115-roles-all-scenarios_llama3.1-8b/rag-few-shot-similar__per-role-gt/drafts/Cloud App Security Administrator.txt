@@ -1,0 +1,2 @@
+Create and delete all resources in Microsoft Cloud App Security
+Manage all aspects of Defender for Cloud Apps product

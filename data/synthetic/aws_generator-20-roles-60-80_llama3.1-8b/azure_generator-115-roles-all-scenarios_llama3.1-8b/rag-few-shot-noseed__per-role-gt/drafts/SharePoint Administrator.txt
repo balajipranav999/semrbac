@@ -1,0 +1,27 @@
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of SharePoint service settings
+Manage all aspects of SharePoint site collections
+Manage all aspects of SharePoint site templates
+Manage all aspects of SharePoint tenant settings
+Manage all aspects of SharePoint user profiles
+Manage all aspects of SharePoint web applications
+Manage all aspects of SharePoint workflow settings
+Create and manage SharePoint site collections
+Create and manage SharePoint site templates
+Delete SharePoint site collections
+Delete SharePoint site templates
+Read all aspects of SharePoint service settings
+Read all aspects of SharePoint site collections
+Read all aspects of SharePoint site templates
+Read all aspects of SharePoint tenant settings
+Read all aspects of SharePoint user profiles
+Update SharePoint service settings
+Update SharePoint site collections
+Update SharePoint site templates
+Update SharePoint tenant settings
+Update SharePoint user profiles
+View all aspects of SharePoint service settings
+View all aspects of SharePoint site collections
+View all aspects of SharePoint site templates
+View all aspects of SharePoint tenant settings

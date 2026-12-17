@@ -1,0 +1,10 @@
+Create new Windows Update deployments through the Windows Update for Business deployment service.
+Read and update all properties of existing Windows Update deployments.
+Delete Windows Update deployments through the Windows Update for Business deployment service.
+View and manage Windows Update deployment schedules.
+Assign and manage Windows Update deployment packages to devices.
+View and manage Windows Update deployment reports.
+Create and manage Windows Update deployment groups.
+Assign and manage Windows Update deployment settings for devices.
+View and manage Windows Update deployment status.
+Read and update all Windows Update deployment settings.

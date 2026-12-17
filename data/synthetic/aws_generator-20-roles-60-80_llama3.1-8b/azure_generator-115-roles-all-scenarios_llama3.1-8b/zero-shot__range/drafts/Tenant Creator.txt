@@ -1,0 +1,18 @@
+Create new Microsoft Entra tenants
+Create new Azure AD B2C tenants
+Create new Azure AD B2C directories
+Create new Azure AD B2C applications
+Create new Azure AD B2C user flows
+Create new Azure AD B2C custom policies
+Create new Azure AD B2C APIs
+Create new Azure AD B2C identity providers
+Create new Azure AD B2C user attributes
+Create new Azure AD B2C authentication methods
+Create new Azure AD B2C authorization policies
+Create new Azure AD B2C conditional access policies
+Create new Azure AD B2C access reviews
+Create new Azure AD B2C access packages
+Create new Azure AD B2C access reviews policies
+Create new Azure AD B2C access reviews assignments
+Create new Azure AD B2C access reviews reviews
+Create new Azure AD B2C access reviews settings

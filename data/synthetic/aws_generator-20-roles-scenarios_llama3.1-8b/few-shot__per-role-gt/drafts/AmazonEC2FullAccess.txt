@@ -1,0 +1,55 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to start a stopped Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to change the Amazon EC2 instance type
+Grants permission to change the Amazon EC2 instance's security group
+Grants permission to change the Amazon EC2 instance's key pair
+Grants permission to change the Amazon EC2 instance's subnet
+Grants permission to change the Amazon EC2 instance's VPC
+Grants permission to change the Amazon EC2 instance's IAM role
+Grants permission to change the Amazon EC2 instance's EBS volume
+Grants permission to attach an EBS volume to an Amazon EC2 instance
+Grants permission to detach an EBS volume from an Amazon EC2 instance
+Grants permission to change the EBS volume's size
+Grants permission to change the EBS volume's type
+Grants permission to create a new EBS snapshot
+Grants permission to create a new EBS volume
+Grants permission to delete an EBS snapshot
+Grants permission to delete an EBS volume
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an Amazon EC2 security group
+Grants permission to change the Amazon EC2 security group's rules
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to delete an Amazon EC2 subnet
+Grants permission to change the Amazon EC2 subnet's CIDR block
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to delete an Amazon EC2 VPC
+Grants permission to change the Amazon EC2 VPC's CIDR block
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to delete an Amazon EC2 network interface
+Grants permission to change the Amazon EC2 network interface's subnet
+Grants permission to create a new Amazon EC2 instance profile
+Grants permission to delete an Amazon EC2 instance profile
+Grants permission to change the Amazon EC2 instance profile's roles
+Grants permission to create a new Amazon EC2 launch template
+Grants permission to delete an Amazon EC2 launch template
+Grants permission to change the Amazon EC2 launch template's parameters
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to delete an Amazon EC2 placement group
+Grants permission to change the Amazon EC2 placement group's strategy
+Grants permission to create a new Amazon EC2 traffic mirror
+Grants permission to delete an Amazon EC2 traffic mirror
+Grants permission to change the Amazon EC2 traffic mirror's filters
+Grants permission to create a new Amazon EC2 traffic mirror filter
+Grants permission to delete an Amazon EC2 traffic mirror filter
+Grants permission to change the Amazon EC2 traffic mirror filter's rules
+Grants permission to create a new Amazon EC2 traffic mirror session
+Grants permission to delete an Amazon EC2 traffic mirror session
+Grants permission to change the Amazon EC2 traffic mirror session's filters
+Grants permission to create a new Amazon EC2 traffic mirror target
+Grants permission to delete an Amazon EC2 traffic mirror target
+Grants permission to change the Amazon EC2 traffic mirror target's filters

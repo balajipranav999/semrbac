@@ -1,0 +1,27 @@
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of SharePoint service
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of Exchange Online
+Manage all aspects of Office 365 billing
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Entra Permissions Management
+Manage all aspects of Insights app
+Create and manage application provisioning synchronization jobs and schema
+Read and configure all aspects of Windows Update Service
+Update notes of service principals
+Manage all aspects of Desktop Analytics
+Start, restart, and pause application provisioning synchronization jobs
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Read standard properties of authorization policy
+Manage all aspects of the Microsoft Places service
+Manage all aspects of Microsoft Intune
+Manage all aspects of Windows 365
+Permanently delete devices, which can no longer be restored
+Manage all aspects of Dynamics 365
+Manage all aspects of Skype for Business Online
+Manage all aspects of Customer Lockbox
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Volume Licensing Service Center

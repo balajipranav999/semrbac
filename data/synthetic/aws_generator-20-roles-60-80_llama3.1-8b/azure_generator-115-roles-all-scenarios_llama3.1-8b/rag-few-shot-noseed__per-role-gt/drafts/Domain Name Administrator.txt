@@ -1,0 +1,3 @@
+Create and delete domains, and read and update all properties
+Manage all aspects of federated authentication
+Update federation property of domains

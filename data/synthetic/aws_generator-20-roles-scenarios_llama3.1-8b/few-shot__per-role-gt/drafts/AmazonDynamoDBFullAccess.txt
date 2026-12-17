@@ -1,0 +1,24 @@
+Grants permission to create a new table in DynamoDB
+Grants permission to delete a table in DynamoDB
+Grants permission to describe a table in DynamoDB
+Grants permission to describe a table's global secondary index in DynamoDB
+Grants permission to describe a table's stream in DynamoDB
+Grants permission to describe a table's table attribute in DynamoDB
+Grants permission to describe a table's table status in DynamoDB
+Grants permission to describe a table's table settings in DynamoDB
+Grants permission to describe a table's table metrics in DynamoDB
+Grants permission to describe a table's table performance in DynamoDB
+Grants permission to describe a table's table usage in DynamoDB
+Grants permission to describe a table's table capacity in DynamoDB
+Grants permission to describe a table's table size in DynamoDB
+Grants permission to describe a table's table storage in DynamoDB
+Grants permission to describe a table's table throughput in DynamoDB
+Grants permission to describe a table's table read capacity in DynamoDB
+Grants permission to describe a table's table write capacity in DynamoDB
+Grants permission to describe a table's table read throughput in DynamoDB
+Grants permission to describe a table's table write throughput in DynamoDB
+Grants permission to describe a table's table read capacity units in DynamoDB
+Grants permission to describe a table's table write capacity units in DynamoDB
+Grants permission to describe a table's table read throughput units in DynamoDB
+Grants permission to describe a table's table write throughput units in DynamoDB
+Grants permission to describe a table's table write

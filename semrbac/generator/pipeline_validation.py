@@ -9,20 +9,20 @@ map you bring.
   1. Keep the roles present in both files.
   2. Per role: embed both permission lists with Sentence-BERT, compare every
      pair by cosine similarity, and pick the one-to-one pairing with the highest
-     total similarity (Hungarian method).
-       alignment score = mean similarity of the pairs
-       precision       = pairs / generated permissions
-       recall          = pairs / real permissions
-     Precision and recall above only compare list lengths. The match scores
-     count a pair only if its similarity is at least MATCH_THRESHOLD:
-       match precision = good pairs / generated permissions
-       match recall    = good pairs / real permissions
-       match F1        = harmonic mean of the two (0 if no good pair)
-  3. Over all roles: keyword Jaccard (top TF-IDF words), Jensen-Shannon
-     divergence of the word distributions, and permission reuse
-     (assignments / distinct permissions).
+     total similarity (Hungarian method). With S = summed similarity of the pairs:
+       precision = alignment score = S / matched pairs   (mean similarity of the pairs)
+       recall    = S / real (ground-truth) permissions
+       F1        = harmonic mean of precision and recall (per role; the summary
+                   avg_f1 is the harmonic mean of avg_precision and avg_recall)
+     A real permission left without a partner adds 0 to S, so missing
+     permissions lower recall.
+  3. Only precision, recall and F1 are reported. For reference only, the JSON
+     also keeps match scores (pairs with similarity >= MATCH_THRESHOLD), and over
+     all roles keyword Jaccard, Jensen-Shannon divergence and permission reuse.
 ================================================================================
 """
+
+import json
 
 import numpy as np
 import pandas as pd
@@ -76,19 +76,8 @@ class ValidationPipeline:
                               "Unmatched Ground Truth": res["unmatched_ground_truth"]}
 
         table = pd.DataFrame(detailed).T
-        summary = {
-            "roles_compared": len(common),
-            "roles_without_ground_truth": len(missing),
-            "avg_alignment_score": float(table["alignment_score"].mean()),
-            "avg_precision": float(table["precision"].mean()),
-            "avg_recall": float(table["recall"].mean()),
-            "match_threshold": self.config.MATCH_THRESHOLD,
-            "avg_match_precision": float(table["match_precision"].mean()),
-            "avg_match_recall": float(table["match_recall"].mean()),
-            "avg_match_f1": float(table["match_f1"].mean()),
-            "avg_predicted_count": float(table["Predicted Count"].mean()),
-            "avg_ground_truth_count": float(table["Ground Truth Count"].mean()),
-        }
+        summary = {"roles_compared": len(common), "roles_without_ground_truth": len(missing),
+                   **summarise(table, self.config.MATCH_THRESHOLD)}
         results = {"method": self.label,
                    "generated_file": self.generated_file,
                    "ground_truth_file": self.config.GROUND_TRUTH_FILE,
@@ -96,8 +85,8 @@ class ValidationPipeline:
                    "advanced_metrics": self.corpus_metrics(common),
                    "detailed_results_by_role": detailed}
         save_json(self.results_file, results)
-        self.log(f"  -> alignment {summary['avg_alignment_score']:.4f}, precision {summary['avg_precision']:.2%}, "
-                 f"recall {summary['avg_recall']:.2%}, match F1 {summary['avg_match_f1']:.4f} over {len(common)} roles; "
+        self.log(f"  -> precision {summary['avg_precision']:.4f}, "
+                 f"recall {summary['avg_recall']:.4f}, F1 {summary['avg_f1']:.4f} over {len(common)} roles; "
                  f"saved to {self.results_file}")
         return results
 
@@ -111,19 +100,30 @@ class ValidationPipeline:
         pairs = [{"predicted": predicted[r], "ground_truth": real[c], "similarity": float(sim[r, c])}
                  for r, c in zip(rows, cols)]
         matched_rows, matched_cols = set(rows), set(cols)
-        good = int((sim[rows, cols] >= self.config.MATCH_THRESHOLD).sum()) if len(rows) else 0
-        match_p, match_r = good / len(predicted), good / len(real)
         return {
-            "metrics": {"alignment_score": float(sim[rows, cols].mean()) if len(rows) else 0.0,
-                        "precision": len(rows) / len(predicted),
-                        "recall": len(rows) / len(real),
-                        "match_precision": match_p,
-                        "match_recall": match_r,
-                        "match_f1": 2 * match_p * match_r / (match_p + match_r) if good else 0.0},
+            "metrics": self.pair_metrics(sim[rows, cols], len(predicted), len(real), self.config.MATCH_THRESHOLD),
             "matched_pairs": pairs,
             "unmatched_predictions": [p for i, p in enumerate(predicted) if i not in matched_rows],
             "unmatched_ground_truth": [p for i, p in enumerate(real) if i not in matched_cols],
         }
+
+    @staticmethod
+    def pair_metrics(similarities, n_predicted, n_real, threshold):
+        """Scores of one role from the similarities of its matched pairs (see the module docstring)."""
+        sims = np.asarray(similarities, dtype=float)
+        total = float(sims.sum())                          # S: total similarity of the matched pairs
+        precision = total / len(sims) if len(sims) else 0.0   # = alignment score
+        recall = total / n_real if n_real else 0.0
+        good = int((sims >= threshold).sum())
+        match_p = good / n_predicted if n_predicted else 0.0
+        match_r = good / n_real if n_real else 0.0
+        return {"alignment_score": precision,
+                "precision": precision,
+                "recall": recall,
+                "f1": 2 * precision * recall / (precision + recall) if precision + recall > 0 else 0.0,
+                "match_precision": match_p,
+                "match_recall": match_r,
+                "match_f1": 2 * match_p * match_r / (match_p + match_r) if good else 0.0}
 
     def corpus_metrics(self, common):
         real_all = [p for d in common.values() for p in d["gt"]]
@@ -154,4 +154,54 @@ class ValidationPipeline:
                 "ground_truth_reuse": gt_reuse,
                 "generated_total_assignments": gen_total, "generated_unique_permissions": gen_unique,
                 "generated_reuse": gen_reuse}
+
+
+def summarise(table, threshold):
+    """Averages over the roles of a per-role metrics table. avg_f1 is the harmonic mean of avg_precision
+    and avg_recall (so it always lies between them); mean_role_f1 is the mean of the per-role F1."""
+    mean = lambda col: float(pd.to_numeric(table[col]).mean())   # noqa: E731
+    p, r = mean("precision"), mean("recall")
+    return {"avg_alignment_score": mean("alignment_score"),
+            "avg_precision": p,
+            "avg_recall": r,
+            "avg_f1": 2 * p * r / (p + r) if p + r > 0 else 0.0,
+            "mean_role_f1": mean("f1"),
+            "match_threshold": threshold,
+            "avg_match_precision": mean("match_precision"),
+            "avg_match_recall": mean("match_recall"),
+            "avg_match_f1": mean("match_f1"),
+            "avg_predicted_count": mean("Predicted Count"),
+            "avg_ground_truth_count": mean("Ground Truth Count")}
+
+
+def rescore_results(path, threshold=None):
+    """Recomputes the per-role and summary scores of a saved results file from its matched pairs, without
+    embedding anything again (the pairs and their similarities do not change). Overwrites the file;
+    -> the new summary."""
+    with open(path, encoding="utf-8") as f:
+        results = json.load(f)
+    summary = results["summary_metrics"]
+    threshold = summary.get("match_threshold", 0.7) if threshold is None else threshold
+    for d in results["detailed_results_by_role"].values():
+        d.update(ValidationPipeline.pair_metrics([p["similarity"] for p in d["Matched Pairs"]],
+                                                 d["Predicted Count"], d["Ground Truth Count"], threshold))
+    table = pd.DataFrame(results["detailed_results_by_role"]).T
+    summary.update(summarise(table, threshold))
+    save_json(path, results)
+    return summary
+
+
+if __name__ == "__main__":
+    # python pipeline_validation.py <results.json or folder> ...  -> rescores every validation_results*.json
+    import glob
+    import os
+    import sys
+
+    for target in sys.argv[1:]:
+        files = (glob.glob(os.path.join(target, "**", "validation_results*.json"), recursive=True)
+                 if os.path.isdir(target) else [target])
+        for file in sorted(files):
+            s = rescore_results(file)
+            print(f"{file}: precision {s['avg_precision']:.4f}  "
+                  f"recall {s['avg_recall']:.4f}  F1 {s['avg_f1']:.4f}")
 

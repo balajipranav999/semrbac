@@ -1,0 +1,8 @@
+Create and manage federation configurations for domains
+Read and configure custom policies in Azure Active Directory B2C
+Read and configure identity providers in Azure Active Directory B2C
+Manage application provisioning secrets and credentials
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials
+Read standard properties of federation configuration for domains
+Update basic federation configuration for domains
+Create and delete all resources, and read and update standard properties in Privileged Identity Management

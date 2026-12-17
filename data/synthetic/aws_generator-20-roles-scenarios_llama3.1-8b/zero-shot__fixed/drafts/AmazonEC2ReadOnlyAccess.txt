@@ -1,0 +1,28 @@
+View EC2 instances
+View EC2 instance types
+View EC2 instance details
+View EC2 instance status
+View EC2 instance network interfaces
+View EC2 instance security groups
+View EC2 instance key pairs
+View EC2 instance snapshots
+View EC2 instance volumes
+View EC2 instance tags
+View EC2 instance attributes
+View EC2 instance events
+View EC2 instance system events
+View EC2 instance system log
+View EC2 instance system log streams
+View EC2 instance system log streams filters
+View EC2 instance system log streams retention
+View EC2 instance system log streams export
+View EC2 instance system log streams delete
+View EC2 instance system log streams update
+View EC2 instance system log streams create
+View EC2 instance system log streams describe
+View EC2 instance system log streams list
+View EC2 instance system log streams stop
+View EC2 instance system log streams start
+View EC2 instance system log streams restart
+View EC2 instance system log streams pause
+View EC2 instance system log streams resume

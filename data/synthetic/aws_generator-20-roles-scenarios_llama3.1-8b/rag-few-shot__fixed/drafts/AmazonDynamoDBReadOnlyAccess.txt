@@ -1,0 +1,50 @@
+Grants permission to return information about a table
+Grants permission to return information about a stream
+Grants permission to list all tags on an Amazon DynamoDB resource
+Grants permission to return the current provisioned-capacity limits for your AWS account in a region
+Grants permission to describe one or more of the Reserved Capacity purchased
+Grants permission to read a set of attributes for items from a table or index
+Grants permission to associate a set of tags with an Amazon DynamoDB resource
+Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+Grants permission to return the regional endpoint information
+Grants permission to retrieve statistical data and other information about AWS resources
+Grants permission to view a resource-based policy for a resource
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to describe the storage configuration for the AWS account
+Grants permission to read data from a multi account global table replica
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to remove the association of tags from an Amazon DynamoDB resource
+Grants permission to return settings information about the specified global table
+Grants permission to perform a vector similarity search on a vector index associated with an Amazon DynamoDB table
+Grants permission to start experiments on a Global Table
+Grants permission to return information about the specified global table
+Grants permission to update the status of Attribute Based Access Control for the account
+Grants permission to describe Reserved Capacity offerings that are available for purchase
+Grants permission to modify the properties of an endpoint in an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Grants permission to retrieve the stream records from a given shard
+Grants permission to list information about the Exascale DB storage vaults owned by your Amazon Web Services account
+Grants permission to describe an existing bulk operation
+Grants permission to attach a resource-based policy to the resource
+Grants permission to describe the account-level settings for Amazon Kinesis Data Streams
+Grants permission to use the primary key of a table or a secondary index to directly access items
+Grants permission to modify a setting for an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Grants permission to enable or disable continuous backups
+Grants permission to return one or more items and item attributes by accessing every item in a table or a secondary index
+Grants permission to retrieve details of a memory store, its memories, or its memory versions
+Grants permission to list information of available WirelessDevices based on the AWS account
+Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Grants permission to update settings of the specified global table
+Grants permission to get KMS-based encryption status for the AWS account
+Grants permission to enable or disable TTL for the specified table
+Grants permission to update the account-level settings for Amazon Kinesis Data Streams
+Grants permission to view the descriptions of Amazon EFS access points
+Grants permission to list information about the VM clusters owned by your Amazon Web Services account or only the ones on the specified Exadata infrastructure
+Grants permission to list bulk operations associated with the account and endpoint
+Grants permission to retrieve the current status and future status of all offerings purchased by an AWS account
+Grants permission to enable or disable KMS-based encryption for the AWS account
+Grants permission to initiate an Export of a DynamoDB table to S3
+Grants permission to configure storage settings for the AWS account
+Grants permission to cancel an in-progress bulk operation
+Grants permission to get the contents of an AWS RAM permission
+Grants permission to update data replication configurations for the specified Kinesis data stream
+Grants permission to create an Amazon Aurora DB cluster from data stored in an Amazon S3 bucket

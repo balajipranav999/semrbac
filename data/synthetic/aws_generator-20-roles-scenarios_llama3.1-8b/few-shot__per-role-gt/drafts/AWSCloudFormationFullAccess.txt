@@ -1,0 +1,42 @@
+Grants permission to create a new stack
+Grants permission to update an existing stack
+Grants permission to delete a stack
+Grants permission to list all stacks in the account
+Grants permission to describe a stack
+Grants permission to describe all stacks in the account
+Grants permission to list all stack sets in the account
+Grants permission to describe a stack set
+Grants permission to describe all stack sets in the account
+Grants permission to list all stack instances in the account
+Grants permission to describe a stack instance
+Grants permission to describe all stack instances in the account
+Grants permission to list all change sets in the account
+Grants permission to describe a change set
+Grants permission to describe all change sets in the account
+Grants permission to list all change set executions in the account
+Grants permission to describe a change set execution
+Grants permission to describe all change set executions in the account
+Grants permission to list all stack policies in the account
+Grants permission to describe a stack policy
+Grants permission to describe all stack policies in the account
+Grants permission to list all stack sets policies in the account
+Grants permission to describe a stack sets policy
+Grants permission to describe all stack sets policies in the account
+Grants permission to list all stack instances policies in the account
+Grants permission to describe a stack instances policy
+Grants permission to describe all stack instances policies in the account
+Grants permission to list all change set policies in the account
+Grants permission to describe a change set policy
+Grants permission to describe all change set policies in the account
+Grants permission to list all stack resources in the account
+Grants permission to describe a stack resource
+Grants permission to describe all stack resources in the account
+Grants permission to list all stack outputs in the account
+Grants permission to describe a stack output
+Grants permission to describe all stack outputs in the account
+Grants permission to list all stack events in the account
+Grants permission to describe a stack event
+Grants permission to describe all stack events in the account
+Grants permission to list all stack drift detection configurations in the account
+Grants permission to describe a stack drift detection configuration
+Grants permission to describe all stack drift detection configurations in the account

@@ -17,7 +17,7 @@
 
 The original experiment notebooks are in [Semantic_RBAC_Project/notebooks/](Semantic_RBAC_Project/notebooks/) (`ModifiedMetrics/MM_*`, `UnmodifiedMetrics/UM_*`). Open one from its folder and run it top to bottom; it reads the CSV copies next to it. The package runs the same functions (a test checks this character for character).
 
-The notebooks here read their own CSV copies. Those hold the same users, roles, permissions and descriptions as `data/azure/`; the permission file also has 11 extra, almost empty columns, which are not in `data/azure/`.
+The notebooks here read their own CSV copies. The permission copies hold the same roles, permissions and descriptions as `data/azure/` (plus 11 extra, almost empty columns). The user file `Azure_User_Assignment.csv` is not in the public repository (available on request, see [data/azure/Azure_User_Assignment.README.md](../data/azure/Azure_User_Assignment.README.md)); to run a notebook, put a copy next to it.
 
 ## Generator files
 

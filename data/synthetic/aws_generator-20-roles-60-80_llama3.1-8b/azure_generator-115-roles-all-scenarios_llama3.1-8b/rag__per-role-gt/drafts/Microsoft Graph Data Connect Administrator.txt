@@ -1,0 +1,7 @@
+Manage aspects of Microsoft Graph Data Connect
+Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+Create cross-tenant access policy for partners
+Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners
+Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph

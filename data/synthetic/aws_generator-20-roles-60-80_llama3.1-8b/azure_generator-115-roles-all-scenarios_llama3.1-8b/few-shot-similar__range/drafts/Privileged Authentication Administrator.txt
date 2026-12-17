@@ -1,0 +1,16 @@
+View authentication method information for any user
+View authentication method information for non-admin users
+View authentication method information for admin users
+Set authentication method information for any user
+Set authentication method information for non-admin users
+Set authentication method information for admin users
+Reset authentication method information for any user
+Reset authentication method information for non-admin users
+Reset authentication method information for admin users
+View user authentication method history
+View user authentication method status
+Set user authentication method status
+Reset user authentication method status
+View user authentication method configuration
+Set user authentication method configuration
+Reset user authentication method configuration

@@ -1,0 +1,10 @@
+Grants permission to create a new stack
+Grants permission to delete a stack
+Grants permission to describe one or more stacks
+Grants permission to describe one or more stack instances
+Grants permission to describe one or more stack sets
+Grants permission to describe one or more stack sets as an administrator
+Grants permission to describe one or more stack sets as an administrator for a specific account
+Grants permission to describe one or more stack sets as an administrator for a specific account and region
+Grants permission to describe one or more stack sets as an administrator for a specific region
+Grants permission to describe one or more stack sets as an administrator for a specific region and account

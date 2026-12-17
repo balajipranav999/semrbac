@@ -1,0 +1,41 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to delete an existing Amazon EC2 instance
+Grants permission to start an existing Amazon EC2 instance
+Grants permission to stop an existing Amazon EC2 instance
+Grants permission to reboot an existing Amazon EC2 instance
+Grants permission to terminate an existing Amazon EC2 instance
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an existing Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an existing Amazon EC2 security group
+Grants permission to modify an existing Amazon EC2 security group
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to delete an existing Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 volume
+Grants permission to delete an existing Amazon EC2 volume
+Grants permission to attach an existing Amazon EC2 volume to an instance
+Grants permission to detach an existing Amazon EC2 volume from an instance
+Grants permission to create a new Amazon EC2 image
+Grants permission to delete an existing Amazon EC2 image
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to delete an existing Amazon EC2 placement group
+Grants permission to create a new Amazon EC2 placement group strategy
+Grants permission to delete an existing Amazon EC2 placement group strategy
+Grants permission to create a new Amazon EC2 transit gateway
+Grants permission to delete an existing Amazon EC2 transit gateway
+Grants permission to create a new Amazon EC2 transit gateway attachment
+Grants permission to delete an existing Amazon EC2 transit gateway attachment
+Grants permission to create a new Amazon EC2 transit gateway route
+Grants permission to delete an existing Amazon EC2 transit gateway route
+Grants permission to create a new Amazon EC2 transit gateway route table
+Grants permission to delete an existing Amazon EC2 transit gateway route table
+Grants permission to create a new Amazon EC2 VPN connection
+Grants permission to delete an existing Amazon EC2 VPN connection
+Grants permission to create a new Amazon EC2 VPN gateway
+Grants permission to delete an existing Amazon EC2 VPN gateway
+Grants permission to create a new Amazon EC2 VPN tunnel
+Grants permission to delete an existing Amazon EC2 VPN tunnel
+Grants permission to create a new Amazon EC2 VPN static route
+Grants permission to delete an existing Amazon EC2 VPN static route
+Grants permission to create a new Amazon EC2 VPN customer gateway
+Grants permission to delete an existing Amazon EC2 VPN customer gateway

@@ -1,0 +1,17 @@
+Read security information and reports in Microsoft Entra ID.
+Read security information and reports in Office 365.
+Manage configuration in Microsoft Entra ID.
+Manage configuration in Office 365.
+Read all properties of consent requests for applications registered with Microsoft Entra ID.
+Read the eligible members of Microsoft Entra roles.
+Read basic properties of Microsoft Entra roles.
+Read all members of Microsoft Entra roles.
+Read all properties of access reviews of application role assignments in Microsoft Entra ID.
+Read all properties of access reviews of all reviewable resources in Microsoft Entra ID.
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID.
+Read all properties of admin consent request policies in Microsoft Entra ID.
+Read Office 365 usage reports.
+Read purchase services in Microsoft 365 admin center.
+Read standard properties in Microsoft 365 Security and Compliance Center.
+Manage access reviews of application role assignments in Microsoft Entra ID.
+Manage access reviews of all reviewable resources in Microsoft Entra ID.

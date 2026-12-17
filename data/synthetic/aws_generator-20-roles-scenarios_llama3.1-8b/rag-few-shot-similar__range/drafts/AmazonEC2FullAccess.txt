@@ -1,0 +1,48 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to delete an Amazon EC2 instance
+Grants permission to describe the details of an Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to start an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to attach an Amazon EC2 instance to a security group
+Grants permission to detach an Amazon EC2 instance from a security group
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an Amazon EC2 key pair
+Grants permission to describe the details of an Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to delete an Amazon EC2 snapshot
+Grants permission to describe the details of an Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 image
+Grants permission to delete an Amazon EC2 image
+Grants permission to describe the details of an Amazon EC2 image
+Grants permission to create a new Amazon EC2 volume
+Grants permission to delete an Amazon EC2 volume
+Grants permission to describe the details of an Amazon EC2 volume
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to delete an Amazon EC2 network interface
+Grants permission to describe the details of an Amazon EC2 network interface
+Grants permission to create a new Amazon EC2 Elastic IP address
+Grants permission to release an Amazon EC2 Elastic IP address
+Grants permission to describe the details of an Amazon EC2 Elastic IP address
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an Amazon EC2 security group
+Grants permission to describe the details of an Amazon EC2 security group
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to delete an Amazon EC2 subnet
+Grants permission to describe the details of an Amazon EC2 subnet
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to delete an Amazon EC2 VPC
+Grants permission to describe the details of an Amazon EC2 VPC
+Grants permission to create a new Amazon EC2 route table
+Grants permission to delete an Amazon EC2 route table
+Grants permission to describe the details of an Amazon EC2 route table
+Grants permission to create a new Amazon EC2 internet gateway
+Grants permission to delete an Amazon EC2 internet gateway
+Grants permission to describe the details of an Amazon EC2 internet gateway
+Grants permission to create a new Amazon EC2 virtual private gateway
+Grants permission to delete an Amazon EC2 virtual private gateway
+Grants permission to describe the details of an Amazon EC2 virtual private gateway
+Grants permission to create a new Amazon EC2 customer gateway
+Grants permission to delete an Amazon EC2 customer gateway
+Grants permission to describe the details of an Amazon EC2 customer gateway

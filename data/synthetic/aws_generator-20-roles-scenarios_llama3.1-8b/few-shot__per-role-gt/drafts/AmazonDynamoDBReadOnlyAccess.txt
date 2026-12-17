@@ -1,0 +1,11 @@
+Grants permission to list tables in a DynamoDB database
+Grants permission to describe a DynamoDB table
+Grants permission to describe a DynamoDB table's attributes
+Grants permission to describe a DynamoDB table's global secondary indexes
+Grants permission to describe a DynamoDB table's key schema
+Grants permission to describe a DynamoDB table's local secondary indexes
+Grants permission to describe a DynamoDB table's provisioned throughput
+Grants permission to describe a DynamoDB table's provisioned throughput for a specific read capacity units
+Grants permission to describe a DynamoDB table's provisioned throughput for a specific write capacity units
+Grants permission to describe a DynamoDB table's provisioned throughput for a specific read and write capacity units
+Grants permission to describe a DynamoDB table's provisioned throughput for a specific read capacity units and a specific write capacity units

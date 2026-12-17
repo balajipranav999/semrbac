@@ -1,0 +1,7 @@
+Grants permission to list all queues in your AWS account
+Grants permission to describe the specified queue
+Grants permission to get the queue's attributes
+Grants permission to get the queue's policy
+Grants permission to get the queue's tags
+Grants permission to list the queues that are in the specified queue's virtual hosting service
+Grants permission

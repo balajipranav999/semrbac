@@ -1,0 +1,60 @@
+Create a new EC2 instance
+Delete an existing EC2 instance
+Start an existing EC2 instance
+Stop an existing EC2 instance
+Reboot an existing EC2 instance
+Terminate an existing EC2 instance
+Create a new EC2 key pair
+Delete an existing EC2 key pair
+Import an existing EC2 key pair
+Export an existing EC2 key pair
+Create a new EC2 security group
+Delete an existing EC2 security group
+Modify an existing EC2 security group
+Create a new EC2 instance profile
+Delete an existing EC2 instance profile
+Modify an existing EC2 instance profile
+Create a new EC2 placement group
+Delete an existing EC2 placement group
+Modify an existing EC2 placement group
+Create a new EC2 subnet
+Delete an existing EC2 subnet
+Modify an existing EC2 subnet
+Create a new EC2 network interface
+Delete an existing EC2 network interface
+Modify an existing EC2 network interface
+Create a new EC2 volume
+Delete an existing EC2 volume
+Modify an existing EC2 volume
+Create a new EC2 snapshot
+Delete an existing EC2 snapshot
+Modify an existing EC2 snapshot
+Create a new EC2 image
+Delete an existing EC2 image
+Modify an existing EC2 image
+Create a new EC2 launch template
+Delete an existing EC2 launch template
+Modify an existing EC2 launch template
+Create a new EC2 placement group strategy
+Delete an existing EC2 placement group strategy
+Modify an existing EC2 placement group strategy
+Create a new EC2 traffic mirror
+Delete an existing EC2 traffic mirror
+Modify an existing EC2 traffic mirror
+Create a new EC2 traffic mirror filter
+Delete an existing EC2 traffic mirror filter
+Modify an existing EC2 traffic mirror filter
+Create a new EC2 traffic mirror session
+Delete an existing EC2 traffic mirror session
+Modify an existing EC2 traffic mirror session
+Create a new EC2 traffic mirror target
+Delete an existing EC2 traffic mirror target
+Modify an existing EC2 traffic mirror target
+Create a new EC2 traffic mirror filter rule
+Delete an existing EC2 traffic mirror filter rule
+Modify an existing EC2 traffic mirror filter rule
+Create a new EC2 traffic mirror session rule
+Delete an existing EC2 traffic mirror session rule
+Modify an existing EC2 traffic mirror session rule
+Create a new EC2 traffic mirror target rule
+Delete an existing EC2 traffic mirror target rule

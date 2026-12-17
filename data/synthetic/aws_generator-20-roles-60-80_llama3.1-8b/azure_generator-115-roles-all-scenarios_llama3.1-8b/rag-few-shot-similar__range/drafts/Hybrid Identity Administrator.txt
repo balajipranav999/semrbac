@@ -1,0 +1,12 @@
+Manage pass-through authentication for Microsoft Entra Connect
+Configure single sign-on (SSO) in Microsoft Entra ID
+Read properties of Microsoft Entra cloud provisioning service
+Manage Password Hash Synchronization (PHS) in Microsoft Entra ID
+Configure hybrid authentication policy in Microsoft Entra ID
+Read members of Microsoft Entra roles
+Create devices (enroll in Microsoft Entra ID)
+Enable devices in Microsoft Entra ID
+Disable devices in Microsoft Entra ID
+Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+Manage federation settings in Microsoft Entra ID

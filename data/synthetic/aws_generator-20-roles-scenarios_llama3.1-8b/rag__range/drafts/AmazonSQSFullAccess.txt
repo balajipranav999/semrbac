@@ -1,0 +1,58 @@
+Create an Amazon SQS queue
+Delete an Amazon SQS queue
+Get queue URLs
+Get queue attributes
+Get queue messages
+Send messages to an Amazon SQS queue
+Receive messages from an Amazon SQS queue
+Delete messages from an Amazon SQS queue
+Change message visibility in an Amazon SQS queue
+Set up dead-letter queues for an Amazon SQS queue
+Create an Amazon SQS dead-letter queue
+Delete an Amazon SQS dead-letter queue
+Get dead-letter queue URLs
+Get dead-letter queue attributes
+Get dead-letter queue messages
+Send messages to an Amazon SQS dead-letter queue
+Receive messages from an Amazon SQS dead-letter queue
+Delete messages from an Amazon SQS dead-letter queue
+Change message visibility in an Amazon SQS dead-letter queue
+Create an Amazon SQS FIFO queue
+Delete an Amazon SQS FIFO queue
+Get FIFO queue URLs
+Get FIFO queue attributes
+Get FIFO queue messages
+Send messages to an Amazon SQS FIFO queue
+Receive messages from an Amazon SQS FIFO queue
+Delete messages from an Amazon SQS FIFO queue
+Change message visibility in an Amazon SQS FIFO queue
+Set up content-based deduplication for an Amazon SQS FIFO queue
+Create an Amazon SQS standard queue
+Delete an Amazon SQS standard queue
+Get standard queue URLs
+Get standard queue attributes
+Get standard queue messages
+Send messages to an Amazon SQS standard queue
+Receive messages from an Amazon SQS standard queue
+Delete messages from an Amazon SQS standard queue
+Change message visibility in an Amazon SQS standard queue
+Set up content-based deduplication for an Amazon SQS standard queue
+Create an Amazon SQS queue with a specified retention period
+Delete an Amazon SQS queue with a specified retention period
+Get queue URLs with a specified retention period
+Get queue attributes with a specified retention period
+Get queue messages with a specified retention period
+Send messages to an Amazon SQS queue with a specified retention period
+Receive messages from an Amazon SQS queue with a specified retention period
+Delete messages from an Amazon SQS queue with a specified retention period
+Change message visibility in an Amazon SQS queue with a specified retention period
+Set up dead-letter queues for an Amazon SQS queue with a specified retention period
+Create an Amazon SQS dead-letter queue with a specified retention period
+Delete an Amazon SQS dead-letter queue with a specified retention period
+Get dead-letter queue URLs with a specified retention period
+Get dead-letter queue attributes with a specified retention period
+Get dead-letter queue messages with a specified retention period
+Send messages to an Amazon SQS dead-letter queue with a specified retention period
+Receive messages from an Amazon SQS dead-letter queue with a specified retention period
+Delete messages from an Amazon SQS dead-letter queue with a specified retention period
+Change message visibility in an Amazon SQS dead-letter queue with a specified retention period

@@ -1,0 +1,10 @@
+Create new compliance content
+Edit existing compliance content
+Delete compliance content
+Publish compliance content
+Unpublish compliance content
+Assign compliance content to users or groups
+Assign compliance content to specific roles
+View compliance content history
+Export compliance content reports
+Schedule compliance content updates

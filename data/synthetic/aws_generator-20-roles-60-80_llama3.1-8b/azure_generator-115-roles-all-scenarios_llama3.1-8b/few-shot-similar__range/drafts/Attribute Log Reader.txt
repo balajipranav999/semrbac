@@ -1,0 +1,10 @@
+Read audit logs related to custom security attributes
+View all custom security attribute definitions
+View all attribute sets related to custom security attributes
+View all events related to custom security attributes in audit logs
+Filter audit logs by custom security attribute
+Search audit logs for custom security attribute-related events
+View custom security attribute-related event details in audit logs
+View custom security attribute-related user activity in audit logs
+View custom security attribute-related system activity in audit logs
+View custom security attribute-related resource access in audit logs

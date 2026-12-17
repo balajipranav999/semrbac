@@ -1,0 +1,14 @@
+View customer organizational data in Microsoft 365.
+Approve or reject Microsoft support requests to access customer data.
+View details of consent requests for applications registered with Microsoft Entra ID.
+View access reviews for membership in Security and Microsoft 365 groups.
+View Microsoft Teams properties.
+View admin consent request policies in Microsoft Entra ID.
+List Microsoft Entra backups and view difference reports.
+Create and manage Microsoft 365 service requests.
+View owners of Security groups and Microsoft 365 groups.
+Approve or reject new organizational messages for delivery.
+View access reviews of all reviewable resources in Microsoft Entra ID.
+View Microsoft 365 Backup properties.
+View Service Health in the Microsoft 365 admin center.
+Update Customer Lockbox requests for Microsoft Entra resources.

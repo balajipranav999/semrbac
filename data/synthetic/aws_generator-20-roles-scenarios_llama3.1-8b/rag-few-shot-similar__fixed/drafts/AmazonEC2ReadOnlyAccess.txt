@@ -1,0 +1,40 @@
+Grants permission to view the details of all EC2 instances in the AWS account
+Grants permission to retrieve a list of all EC2 instances in the AWS account
+Grants permission to view the details of all EC2 volumes in the AWS account
+Grants permission to retrieve a list of all EC2 volumes in the AWS account
+Grants permission to view the details of all EC2 snapshots in the AWS account
+Grants permission to retrieve a list of all EC2 snapshots in the AWS account
+Grants permission to view the details of all EC2 security groups in the AWS account
+Grants permission to retrieve a list of all EC2 security groups in the AWS account
+Grants permission to view the details of all EC2 network ACLs in the AWS account
+Grants permission to retrieve a list of all EC2 network ACLs in the AWS account
+Grants permission to view the details of all EC2 subnets in the AWS account
+Grants permission to retrieve a list of all EC2 subnets in the AWS account
+Grants permission to view the details of all EC2 key pairs in the AWS account
+Grants permission to retrieve a list of all EC2 key pairs in the AWS account
+Grants permission to view the details of all EC2 instances in a specific region
+Grants permission to retrieve a list of all EC2 instances in a specific region
+Grants permission to view the details of all EC2 volumes in a specific region
+Grants permission to retrieve a list of all EC2 volumes in a specific region
+Grants permission to view the details of all EC2 snapshots in a specific region
+Grants permission to retrieve a list of all EC2 snapshots in a specific region
+Grants permission to view the details of all EC2 security groups in a specific region
+Grants permission to retrieve a list of all EC2 security groups in a specific region
+Grants permission to view the details of all EC2 network ACLs in a specific region
+Grants permission to retrieve a list of all EC2 network ACLs in a specific region
+Grants permission to view the details of all EC2 subnets in a specific region
+Grants permission to retrieve a list of all EC2 subnets in a specific region
+Grants permission to view the details of all EC2 key pairs in a specific region
+Grants permission to retrieve a list of all EC2 key pairs in a specific region
+Grants permission to view the details of all EC2 instances in a specific VPC
+Grants permission to retrieve a list of all EC2 instances in a specific VPC
+Grants permission to view the details of all EC2 volumes in a specific VPC
+Grants permission to retrieve a list of all EC2 volumes in a specific VPC
+Grants permission to view the details of all EC2 snapshots in a specific VPC
+Grants permission to retrieve a list of all EC2 snapshots in a specific VPC
+Grants permission to view the details of all EC2 security groups in a specific VPC
+Grants permission to retrieve a list of all EC2 security groups in a specific VPC
+Grants permission to view the details of all EC2 network ACLs in a specific VPC
+Grants permission to retrieve a list of all EC2 network ACLs in a specific VPC
+Grants permission to view the details of all EC2 subnets in a specific VPC
+Grants permission to retrieve a list of all EC2 subnets in a specific VPC

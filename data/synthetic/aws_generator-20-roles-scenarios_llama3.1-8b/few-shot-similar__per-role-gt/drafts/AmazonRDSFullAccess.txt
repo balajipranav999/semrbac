@@ -1,0 +1,60 @@
+Grants permission to create an Amazon RDS DB instance
+Grants permission to delete an Amazon RDS DB instance
+Grants permission to modify an Amazon RDS DB instance
+Grants permission to create an Amazon RDS DB parameter group
+Grants permission to delete an Amazon RDS DB parameter group
+Grants permission to modify an Amazon RDS DB parameter group
+Grants permission to create an Amazon RDS DB option group
+Grants permission to delete an Amazon RDS DB option group
+Grants permission to modify an Amazon RDS DB option group
+Grants permission to create an Amazon RDS DB snapshot
+Grants permission to delete an Amazon RDS DB snapshot
+Grants permission to restore an Amazon RDS DB instance from a DB snapshot
+Grants permission to create an Amazon RDS DB cluster
+Grants permission to delete an Amazon RDS DB cluster
+Grants permission to modify an Amazon RDS DB cluster
+Grants permission to create an Amazon RDS DB cluster parameter group
+Grants permission to delete an Amazon RDS DB cluster parameter group
+Grants permission to modify an Amazon RDS DB cluster parameter group
+Grants permission to create an Amazon RDS DB cluster snapshot
+Grants permission to delete an Amazon RDS DB cluster snapshot
+Grants permission to restore an Amazon RDS DB cluster from a DB cluster snapshot
+Grants permission to create an Amazon RDS DB instance in a DB subnet group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group
+Grants permission to create an Amazon RDS DB instance in a DB parameter group
+Grants permission to delete an Amazon RDS DB instance from a DB parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB parameter group
+Grants permission to create an Amazon RDS DB instance in a DB option group
+Grants permission to delete an Amazon RDS DB instance from a DB option group
+Grants permission to modify an Amazon RDS DB instance in a DB option group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group and a DB parameter group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group and a DB parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group and a DB parameter group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group and a DB option group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group and a DB option group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group and a DB option group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, and a DB option group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, and a DB option group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, and a DB option group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, and a DB option group, and a DB cluster
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, and a DB cluster
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, and a DB cluster
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, and a DB cluster, and a DB cluster parameter group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, and a DB cluster parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, and a DB cluster parameter group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, and a DB cluster parameter group, and a DB cluster snapshot
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, and a DB cluster snapshot
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, and a DB cluster snapshot
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, and a DB cluster snapshot, and a DB instance
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, and a DB instance
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, and a DB instance
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, and a DB instance, and a DB instance in a DB subnet group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, and a DB instance in a DB subnet group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, and a DB instance in a DB subnet group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, and a DB instance in a DB subnet group, and a DB instance in a DB subnet group and a DB parameter group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, a DB instance in a DB subnet group, and a DB instance in a DB subnet group and a DB parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, a DB instance in a DB subnet group, and a DB instance in a DB subnet group and a DB parameter group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, a DB instance in a DB subnet group, and a DB instance in a DB subnet group and a DB parameter group, and a DB instance in a DB subnet group and a DB option group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, a DB instance in a DB subnet group, a DB instance in a DB subnet group and a DB parameter group, and a DB instance in a DB subnet group and a DB option group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group, a DB parameter group, a DB option group, a DB cluster, a DB cluster parameter group, a DB cluster snapshot, a DB instance, a DB instance in a DB subnet group, a DB instance in a DB subnet group and a DB parameter group, and a DB instance in a DB subnet group and a DB option group

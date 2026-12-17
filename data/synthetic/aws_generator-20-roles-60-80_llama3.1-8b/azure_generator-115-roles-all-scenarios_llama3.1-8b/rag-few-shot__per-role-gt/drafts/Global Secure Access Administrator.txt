@@ -1,0 +1,20 @@
+Create and manage policies that govern external access.
+Manage all aspects of Microsoft Defender for Endpoint.
+Manage all aspects of the Security and Compliance centers.
+Manage all aspects of Entra Network Access.
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center.
+Manage all aspects of the Microsoft Places service.
+Update basic properties of all resources in the Security and Compliance centers.
+Manage all aspects of network locations.
+Manage all aspects of Microsoft Edge.
+Manage all aspects of Entra Permissions Management.
+Manage all aspects of Microsoft Dragon admin center.
+Manage all aspects of Azure Information Protection.
+Create access reviews for membership in Security and Microsoft 365 groups.
+Manage all aspects of Azure Advanced Threat Protection.
+Read all aspects of Microsoft Dragon admin center.
+Manage all aspects of Skype for Business Online.
+Read all aspects of Entra Permissions Management.
+Manage all aspects of Office 365 Compliance Manager.
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center.
+Create and delete all resources, and read and update standard properties in Microsoft Cloud App Security.

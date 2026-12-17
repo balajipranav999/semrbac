@@ -1,0 +1,10 @@
+Create new app registrations.
+Edit existing app registrations.
+Delete app registrations.
+Create new enterprise apps.
+Edit existing enterprise apps.
+Delete existing enterprise apps.
+View app registration details.
+View enterprise app details.
+Assign permissions to app registrations.
+Revoke permissions from app registrations.

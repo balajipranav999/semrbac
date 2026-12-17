@@ -1,0 +1,15 @@
+Create a new Amazon SQS queue.
+Delete an Amazon SQS queue.
+Update an Amazon SQS queue's attributes.
+Get an Amazon SQS queue's attributes.
+List all Amazon SQS queues in an account.
+Get the number of messages in an Amazon SQS queue.
+Get the approximate number of messages in an Amazon SQS queue.
+Get the approximate number of messages in an Amazon SQS queue's content.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute and a specific value.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, and a specific comparison operator.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, a specific comparison operator, and a specific queue attribute.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, a specific comparison operator, a specific queue attribute, and a specific queue attribute value.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, a specific comparison operator, a specific queue attribute, a specific queue attribute value, and a specific queue attribute value.
+Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, a specific comparison operator, a specific queue attribute, a specific queue attribute value, and

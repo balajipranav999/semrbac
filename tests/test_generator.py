@@ -103,6 +103,28 @@ def test_csv_catalogue(tmp_path):
     assert kb.extract_entries(str(path), log=lambda *_: None) == [{"name": "s3:GetObject", "text": "Read an object"}]
 
 
+def test_csv_catalogue_context_column(tmp_path):
+    path = tmp_path / "catalogue.csv"
+    path.write_text("action,description,service\ns3:GetObject,Read an object,s3\n")
+    entries = kb.extract_entries(str(path), log=lambda *_: None, context_column="service")
+    assert entries == [{"name": "s3:GetObject", "text": "Read an object", "context": "s3"}]
+    assert kb.embedding_text(entries[0]) == "s3: Read an object"          # embedded with its service
+    assert kb.embedding_text({"name": None, "text": "Read"}) == "Read"
+    with pytest.raises(ValueError):
+        kb.extract_entries(str(path), log=lambda *_: None, context_column="missing")
+
+
+def test_csv_catalogue_context_column(tmp_path):
+    path = tmp_path / "catalogue.csv"
+    path.write_text("action,description,service\ns3:GetObject,Read an object,s3\n")
+    entries = kb.extract_entries(str(path), log=lambda *_: None, context_column="service")
+    assert entries == [{"name": "s3:GetObject", "text": "Read an object", "context": "s3"}]
+    assert kb.embedding_text(entries[0]) == "s3: Read an object"
+    assert kb.embedding_text({"name": None, "text": "Read"}) == "Read"
+    with pytest.raises(ValueError):
+        kb.extract_entries(str(path), log=lambda *_: None, context_column="missing")
+
+
 # --- inputs and replies -------------------------------------------------------
 
 def test_loaders_accept_released_csvs():
@@ -151,7 +173,51 @@ def test_match_f1_counts_only_close_pairs(tmp_path):
     assert m["match_precision"] == pytest.approx(2 / 3) and m["match_recall"] == 1.0
     assert m["match_f1"] == pytest.approx(0.8)
     far = v.match_role(["manage billing"], ["read all users"])["metrics"]
-    assert far["recall"] == 1.0 and far["match_f1"] == 0.0     # paired by count, but not close enough
+    assert far["match_f1"] == 0.0                              # paired, but not close enough
+    assert far["recall"] == pytest.approx(far["alignment_score"])   # one pair: recall = its similarity
+
+
+def test_precision_is_alignment_recall_divides_by_real():
+    from pipeline_validation import ValidationPipeline
+    # the case that gave 100% before: as many generated as real permissions, every one paired
+    m = ValidationPipeline.pair_metrics([0.9, 0.5, 0.4], 3, 3, 0.7)
+    assert m["precision"] == pytest.approx(0.6) and m["recall"] == pytest.approx(0.6)
+    assert m["alignment_score"] == pytest.approx(0.6) and m["f1"] == pytest.approx(0.6)
+    # 4 generated, 2 real: 2 pairs; precision = S / pairs, recall = S / real
+    m = ValidationPipeline.pair_metrics([1.0, 0.8], 4, 2, 0.7)
+    assert m["precision"] == pytest.approx(0.9) and m["recall"] == pytest.approx(0.9)
+    assert m["match_precision"] == 0.5 and m["match_recall"] == 1.0
+    # 2 generated, 4 real: recall counts the 2 missing real permissions as 0
+    m = ValidationPipeline.pair_metrics([1.0, 0.8], 2, 4, 0.7)
+    assert m["precision"] == pytest.approx(0.9) and m["recall"] == pytest.approx(0.45)
+    assert m["f1"] == pytest.approx(0.6)
+    assert m["precision"] == m["alignment_score"]
+
+
+def test_rescore_saved_results(tmp_path):
+    from pipeline_validation import rescore_results
+    path = tmp_path / "validation_results_x.json"
+    path.write_text(json.dumps({"summary_metrics": {"match_threshold": 0.7, "avg_precision": 1.0},
+                                "detailed_results_by_role": {"R": {
+                                    "precision": 1.0, "recall": 1.0, "Predicted Count": 2, "Ground Truth Count": 4,
+                                    "Matched Pairs": [{"predicted": "a", "ground_truth": "b", "similarity": 0.8},
+                                                      {"predicted": "c", "ground_truth": "d", "similarity": 0.6}]}}}))
+    s = rescore_results(str(path))
+    assert s["avg_precision"] == pytest.approx(0.7) and s["avg_recall"] == pytest.approx(0.35)
+    assert json.loads(path.read_text())["detailed_results_by_role"]["R"]["f1"] == pytest.approx(0.4667, abs=1e-4)
+
+
+def test_summary_f1_is_harmonic_mean_of_average_precision_and_recall():
+    import pandas as pd
+    from pipeline_validation import summarise
+    cols = {"alignment_score": [0.9, 0.9], "precision": [0.9, 0.9], "recall": [0.9, 0.9], "f1": [0.9, 0.9],
+            "match_precision": [1, 1], "match_recall": [1, 1], "match_f1": [1, 1],
+            "Predicted Count": [1, 1], "Ground Truth Count": [1, 1]}
+    assert summarise(pd.DataFrame(cols), 0.7)["avg_f1"] == pytest.approx(0.9)     # P = R = 0.9 -> F1 = 0.9
+    cols.update(precision=[1.0, 0.6], recall=[0.2, 0.8], f1=[1 / 3, 24 / 35])
+    s = summarise(pd.DataFrame(cols), 0.7)
+    assert s["avg_f1"] == pytest.approx(2 * 0.8 * 0.5 / 1.3)
+    assert s["mean_role_f1"] == pytest.approx((1 / 3 + 24 / 35) / 2)
 
 
 def test_validation_summary(tmp_path):

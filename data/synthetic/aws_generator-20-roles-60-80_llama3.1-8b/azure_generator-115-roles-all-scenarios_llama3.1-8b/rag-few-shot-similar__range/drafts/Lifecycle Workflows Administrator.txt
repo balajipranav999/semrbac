@@ -1,0 +1,10 @@
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Read all properties of lifecycle workflows and tasks in Microsoft Entra ID
+Create lifecycle workflows and tasks in Microsoft Entra ID
+Delete lifecycle workflows and tasks in Microsoft Entra ID
+Update all properties of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of Agent Registry in Microsoft Entra ID related to lifecycle workflows
+Create and manage lifecycle workflow templates in Microsoft Entra ID
+Read and update all properties of lifecycle workflow templates in Microsoft Entra ID
+Delete lifecycle workflow templates in Microsoft Entra ID
+Manage access reviews of lifecycle workflows and tasks in Microsoft Entra ID

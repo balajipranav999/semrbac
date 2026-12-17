@@ -1,0 +1,22 @@
+List topics in Amazon SNS.
+View topic details in Amazon SNS.
+View topic attributes in Amazon SNS.
+View topic subscriptions in Amazon SNS.
+View subscription details in Amazon SNS.
+View subscription attributes in Amazon SNS.
+View platform applications in Amazon SNS.
+View platform application details in Amazon SNS.
+View platform application attributes in Amazon SNS.
+View SMS configurations in Amazon SNS.
+View SMS configuration details in Amazon SNS.
+View SMS configuration attributes in Amazon SNS.
+View email configurations in Amazon SNS.
+View email configuration details in Amazon SNS.
+View email configuration attributes in Amazon SNS.
+View Lambda function associations in Amazon SNS.
+View Lambda function association details in Amazon SNS.
+View Lambda function association attributes in Amazon SNS.
+View Amazon SQS queue associations in Amazon SNS.
+View Amazon SQS queue association details in Amazon SNS.
+View Amazon SQS queue association attributes in Amazon SNS.
+View Amazon SNS service quotas in Amazon SNS.

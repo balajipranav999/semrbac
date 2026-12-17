@@ -1,0 +1,10 @@
+Update profile photos of users in the organization
+Delete profile photos of users in the organization
+Update people settings for all users in the organization
+Delete people settings for all users in the organization
+View all user profiles in the organization
+View all people settings for all users in the organization
+Edit basic properties of user profiles in the organization
+Edit basic properties of people settings for all users in the organization
+View advanced properties of user profiles in the organization
+View advanced properties of people settings for all users in the organization

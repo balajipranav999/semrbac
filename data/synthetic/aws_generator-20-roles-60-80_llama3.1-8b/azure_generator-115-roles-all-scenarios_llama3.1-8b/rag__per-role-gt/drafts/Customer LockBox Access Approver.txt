@@ -1,0 +1,2 @@
+View and approve Microsoft support requests to access customer organizational data.
+Update the status of Customer Lockbox requests for Microsoft Entra resources.

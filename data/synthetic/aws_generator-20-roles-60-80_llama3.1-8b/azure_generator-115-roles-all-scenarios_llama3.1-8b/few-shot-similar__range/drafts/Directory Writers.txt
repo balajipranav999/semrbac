@@ -1,0 +1,17 @@
+Read basic properties of administrative units
+Read standard properties of application policies
+Read members of administrative units
+Read basic properties of application policies
+Read standard properties of directory roles
+Read members of directory roles
+Write basic properties of administrative units
+Write standard properties of application policies
+Write members of administrative units
+Write basic properties of application policies
+Write standard properties of directory roles
+Write members of directory roles
+Read and write basic directory information
+Read and write standard directory information
+Read and write custom directory information
+Read and write directory role assignments
+Read and write directory role membership

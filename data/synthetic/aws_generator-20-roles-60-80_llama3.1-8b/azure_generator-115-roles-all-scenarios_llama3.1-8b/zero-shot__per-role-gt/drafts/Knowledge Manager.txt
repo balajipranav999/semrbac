@@ -1,0 +1,11 @@
+Create new topics
+Edit existing topics
+Delete topics
+Promote topics to featured status
+Demote topics from featured status
+Create new knowledge items
+Edit existing knowledge items
+Delete knowledge items
+Assign knowledge items to topics
+Move knowledge items between topics
+View topic and knowledge item history

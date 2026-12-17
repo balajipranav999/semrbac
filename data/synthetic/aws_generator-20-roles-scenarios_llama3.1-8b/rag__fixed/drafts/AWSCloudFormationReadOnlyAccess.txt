@@ -1,0 +1,50 @@
+Retrieve your account's AWS CloudFormation limits
+Upload templates to Amazon S3 buckets
+Update the list of AWS CloudFormation stacks used by DevOps Guru
+Return AWS resource descriptions for running and deleted stacks
+Get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Return information about the CloudFormation type requested
+Return the stack instance associated with a specified stack set, AWS account, and region
+Create a CloudFormation web ACL template in an S3 bucket for migrating from AWS WAF Classic to AWS WAF v2
+List AWS CloudFormation stacks used by DevOps Guru
+Generate a CloudFormation template for integrating VPC flow logs with Amazon Athena
+View the health of operations for each AWS CloudFormation stack in DevOps Guru
+View the health of operations for each AWS CloudFormation stack or AWS Service in DevOps Guru
+Return the ID and status of each active change set for a stack
+Create an AWS CloudFormation ChangeSet for a given application
+List available CloudFormation types
+Set which version of a CloudFormation type applies to CloudFormation operations
+Register a new CloudFormation type
+List the related resources for a list of resources from a resource scan
+Create a CloudFormation deployment to cooperate orchestration for a CloudFormation stack update
+Deregister an existing CloudFormation type or type version
+Request a data set to be published to your Amazon S3 bucket
+Get the specified AWS CloudFormation template
+Register an AWS Connector with AWS Connector Service
+Return the description of the specified stack set
+Get resource requests in your account
+Record the handler progress
+Return information about the registration process for a CloudFormation type
+Get resources in your account
+Create an AWS GovCloud (US) account
+Request a support data set to be published to your Amazon S3 bucket
+Return a description of the specified resource in the specified stack
+List versions of a particular CloudFormation type
+Return descriptions of all resources of the specified stack
+Publish the specified extension to the CloudFormation registry as a public extension
+Describe a generated template
+Create an AWS CloudFormation template
+List resource requests in your account
+Return the description of the specified stack set operation
+Start the recording of AWS API calls and log file delivery for a trail
+Stop an in-progress operation on a stack set and its associated stack instances
+Return summary information about stack instances associated with the specified stack set
+Return the description for the specified change set
+Return information about a CloudFormation extension publisher
+Create a list of changes for a stack
+Describe details of a resource scan
+Return configuration data for the specified CloudFormation extensions
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie
+Update resources in your account
+List the resources from a resource scan
+Update the parameter values for stack instances in specified accounts and regions

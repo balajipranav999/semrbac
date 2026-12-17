@@ -1,0 +1,34 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to describe the attributes of your Amazon SNS account
+Grants permission to describe the destination phone numbers in an opt-out list
+Grants permission to describe the origination phone numbers in your account
+Grants permission to enable the process of sending Amazon SNS notifications about a specified event to a specified SNS topic
+Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Grants permission to get information about a specified association between a Resolver query logging configuration and an Amazon VPC
+Grants permission to get information about a specified Resolver query logging policy
+Grants permission to list all Amazon SNS topics
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to list all the domain names registered with Amazon Route 53 for the current AWS account
+Grants permission to list all the origination numbers, and their metadata
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to list the configurations for DNS query logging that are associated with the current AWS account or the configuration that is associated with a specified hosted zone
+Grants permission to list the sites for your AWS account
+Grants permission to list the subscriptions for your AWS account
+Grants permission to remove tags from the specified Amazon SNS topic
+Grants permission to set an Amazon Simple Notification Service (Amazon SNS) topic to use when delivering notifications for a verified identity
+Grants permission to set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity (an email address or a domain)
+Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+Grants permission to update the IAM role of an Amazon S3 integration
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to view the data points of a specific metric for an Amazon Lightsail content delivery network (CDN) distribution
+Grants permission to view the key ID and Amazon Resource Name (ARN) of all AWS KMS keys in the account
+Grants permission to view the logging status of an Amazon S3 bucket and the permissions users have to view or modify that status
+Grants permission to view the websites for your AWS account
+Grants permission to verify a destination phone number with a one-time password (OTP) for an AWS account
+Grants permission to verify a domain name for Amazon Route 53
+Grants permission to verify the Amazon Honeycode domains for your AWS Account

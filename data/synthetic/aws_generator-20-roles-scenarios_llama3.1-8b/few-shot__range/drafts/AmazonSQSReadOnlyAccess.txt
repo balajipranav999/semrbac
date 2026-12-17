@@ -1,0 +1,20 @@
+List the queues in the specified AWS region
+View the details of a specific queue
+View the details of a specific message in a queue
+View the attributes of a specific queue
+View the tags of a specific queue
+View the dead-letter queue settings of a specific queue
+View the content-based deduplication settings of a specific queue
+View the delay queue settings of a specific queue
+View the message retention settings of a specific queue
+View the content compression settings of a specific queue
+View the content encoding settings of a specific queue
+View the Kinesis Data Firehose buffer size settings of a specific queue
+View the Kinesis Data Firehose buffer interval settings of a specific queue
+View the Kinesis Data Firehose delivery stream settings of a specific queue
+View the Kinesis Data Firehose role ARN settings of a specific queue
+View the Kinesis Data Firehose S3 bucket settings of a specific queue
+View the Kinesis Data Firehose S3 key prefix settings of a specific queue
+View the Kinesis Data Firehose S3 role ARN settings of a specific queue
+View the Kinesis Data Firehouse S3 bucket settings of a specific queue
+View the Kinesis Data Firehose S3 key prefix settings of a

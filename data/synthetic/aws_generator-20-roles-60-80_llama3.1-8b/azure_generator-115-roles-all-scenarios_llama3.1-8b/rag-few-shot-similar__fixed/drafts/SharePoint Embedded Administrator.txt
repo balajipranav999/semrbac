@@ -1,0 +1,10 @@
+Manage all aspects of SharePoint Embedded containers
+Read entities and permissions of SharePoint Embedded containers
+Manage all aspects of SharePoint Advanced Management
+Create and manage application provisioning synchronization jobs and schema
+Manage application provisioning secrets and credentials
+Instantiate gallery applications from application templates
+Restore groups from soft-deleted container
+Manage all aspects of the Microsoft Places service
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of Entra Permissions Management

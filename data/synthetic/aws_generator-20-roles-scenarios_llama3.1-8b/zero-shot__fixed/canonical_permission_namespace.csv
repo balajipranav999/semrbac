@@ -1,0 +1,599 @@
+Permission Description
+View Lambda function reserved concurrency quotas limits.
+Delete a CloudWatch event bus
+Read CloudFormation stack resource properties.
+Read CloudFormation stack resource drift detection history.
+View CloudFormation stack resource types.
+Delete a CloudWatch event bus policy
+Describe DynamoDB table streams shards
+List DynamoDB table streams shards
+Delete a CloudWatch event bus rule
+List DynamoDB table streams
+Read DynamoDB table streams shards
+View SNS platform policies
+View CloudFormation stack resource links.
+Describe DynamoDB table streams
+Get queue policy version
+Get the configuration set of an Amazon SNS platform platform
+View SNS platform attributes
+Delete a CloudWatch event bus event pattern
+Create a new Amazon SNS platform platform
+Create a new IAM identity provider
+Create a new IAM identity provider SAML issuer certificate
+Get the attributes of an Amazon SNS platform platform
+List DynamoDB tables
+List RDS instance performance metrics
+List SNS platform applications
+List all Amazon SNS platform platforms
+Read DynamoDB table streams
+Set the attributes of an Amazon SNS platform platform
+Update an existing Amazon SNS platform platform
+View EC2 instance system log streams
+View Lambda function reserved concurrency quotas.
+Create a new Amazon EC2 instance type attribute
+Create a new CloudFormation stack
+Create a new IAM identity provider OpenID Connect token
+Create a new IAM identity provider OpenID Connect issuer certificate
+Create a new IAM identity provider SAML assertion
+Create a new IAM password policy
+Delete a CloudFormation stack
+Delete an existing Amazon EC2 instance type attribute
+Delete an existing Amazon SNS platform application
+Describe DynamoDB table attributes
+Describe DynamoDB table keys
+Describe RDS instance backups
+Describe a CloudFormation stack
+Get the message attributes of an Amazon SQS message
+Get the policy of an Amazon SQS queue
+GetBucketS3AccessPoint: Get the S3 access point of any S3 bucket
+List DynamoDB table keys
+List RDS instance backups
+List queue policy version IDs
+List queue policy versions
+Read DynamoDB table keys
+Send a message to an Amazon SQS queue
+Send a message to an Amazon SQS queue with a message body
+Set the configuration set of an Amazon SNS platform platform
+Update a CloudFormation stack
+Update a table's read throughput in DynamoDB
+View EC2 instance events
+View IAM groups
+View IAM groups in a role
+View IAM roles
+View RDS instance backups
+View queue policy version
+Associate an existing Amazon EC2 elastic IP address with an instance
+Create RDS snapshots
+Create a CloudWatch dashboard
+Create a DB cluster
+Create a DB cluster parameter group
+Create a DB instance
+Create a DB instance snapshot
+Create a DB parameter group
+Create a DB snapshot
+Create a backup of a table in DynamoDB
+Create a global secondary index in DynamoDB
+Create a new Amazon EC2 AMI
+Create a new Amazon EC2 elastic IP address
+Create a new Amazon EC2 instance
+Create a new Amazon EC2 instance profile
+Create a new Amazon EC2 instance type
+Create a new Amazon EC2 instance type configuration
+Create a new Amazon EC2 instance type offering
+Create a new Amazon EC2 key pair
+Create a new Amazon EC2 launch template
+Create a new Amazon EC2 network interface
+Create a new Amazon EC2 placement group
+Create a new Amazon EC2 security group
+Create a new Amazon EC2 snapshot
+Create a new Amazon EC2 subnet
+Create a new Amazon EC2 volume
+Create a new Amazon SNS platform endpoint
+Create a new Amazon SNS subscription
+Create a new Amazon SNS topic
+Create a new Amazon SQS queue
+Create a new CloudFormation export
+Create a new CloudFormation notification
+Create a new CloudFormation output
+Create a new CloudFormation parameter
+Create a new CloudFormation resource
+Create a new CloudFormation tag
+Create a new CloudFormation template
+Create a new CloudFormation type
+Create a new IAM OpenID Connect provider
+Create a new IAM SAML provider
+Create a new IAM account alias
+Create a new IAM client certificate
+Create a new IAM federation
+Create a new IAM group
+Create a new IAM identity provider OpenID Connect assertion key
+Create a new IAM identity provider OpenID Connect audience URL
+Create a new IAM identity provider OpenID Connect authorization endpoint URL
+Create a new IAM identity provider OpenID Connect encryption key
+Create a new IAM identity provider OpenID Connect issuer URL
+Create a new IAM identity provider OpenID Connect logout endpoint URL
+Create a new IAM identity provider OpenID Connect metadata
+Create a new IAM identity provider OpenID Connect signing certificate
+Create a new IAM identity provider OpenID Connect signing key
+Create a new IAM identity provider OpenID Connect token endpoint URL
+Create a new IAM identity provider SAML assertion consumer service URL
+Create a new IAM identity provider SAML audience URL
+Create a new IAM identity provider SAML encryption key
+Create a new IAM identity provider SAML issuer URL
+Create a new IAM identity provider SAML logout URL
+Create a new IAM identity provider SAML metadata
+Create a new IAM identity provider SAML response
+Create a new IAM identity provider SAML response key
+Create a new IAM identity provider SAML signing key
+Create a new IAM identity provider SAML single sign-on URL
+Create a new IAM identity provider metadata
+Create a new IAM policy
+Create a new IAM policy attachment
+Create a new IAM role
+Create a new IAM role permission boundary
+Create a new IAM server certificate
+Create a new IAM service-specific credential
+Create a new IAM signing certificate
+Create a new IAM user
+Create a new IAM user group assignment
+Create a new Lambda event source mapping
+Create a new Lambda execution role
+Create a new Lambda function
+Create a new Lambda function URL
+Create a new Lambda function alias
+Create a new Lambda function code signing configuration
+Create a new Lambda function concurrency limit
+Create a new Lambda function version
+Create a new Lambda layer
+Create a new Lambda permission
+Create a stream for a table in DynamoDB
+Create a table in DynamoDB
+Create a table with a specific billing mode in DynamoDB
+Create a table with a specific provisioned throughput in DynamoDB
+Create a table with a specific read capacity units in DynamoDB
+Create a table with a specific read throughput in DynamoDB
+Create a table with a specific write capacity units in DynamoDB
+Create a table with a specific write throughput in DynamoDB
+Create bucket
+Delete RDS snapshots
+Delete a CloudFormation export
+Delete a CloudFormation notification
+Delete a CloudFormation output
+Delete a CloudFormation parameter
+Delete a CloudFormation resource
+Delete a CloudFormation tag
+Delete a CloudFormation template
+Delete a CloudFormation type
+Delete a CloudWatch dashboard
+Delete a CloudWatch dashboard widget
+Delete a CloudWatch event bus target
+Delete a CloudWatch event pattern
+Delete a CloudWatch metric
+Delete a CloudWatch metric alarm
+Delete a CloudWatch namespace
+Delete a DB cluster
+Delete a DB cluster parameter group
+Delete a DB instance
+Delete a DB instance snapshot
+Delete a DB parameter group
+Delete a DB snapshot
+Delete a Lambda event source mapping
+Delete a Lambda execution role
+Delete a Lambda function
+Delete a Lambda function URL
+Delete a Lambda function alias
+Delete a Lambda function code signing configuration
+Delete a Lambda function concurrency limit
+Delete a Lambda function version
+Delete a Lambda layer
+Delete a Lambda permission
+Delete a global secondary index in DynamoDB
+Delete a message from an Amazon SQS queue
+Delete a message from an Amazon SQS queue with a message body
+Delete a stream for a table in DynamoDB
+Delete a table attribute in DynamoDB
+Delete a table in DynamoDB
+Delete a table's billing mode in DynamoDB
+Delete a table's provisioned throughput in DynamoDB
+Delete a table's read capacity units in DynamoDB
+Delete a table's read throughput in DynamoDB
+Delete a table's write capacity units in DynamoDB
+Delete a table's write throughput in DynamoDB
+Delete an existing Amazon EC2 AMI
+Delete an existing Amazon EC2 instance profile
+Delete an existing Amazon EC2 instance type
+Delete an existing Amazon EC2 instance type configuration
+Delete an existing Amazon EC2 instance type offering
+Delete an existing Amazon EC2 launch template
+Delete an existing Amazon EC2 network interface
+Delete an existing Amazon EC2 placement group
+Delete an existing Amazon EC2 security group
+Delete an existing Amazon EC2 snapshot
+Delete an existing Amazon EC2 subnet
+Delete an existing Amazon EC2 volume
+Delete an existing Amazon SNS platform endpoint
+Delete an existing Amazon SNS platform platform
+Delete an existing Amazon SNS subscription
+Delete an existing Amazon SNS topic
+Delete an existing Amazon SQS queue
+Delete bucket
+Delete bucket ACL
+Delete bucket CORS
+Delete bucket access logs
+Delete bucket analytics
+Delete bucket inventory
+Delete bucket lifecycle
+Delete bucket logging
+Delete bucket metrics
+Delete bucket notification
+Delete bucket policy
+Delete bucket replication
+Delete bucket request metrics
+Delete bucket tags
+Delete bucket versioning
+Delete bucket website
+Describe DynamoDB table items
+Describe DynamoDB table streams keys
+Describe DynamoDB tables
+Describe DynamoDB tables ARNs
+Describe RDS instance attributes
+Describe RDS instance events
+Describe RDS instance logs
+Describe RDS instance maintenance windows
+Describe RDS instance options
+Describe RDS instance parameter groups
+Describe RDS instance read replicas
+Describe RDS instances
+Describe RDS instances in a specific VPC
+Describe RDS instances in a specific account
+Describe RDS instances in a specific region
+Describe RDS instances in a specific subnet
+Describe RDS snapshots
+Describe a CloudFormation export
+Describe a CloudFormation notification
+Describe a CloudFormation output
+Describe a CloudFormation parameter
+Describe a CloudFormation resource
+Describe a CloudFormation tag
+Describe a CloudFormation template
+Describe a CloudFormation type
+Describe a global secondary index in DynamoDB
+Describe a stream for a table in DynamoDB
+Describe a table in DynamoDB
+Describe a table's billing mode in DynamoDB
+Describe a table's provisioned throughput in DynamoDB
+Describe a table's read capacity units in DynamoDB
+Describe a table's read throughput in DynamoDB
+Describe a table's write capacity units in DynamoDB
+Describe a table's write throughput in DynamoDB
+Dissociate an existing Amazon EC2 elastic IP address from an instance
+Get a Lambda event source mapping's configuration
+Get a Lambda execution role's configuration
+Get a Lambda function URL's configuration
+Get a Lambda function alias's configuration
+Get a Lambda function code signing configuration's configuration
+Get a Lambda function concurrency limit's configuration
+Get a Lambda function version's configuration
+Get a Lambda function's configuration
+Get a Lambda layer's configuration
+Get a Lambda permission's configuration
+Get bucket ACL
+Get bucket CORS
+Get bucket access logs
+Get bucket analytics
+Get bucket inventory
+Get bucket lifecycle
+Get bucket logging
+Get bucket metrics
+Get bucket notification
+Get bucket policy
+Get bucket replication
+Get bucket request metrics
+Get bucket request metrics configuration
+Get bucket tags
+Get bucket versioning
+Get bucket website
+Get queue ARN
+Get queue URL
+Get queue attributes
+Get queue policy
+Get queue policy ARN
+Get queue policy document
+Get queue policy version ARN
+Get queue policy version ID
+Get queue policy version creation timestamp
+Get queue policy version document
+Get queue policy version last modified timestamp
+Get queue policy version owner
+Get queue policy version permission
+Get queue policy version status
+Get the attributes of an Amazon SNS platform endpoint
+Get the attributes of an Amazon SNS subscription
+Get the attributes of an Amazon SNS topic
+Get the attributes of an Amazon SQS queue
+Get the configuration set of an Amazon SNS subscription
+Get the configuration set of an Amazon SNS topic
+Get the message ID of an Amazon SQS message
+Get the message body of an Amazon SQS message
+Get the queue URL of an Amazon SQS queue
+Get the queue's KMS key ARN
+Get the queue's KMS key ID
+Get the queue's KMS key alias
+Get the queue's KMS key alias ARN
+Get the queue's content-based deduplication settings
+Get the queue's dead-letter queue settings
+Get the queue's server-side encryption settings
+Get the receipt handle of an Amazon SQS message
+GetBucketAcl: Get the access control list of any S3 bucket.
+GetBucketAnalyticsConfiguration: Get the analytics configuration of any S3 bucket.
+GetBucketCors: Get the CORS configuration of any S3 bucket.
+GetBucketInventoryConfiguration: Get the inventory configuration of any S3 bucket.
+GetBucketLifecycleConfiguration: Get the lifecycle configuration of any S3 bucket.
+GetBucketLocation: Get the location of any S3 bucket.
+GetBucketLogging: Get the logging configuration of any S3 bucket.
+GetBucketMetricsConfiguration: Get the metrics configuration of any S3 bucket.
+GetBucketNotification: Get the notification configuration of any S3 bucket.
+GetBucketPolicy: Get the policy of any S3 bucket.
+GetBucketPolicyStatus: Get the policy status of any S3 bucket.
+GetBucketReplication: Get the replication configuration of any S3 bucket.
+GetBucketRequestPayment: Get the request payment configuration of any S3 bucket.
+GetBucketS3AccessPointConfiguration: Get the S3 access point configuration of any S3 bucket.
+GetBucketS3AccessPointPolicy: Get the S3 access point policy of any S3 bucket.
+GetBucketS3BucketOwnershipControls: Get the S3 bucket ownership controls of any S3 bucket.
+GetBucketS3KeyAccessLogs: Get the S3 key access logs of any S3 bucket.
+GetBucketTagging: Get the tags of any S3 bucket.
+GetBucketVersioning: Get the versioning configuration of any S3 bucket.
+GetBucketWebsite: Get the website configuration of any S3 bucket.
+GetMetricData
+GetMetricStatistics
+GetObject: Get objects from any S3 bucket.
+Import an existing Amazon EC2 key pair
+List CloudFormation stacks.
+List DynamoDB table streams keys
+List DynamoDB tables ARNs
+List Lambda functions and their configurations.
+List RDS instance attributes
+List RDS instance events
+List RDS instance logs
+List RDS instance maintenance windows
+List RDS instance options
+List RDS instance parameter groups
+List RDS instance read replicas
+List RDS instances
+List RDS instances in a specific VPC
+List RDS instances in a specific account
+List RDS instances in a specific region
+List RDS instances in a specific subnet
+List RDS snapshots
+List SNS SMS configurations
+List SNS application platform configurations
+List SNS application platform endpoints
+List SNS application platform queues
+List SNS application platform topics
+List SNS application platform workflows
+List SNS email configurations
+List SNS platforms
+List SNS subscriptions
+List SNS topics
+List all Amazon SNS platform endpoints
+List all Amazon SNS subscriptions
+List all Amazon SNS topics
+List all CloudFormation exports
+List all CloudFormation notifications
+List all CloudFormation outputs
+List all CloudFormation parameters
+List all CloudFormation resources
+List all CloudFormation stack instances
+List all CloudFormation stack sets
+List all CloudFormation stacks
+List all CloudFormation tags
+List all CloudFormation templates
+List all Lambda event source mappings
+List all Lambda execution roles
+List all Lambda function URLs
+List all Lambda function aliases
+List all Lambda function code signing configurations
+List all Lambda function concurrency limits
+List all Lambda function versions
+List all Lambda functions
+List all Lambda layers
+List all Lambda permissions
+List all global secondary indexes in DynamoDB
+List all tables in DynamoDB
+List all tables with a specific billing mode in DynamoDB
+List all tables with a specific provisioned throughput in DynamoDB
+List all tables with a specific read capacity units in DynamoDB
+List all tables with a specific read throughput in DynamoDB
+List all tables with a specific write capacity units in DynamoDB
+List all tables with a specific write throughput in DynamoDB
+List buckets
+List queue policy documents
+List queue policy version ARNs
+List queue policy version creation timestamps
+List queue policy version documents
+List queue policy version last modified timestamps
+List queue policy version names
+List queue policy version owners
+List queue policy version permissions
+List queue policy version statuses
+List queue policy version types
+List queue tags
+List queues
+ListBuckets: List all S3 buckets.
+ListObjects: List objects in any S3 bucket.
+Modify a DB cluster
+Modify a DB cluster parameter group
+Modify a DB instance
+Modify a DB parameter group
+Publish a message to an Amazon SNS topic
+Put bucket ACL
+Put bucket CORS
+Put bucket access logs
+Put bucket analytics
+Put bucket inventory
+Put bucket lifecycle
+Put bucket logging
+Put bucket metrics
+Put bucket notification
+Put bucket policy
+Put bucket replication
+Put bucket request metrics
+Put bucket tags
+Put bucket versioning
+Put bucket website
+Read CloudFormation stack drift detection history.
+Read CloudFormation stack outputs.
+Read CloudFormation stack policies.
+Read CloudFormation stack resource tags.
+Read CloudFormation stack tags.
+Read DynamoDB table attributes
+Read DynamoDB table items
+Read DynamoDB table streams ARNs
+Read DynamoDB table streams keys
+Read DynamoDB table streams shards ARNs
+Read DynamoDB tables ARNs
+Reboot a DB instance
+Reboot an existing Amazon EC2 instance
+Release an existing Amazon EC2 elastic IP address
+Restore a table from a backup in DynamoDB
+Set the attributes of an Amazon SNS platform endpoint
+Set the attributes of an Amazon SNS subscription
+Set the attributes of an Amazon SNS topic
+Set the attributes of an Amazon SQS queue
+Set the configuration set of an Amazon SNS platform endpoint
+Set the configuration set of an Amazon SNS subscription
+Set the configuration set of an Amazon SNS topic
+Set the message attributes of an Amazon SQS message
+Start a DB instance
+Start an existing Amazon EC2 instance
+Stop a DB instance
+Stop an existing Amazon EC2 instance
+Subscribe to an Amazon SNS topic
+Terminate an existing Amazon EC2 instance
+Unsubscribe from an Amazon SNS topic
+Update a CloudFormation export
+Update a CloudFormation notification
+Update a CloudFormation output
+Update a CloudFormation parameter
+Update a CloudFormation resource
+Update a CloudFormation tag
+Update a CloudFormation template
+Update a CloudFormation type
+Update a Lambda event source mapping
+Update a Lambda execution role
+Update a Lambda function
+Update a Lambda function URL
+Update a Lambda function alias
+Update a Lambda function code signing configuration
+Update a Lambda function concurrency limit
+Update a Lambda function version
+Update a Lambda layer
+Update a Lambda permission
+Update a global secondary index in DynamoDB
+Update a stream for a table in DynamoDB
+Update a table attribute in DynamoDB
+Update a table in DynamoDB
+Update a table's billing mode in DynamoDB
+Update a table's provisioned throughput in DynamoDB
+Update a table's read capacity units in DynamoDB
+Update a table's write capacity units in DynamoDB
+Update an existing Amazon SNS platform endpoint
+Update an existing Amazon SNS subscription
+Update an existing Amazon SNS topic
+Update bucket policy
+Update the visibility timeout of an Amazon SQS message
+View CloudFormation stack drift detection.
+View CloudFormation stack instances.
+View CloudFormation stack resource drift detection.
+View CloudFormation stack resources.
+View CloudFormation stack sets.
+View EC2 instance attributes
+View EC2 instance details
+View EC2 instance key pairs
+View EC2 instance network interfaces
+View EC2 instance security groups
+View EC2 instance snapshots
+View EC2 instance status
+View EC2 instance system log
+View EC2 instance system log streams create
+View EC2 instance system log streams delete
+View EC2 instance system log streams export
+View EC2 instance system log streams filters
+View EC2 instance system log streams pause
+View EC2 instance system log streams restart
+View EC2 instance system log streams resume
+View EC2 instance system log streams retention
+View EC2 instance system log streams start
+View EC2 instance system log streams stop
+View EC2 instance system log streams update
+View EC2 instance tags
+View EC2 instance types
+View EC2 instance volumes
+View EC2 instances
+View IAM policies
+View IAM policies in a group
+View IAM policies in a role
+View IAM users
+View IAM users in a group
+View IAM users in a role
+View Lambda function VPC settings.
+View Lambda function aliases.
+View Lambda function code signing configurations.
+View Lambda function code.
+View Lambda function concurrency settings.
+View Lambda function environment variables.
+View Lambda function event source mappings.
+View Lambda function execution history.
+View Lambda function layers.
+View Lambda function logs.
+View Lambda function memory settings.
+View Lambda function reserved concurrency settings.
+View Lambda function security groups.
+View Lambda function subnets.
+View Lambda function tags.
+View Lambda function timeout settings.
+View Lambda function version history.
+View RDS instance DB instances
+View RDS instance attributes
+View RDS instance events
+View RDS instance logs
+View RDS instance maintenance windows
+View RDS instance options
+View RDS instance parameter groups
+View RDS instance read replicas
+View RDS instances
+View RDS instances in a specific VPC
+View RDS instances in a specific account
+View RDS instances in a specific region
+View RDS instances in a specific subnet
+View SNS SMS configuration attributes
+View SNS SMS configuration policies
+View SNS application platform configuration attributes
+View SNS application platform endpoint attributes
+View SNS application platform endpoint policies
+View SNS application platform queue attributes
+View SNS application platform queue policies
+View SNS application platform topic attributes
+View SNS application platform topic policies
+View SNS application platform workflow attributes
+View SNS application platform workflow policies
+View SNS email configuration attributes
+View SNS email configuration policies
+View SNS subscription attributes
+View SNS subscription policies
+View SNS topic attributes
+View SNS topic policies
+View queue details
+View queue policy
+View queue policy ARN
+View queue policy version ARN
+View queue policy version ID
+View queue policy version creation timestamp
+View queue policy version document
+View queue policy version last modified timestamp
+View queue policy version name
+View queue policy version owner
+View queue policy version permission
+View queue policy version status
+View queue policy version type
+View queue tags

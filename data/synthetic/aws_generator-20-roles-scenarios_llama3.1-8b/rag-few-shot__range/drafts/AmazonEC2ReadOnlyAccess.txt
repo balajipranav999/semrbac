@@ -1,0 +1,24 @@
+Grants permission to view the details of all EC2 instances
+Grants permission to retrieve the access status of your account to the EC2 serial console of all instances
+Grants permission to view the descriptions of all EC2 instances in a cluster
+Grants permission to get details about the Amazon EC2 instances in a cluster
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to view the resource-level policy for an Amazon EFS file system
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to view the descriptions of Amazon EFS access points
+Grants permission to view the details of an Amazon Connect instance
+Grants permission to view the security keys of an existing Amazon Connect instance
+Grants permission to view the instance storage configuration for an existing Amazon Connect instance
+Grants permission to view the storage configurations of an existing Amazon Connect instance
+Grants permission to view the attributes of an existing Amazon Connect instance
+Grants permission to view the descriptions of all file systems owned by the caller's AWS account in the AWS region of the endpoint that is being called
+Grants permission to view the descriptions of all resources of the specified stack
+Grants permission to view the summary information for stacks whose status matches the specified StackStatusFilter
+Grants permission to retrieve the current configuration and status of EC2 Capacity Manager
+Grants permission to view the descriptions of all resources associated with an Amazon ECS gateway
+Grants permission to view the descriptions of all resources associated with an Amazon ECS task set
+Grants permission to view the descriptions of all resources associated with an Amazon ECS capacity provider
+Grants permission to view the descriptions of all resources associated with an Amazon ECS nodegroup
+Grants permission to view the descriptions of all resources associated with an Amazon EKS access entry
+Grants permission to view the descriptions of all resources associated with an Amazon EKS nodegroup
+Grants

@@ -1,0 +1,50 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to describe the attributes of your Amazon SNS account
+Grants permission to describe the destination phone numbers in an opt-out list
+Grants permission to describe the origination phone numbers in your account
+Grants permission to enable the process of sending Amazon SNS notifications about a specified event to a specified SNS topic
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to add tags to the specified Amazon SNS topic
+Grants permission to delete the endpoint for a device and mobile app from Amazon SNS
+Grants permission to set an Amazon Simple Notification Service (Amazon SNS) topic to use when delivering notifications for a verified identity
+Grants permission to disable the process of sending Amazon Simple Notification Service (SNS) notifications about a specified event to a specified SNS topic
+Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Grants permission to add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+Grants permission to set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity (an email address or a domain)
+Grants permission to remove tags from the specified Amazon SNS topic
+Grants permission to update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to designate the IAM role and Amazon Simple Notification Service (SNS) topic that AWS Firewall Manager (FM) could use to notify the FM administrator about major FM events and errors across the organization
+Grants permission to create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic
+Grants permission to list all Amazon Honeycode domains and their verification status for your AWS Account
+Grants permission to configure WorkDocs to use Amazon SNS notifications
+Grants permission to create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC
+Grants permission to request a data set to be published to your Amazon S3 bucket
+Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+Grants permission to view information about one or more of your Amazon Lightsail content delivery network (CDN) distributions
+Grants permission to request a support data set to be published to your Amazon S3 bucket
+Grants permission to return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+Grants permission to get information about a Resolver rule policy, which specifies the Resolver operations and resources that you want to allow another AWS account to use
+Grants permission to request verification of the Amazon Honeycode domains for your AWS Account
+Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+Grants permission to verify a destination phone number with a one-time password (OTP) for an AWS account
+Grants permission to add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions
+Grants permission to get details about Amazon Honeycode teams for your AWS Account
+Grants permission to list all origination numbers, and their metadata
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to describe one or more Amazon ECS capacity providers
+Grants permission to create an association between a notification rule and an Amazon SNS topic
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to get information about a specified association between a Resolver query logging configuration and an Amazon VPC
+Grants permission to get information about a specified Resolver query logging policy
+Grants permission to list all the domain names registered with Amazon Route 53 for the current AWS account
+Grants permission to search phone number resources in an Amazon Connect instance or traffic distribution group
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to check whether a domain name can be transferred to Amazon Route 53
+Grants permission to describe phone number resources in an Amazon Connect instance or traffic distribution group
+Grants permission to list gateways owned by an AWS account in a region specified in the request

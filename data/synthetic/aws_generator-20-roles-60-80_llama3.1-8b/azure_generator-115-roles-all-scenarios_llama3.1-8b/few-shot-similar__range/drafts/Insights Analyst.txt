@@ -1,0 +1,12 @@
+Run custom queries in Microsoft Viva Insights
+View results of custom queries in Microsoft Viva Insights
+Create and manage custom query templates in Microsoft Viva Insights
+Deploy and manage analytical models in Microsoft Viva Insights
+View and manage analytical models in Microsoft Viva Insights
+Run and schedule recurring queries in Microsoft Viva Insights
+View and share dashboards and insights in Microsoft Viva Insights
+Configure and manage data sources for Microsoft Viva Insights
+View and manage data sources for Microsoft Viva Insights
+Create and manage custom dashboards in Microsoft Viva Insights
+Deploy and manage analytical notebooks in Microsoft Viva Insights
+View and manage analytical notebooks in Microsoft Viva Insights

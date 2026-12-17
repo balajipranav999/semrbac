@@ -1,0 +1,38 @@
+Grants permission to create a new DynamoDB table
+Grants permission to delete a DynamoDB table
+Grants permission to describe a DynamoDB table
+Grants permission to list all DynamoDB tables
+Grants permission to update a DynamoDB table
+Grants permission to describe a DynamoDB table's attributes
+Grants permission to update a DynamoDB table's attributes
+Grants permission to describe a DynamoDB table's global secondary indexes
+Grants permission to update a DynamoDB table's global secondary indexes
+Grants permission to describe a DynamoDB table's provisioned throughput settings
+Grants permission to update a DynamoDB table's provisioned throughput settings
+Grants permission to describe a DynamoDB table's DynamoDB Streams settings
+Grants permission to update a DynamoDB table's DynamoDB Streams settings
+Grants permission to describe a DynamoDB table's tags
+Grants permission to associate tags with a DynamoDB table
+Grants permission to remove tags from a DynamoDB table
+Grants permission to describe a DynamoDB table's backup settings
+Grants permission to enable or disable continuous backups for a DynamoDB table
+Grants permission to list backups associated with a DynamoDB table
+Grants permission to restore a DynamoDB table to a point in time
+Grants permission to describe a DynamoDB table's auto scaling settings
+Grants permission to update a DynamoDB table's auto scaling settings
+Grants permission to describe a DynamoDB table's replication settings
+Grants permission to update a DynamoDB table's replication settings
+Grants permission to describe a DynamoDB table's data replication configurations
+Grants permission to update a DynamoDB table's data replication configurations
+Grants permission to describe a DynamoDB table's Kinesis data stream settings
+Grants permission to update a DynamoDB table's Kinesis data stream settings
+Grants permission to start a bulk operation to write items from an S3 source into a DynamoDB table
+Grants permission to describe an existing bulk operation
+Grants permission to cancel an in-progress bulk operation
+Grants permission to list bulk operations associated with an account and endpoint
+Grants permission to describe a DynamoDB table's reserved capacity settings
+Grants permission to purchase reserved capacity for a DynamoDB table
+Grants permission to describe a DynamoDB table's attribute-based access control settings
+Grants permission to update a DynamoDB table's attribute-based access control settings
+Grants permission to describe a DynamoDB table's vector similarity search settings
+Grants permission to perform a vector similarity search on a vector index associated with a DynamoDB table

@@ -1,0 +1,2 @@
+Create new Exchange Online mailboxes.
+Update existing Exchange Online mailboxes.

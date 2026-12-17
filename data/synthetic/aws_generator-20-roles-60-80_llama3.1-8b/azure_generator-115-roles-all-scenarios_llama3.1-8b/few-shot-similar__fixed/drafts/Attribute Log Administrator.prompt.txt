@@ -1,0 +1,23 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Attribute Log Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Read audit logs and configure diagnostic settings for events related to custom security attributes."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Attribute Log Reader
+Description: "Read audit logs related to custom security attributes."
+Permissions:
+- Read audit logs related to custom secruity attributes
+
+Role: Attribute Definition Reader
+Description: "Read the definition of custom security attributes."
+Permissions:
+- Read all properties of attribute sets
+- Read all properties of custom security attribute definitions
+--- END OF EXAMPLES ---
+
+Rules:
+- Write exactly 10 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

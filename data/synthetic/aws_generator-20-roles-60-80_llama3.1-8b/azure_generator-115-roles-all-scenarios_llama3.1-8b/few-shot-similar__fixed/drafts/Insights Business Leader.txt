@@ -1,0 +1,10 @@
+View dashboards in the Microsoft 365 Insights app
+Share dashboards with other users in the Microsoft 365 Insights app
+Create new dashboards in the Microsoft 365 Insights app
+Edit existing dashboards in the Microsoft 365 Insights app
+Delete dashboards in the Microsoft 365 Insights app
+View insights in the Microsoft 365 Insights app
+Share insights with other users in the Microsoft 365 Insights app
+Create new insights in the Microsoft 365 Insights app
+Edit existing insights in the Microsoft 365 Insights app
+Delete insights in the Microsoft 365 Insights app

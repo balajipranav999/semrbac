@@ -1,0 +1,6 @@
+Manage all aspects of Insights app
+View reports and dashboard in Insights app
+Read analytics reports of content understanding in Microsoft 365 admin center
+Read and configure Service Health in the Microsoft 365 admin center
+Read security messages in Message Center in the Microsoft 365 admin center
+Deploy and manage programs in Insights app

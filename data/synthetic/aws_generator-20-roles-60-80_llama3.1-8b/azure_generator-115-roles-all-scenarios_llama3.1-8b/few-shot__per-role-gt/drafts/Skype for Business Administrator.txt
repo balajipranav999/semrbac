@@ -1,0 +1,7 @@
+Manage all aspects of Skype for Business, including configuration and settings
+Create and manage Skype for Business users and groups
+Assign and manage Skype for Business licenses
+Configure and manage Skype for Business policies
+Read and manage Skype for Business usage and analytics
+Configure and manage Skype for Business meetings and conferencing
+Manage Skype for Business integration with other Microsoft products

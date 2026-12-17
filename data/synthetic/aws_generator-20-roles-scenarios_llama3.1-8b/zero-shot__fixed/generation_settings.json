@@ -1,0 +1,19 @@
+{
+    "PLATFORM_NAME": "AWS IAM",
+    "ROLES_FILE": "data/aws/AWS_Role_Descriptions.csv",
+    "NUM_ROLES": 0,
+    "GENERATION_STRATEGY": "zero-shot",
+    "LLM_PROVIDER": "auto",
+    "LLM_MODEL_NAME": "llama3.1:8b",
+    "LLM_TEMPERATURE": 0.1,
+    "LLM_MAX_TOKENS": 3072,
+    "LLM_CONTEXT": 8192,
+    "RANDOM_SEED": 42,
+    "PERMISSION_COUNT_MODE": "fixed",
+    "PERMISSION_COUNT": 50,
+    "PERMISSION_COUNT_MIN": 40,
+    "PERMISSION_COUNT_MAX": 60,
+    "SBERT_MODEL_NAME": "all-MiniLM-L6-v2",
+    "DEDUPLICATION_THRESHOLD": 0.95,
+    "USES_GROUND_TRUTH_COUNTS": false
+}

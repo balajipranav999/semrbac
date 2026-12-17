@@ -1,0 +1,54 @@
+Read all aspects of Windows Update Service
+Read and update all properties of content understanding in Microsoft 365 admin center
+Read and update all properties of knowledge network in Microsoft 365 admin center
+Read and update all properties for an organization
+Read and update all properties of permission grant policies
+Read and update all properties of application policies
+Read and update all properties of basic policies for users
+Read and update all properties of administrative units
+Read and update all properties of service principals
+Read and update all properties of the tenant-wide resource policy configuration
+Read and update all properties of all types of applications
+Read and update all properties of users
+Read and update all properties of resource policy definitions
+Read and update all properties of owners of policies
+Read and update all properties of owners of service principals
+Read and update all properties of members of administrative units
+Read and update all properties of notes of service principals
+Read and update all properties of basic properties on administrative units
+Read and update all properties of basic properties on users
+Read and update all properties of basic properties in Microsoft Entra roles
+Read and update all properties of basic properties of permission grant policies
+Read and update all properties of basic properties of the tenant-wide resource policy configuration
+Read and update all properties of basic properties of all resources in the Security and Compliance centers
+Read and update all properties of basic policies for service principals
+Read and update all properties of basic properties on application policies
+Read and update all properties of basic properties on resource policy assignments
+Read and update all properties of basic properties on resource policy definitions
+Read and update all properties of basic properties on service principals
+Read and update all properties of basic properties on policies
+Read and update all properties of basic properties on owners of policies
+Read and update all properties of basic properties on owners of service principals
+Read and update all properties of basic properties on members of administrative units
+Read and update all properties of basic properties on notes of service principals
+Read and update all properties of basic properties on basic properties in Microsoft Entra roles
+Read and update all properties of basic policies for administrative units
+Read and update all properties of basic policies for policies
+Read and update all properties of basic policies for owners of policies
+Read and update all properties of basic policies for owners of service principals
+Read and update all properties of basic policies for members of administrative units
+Read and update all properties of basic policies for notes of service principals
+Read and update all properties of basic policies for basic properties in Microsoft Entra roles
+Read and update all properties of basic policies of permission grant policies
+Read and update all properties of basic policies of the tenant-wide resource policy configuration
+Read and update all properties of basic policies of all resources in the Security and Compliance centers
+Read and update all properties of basic policies of users
+Read and update all properties of basic policies of service principals
+Read and update all properties of basic policies of administrative units
+Read and update all properties of basic policies of policies
+Read and update all properties of basic policies of owners of policies
+Read and update all properties of basic policies of owners of service principals
+Read and update all properties of basic policies of members of administrative units
+Read and update all properties of basic policies of notes of service principals
+Read and update all properties of basic policies of basic properties in Microsoft Entra roles
+Read and update all properties of basic policies of permission grant

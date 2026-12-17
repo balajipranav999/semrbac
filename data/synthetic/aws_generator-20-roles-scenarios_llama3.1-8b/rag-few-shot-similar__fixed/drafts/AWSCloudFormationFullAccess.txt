@@ -1,0 +1,45 @@
+Grants permission to create an AWS CloudFormation stack
+Grants permission to update an AWS CloudFormation stack
+Grants permission to delete an AWS CloudFormation stack
+Grants permission to return information about an AWS CloudFormation stack
+Grants permission to return the description of an AWS CloudFormation stack
+Grants permission to return the resources of an AWS CloudFormation stack
+Grants permission to return the ID and status of each active change set for a stack
+Grants permission to create an AWS CloudFormation change set
+Grants permission to update an AWS CloudFormation change set
+Grants permission to delete an AWS CloudFormation change set
+Grants permission to return information about an AWS CloudFormation change set
+Grants permission to return the description of an AWS CloudFormation change set
+Grants permission to return the resources of an AWS CloudFormation change set
+Grants permission to create an AWS CloudFormation template
+Grants permission to update an AWS CloudFormation template
+Grants permission to delete an AWS CloudFormation template
+Grants permission to return information about an AWS CloudFormation template
+Grants permission to return the description of an AWS CloudFormation template
+Grants permission to return the resources of an AWS CloudFormation template
+Grants permission to create an AWS CloudFormation stack set
+Grants permission to update an AWS CloudFormation stack set
+Grants permission to delete an AWS CloudFormation stack set
+Grants permission to return information about an AWS CloudFormation stack set
+Grants permission to return the description of an AWS CloudFormation stack set
+Grants permission to return the resources of an AWS CloudFormation stack set
+Grants permission to create an AWS CloudFormation resource
+Grants permission to update an AWS CloudFormation resource
+Grants permission to delete an AWS CloudFormation resource
+Grants permission to return information about an AWS CloudFormation resource
+Grants permission to return the description of an AWS CloudFormation resource
+Grants permission to return the resources of an AWS CloudFormation resource
+Grants permission to list all AWS CloudFormation stacks
+Grants permission to list all AWS CloudFormation change sets
+Grants permission to list all AWS CloudFormation templates
+Grants permission to list all AWS CloudFormation stack sets
+Grants permission to list all AWS CloudFormation resources
+Grants permission to list all AWS CloudFormation extensions
+Grants permission to register a new AWS CloudFormation type
+Grants permission to deregister an existing AWS CloudFormation type or type version
+Grants permission to list available AWS CloudFormation types
+Grants permission to list versions of a particular AWS CloudFormation type
+Grants permission to return information about the registration process for a CloudFormation type
+Grants permission to return information about a CloudFormation extension publisher
+Grants permission to publish the specified extension to the CloudFormation registry as a public extension in this region
+Grants permission to test a registered extension to make sure it meets all necessary requirements for being published in the CloudFormation registry

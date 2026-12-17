@@ -1,0 +1,10 @@
+Read all properties of Microsoft Teams
+Read and configure Azure Service Health
+Read standard properties of authorization policy
+Read all aspects of Entra Network Access
+Read reports of attack simulation, responses, and associated training
+Read standard properties of external user profiles in the extended directory for Teams
+Read all aspects of Microsoft Viva Pulse
+Read basic organization profile information
+Read and troubleshoot Teams communication issues using basic tools
+Troubleshoot Teams communication issues using basic tools

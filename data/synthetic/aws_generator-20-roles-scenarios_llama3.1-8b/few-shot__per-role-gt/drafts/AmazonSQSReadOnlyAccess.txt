@@ -1,0 +1,6 @@
+List the queues in the specified AWS account
+View the details of a specified SQS queue
+View the details of a specified SQS queue's permissions
+View the details of a specified SQS queue's dead-letter queue
+View the details of a specified SQS queue's metrics
+View the details of a specified SQS queue's tags

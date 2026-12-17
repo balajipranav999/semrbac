@@ -1,0 +1,10 @@
+Create new security events
+View all existing security events
+Edit security event details
+Delete security events
+Assign security event severity levels
+Assign security event categories
+Assign security event tags
+View security event history
+Export security event data
+Revoke security event access for users

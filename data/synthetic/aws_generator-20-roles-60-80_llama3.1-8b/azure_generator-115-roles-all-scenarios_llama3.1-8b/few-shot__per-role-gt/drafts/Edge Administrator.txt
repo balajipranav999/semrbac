@@ -1,0 +1,3 @@
+Configure and manage Microsoft Edge settings
+Update and manage Edge browser extensions
+Reset and manage Edge browser profiles

@@ -1,0 +1,10 @@
+Manage Teams certified devices
+View device inventory
+Assign Teams certified devices to users
+Remove Teams certified devices from users
+Update device settings for Teams certified devices
+Monitor device health for Teams certified devices
+Restart Teams certified devices remotely
+Update device software for Teams certified devices
+View device logs for Teams certified devices
+Lock/unlock Teams certified devices remotely

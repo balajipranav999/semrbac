@@ -1,0 +1,42 @@
+Grants permission to create an Amazon SQS queue
+Grants permission to delete an Amazon SQS queue
+Grants permission to get the attributes of an Amazon SQS queue
+Grants permission to list the queues in an Amazon SQS queue
+Grants permission to send a message to an Amazon SQS queue
+Grants permission to receive a message from an Amazon SQS queue
+Grants permission to change the visibility timeout of a message in an Amazon SQS queue
+Grants permission to delete a message from an Amazon SQS queue
+Grants permission to get the attributes of a message in an Amazon SQS queue
+Grants permission to list the messages in an Amazon SQS queue
+Grants permission to send a message to a dead-letter queue in an Amazon SQS queue
+Grants permission to receive a message from a dead-letter queue in an Amazon SQS queue
+Grants permission to change the visibility timeout of a message in a dead-letter queue in an Amazon SQS queue
+Grants permission to delete a message from a dead-letter queue in an Amazon SQS queue
+Grants permission to get the attributes of a message in a dead-letter queue in an Amazon SQS queue
+Grants permission to list the messages in a dead-letter queue in an Amazon SQS queue
+Grants permission to create a new Amazon SQS queue with a specified name
+Grants permission to delete a specified Amazon SQS queue
+Grants permission to get the attributes of a specified Amazon SQS queue
+Grants permission to list the queues in a specified Amazon SQS queue
+Grants permission to send a message to a specified Amazon SQS queue
+Grants permission to receive a message from a specified Amazon SQS queue
+Grants permission to change the visibility timeout of a message in a specified Amazon SQS queue
+Grants permission to delete a message from a specified Amazon SQS queue
+Grants permission to get the attributes of a message in a specified Amazon SQS queue
+Grants permission to list the messages in a specified Amazon SQS queue
+Grants permission to send a message to a dead-letter queue in a specified Amazon SQS queue
+Grants permission to receive a message from a dead-letter queue in a specified Amazon SQS queue
+Grants permission to change the visibility timeout of a message in a dead-letter queue in a specified Amazon SQS queue
+Grants permission to delete a message from a dead-letter queue in a specified Amazon SQS queue
+Grants permission to get the attributes of a message in a dead-letter queue in a specified Amazon SQS queue
+Grants permission to list the messages in a dead-letter queue in a specified Amazon SQS queue
+Grants permission to create a new Amazon SQS queue with a specified name and specified attributes
+Grants permission to delete a specified Amazon SQS queue and its contents
+Grants permission to get the attributes of a specified Amazon SQS queue and its contents
+Grants permission to list the queues in a specified Amazon SQS queue and its contents
+Grants permission to send a message to a specified Amazon SQS queue and its contents
+Grants permission to receive a message from a specified Amazon SQS queue and its contents
+Grants permission to change the visibility timeout of a message in a specified Amazon SQS queue and its contents
+Grants permission to delete a message from a specified Amazon SQS queue and its contents
+Grants permission to get the attributes of a message in a specified Amazon SQS queue and its contents
+Grants permission to list the messages in a specified Amazon SQS queue and its contents

@@ -1,0 +1,10 @@
+Read audit logs related to custom security attributes
+View custom security attributes in audit logs
+Filter audit logs by custom security attributes
+Search audit logs for custom security attributes
+Export audit logs related to custom security attributes
+View attribute log history
+Read attribute log events
+Filter attribute log events by date
+Search attribute log events by attribute name
+View attribute log details

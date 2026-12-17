@@ -1,0 +1,10 @@
+Create and manage app registrations
+Create and manage enterprise apps
+Read and configure app registration settings
+Update and delete app registrations
+Create and manage app permissions
+Assign and manage admin consent for apps
+View and manage app usage and analytics
+Configure and manage app security settings
+Create and manage app proxy settings (note: this is an exception to the role description)
+View and manage app registration history

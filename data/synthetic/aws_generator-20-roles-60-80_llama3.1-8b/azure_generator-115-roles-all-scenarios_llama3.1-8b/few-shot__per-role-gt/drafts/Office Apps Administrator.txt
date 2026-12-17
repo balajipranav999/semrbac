@@ -1,0 +1,7 @@
+Manage Office apps cloud services policies
+Configure Office apps cloud services settings
+Select 'what's new' feature content for end-users
+Unselect 'what's new' feature content for end-users
+Publish 'what's new' feature content to end-users
+View 'what's new' feature content selection status
+Manage 'what's new' feature content publication status

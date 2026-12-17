@@ -1,0 +1,60 @@
+Grants permission to create a new AWS Lambda function
+Grants permission to update an existing AWS Lambda function
+Grants permission to delete an existing AWS Lambda function
+Grants permission to publish an AWS Lambda function version
+Grants permission to create an alias for an AWS Lambda function
+Grants permission to update an existing AWS Lambda function alias
+Grants permission to delete an existing AWS Lambda function alias
+Grants permission to invoke an AWS Lambda function
+Grants permission to invoke an AWS Lambda function with a specific invocation type
+Grants permission to invoke an AWS Lambda function with a specific invocation type and client context
+Grants permission to create a new AWS Lambda event source mapping
+Grants permission to update an existing AWS Lambda event source mapping
+Grants permission to delete an existing AWS Lambda event source mapping
+Grants permission to create a new AWS Lambda layer
+Grants permission to update an existing AWS Lambda layer
+Grants permission to delete an existing AWS Lambda layer
+Grants permission to create a new AWS Lambda permission
+Grants permission to update an existing AWS Lambda permission
+Grants permission to delete an existing AWS Lambda permission
+Grants permission to create a new AWS Lambda policy
+Grants permission to update an existing AWS Lambda policy
+Grants permission to delete an existing AWS Lambda policy
+Grants permission to create a new AWS Lambda function URL
+Grants permission to update an existing AWS Lambda function URL
+Grants permission to delete an existing AWS Lambda function URL
+Grants permission to create a new AWS Lambda function URL configuration
+Grants permission to update an existing AWS Lambda function URL configuration
+Grants permission to delete an existing AWS Lambda function URL configuration
+Grants permission to create a new AWS Lambda function code signing configuration
+Grants permission to update an existing AWS Lambda function code signing configuration
+Grants permission to delete an existing AWS Lambda function code signing configuration
+Grants permission to create a new AWS Lambda function code signing configuration version
+Grants permission to update an existing AWS Lambda function code signing configuration version
+Grants permission to delete an existing AWS Lambda function code signing configuration version
+Grants permission to create a new AWS Lambda function code signing configuration version statement
+Grants permission to update an existing AWS Lambda function code signing configuration version statement
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature verification
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification result
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification result
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature verification result
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification result digest
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification result digest
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature verification result digest
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification result digest signature
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification result digest signature
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature verification result digest signature
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification result digest signature verification
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification result digest signature verification
+Grants permission to delete an existing AWS Lambda function code signing configuration version statement digest signature verification result digest signature verification
+Grants permission to create a new AWS Lambda function code signing configuration version statement digest signature verification result digest signature verification result
+Grants permission to update an existing AWS Lambda function code signing configuration version statement digest signature verification result digest signature verification result

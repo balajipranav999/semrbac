@@ -1,0 +1,10 @@
+Create application registrations
+Create application policies
+Create application role assignments
+Create all types of applications
+Read provisioning settings associated with the application object
+Update whether an application is enabled for users to sign in
+Update appRoles on single-directory applications
+Update basic properties on device registration policies
+Create credential policies for users
+Grant consent for any permission to any application

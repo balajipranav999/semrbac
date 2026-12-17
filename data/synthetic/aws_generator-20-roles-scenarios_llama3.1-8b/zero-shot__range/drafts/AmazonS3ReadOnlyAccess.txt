@@ -1,0 +1,27 @@
+List S3 buckets and their contents.
+View S3 bucket permissions.
+View S3 bucket policies.
+View S3 bucket ACLs.
+View S3 bucket tags.
+View S3 bucket versioning status.
+View S3 bucket replication status.
+View S3 bucket lifecycle configuration.
+View S3 bucket inventory configuration.
+View S3 bucket analytics configuration.
+View S3 bucket access logs.
+View S3 bucket object metadata.
+View S3 bucket object storage class.
+View S3 bucket object retention.
+View S3 bucket object legal hold.
+View S3 bucket object version history.
+View S3 bucket object replication status.
+View S3 bucket object lifecycle configuration.
+View S3 bucket object inventory configuration.
+View S3 bucket object analytics configuration.
+View S3 bucket object access logs.
+View S3 bucket object tags.
+View S3 bucket object permissions.
+View S3 bucket object policies.
+View S3 bucket object ACLs.
+View S3 bucket object versioning status.
+View

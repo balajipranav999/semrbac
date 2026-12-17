@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AWSCloudFormationFullAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to AWS CloudFormation."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AWSLambda_FullAccess
+Description: "Grants full access to AWS Lambda service, AWS Lambda console features, and other related AWS services."
+Permissions:
+- Grants permission to return the description for the specified stack, and to all stacks when used in combination with the ListStacks action
+- Grants permission to return descriptions of all resources of the specified stack
+- Grants permission to retrieve batch amounts of CloudWatch classic metric data and perform metric math on retrieved data; and grants permission to retrieve OTLP metric data using PromQL
+
+Role: AmazonSQSReadOnlyAccess
+Description: "Provides read only access to Amazon SQS via the AWS Management Console."
+Permissions:
+- Grants permission to get attributes for the specified queue
+- Grants permission to return the URL of an existing queue
+- Grants permission to return a list of your queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve your account's AWS CloudFormation limits
+- Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+- Grants permission to upload templates to Amazon S3 buckets. Used only by the AWS CloudFormation console and is not documented in the API reference
+- Grants permission to return information about the CloudFormation type requested
+- Grants permission to create a CloudFormation web ACL template in an S3 bucket for the purposes of migrating the web ACL from AWS WAF Classic to AWS WAF v2
+- Grants permission to update the list of AWS CloudFormation stacks that are used to specify which AWS resources in your account are analyzed by DevOps Guru
+- Grants permission to return AWS resource descriptions for running and deleted stacks
+- Grants permission to create a CloudFormation web ACL template in an S3 bucket for the purposes of migrating the web ACL from AWS WAF Classic to AWS WAF v2
+- Grants permission to generate a CloudFormation template to streamline the integration of VPC flow logs with Amazon Athena
+- Grants permission to return information about the registration process for a CloudFormation type
+- Grants permission to list available CloudFormation types
+- Grants permission to register a new CloudFormation type
+- Grants permission to get resources in your account
+- Grants permission to get resource requests in your account
+- Grants permission to create CloudFormation deployment to cooperate ochestration for a CloudFormation stack update
+- Grants permission to set which version of a CloudFormation type applies to CloudFormation operations
+- Grants permission to return the stack instance that's associated with the specified stack set, AWS account, and region
+- Grants permission to return information about a CloudFormation extension publisher
+- Grants permission to create an AWS CloudFormation ChangeSet for the given application
+- Grants permission to publish the specified extension to the CloudFormation registry as a public extension in this region
+- Grants permission to view the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+- Grants permission to list resource requests in your account
+- Grants permission to tag cloudformation resources
+- Grants permission to view the health of operations for each AWS CloudFormation stack or AWS Services or accounts specified in DevOps Guru in your organization
+- Grants permission to test a registered extension to make sure it meets all necessary requirements for being published in the CloudFormation registry
+- Grants permission to return descriptions of all resources of the specified stack
+- Grants permission to list AWS CloudFormation stacks that DevOps Guru is configured to use
+- Grants permission to record the handler progress
+- Grants permission to list the related resources for a list of resources from a resource scan. The response indicates whether each returned resource is already managed by CloudFormation
+- Grants permission to deregister an existing CloudFormation type or type version
+- Grants permission to describe details of a resource scan
+- Grants permission to list resources in your account
+- Grants permission to start the recording of AWS API calls and log file delivery for a trail
+- Grants permission to list CloudFormation type registration attempts
+- Grants permission to return configuration data for the specified CloudFormation extensions
+- Grants permission to update resources in your account
+- Grants permission to return the ID and status of each active change set for a stack. For example, AWS CloudFormation lists change sets that are in the CREATE_IN_PROGRESS or CREATE_PENDING state
+- Request a data set to be published to your Amazon S3 bucket.
+- Grants permission to create resources in your account
+- Grants permission to register account as a publisher of public extensions in the CloudFormation registry
+- Grants permission to describe a generated template. The output includes details about the progress of the creation of a generated template
+- Grants permission to return a description of the specified resource in the specified stack
+- Grants permission to get the specified AWS CloudFormation template
+- Grants permission to create an AWS CloudFormation template
+- Grants permission to list versions of a particular CloudFormation type
+- Grants permission to return the policy that shares a private CloudFormation resource type with accounts in the caller's organization
+- Grants permission to create an AWS GovCloud (US) account
+- Grants permission to set the configuration data for a registered CloudFormation extension, in the given account and region
+- Grants permission to activate a public third-party extension, making it available for use in stack templates
+- Grants permission to stop an in-progress operation on a stack set and its associated stack instances
+- Grants permission to stop the recording of AWS API calls and log file delivery for a trail
+- Request a support data set to be published to your Amazon S3 bucket.
+- Grants permission to create or update the policy that shares a private CloudFormation resource type with accounts in the caller's organization
+- Grants permission to return the description of the specified stack set
+- Grants permission to start a scan of the resources in this account in this Region
+- Grants permission to cancel resource requests in your account
+- Grants permission to create a list of changes for a stack
+- Grants permission to retrieve a generated template
+- Grants permission to set an alias for the specified stack
+- Grants permission to return summary information about operations performed on a stack set
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 40 and 60 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

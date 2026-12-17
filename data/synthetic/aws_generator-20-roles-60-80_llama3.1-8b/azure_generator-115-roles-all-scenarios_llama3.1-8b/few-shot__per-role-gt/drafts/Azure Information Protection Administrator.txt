@@ -1,0 +1,7 @@
+Configure Azure Information Protection policies
+Read and manage Azure Information Protection usage reports
+Create and manage Azure Information Protection labels
+Configure Azure Information Protection data loss prevention rules
+Read and manage Azure Information Protection settings
+Configure Azure Information Protection encryption settings
+Manage Azure Information Protection tenant settings

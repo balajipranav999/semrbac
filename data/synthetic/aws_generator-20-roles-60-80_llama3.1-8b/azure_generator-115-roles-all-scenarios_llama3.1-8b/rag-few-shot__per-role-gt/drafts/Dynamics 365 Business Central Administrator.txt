@@ -1,0 +1,8 @@
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Dynamics 365
+Manage all aspects of Windows 365
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Office 365 billing
+Create and manage all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Manage all aspects of Microsoft 365 Backup

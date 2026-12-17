@@ -1,0 +1,10 @@
+View and manage Viva Glint settings in the Microsoft 365 admin center.
+Configure Viva Glint settings for the tenant.
+View and manage Viva Glint user settings.
+Assign and manage Viva Glint roles for users.
+View and manage Viva Glint integrations.
+Configure Viva Glint integration settings.
+View and manage Viva Glint analytics data.
+Configure Viva Glint analytics settings.
+View and manage Viva Glint user data.
+Reset Viva Glint user settings.

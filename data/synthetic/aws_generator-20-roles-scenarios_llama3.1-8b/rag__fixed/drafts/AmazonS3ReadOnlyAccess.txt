@@ -1,0 +1,50 @@
+List objects in an Amazon S3 bucket
+Retrieve information about sensitive data in an S3 bucket
+Store an AMI as a single object in an S3 bucket
+Retrieve aggregated statistical data for S3 buckets
+Retrieve bucket configuration for an Amazon S3 bucket
+Retrieve ownership controls on a bucket
+Retrieve PublicAccessBlock configuration for an S3 bucket
+Retrieve statistical data for S3 buckets
+Upload files to an Amazon S3 bucket
+List all buckets owned by the authenticated sender
+Retrieve the Region of an Amazon S3 bucket
+Retrieve policy status for an S3 bucket
+Retrieve Object Lock configuration for an S3 bucket
+List file shares for a file gateway
+Create an Amazon Aurora DB cluster from S3 data
+View metadata about an S3 bucket sync location
+Retrieve ABAC configuration for a general purpose bucket
+Create or modify PublicAccessBlock configuration for an S3 bucket
+Retrieve objects from Amazon S3
+Retrieve tag set associated with an S3 bucket
+Retrieve versioning state of an S3 bucket
+Get metrics configuration from an S3 bucket
+Retrieve information about objects selected by Amazon Macie
+Create an ExportTask to export data to an S3 bucket
+Retrieve a table bucket
+Add, replace, or delete ownership controls on a bucket
+Retrieve S3 buckets
+Request a data set to be published to an S3 bucket
+Set permissions on an existing bucket using ACLs
+Get or list S3 Intelligent Tiering configuration
+Retrieve logging status and permissions for an S3 bucket
+Get notification configuration of an S3 bucket
+Read Access Grants Instance
+Perform read operations in a batch
+List a summary of all pipelines associated with an AWS account
+Set ABAC configuration for a general purpose bucket
+Get a list of cache reports owned by an AWS account
+Delete a bucket named in the URI
+Set ACL permissions for an existing object in a bucket
+Describe the current role and S3 log buckets used by the DDoS Response team
+Retrieve statistical data about AWS resources monitored by Amazon Macie
+Describe the storage tier status for Amazon EBS snapshots
+Return the access control list (ACL) of an S3 bucket
+Create a snapshot of an EBS volume and store it in S3
+Retrieve descriptions of all volumes owned by an AWS account
+Export a running or stopped instance to an S3 bucket
+Get information about one or more Amazon Lightsail buckets
+Add or replace a bucket policy on a bucket
+View descriptions of Amazon EFS access points
+Create a new bucket

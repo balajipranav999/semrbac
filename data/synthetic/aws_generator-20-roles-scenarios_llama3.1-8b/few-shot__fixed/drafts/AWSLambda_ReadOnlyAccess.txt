@@ -1,0 +1,27 @@
+Grants permission to list all functions in AWS Lambda
+Grants permission to describe a function in AWS Lambda
+Grants permission to get function execution history in AWS Lambda
+Grants permission to list all versions of a function in AWS Lambda
+Grants permission to get a function version in AWS Lambda
+Grants permission to list all aliases for a function in AWS Lambda
+Grants permission to get an alias in AWS Lambda
+Grants permission to list all event sources for a function in AWS Lambda
+Grants permission to get an event source in AWS Lambda
+Grants permission to list all layers in AWS Lambda
+Grants permission to get a layer in AWS Lambda
+Grants permission to list all functions in a specific region in AWS Lambda
+Grants permission to list all functions in a specific account in AWS Lambda
+Grants permission to list all functions in a specific organization in AWS Lambda
+Grants permission to list all functions in a specific AWS Organization in AWS Lambda
+Grants permission to list all functions in a specific AWS Region in AWS Lambda
+Grants permission to list all functions in a specific AWS Account in AWS Lambda
+Grants permission to list all functions in a specific AWS Organization Unit in AWS Lambda
+Grants permission to list all functions in a specific AWS OU in AWS Lambda
+Grants permission to list all functions in a specific AWS Root in AWS Lambda
+Grants permission to list all functions in a specific AWS Management Console in AWS Lambda
+Grants permission to list all functions in a specific AWS Service in AWS Lambda
+Grants permission to list all functions in a specific AWS Service Role in AWS Lambda
+Grants permission to list all functions in a specific AWS Service Policy in AWS Lambda
+Grants permission to list all functions in a specific AWS Service User in AWS Lambda
+Grants permission to list all functions in a specific AWS Service Group in AWS Lambda
+Grants permission to list all functions

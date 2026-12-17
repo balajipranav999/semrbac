@@ -1,0 +1,10 @@
+Create and manage the authentication methods policy
+Manage tenant-wide MFA settings
+Create and manage the password protection policy
+Create and manage verifiable credentials
+Manage federated authentication
+Manage strong authentication properties of an organization
+Manage authorization policy
+Create credential policies for users
+Manage application provisioning secrets and credentials
+Update basic properties of authentication methods for users

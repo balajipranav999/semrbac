@@ -1,0 +1,14 @@
+Create and manage policies that govern external access.
+Manage all aspects of Microsoft Defender for Endpoint.
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center.
+Manage all aspects of Entra Network Access.
+Manage all aspects of Microsoft Global Secure Private Access.
+Manage all aspects of Global Secure Internet Access.
+Create access reviews for membership in Security and Microsoft 365 groups.
+Manage all aspects of network locations.
+Manage all aspects of Microsoft Edge.
+Manage all aspects of Entra Permissions Management.
+Manage all aspects of Azure Information Protection.
+Manage all aspects of Azure Advanced Threat Protection.
+Manage all aspects of Office 365 Compliance Manager.
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center.

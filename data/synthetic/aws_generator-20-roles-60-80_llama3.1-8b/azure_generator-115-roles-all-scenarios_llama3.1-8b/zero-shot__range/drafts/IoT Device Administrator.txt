@@ -1,0 +1,16 @@
+Create new IoT device instances
+Delete existing IoT device instances
+Update IoT device instance configurations
+Configure SSL/TLS certificates for IoT devices
+Manage IoT device templates
+View IoT device instance details
+Assign IoT device templates to instances
+Revoke IoT device instance access
+Rotate IoT device instance certificates
+View IoT device template details
+Create new IoT device templates
+Delete existing IoT device templates
+Update IoT device template configurations
+View IoT device instance logs
+Configure IoT device instance monitoring
+View IoT device instance performance metrics

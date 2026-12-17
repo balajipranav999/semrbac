@@ -1,0 +1,17 @@
+Grants permission to list topics in Amazon SNS
+Grants permission to describe a topic in Amazon SNS
+Grants permission to list subscriptions for a topic in Amazon SNS
+Grants permission to describe a subscription in Amazon SNS
+Grants permission to list platforms for a subscription in Amazon SNS
+Grants permission to list endpoints for a platform in Amazon SNS
+Grants permission to describe an endpoint in Amazon SNS
+Grants permission to list phone numbers for a platform in Amazon SNS
+Grants permission to describe a phone number in Amazon SNS
+Grants permission to list SMS attributes for a phone number in Amazon SNS
+Grants permission to describe an SMS attribute in Amazon SNS
+Grants permission to list email addresses for a platform in Amazon SNS
+Grants permission to describe an email address in Amazon SNS
+Grants permission to list email templates for a platform in Amazon SNS
+Grants permission to describe an email template in Amazon SNS
+Grants permission to list platforms for a platform in Amazon SNS
+Grants permission to describe a platform in Amazon SNS

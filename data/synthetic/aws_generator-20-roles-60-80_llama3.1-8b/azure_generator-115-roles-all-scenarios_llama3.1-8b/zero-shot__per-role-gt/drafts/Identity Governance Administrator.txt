@@ -1,0 +1,10 @@
+Manage access policies for Microsoft Entra ID.
+Configure identity governance scenarios.
+Assign roles to users for access management.
+Review and approve access requests.
+Revoke access for users or groups.
+Monitor access activity and audit logs.
+Configure conditional access policies.
+Manage access to sensitive resources.
+Assign permissions to groups for access management.
+Review and report on access governance compliance.

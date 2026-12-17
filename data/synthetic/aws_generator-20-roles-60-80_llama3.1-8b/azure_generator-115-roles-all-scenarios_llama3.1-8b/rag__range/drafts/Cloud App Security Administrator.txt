@@ -1,0 +1,18 @@
+Manage all aspects of Microsoft Defender for Cloud Apps
+Create and delete all resources in Microsoft Cloud App Security
+Read and update standard properties in Microsoft Cloud App Security
+Manage all aspects of authorization policy
+Update policies of applications
+Read policies of applications
+Update owners of applications
+Manage application provisioning secrets and credentials
+Start, restart, and pause application provisioning synchronization jobs
+Manage all aspects of Power Apps
+Manage all aspects of Insights app
+Manage all aspects of Azure Information Protection
+Manage all aspects of Dynamics 365
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Windows 365
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of Skype for Business Online
+Manage all aspects of Microsoft 365 Backup

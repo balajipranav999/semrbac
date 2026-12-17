@@ -1,0 +1,399 @@
+Permission Description
+Grants permission to describe DynamoDB tables in a specific region
+Grants permission to list all CloudWatch dashboards in a specified region
+Grants permission to describe a stack's stack policy's stack instances' stack policies' stack instances' stack policies
+Grants permission to read a stack's stack policy in AWS CloudFormation
+Grants permission to view the IAM policies attached to a resource-based policy
+Grants permission to describe DynamoDB global tables in a specific table ARN
+Grants permission to return a list of your queues that have the ApproximateNumberOfMessages queue attribute configured
+Grants permission to create a new stack in AWS CloudFormation
+Grants permission to delete a stack in AWS CloudFormation
+Grants permission to delete an existing Amazon EC2 transit gateway
+Grants permission to describe a stack in AWS CloudFormation
+Grants permission to get a stack's configuration in AWS CloudFormation
+Grants permission to list all stacks in AWS CloudFormation
+Grants permission to create a new template in AWS CloudFormation
+Grants permission to read a stack's drift information in AWS CloudFormation
+Grants permission to read a stack's events in AWS CloudFormation
+Grants permission to read a stack's history in AWS CloudFormation
+Grants permission to read a stack's resource types in AWS CloudFormation
+Grants permission to describe DynamoDB tables in a specific table ID and account ID
+Grants permission to describe DynamoDB global tables in a specific region
+Grants permission to describe DynamoDB tables in a specific table ARN and region
+Grants permission to describe a stack's stack policy's stack instances' stack policies
+Grants permission to describe DynamoDB tables in a specific table ID
+Grants permission to describe DynamoDB tables in a specific table ARN
+Grants permission to describe a stack's stack policy
+Grants permission to create a CloudWatch dashboard
+Grants permission to create a new Amazon EC2 VPN gateway
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to create a new Amazon EC2 transit gateway
+Grants permission to create a new DB cluster option group
+Grants permission to create a new DB cluster parameter group
+Grants permission to create a new DB option group
+Grants permission to create a new DB parameter group
+Grants permission to delete a DB cluster option group
+Grants permission to delete a DB cluster parameter group
+Grants permission to delete a DB option group
+Grants permission to delete a DB parameter group
+Grants permission to delete an existing Amazon EC2 VPN gateway
+Grants permission to delete an existing Amazon EC2 placement group
+Grants permission to describe DynamoDB tables
+Grants permission to describe a table in Amazon DynamoDB
+Grants permission to describe a table's local secondary indexes in Amazon DynamoDB
+Grants permission to describe a table's table status in Amazon DynamoDB
+Grants permission to get an object's Legal Hold status
+Grants permission to get an object's bucket access logging configuration
+Grants permission to get an object's bucket analytics configuration
+Grants permission to get an object's bucket inventory configuration
+Grants permission to get an object's bucket notification configuration
+Grants permission to get an object's bucket policy
+Grants permission to get an object's bucket replication configuration
+Grants permission to get an object's bucket versioning configuration
+Grants permission to get an object's replication status
+Grants permission to get the queue's attributes
+Grants permission to modify a DB cluster option group
+Grants permission to modify a DB cluster parameter group
+Grants permission to modify a DB option group
+Grants permission to modify a DB parameter group
+Grants permission to return a list of your queues that have the QueueId queue attribute configured
+Grants permission to set the subscription protocol for an Amazon SNS topic
+Grants permission to stop an existing Amazon EC2 instance
+Grants permission to view EC2 VPC network interfaces in the AWS Management Console
+Grants permission to view EC2 VPC endpoints in the AWS Management Console
+Grants permission to view the IAM access keys list
+Grants permission to view the IAM policies list
+Grants permission to view the IAM roles list
+Grants
+Grants permission to attach an IAM policy to an IAM group
+Grants permission to attach an IAM policy to an IAM role
+Grants permission to attach an IAM policy to an IAM user
+Grants permission to attach an existing Amazon EC2 volume to an instance
+Grants permission to create a new Amazon EC2 VPN connection
+Grants permission to create a new Amazon EC2 VPN static route
+Grants permission to create a new Amazon EC2 VPN tunnel
+Grants permission to create a new Amazon EC2 image
+Grants permission to create a new Amazon EC2 instance
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 transit gateway attachment
+Grants permission to create a new Amazon EC2 transit gateway route table
+Grants permission to create a new Amazon EC2 volume
+Grants permission to create a new Amazon SNS topic
+Grants permission to create a new Amazon SQS queue
+Grants permission to create a new DB cluster
+Grants permission to create a new DB cluster identifier
+Grants permission to create a new DB instance
+Grants permission to create a new DB instance class
+Grants permission to create a new DB instance identifier
+Grants permission to create a new DB security group
+Grants permission to create a new DB snapshot
+Grants permission to create a new DB subnet group
+Grants permission to create a new IAM group
+Grants permission to create a new IAM group password policy
+Grants permission to create a new IAM group policy attachment
+Grants permission to create a new IAM group signing certificate
+Grants permission to create a new IAM policy
+Grants permission to create a new IAM role
+Grants permission to create a new IAM role policy attachment
+Grants permission to create a new IAM role signing certificate
+Grants permission to create a new IAM role trust policy
+Grants permission to create a new IAM user
+Grants permission to create a new IAM user access key
+Grants permission to create a new IAM user password policy
+Grants permission to create a new IAM user signing certificate
+Grants permission to create a new bucket
+Grants permission to create a new code signing configuration
+Grants permission to create a new event source mapping
+Grants permission to create a new function
+Grants permission to create a new layer
+Grants permission to create a new object
+Grants permission to create a new parameter in AWS CloudFormation
+Grants permission to create a new resource in AWS CloudFormation
+Grants permission to create a new stack
+Grants permission to create a new table in Amazon DynamoDB
+Grants permission to create a new vpc config
+Grants permission to create an alias for a function
+Grants permission to delete a CloudWatch dashboard
+Grants permission to delete a DB cluster
+Grants permission to delete a DB cluster identifier
+Grants permission to delete a DB instance
+Grants permission to delete a DB instance class
+Grants permission to delete a DB instance identifier
+Grants permission to delete a DB security group
+Grants permission to delete a DB snapshot
+Grants permission to delete a DB subnet group
+Grants permission to delete a bucket
+Grants permission to delete a code signing configuration
+Grants permission to delete a function
+Grants permission to delete a layer
+Grants permission to delete a stack
+Grants permission to delete a table in Amazon DynamoDB
+Grants permission to delete a vpc config
+Grants permission to delete an Amazon SNS topic
+Grants permission to delete an Amazon SQS queue
+Grants permission to delete an alias
+Grants permission to delete an event source mapping
+Grants permission to delete an existing Amazon EC2 VPN connection
+Grants permission to delete an existing Amazon EC2 VPN static route
+Grants permission to delete an existing Amazon EC2 VPN tunnel
+Grants permission to delete an existing Amazon EC2 image
+Grants permission to delete an existing Amazon EC2 instance
+Grants permission to delete an existing Amazon EC2 key pair
+Grants permission to delete an existing Amazon EC2 security group
+Grants permission to delete an existing Amazon EC2 snapshot
+Grants permission to delete an existing Amazon EC2 transit gateway attachment
+Grants permission to delete an existing Amazon EC2 volume
+Grants permission to delete an existing IAM group
+Grants permission to delete an existing IAM group password policy
+Grants permission to delete an existing IAM group policy attachment
+Grants permission to delete an existing IAM group signing certificate
+Grants permission to delete an existing IAM policy
+Grants permission to delete an existing IAM role
+Grants permission to delete an existing IAM role policy attachment
+Grants permission to delete an existing IAM role signing certificate
+Grants permission to delete an existing IAM role trust policy
+Grants permission to delete an existing IAM user
+Grants permission to delete an existing IAM user access key
+Grants permission to delete an existing IAM user password policy
+Grants permission to delete an existing IAM user signing certificate
+Grants permission to delete an object
+Grants permission to describe Amazon RDS instances
+Grants permission to describe DB clusters
+Grants permission to describe DB instances
+Grants permission to describe DB parameter groups
+Grants permission to describe DB snapshots
+Grants permission to describe a parameter in AWS CloudFormation
+Grants permission to describe a platform
+Grants permission to describe a resource in AWS CloudFormation
+Grants permission to describe a set of alarms or all alarms in the specified namespace
+Grants permission to describe a set of composite alarms or all composite alarms in the specified namespace
+Grants permission to describe a set of contribution charts or all contribution charts in the specified namespace
+Grants permission to describe a set of dashboards or all dashboards in the specified namespace
+Grants permission to describe a set of insights or all insights in the specified namespace
+Grants permission to describe a set of log events or all log events in the specified namespace
+Grants permission to describe a set of log groups or all log groups in the specified namespace
+Grants permission to describe a set of log streams or all log streams in the specified namespace
+Grants permission to describe a set of metric math expressions or all metric math expressions in the specified namespace
+Grants permission to describe a set of metrics or all metrics in the specified namespace
+Grants permission to describe a stack
+Grants permission to describe a stack's events
+Grants permission to describe a stack's imports
+Grants permission to describe a stack's notifications
+Grants permission to describe a stack's outputs
+Grants permission to describe a stack's parameters
+Grants permission to describe a stack's resources
+Grants permission to describe a stack's stack policy's stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack policies' stack instances' stack
+Grants permission to describe a subscription
+Grants permission to describe a table's key schema in Amazon DynamoDB
+Grants permission to describe a table's provisioned throughput in Amazon DynamoDB
+Grants permission to describe a table's stream in Amazon DynamoDB
+Grants permission to describe a template in AWS CloudFormation
+Grants permission to describe a topic
+Grants permission to describe an AWS Lambda alias
+Grants permission to describe an AWS Lambda code signing configuration
+Grants permission to describe an AWS Lambda event source
+Grants permission to describe an AWS Lambda function
+Grants permission to describe an AWS Lambda function version
+Grants permission to describe an AWS Lambda invocation
+Grants permission to describe an AWS Lambda layer
+Grants permission to describe an AWS Lambda log
+Grants permission to describe an AWS Lambda metric
+Grants permission to describe an AWS Lambda tag
+Grants permission to describe an AWS Lambda version
+Grants permission to describe an Amazon SNS topic
+Grants permission to describe an SMS sender ID
+Grants permission to describe an SMS signature
+Grants permission to describe an endpoint
+Grants permission to describe an endpoint association
+Grants permission to describe an endpoint configuration
+Grants permission to describe an endpoint policy
+Grants permission to describe an endpoint type
+Grants permission to describe the specified queue
+Grants permission to detach an IAM policy from an IAM group
+Grants permission to detach an IAM policy from an IAM role
+Grants permission to detach an IAM policy from an IAM user
+Grants permission to detach an existing Amazon EC2 volume from an instance
+Grants permission to get a bucket's ACL
+Grants permission to get a bucket's lifecycle configuration
+Grants permission to get a bucket's notification configuration
+Grants permission to get a bucket's policy
+Grants permission to get a bucket's properties
+Grants permission to get a bucket's replication configuration
+Grants permission to get a bucket's request payment configuration
+Grants permission to get a bucket's tags
+Grants permission to get a bucket's versioning configuration
+Grants permission to get an object's ACL
+Grants permission to get an object's ACL policy
+Grants permission to get an object's lifecycle configuration
+Grants permission to get an object's metadata
+Grants permission to get an object's properties
+Grants permission to get an object's storage class
+Grants permission to get an object's tag
+Grants permission to get an object's version
+Grants permission to get an object's version history
+Grants permission to get code signing configuration
+Grants permission to get event source mapping
+Grants permission to get function alias
+Grants permission to get function code signing configuration
+Grants permission to get function code signing configuration version
+Grants permission to get function configuration
+Grants permission to get function configuration version
+Grants permission to get function version
+Grants permission to get function version by alias
+Grants permission to get function version by name
+Grants permission to get layer
+Grants permission to get the queue's Fifo queue
+Grants permission to get the queue's KMS key ID
+Grants permission to get the queue's content-based deduplication
+Grants permission to get the queue's dead-letter queue
+Grants permission to get the queue's delay seconds
+Grants permission to get the queue's maximum message size
+Grants permission to get the queue's message defer period
+Grants permission to get the queue's message retention period
+Grants permission to get the queue's policy
+Grants permission to get the queue's redrive policy
+Grants permission to get the queue's tags
+Grants permission to get the queue's visibility timeout
+Grants permission to get vpc config
+Grants permission to invoke a function
+Grants permission to list SMS sender IDs
+Grants permission to list SMS signatures
+Grants permission to list all AWS Lambda aliases
+Grants permission to list all AWS Lambda code signing configurations
+Grants permission to list all AWS Lambda event sources
+Grants permission to list all AWS Lambda function versions
+Grants permission to list all AWS Lambda functions
+Grants permission to list all AWS Lambda invocations
+Grants permission to list all AWS Lambda layers
+Grants permission to list all AWS Lambda logs
+Grants permission to list all AWS Lambda metrics
+Grants permission to list all AWS Lambda tags
+Grants permission to list all AWS Lambda versions
+Grants permission to list all Amazon SNS topics
+Grants permission to list all CloudWatch dashboards
+Grants permission to list all CloudWatch dashboards in a specified namespace
+Grants permission to list all CloudWatch dashboards in a specified region and namespace and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and account and namespace and region and
+Grants permission to list all buckets
+Grants permission to list all buckets in the AWS account
+Grants permission to list all objects in a bucket
+Grants permission to list all objects in a bucket with a specific delimiter
+Grants permission to list all objects in a bucket with a specific prefix
+Grants permission to list all parameters in AWS CloudFormation
+Grants permission to list all queues in your AWS account
+Grants permission to list all resources in AWS CloudFormation
+Grants permission to list all templates in AWS CloudFormation
+Grants permission to list endpoint associations
+Grants permission to list endpoint configurations
+Grants permission to list endpoint policies
+Grants permission to list endpoint types
+Grants permission to list endpoints
+Grants permission to list event source mappings
+Grants permission to list function aliases
+Grants permission to list function versions
+Grants permission to list functions
+Grants permission to list layers
+Grants permission to list platforms
+Grants permission to list subscriptions
+Grants permission to list tags for a function
+Grants permission to list tags for a layer
+Grants permission to list tags for a vpc config
+Grants permission to list tags for an event source mapping
+Grants permission to list topics
+Grants permission to list vpc configs
+Grants permission to modify a DB cluster
+Grants permission to modify a DB cluster identifier
+Grants permission to modify a DB instance
+Grants permission to modify a DB instance class
+Grants permission to modify a DB instance identifier
+Grants permission to modify a DB security group
+Grants permission to modify a DB subnet group
+Grants permission to modify an existing Amazon EC2 security group
+Grants permission to publish a function version
+Grants permission to put an object's ACL policy
+Grants permission to put an object's lifecycle configuration
+Grants permission to put an object's storage class
+Grants permission to put an object's tag
+Grants permission to reboot a DB instance
+Grants permission to reboot an existing Amazon EC2 instance
+Grants permission to restore a DB instance from a DB snapshot
+Grants permission to return
+Grants permission to return a list of your queues
+Grants permission to return a list of your queues that have the ContentBasedDeduplication queue attribute configured
+Grants permission to return a list of your queues that have the CreatedTimestamp queue attribute configured
+Grants permission to return a list of your queues that have the DelaySeconds queue attribute configured
+Grants permission to return a list of your queues that have the LastModifiedTimestamp queue attribute configured
+Grants permission to return a list of your queues that have the MaximumMessageSize queue attribute configured
+Grants permission to return a list of your queues that have the MessageRetentionPeriod queue attribute configured
+Grants permission to return a list of your queues that have the OwnerId queue attribute configured
+Grants permission to return a list of your queues that have the Policy queue attribute configured
+Grants permission to return a list of your queues that have the QueueNamePrefix queue attribute configured
+Grants permission to return a list of your queues that have the ReceiveMessageWaitTimeSeconds queue attribute configured
+Grants permission to return a list of your queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+Grants permission to return a list of your queues that have the VisibilityTimeout queue attribute configured
+Grants permission to return the URL of an existing queue
+Grants permission to set the display name for an Amazon SNS topic
+Grants permission to set the subscription endpoint for an Amazon SNS topic
+Grants permission to set the subscription filter policy for
+Grants permission to set the subscription filter policy for an Amazon SNS topic
+Grants permission to set the subscription redrive policy for an Amazon SNS topic
+Grants permission to start an existing Amazon EC2 instance
+Grants permission to tag a function
+Grants permission to tag a layer
+Grants permission to tag a vpc config
+Grants permission to tag an event source mapping
+Grants permission to untag a function
+Grants permission to untag a layer
+Grants permission to untag a vpc config
+Grants permission to untag an event source mapping
+Grants permission to update a bucket's properties
+Grants permission to update an existing IAM group
+Grants permission to update an existing IAM group password policy
+Grants permission to update an existing IAM group policy attachment
+Grants permission to update an existing IAM group signing certificate
+Grants permission to update an existing IAM policy
+Grants permission to update an existing IAM role
+Grants permission to update an existing IAM role policy attachment
+Grants permission to update an existing IAM role signing certificate
+Grants permission to update an existing IAM role trust policy
+Grants permission to update an existing IAM user
+Grants permission to update an existing IAM user access key
+Grants permission to update an existing IAM user password policy
+Grants permission to update an existing IAM user signing certificate
+Grants permission to update an existing alias
+Grants permission to update an existing code signing configuration
+Grants permission to update an existing event source mapping
+Grants permission to update an existing function
+Grants permission to update an existing layer
+Grants permission to update an existing vpc config
+Grants permission to update an object's properties
+Grants permission to view EC2
+Grants permission to view EC2 VPC flow logs in the AWS Management Console
+Grants permission to view EC2 VPC peering connections in the AWS Management Console
+Grants permission to view EC2 VPC route tables in the AWS Management Console
+Grants permission to view EC2 VPCs in the AWS Management Console
+Grants permission to view EC2 instances in the AWS Management Console
+Grants permission to view EC2 key pairs in the AWS Management Console
+Grants permission to view EC2 network ACLs in the AWS Management Console
+Grants permission to view EC2 security groups in the AWS Management Console
+Grants permission to view EC2 snapshots in the AWS Management Console
+Grants permission to view EC2 subnets in the AWS Management Console
+Grants permission to view EC2 volumes in the AWS Management Console
+Grants permission to view the IAM dashboard
+Grants permission to view the IAM groups details
+Grants permission to view the IAM groups list
+Grants permission to view the IAM policies attached to a client ID
+Grants permission to view the IAM policies attached to a group
+Grants permission to view the IAM policies attached to a resource-based policy condition negation
+Grants permission to view the IAM policies attached to a resource-based policy revision
+Grants permission to view the IAM policies attached to a role
+Grants permission to view the IAM policies attached to a user
+Grants permission to view the IAM policies attached to an OIDC provider
+Grants permission to view the IAM policies attached to an instance profile
+Grants permission to view the IAM roles trust entities
+Grants permission to view the IAM roles trust relationships
+Grants permission to view the IAM service-specific credentials details
+Grants permission to view the IAM service-specific credentials list
+Grants permission to view the IAM users details
+Grants permission to view the IAM users list

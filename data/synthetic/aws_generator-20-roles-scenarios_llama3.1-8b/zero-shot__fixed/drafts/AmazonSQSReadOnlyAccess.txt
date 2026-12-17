@@ -1,0 +1,50 @@
+List queues
+View queue details
+Get queue attributes
+Get queue URL
+Get queue ARN
+Get queue policy
+View queue tags
+List queue tags
+Get queue policy ARN
+Get queue policy document
+View queue policy
+List queue policy versions
+Get queue policy version
+View queue policy version
+List queue policy version IDs
+Get queue policy version ID
+View queue policy version ID
+List queue policy version ARNs
+Get queue policy version ARN
+View queue policy version ARN
+List queue policy version documents
+Get queue policy version document
+View queue policy version document
+List queue policy version names
+Get queue policy version name
+View queue policy version name
+List queue policy version statuses
+Get queue policy version status
+View queue policy version status
+List queue policy version creation timestamps
+Get queue policy version creation timestamp
+View queue policy version creation timestamp
+List queue policy version last modified timestamps
+Get queue policy version last modified timestamp
+View queue policy version last modified timestamp
+List queue policy version owners
+Get queue policy version owner
+View queue policy version owner
+List queue policy version permissions
+Get queue policy version permission
+View queue policy version permission
+List queue policy version types
+Get queue policy version type
+View queue policy version type
+List queue policy version versions
+Get queue policy version version
+View queue policy version version
+List queue policy version version IDs
+View queue policy ARN
+List queue policy documents

@@ -1,0 +1,417 @@
+Permission Description
+Grants permission to describe DynamoDB tables in a specific table ARN
+Grants permission to get a list of namespaces for a namespace and metric and dimension and statistic and unit and period
+Grants permission to set the topic's visibility timeout in custom units of time
+Grants permission to describe a stack's stack set's stack policy
+"Grants permission to create a new Amazon EC2 instance with a custom user data script, a custom kernel, and a custom RAM disk"
+Grants permission to get a stack's configuration in AWS CloudFormation
+Grants permission to create an Amazon RDS DB instance in a DB subnet group and a DB parameter group
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group and a DB parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group and a DB parameter group
+Grants permission to describe a stack's stack set's drift detection status
+Grants permission to describe a table's table size in Amazon DynamoDB
+Grants permission to describe a stack's stack set's events
+Grants permission to describe a stack's stack set's import job
+Grants permission to describe a stack's stack set's notification configuration
+Grants permission to describe a table's table throughput in Amazon DynamoDB
+Grants permission to view EC2 VPC DNS support in the AWS Management Console
+Grants permission to describe DynamoDB global tables in a specific table ID
+Grants permission to describe a stack's stack set
+Grants permission to view the IAM user MFA devices
+Grants permission to describe a stack in AWS CloudFormation
+Grants permission to get a list of namespaces for a metric
+Grants permission to list all stacks in AWS CloudFormation
+Grants permission to set the topic's visibility timeout
+Grants permission to update a stack in AWS CloudFormation
+Grants permission to update an existing IAM policy
+Grants permission to validate a stack in AWS CloudFormation
+Grants permission to view the IAM user password policies in a specific region
+Grants permission to view the IAM user MFA devices in a specific region
+Grants permission to create a new stack in AWS CloudFormation
+Grants permission to create a new template in AWS CloudFormation
+Grants permission to create an Amazon RDS DB parameter group
+Grants permission to get a template's configuration in AWS CloudFormation
+Grants permission to modify an Amazon RDS DB parameter group
+Grants permission to return a list of your queues that have the ApproximateNumberOfMessages queue attribute configured
+Grants permission to view the IAM user password policies
+Grants permission to describe DynamoDB global tables in a specific table ID and region
+Grants permission to describe DynamoDB tables in a specific table ID
+Grants permission to get a list of namespaces for a namespace and metric and dimension and statistic
+Grants permission to describe DynamoDB tables in a specific region
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack policy during stack update
+Grants permission to create a new Amazon EC2 instance with a custom user data script and a custom kernel
+Grants permission to delete an Amazon RDS DB instance from a DB subnet group
+Grants permission to delete an Amazon RDS DB instance from a DB option group
+Grants permission to create an Amazon RDS DB instance in a DB subnet group
+Grants permission to delete an Amazon RDS DB parameter group
+Grants permission to modify an Amazon RDS DB instance in a DB subnet group
+Grants permission to view EC2 VPC DNS support metrics in the AWS Management Console
+Grants permission to view the IAM role MFA devices list
+Grants permission to describe a stack's stack policy
+Grants permission to describe a table in Amazon DynamoDB
+Grants permission to set the topic's visibility timeout in days
+Grants permission
+Grants permission to create a new Amazon EC2 instance
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 volume
+Grants permission to create a new IAM user password policy attachment
+Grants permission to create a new IAM role MFA device
+Grants permission to create an Amazon RDS DB snapshot
+Grants permission to create an Amazon RDS DB option group
+Grants permission to delete a stack in AWS CloudFormation
+Grants permission to delete an Amazon RDS DB snapshot
+Grants permission to delete an existing IAM user password policy attachment
+Grants permission to delete an existing IAM policy
+Grants permission to delete an existing IAM role MFA device
+Grants permission to describe DynamoDB tables
+Grants permission to describe a table's local secondary indexes in Amazon DynamoDB
+Grants permission to describe an endpoint batch policy
+Grants permission to get a bucket's policy
+Grants permission to get a list of namespaces
+Grants permission to get an object's bucket key version
+Grants permission to get attributes for the specified queue
+Grants permission to get metric statistics
+Grants permission to modify an Amazon RDS DB option group
+Grants permission to stop an existing Amazon EC2 instance
+Grants permission to update a bucket's ACL
+Grants permission to update a bucket's policy
+Grants permission to update a bucket's properties
+Grants permission to update an existing IAM user password policy attachment
+Grants permission to update an existing IAM role MFA device
+Grants permission to view the AWS CloudFormation stacks in AWS CloudFormation
+Grants permission to view the IAM group access keys
+Grants permission to view the IAM user access keys in a specific region
+Grants permission to view the IAM group login profiles
+Grants permission to view the IAM user login profiles in a specific region
+Grants permission to view the IAM policies list
+Grants permission to view the IAM policies list in a specific region
+Grants permission to view the IAM policy access keys
+Grants permission to view the IAM policy login profiles
+Grants permission to view the IAM role access keys
+Grants permission to view the IAM role login profiles
+Grants permission to view the IAM roles list
+Grants permission to view the IAM roles list in a specific region
+Grants permission to view the IAM user access keys
+Grants permission to view the IAM user login profiles
+Grants permission to attach an IAM policy to an IAM group
+Grants permission to attach an IAM policy to an IAM role
+Grants permission to attach an IAM policy to an IAM user
+Grants permission to attach an existing Amazon EC2 volume to an instance
+Grants permission to create a CloudWatch dashboard
+Grants permission to create a composite alarm
+Grants permission to create a contribution graph
+Grants permission to create a dashboard
+Grants permission to create a metric
+Grants permission to create a metric alarm
+Grants permission to create a metric alarm action
+Grants permission to create a metric filter
+Grants permission to create a metric stream
+Grants permission to create a metric stream policy
+Grants permission to create a namespace
+Grants permission to create a namespace policy
+Grants permission to create a new Amazon EC2 instance with a custom AMI
+Grants permission to create a new Amazon EC2 instance with a custom RAM disk
+Grants permission to create a new Amazon EC2 instance with a custom kernel
+Grants permission to create a new Amazon EC2 instance with a custom user data script
+"Grants permission to create a new Amazon EC2 instance with a custom user data script, a custom kernel, a custom RAM disk, a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and a custom kernel, and a custom RAM disk, and a custom AMI, and a custom user data script, and"
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to create a new Amazon SNS topic
+Grants permission to create a new Amazon SQS queue
+Grants permission to create a new IAM group
+Grants permission to create a new IAM group MFA device
+Grants permission to create a new IAM group access key
+Grants permission to create a new IAM group login profile
+Grants permission to create a new IAM group policy
+Grants permission to create a new IAM policy
+Grants permission to create a new IAM policy version
+Grants permission to create a new IAM role
+Grants permission to create a new IAM role access key
+Grants permission to create a new IAM role login profile
+Grants permission to create a new IAM role policy
+Grants permission to create a new IAM user
+Grants permission to create a new IAM user access key
+Grants permission to create a new IAM user login profile
+Grants permission to create a new IAM user password policy
+Grants permission to create a new bucket
+Grants permission to create a new code signing configuration
+Grants permission to create a new event source mapping
+Grants permission to create a new function
+Grants permission to create a new layer
+Grants permission to create a new object in a bucket
+Grants permission to create a new output in AWS CloudFormation
+Grants permission to create a new parameter in AWS CloudFormation
+Grants permission to create a new resource in AWS CloudFormation
+Grants permission to create a new resource policy
+Grants permission to create a new stack
+Grants permission to create a new table in Amazon DynamoDB
+Grants permission to create a new vpc configuration
+Grants permission to create an Amazon RDS DB cluster
+Grants permission to create an Amazon RDS DB instance
+Grants permission to create an alias for a function
+Grants permission to delete a bucket
+Grants permission to delete a code signing configuration
+Grants permission to delete a function
+Grants permission to delete a layer
+Grants permission to delete a resource policy
+Grants permission to delete a stack
+Grants permission to delete a table in Amazon DynamoDB
+Grants permission to delete a template in AWS CloudFormation
+Grants permission to delete a vpc configuration
+Grants permission to delete an Amazon RDS DB cluster
+Grants permission to delete an Amazon RDS DB instance
+Grants permission to delete an Amazon RDS DB option group
+Grants permission to delete an Amazon SNS topic
+Grants permission to delete an Amazon SQS queue
+Grants permission to delete an alias
+Grants permission to delete an event source mapping
+Grants permission to delete an existing Amazon EC2 instance
+Grants permission to delete an existing Amazon EC2 key pair
+Grants permission to delete an existing Amazon EC2 security group
+Grants permission to delete an existing Amazon EC2 snapshot
+Grants permission to delete an existing Amazon EC2 volume
+Grants permission to delete an existing IAM group
+Grants permission to delete an existing IAM group MFA device
+Grants permission to delete an existing IAM group access key
+Grants permission to delete an existing IAM group login profile
+Grants permission to delete an existing IAM role
+Grants permission to delete an existing IAM role access key
+Grants permission to delete an existing IAM role login profile
+Grants permission to delete an existing IAM user
+Grants permission to delete an existing IAM user access key
+Grants permission to delete an existing IAM user login profile
+Grants permission to delete an object in a bucket
+Grants permission to describe
+Grants permission to describe Amazon RDS instances
+Grants permission to describe DB clusters
+Grants permission to describe DB instances
+Grants permission to describe DB parameter groups
+Grants permission to describe DB security groups
+Grants permission to describe DB snapshots
+Grants permission to describe a platform
+Grants permission to describe a stack
+Grants permission to describe a stack's drift detection status
+Grants permission to describe a stack's events
+Grants permission to describe a stack's import job
+Grants permission to describe a stack's notification configuration
+Grants permission to describe a subscription
+Grants permission to describe a table's streams in Amazon DynamoDB
+Grants permission to describe a table's table metrics in Amazon DynamoDB
+Grants permission to describe a table's table settings in Amazon DynamoDB
+Grants permission to describe a table's table status in Amazon DynamoDB
+Grants permission to describe a template in AWS CloudFormation
+Grants permission to describe a topic
+Grants permission to describe an AWS Lambda alias
+Grants permission to describe an AWS Lambda code signing configuration
+Grants permission to describe an AWS Lambda environment
+Grants permission to describe an AWS Lambda event source
+Grants permission to describe an AWS Lambda function
+Grants permission to describe an AWS Lambda function version
+Grants permission to describe an AWS Lambda layer
+Grants permission to describe an Amazon SNS topic
+Grants permission to describe an SMS configuration
+Grants permission to describe an SMS sender ID
+Grants permission to describe an SMS signature
+Grants permission to describe an endpoint
+Grants permission to describe an endpoint configuration
+Grants permission to describe an endpoint type
+Grants permission to describe metrics
+Grants permission to describe the configuration settings for a specific queue
+Grants permission to detach an IAM policy from an IAM group
+Grants permission to detach an IAM policy from an IAM role
+Grants permission to detach an IAM policy from an IAM user
+Grants permission to detach an existing Amazon EC2 volume from an instance
+Grants permission to export an existing Amazon EC2 key pair
+Grants permission to get a bucket's ACL
+Grants permission to get a bucket's CORS configuration
+Grants permission to get a bucket's access control list (ACL)
+Grants permission to get a bucket's analytics configuration
+Grants permission to get a bucket's inventory configuration
+Grants permission to get a bucket's lifecycle configuration
+Grants permission to get a bucket's properties
+Grants permission to get a bucket's replication configuration
+Grants permission to get a bucket's versioning configuration
+Grants permission to get a list of metrics
+Grants permission to get an object's ACL
+Grants permission to get an object's ACL in a bucket
+Grants permission to get an object's Legal Hold status in a bucket
+Grants permission to get an object's bucket key
+Grants permission to get an object's metadata
+Grants permission to get an object's properties in a bucket
+Grants permission to get an object's replication configuration
+Grants permission to get an object's tag set
+Grants permission to get an object's version
+Grants permission to get code signing configuration
+Grants permission to get event source mapping
+Grants permission to get function alias
+Grants permission to get function code signing configuration
+Grants permission to get function code signing configuration version
+Grants permission to get function configuration
+Grants permission to get function configuration version
+Grants permission to get function version
+Grants permission to get function version by alias
+Grants permission to get function version by name
+Grants permission to get layer
+Grants permission to get resource policy
+Grants permission to get the queue URL
+Grants permission to get the queue's approximate number of messages
+"Grants permission to get the queue's approximate number of messages, delayed messages, and visibility window"
+Grants permission to get vpc configuration
+Grants permission to import a new Amazon EC2 key pair
+Grants permission to invoke a function
+Grants permission to list SMS configurations
+Grants permission to list SMS sender IDs
+Grants permission to list SMS signatures
+Grants permission to list all AWS Lambda aliases
+Grants permission to list all AWS Lambda code signing configurations
+Grants permission to list all AWS Lambda environments
+Grants permission to list all AWS Lambda event sources
+Grants permission to list all AWS Lambda function versions
+Grants permission to list all AWS Lambda functions
+Grants permission to list all AWS Lambda layers
+Grants permission to list all Amazon SNS topics
+Grants permission to list all buckets
+Grants permission to list all buckets in the AWS account
+Grants permission to list all objects in a bucket
+Grants permission to list all queues in your AWS account
+Grants permission to list all templates in AWS CloudFormation
+Grants permission to list code signing configurations
+Grants permission to list endpoint batch policies
+Grants permission to list endpoint batch policy applications
+Grants permission to list endpoint configurations
+Grants permission to list endpoint types
+Grants permission to list endpoints
+Grants permission to list event source mappings
+Grants permission to list function aliases
+Grants permission to list function versions
+Grants permission to list functions
+Grants permission to list layers
+Grants permission to list platforms
+Grants permission to list resource policies
+Grants permission to list subscriptions
+Grants permission to list tags for a code signing configuration
+Grants permission to list tags for a function
+Grants permission to list tags for a layer
+Grants permission to list tags for a resource policy
+Grants permission to list tags for a vpc configuration
+Grants permission to list tags for an event source mapping
+Grants permission to list topics
+Grants permission to list vpc configurations
+Grants permission to modify an Amazon RDS DB cluster
+Grants permission to modify an Amazon RDS DB instance
+Grants permission to modify an existing Amazon EC2 security group
+Grants permission to publish a function version
+Grants permission to publish a new template version in AWS CloudFormation
+Grants permission to reboot an existing Amazon EC2 instance
+Grants permission to register a new template version in AWS CloudFormation
+Grants permission to restore an Amazon RDS DB cluster from a DB cluster snapshot
+Grants permission to restore an Amazon RDS DB instance from a DB snapshot
+Grants permission to return a list of your queues
+Grants permission to return a list of your queues that have the ContentBasedDeduplication queue attribute configured
+Grants permission to return a list of your queues that have the ContentCompression queue attribute configured
+Grants permission to return a list of your queues that have the ContentEncoding queue attribute configured
+Grants permission to return a list of your queues that have the DelaySeconds queue attribute configured
+Grants permission to return a list of your queues that have the FifoQueue queue attribute configured
+Grants permission to return a list of your queues that have the MaximumMessageSize queue attribute configured
+Grants permission to return a list of your queues that have the MessageRetentionPeriod queue attribute configured
+Grants permission to return a list of your queues that have the Policy queue attribute configured
+Grants permission to return a list of your queues that have the QueueNamePrefix queue attribute configured
+Grants permission to return a list of your queues that have the ReceiveMessageWaitTimeSeconds queue attribute configured
+Grants permission to return a list of your queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+Grants permission to return a list of your queues that have the VisibilityTimeout queue attribute configured
+Grants permission to return the URL of an existing queue
+Grants permission to set the display name for an Amazon SNS topic
+Grants permission to set the subscription endpoint for an Amazon SNS topic
+Grants permission to set the subscription protocol for an Amazon SNS topic
+Grants permission to set the subscription topic ARN for an Amazon SNS topic
+Grants permission to set the topic attributes for an Amazon SNS topic
+Grants permission to set the topic policy for an Amazon SNS topic
+Grants permission to set the topic tags for an Amazon SNS topic
+Grants permission to set the topic visibility timeout for an Amazon SNS topic
+Grants permission to set the topic's display name
+Grants permission to set the topic's policy
+Grants permission to set the topic's tags
+Grants permission to set the topic's visibility timeout in custom units
+Grants permission to set the topic's visibility timeout in custom units of time (months)
+Grants permission to set the topic's visibility timeout in custom units of time (weeks)
+Grants permission to set the topic's visibility timeout in custom units of time (years)
+Grants permission to set the topic's visibility timeout in months
+Grants permission to set the topic's visibility timeout in years
+Grants permission to start an existing Amazon EC2 instance
+Grants permission to tag a code signing configuration
+Grants permission to tag a function
+Grants permission to tag a layer
+Grants permission to tag a vpc configuration
+Grants permission to tag an event source mapping
+Grants permission to untag a code signing configuration
+Grants permission to untag a function
+Grants permission to untag a layer
+Grants permission to untag a vpc configuration
+Grants permission to untag an event source mapping
+Grants permission to update a bucket's CORS configuration
+Grants permission to update a bucket's access control list (ACL)
+Grants permission to update a bucket's analytics configuration
+Grants permission to update a bucket's inventory configuration
+Grants permission to update a bucket's lifecycle configuration
+Grants permission to update a bucket's replication configuration
+Grants permission to update a bucket's versioning configuration
+Grants permission to update a template in AWS CloudFormation
+Grants permission to update an existing IAM group
+Grants permission to update an existing IAM group MFA device
+Grants permission to update an existing IAM group access key
+Grants permission to update an existing IAM group login profile
+Grants permission to update an existing IAM role
+Grants permission to update an existing IAM role access key
+Grants permission to update an existing IAM role login profile
+Grants permission to update an existing IAM user
+Grants permission to update an existing IAM user access key
+Grants permission to update an existing IAM user login profile
+Grants permission to update an existing IAM user password policy
+Grants permission to update an existing alias
+Grants permission to update an existing code signing configuration
+Grants permission to update an existing event source mapping
+Grants permission to update an existing function
+Grants permission to update an existing layer
+Grants permission to update an existing resource policy
+Grants permission to update an existing vpc configuration
+Grants permission to update an object's Legal Hold status in a bucket
+Grants permission to validate a template in AWS CloudFormation
+Grants permission to view EC2 V
+Grants permission to view EC2 VPC DNS support logs in the AWS Management Console
+Grants permission to view EC2 VPC DNS support statistics in the AWS Management Console
+Grants permission to view EC2 VPC endpoint policies in the AWS Management Console
+Grants permission to view EC2 VPC endpoints in the AWS Management Console
+Grants permission to view EC2 VPC flow logs in the AWS Management Console
+Grants permission to view EC2 VPC peering connections in the AWS Management Console
+Grants permission to view EC2 VPC route tables in the AWS Management Console
+Grants permission to view EC2 VPC security group associations in the AWS Management Console
+Grants permission to view EC2 VPCs in the AWS Management Console
+Grants permission to view EC2 instances in the AWS Management Console
+Grants permission to view EC2 key pairs in the AWS Management Console
+Grants permission to view EC2 network ACLs in the AWS Management Console
+Grants permission to view EC2 security groups in the AWS Management Console
+Grants permission to view EC2 snapshots in the AWS Management Console
+Grants permission to view EC2 subnets in the AWS Management Console
+Grants permission to view EC2 volumes in the AWS Management Console
+Grants permission to view a stack set's configuration in AWS CloudFormation
+Grants permission to view the AWS CloudFormation console in AWS CloudFormation
+Grants permission to view the AWS CloudFormation dashboard in AWS CloudFormation
+Grants permission to view the AWS CloudFormation events in AWS CloudFormation
+Grants permission to view the AWS CloudFormation history in AWS CloudFormation
+Grants permission to view the AWS CloudFormation resources in AWS CloudFormation
+Grants permission to view the AWS CloudFormation templates in AWS CloudFormation
+Grants permission to view the IAM dashboard
+Grants permission to view the IAM groups details
+Grants permission to view the IAM groups details in a specific region
+Grants permission to view the IAM groups list
+Grants permission to view the IAM groups list in a specific region
+Grants permission to view the IAM policy access keys in a specific region
+Grants permission to view the IAM policy login profiles in a specific region
+Grants permission to view the IAM role access keys in a specific region
+Grants permission to view the IAM role login profiles in a specific region
+Grants permission to view the IAM role password policies
+Grants permission to view the IAM users details
+Grants permission to view the IAM users details in a specific region
+Grants permission to view the IAM users list
+Grants permission to view the IAM users list in a specific region

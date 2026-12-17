@@ -27,6 +27,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics.pairwise import cosine_similarity
 
 from semrbac.miner.embeddings import generate_permission_vectors
+from semrbac.shared import check_files_exist, require_file
 
 
 # ==============================================================================
@@ -38,6 +39,8 @@ def load_data(permission_file: str, user_file: str):
     print("--- Phase 0: Loading and Transforming Data ---")
 
     # 1. Load the raw CSV files
+    check_files_exist(permission_file)
+    require_file(user_file)
     perm_assign_df = pd.read_csv(permission_file)
     user_assign_df = pd.read_csv(user_file)
 

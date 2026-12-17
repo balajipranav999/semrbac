@@ -15,7 +15,7 @@ All 115 roles of `data/azure/Azure_Roles_Description.csv`. The **RBAC Role Permi
 | Knowledge base | [entra_actions_chunks.json](../../azure/knowledge_base/entra_actions_chunks.json): 913 Microsoft Entra actions with descriptions, no role data |
 | RAG | 25 closest entries, shown as plain descriptions (no action names) |
 | Namespace | drafts de-duplicated with Sentence-BERT `all-MiniLM-L6-v2`, threshold 0.85 |
-| Validation | Sentence-BERT `all-MiniLM-L6-v2`, Hungarian matching against `data/azure/Azure_Permission_Assignment.csv`; match F1 counts pairs with similarity at least 0.7 |
+| Validation | Sentence-BERT `all-MiniLM-L6-v2`, Hungarian matching against `data/azure/Azure_Permission_Assignment.csv`; precision = alignment score (mean similarity of the matched pairs), recall = total pair similarity / real permissions, F1 = harmonic mean of the two |
 
 One sub-folder per scenario (`<strategy>__<count rule>`), each with `drafts/` (prompt and answer per role), `canonical_permission_namespace.csv`, `final_role_permission_map.json`, `generation_settings.json`, and the validation JSON and PDF. [summary.md](summary.md) and `summary.csv` list the 20 scenarios.
 

@@ -1,0 +1,12 @@
+Read and configure all aspects of Windows Update Service
+Create and manage Windows Update deployments
+Update policies of applications
+Create and delete applications, and read and update all properties
+Start, restart, and pause application provisioning synchronization jobs
+Deploy and manage programs in Windows Update for Business deployment service
+Update notes of applications
+Update owners of applications
+Update manager for users
+Update manager for agent users
+Create and manage application provisioning synchronization jobs and schema
+Read all aspects of Windows Update Service

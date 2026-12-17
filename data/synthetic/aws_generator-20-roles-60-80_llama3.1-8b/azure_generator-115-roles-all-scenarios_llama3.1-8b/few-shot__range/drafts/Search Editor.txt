@@ -1,0 +1,15 @@
+Create bookmarks
+Read bookmarks
+Update bookmarks
+Delete bookmarks
+Create Q and As
+Read Q and As
+Update Q and As
+Delete Q and As
+Create locations
+Read locations
+Update locations
+Delete locations
+Create floorplan
+Read floorplan
+Update floorplan

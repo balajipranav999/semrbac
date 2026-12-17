@@ -1,0 +1,18 @@
+Describe Amazon RDS instances
+List all tags on an Amazon RDS resource
+List the set of CA certificates provided by Amazon RDS for this AWS account
+Return a list of the source AWS Regions where the current AWS Region can create a Read Replica or copy a DB snapshot from
+Return information about endpoints for an Amazon Aurora DB cluster
+List databases through the Amazon Redshift console
+List information about the Autonomous Databases owned by your Amazon Web Services account
+List information about the Exadata infrastructures owned by your Amazon Web Services account
+List information about the ODB networks owned by your Amazon Web Services account
+List available modifications you can make to your DB instance
+List the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+List prompt resources in an Amazon Connect instance
+List data tables in an Amazon Connect instance
+Describe saved queries through the Amazon Redshift console
+Describe a data table in an Amazon Connect instance
+Describe the resources associated with an Amazon ECS gateway
+Describe the IAM role that enables Amazon Inspector to access your AWS account
+Describe the IAM role that enables Amazon Inspector to access

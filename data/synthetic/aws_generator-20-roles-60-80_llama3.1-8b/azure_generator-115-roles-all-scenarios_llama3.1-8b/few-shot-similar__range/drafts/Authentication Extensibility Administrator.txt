@@ -1,0 +1,16 @@
+Create custom authentication extensions
+Manage custom authentication extensions
+Configure sign in experiences for users
+Configure sign up experiences for users
+Create custom authentication methods
+Manage custom authentication methods
+Update authentication extension settings
+View authentication extension logs
+Test custom authentication extensions
+Configure authentication extension policies
+Manage authentication extension permissions
+Create custom sign in pages
+Create custom sign up pages
+Configure authentication extension settings for users
+Update authentication extension settings for users
+View authentication extension settings for users

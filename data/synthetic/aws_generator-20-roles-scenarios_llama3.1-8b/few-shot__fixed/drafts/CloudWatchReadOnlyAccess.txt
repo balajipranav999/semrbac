@@ -1,0 +1,50 @@
+Grants permission to list all metrics in the account
+Grants permission to list all metric alarms in the account
+Grants permission to list all metric math expressions in the account
+Grants permission to list all metric streams in the account
+Grants permission to list all namespaces in the account
+Grants permission to list all statistic sets in the account
+Grants permission to list all metrics in the specified namespace
+Grants permission to list all metric alarms in the specified namespace
+Grants permission to list all metric math expressions in the specified namespace
+Grants permission to list all metric streams in the specified namespace
+Grants permission to list all statistic sets in the specified namespace
+Grants permission to list all metrics in the specified namespace and metric name
+Grants permission to list all metric alarms in the specified namespace and metric name
+Grants permission to list all metric math expressions in the specified namespace and metric name
+Grants permission to list all metric streams in the specified namespace and metric name
+Grants permission to list all statistic sets in the specified namespace and metric name
+Grants permission to list all metrics in the specified namespace, metric name, and statistic
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic, and dimensions
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name
+Grants permission to list all statistic sets in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name
+Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name, and statistic
+Grants permission to list all metric alarms in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name, and statistic
+Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name, and statistic
+Grants permission to list all metric streams in the specified namespace, metric name, and statistic, and dimensions, and metric name prefix, and statistic, and namespace, and metric name, and statistic

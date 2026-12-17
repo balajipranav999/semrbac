@@ -1,0 +1,22 @@
+Grants permission to view the list of RDS instances
+Grants permission to view the details of an RDS instance
+Grants permission to view the list of RDS parameter groups
+Grants permission to view the details of an RDS parameter group
+Grants permission to view the list of RDS option groups
+Grants permission to view the details of an RDS option group
+Grants permission to view the list of RDS DB snapshots
+Grants permission to view the details of an RDS DB snapshot
+Grants permission to view the list of RDS DB cluster snapshots
+Grants permission to view the details of an RDS DB cluster snapshot
+Grants permission to view the list of RDS DB clusters
+Grants permission to view the details of an RDS DB cluster
+Grants permission to view the list of RDS DB parameter groups
+Grants permission to view the details of an RDS DB parameter group
+Grants permission to view the list of RDS DB cluster parameter groups
+Grants permission to view the details of an RDS DB cluster parameter group
+Grants permission to view the list of RDS DB cluster instances
+Grants permission to view the details of an RDS DB cluster instance
+Grants permission to view the list of RDS DB instances in a DB cluster
+Grants permission to view the details of an RDS DB instance in a DB cluster
+Grants permission to view the list of RDS DB instances
+Grants permission to view the details of an RDS DB instance

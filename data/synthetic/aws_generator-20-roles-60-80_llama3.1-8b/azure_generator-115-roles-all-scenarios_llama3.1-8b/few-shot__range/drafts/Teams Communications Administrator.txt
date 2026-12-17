@@ -1,0 +1,19 @@
+Manage calling features in Microsoft Teams
+Manage meetings features in Microsoft Teams
+Configure audio conferencing settings in Microsoft Teams
+Configure meeting policies in Microsoft Teams
+Configure meeting settings for a team in Microsoft Teams
+Configure meeting settings for a channel in Microsoft Teams
+Configure meeting settings for a user in Microsoft Teams
+Create and manage meeting channels in Microsoft Teams
+Create and manage meeting policies in Microsoft Teams
+Create and manage meeting settings in Microsoft Teams
+Delete meeting channels in Microsoft Teams
+Delete meeting policies in Microsoft Teams
+Delete meeting settings in Microsoft Teams
+Edit meeting settings for a team in Microsoft Teams
+Edit meeting settings for a channel in Microsoft Teams
+Edit meeting settings for a user in Microsoft Teams
+Read meeting settings for a team in Microsoft Teams
+Read meeting settings for a channel in Microsoft Teams
+Read meeting settings for a user in Microsoft Teams

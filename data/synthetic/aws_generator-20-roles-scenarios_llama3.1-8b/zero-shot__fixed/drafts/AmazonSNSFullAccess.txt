@@ -1,0 +1,50 @@
+Create a new Amazon SNS topic
+Delete an existing Amazon SNS topic
+Update an existing Amazon SNS topic
+Publish a message to an Amazon SNS topic
+Subscribe to an Amazon SNS topic
+Unsubscribe from an Amazon SNS topic
+List all Amazon SNS topics
+Get the attributes of an Amazon SNS topic
+Set the attributes of an Amazon SNS topic
+Get the configuration set of an Amazon SNS topic
+Set the configuration set of an Amazon SNS topic
+Create a new Amazon SNS subscription
+Delete an existing Amazon SNS subscription
+Update an existing Amazon SNS subscription
+Get the attributes of an Amazon SNS subscription
+Set the attributes of an Amazon SNS subscription
+List all Amazon SNS subscriptions
+Get the configuration set of an Amazon SNS subscription
+Set the configuration set of an Amazon SNS subscription
+Create a new Amazon SNS platform application
+Delete an existing Amazon SNS platform application
+Update an existing Amazon SNS platform application
+Get the attributes of an Amazon SNS platform application
+Set the attributes of an Amazon SNS platform application
+List all Amazon SNS platform applications
+Get the configuration set of an Amazon SNS platform application
+Set the configuration set of an Amazon SNS platform application
+Create a new Amazon SNS platform endpoint
+Delete an existing Amazon SNS platform endpoint
+Update an existing Amazon SNS platform endpoint
+Get the attributes of an Amazon SNS platform endpoint
+Set the attributes of an Amazon SNS platform endpoint
+List all Amazon SNS platform endpoints
+Get the configuration set of an Amazon SNS platform endpoint
+Set the configuration set of an Amazon SNS platform endpoint
+Create a new Amazon SNS platform platform
+Delete an existing Amazon SNS platform platform
+Update an existing Amazon SNS platform platform
+Get the attributes of an Amazon SNS platform platform
+Set the attributes of an Amazon SNS platform platform
+List all Amazon SNS platform platforms
+Get the configuration set of an Amazon SNS platform platform
+Set the configuration set of an Amazon SNS platform platform
+Create a new Amazon SNS platform platform application
+Delete an existing Amazon SNS platform platform application
+Update an existing Amazon SNS platform platform application
+Get the attributes of an Amazon SNS platform platform application
+Set the attributes of an Amazon SNS platform platform application
+List all Amazon SNS platform platform applications
+Get the configuration set of an Amazon SNS platform platform application

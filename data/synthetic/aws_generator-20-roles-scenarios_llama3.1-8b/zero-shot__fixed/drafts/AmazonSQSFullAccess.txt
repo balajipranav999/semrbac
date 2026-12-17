@@ -1,0 +1,27 @@
+Create a new Amazon SQS queue
+Delete an existing Amazon SQS queue
+Update the visibility timeout of an Amazon SQS message
+Get the attributes of an Amazon SQS queue
+Set the attributes of an Amazon SQS queue
+Get the policy of an Amazon SQS queue
+Set the policy of an Amazon SQS queue
+Get the queue URL of an Amazon SQS queue
+Send a message to an Amazon SQS queue
+Receive a message from an Amazon SQS queue
+Delete a message from an Amazon SQS queue
+Get the message attributes of an Amazon SQS message
+Set the message attributes of an Amazon SQS message
+Get the message body of an Amazon SQS message
+Send a message to an Amazon SQS queue with a message body
+Receive a message from an Amazon SQS queue with a message body
+Delete a message from an Amazon SQS queue with a message body
+Get the message ID of an Amazon SQS message
+Get the receipt handle of an Amazon SQS message
+Get the message system attributes of an Amazon SQS message
+Get the queue's dead-letter queue settings
+Get the queue's content-based deduplication settings
+Get the queue's server-side encryption settings
+Get the queue's KMS key ID
+Get the queue's KMS key ARN
+Get the queue's KMS key alias
+Get the queue's KMS key alias ARN

@@ -6,7 +6,7 @@ This script analyzes the output of the multi-model experiment runner.
 It:
 1. Crawls the 'Experiment_Results' directory.
 2. Loads every 'validation_results.json' file found.
-3. Extracts both standard metrics (Precision/Recall) and advanced metrics (JSD/Jaccard).
+3. Extracts precision, recall and F1.
 4. Aggregates the data by Model.
 5. Generates a final comparison CSV with Mean and Standard Deviation.
 ================================================================================
@@ -62,20 +62,9 @@ def analyze():
                 "Model": model_name,
                 "Run": run_id,
 
-                # Standard Metrics
-                "Alignment Score": summary.get('avg_alignment_score'),
                 "Precision": summary.get('avg_precision'),
                 "Recall": summary.get('avg_recall'),
-
-                # Advanced Metrics
-                "Jaccard Index (Keywords)": advanced.get('keyword_jaccard'),
-                "JS Divergence (Lower is Better)": advanced.get('js_divergence'),
-                "Generated Total Assignments": advanced.get('generated_total_assignments'),
-                "Generated Unique Permissions": advanced.get('generated_unique_permissions'),
-                "Generated Reuse Rate": advanced.get('generated_reuse'),
-
-                # Context Metrics (Optional, for reference)
-                "GT Reuse Rate": advanced.get('ground_truth_reuse')
+                "F1": summary.get('avg_f1'),
             }
             all_data.append(entry)
 
@@ -92,11 +81,7 @@ def analyze():
 
     # 4. Group by Model and Calculate Stats
     # We want Mean (Avg) and Std (Variance/Stability)
-    numeric_cols = [
-        "Alignment Score", "Precision", "Recall",
-        "Jaccard Index (Keywords)", "JS Divergence (Lower is Better)", "Generated Total Assignments",
-        "Generated Unique Permissions", "Generated Reuse Rate"
-    ]
+    numeric_cols = ["Precision", "Recall", "F1"]
 
     # Check if we have data
     if df.empty:

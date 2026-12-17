@@ -1,0 +1,16 @@
+Manage all settings for Microsoft Viva Pulse
+Read all aspects of Microsoft Viva Pulse
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Read all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Manage all aspects of Microsoft Viva Goals
+Read all aspects of Microsoft Viva Goals
+Create and manage all settings for Microsoft 365 Copilot
+Read all settings for Microsoft 365 Copilot
+Manage all aspects of Power Apps
+Start, restart, and pause application provisioning synchronization jobs
+Manage all aspects of Microsoft Edge
+Manage all aspects of Insights app
+Manage all aspects of Windows 365
+Manage all aspects of Skype for Business Online
+Run and manage queries in Viva Insights
+Read all aspects of Viva Insights

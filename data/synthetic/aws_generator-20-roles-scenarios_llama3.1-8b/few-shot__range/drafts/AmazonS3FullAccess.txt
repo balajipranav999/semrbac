@@ -1,0 +1,60 @@
+Grants permission to create a new bucket
+Grants permission to delete a bucket
+Grants permission to list all buckets
+Grants permission to create a new object in a bucket
+Grants permission to delete an object in a bucket
+Grants permission to list all objects in a bucket
+Grants permission to get the ACL of a bucket
+Grants permission to set the ACL of a bucket
+Grants permission to get the ACL of an object
+Grants permission to set the ACL of an object
+Grants permission to get the bucket policy
+Grants permission to set the bucket policy
+Grants permission to get the object policy
+Grants permission to set the object policy
+Grants permission to get the bucket versioning configuration
+Grants permission to set the bucket versioning configuration
+Grants permission to get the bucket replication configuration
+Grants permission to set the bucket replication configuration
+Grants permission to get the bucket lifecycle configuration
+Grants permission to set the bucket lifecycle configuration
+Grants permission to get the bucket tags
+Grants permission to set the bucket tags
+Grants permission to get the bucket notification configuration
+Grants permission to set the bucket notification configuration
+Grants permission to get the bucket request payment configuration
+Grants permission to set the bucket request payment configuration
+Grants permission to get the bucket website configuration
+Grants permission to set the bucket website configuration
+Grants permission to get the bucket analytics configuration
+Grants permission to set the bucket analytics configuration
+Grants permission to get the bucket access logs configuration
+Grants permission to set the bucket access logs configuration
+Grants permission to get the bucket inventory configuration
+Grants permission to set the bucket inventory configuration
+Grants permission to get the bucket bucket policy
+Grants permission to set the bucket bucket policy
+Grants permission to get the bucket bucket ACL
+Grants permission to set the bucket bucket ACL
+Grants permission to get the bucket bucket ownership
+Grants permission to set the bucket bucket ownership
+Grants permission to get the bucket bucket replication
+Grants permission to set the bucket bucket replication
+Grants permission to get the bucket bucket versioning
+Grants permission to set the bucket bucket versioning
+Grants permission to get the bucket bucket lifecycle
+Grants permission to set the bucket bucket lifecycle
+Grants permission to get the bucket bucket tags
+Grants permission to set the bucket bucket tags
+Grants permission to get the bucket bucket notification
+Grants permission to set the bucket bucket notification
+Grants permission to get the bucket bucket request payment
+Grants permission to set the bucket bucket request payment
+Grants permission to get the bucket bucket website
+Grants permission to set the bucket bucket website
+Grants permission to get the bucket bucket analytics
+Grants permission to set the bucket bucket analytics
+Grants permission to get the bucket bucket access logs
+Grants permission to set the bucket bucket access logs
+Grants permission to get the bucket bucket inventory
+Grants permission to set the bucket bucket inventory

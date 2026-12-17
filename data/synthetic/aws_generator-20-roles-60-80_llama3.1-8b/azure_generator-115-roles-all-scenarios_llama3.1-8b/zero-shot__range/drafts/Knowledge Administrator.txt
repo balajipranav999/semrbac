@@ -1,0 +1,17 @@
+Configure knowledge bases
+Manage learning paths
+Assign roles to users
+Create and edit knowledge articles
+Set up content approval workflows
+Configure search and filtering options
+Manage user access to knowledge bases
+Create and edit learning plans
+Configure notifications and alerts
+Set up analytics and reporting
+Manage user permissions and roles
+Configure content categorization and tagging
+Create and edit quizzes and assessments
+Set up knowledge base analytics
+Configure user authentication and authorization
+Manage user profiles and settings
+Create and edit knowledge base templates

@@ -1,0 +1,6 @@
+List queues in Amazon SQS.
+View queue details in Amazon SQS.
+Get queue attributes in Amazon SQS.
+Get queue messages in Amazon SQS.
+View queue metrics in Amazon SQS.
+View queue tags in Amazon SQS.

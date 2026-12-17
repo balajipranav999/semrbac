@@ -1,0 +1,36 @@
+Grants permission to create an AWS Lambda function
+Grants permission to update the code of an AWS Lambda function
+Grants permission to view details about an AWS Lambda function
+Grants permission to invoke an AWS Lambda function
+Grants permission to view details about an AWS Lambda customer-managed runtime
+Grants permission to create an AWS Lambda customer-managed runtime
+Grants permission to update an AWS Lambda customer-managed runtime
+Grants permission to view details about an AWS Lambda customer-managed runtime version
+Grants permission to create an AWS Lambda customer-managed runtime version
+Grants permission to retrieve a list of AWS Lambda customer-managed runtime versions
+Grants permission to view details about an AWS Lambda durable execution
+Grants permission to stop an AWS Lambda durable execution
+Grants permission to view execution history of an AWS Lambda durable execution
+Grants permission to save the progress of an AWS Lambda durable execution
+Grants permission to send a successful response for a callback operation in an AWS Lambda durable execution
+Grants permission to view details about an AWS Lambda layer
+Grants permission to create an AWS Lambda layer
+Grants permission to view the resource-based policy for a version of an AWS Lambda layer
+Grants permission to add permissions to the resource-based policy of a version of an AWS Lambda layer
+Grants permission to detach a policy from an AWS Lambda resource
+Grants permission to view the runtime management configuration of an AWS Lambda function
+Grants permission to update the runtime management configuration of an AWS Lambda function
+Grants permission to view details about an AWS Lambda network connector
+Grants permission to pass an AWS Lambda network connector to a service
+Grants permission to retrieve a list of AWS Lambda network connectors
+Grants permission to view details about an AWS Lambda MicroVM
+Grants permission to terminate an AWS Lambda MicroVM
+Grants permission to retrieve a list of AWS Lambda MicroVMs
+Grants permission to view details about an AWS Lambda code signing config
+Grants permission to view details about an AWS Lambda function alias
+Grants permission to create an AWS Lambda function version
+Grants permission to view the version-specific settings of an AWS Lambda function or version
+Grants permission to delete an AWS Lambda function version
+Grants permission to view details about an AWS Lambda customer-managed runtime alias
+Grants permission to create an AWS Lambda customer-managed runtime alias
+Grants permission to view details

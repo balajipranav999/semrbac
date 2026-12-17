@@ -1,0 +1,10 @@
+Configure voice routing policies
+Read and configure call analytics
+Manage call queue settings
+Configure call recording policies
+Read and troubleshoot communication issues
+Manage phone number assignments
+Configure meeting policies
+Read and configure audio conferencing settings
+Manage Teams telephony usage reports
+Configure emergency calling settings

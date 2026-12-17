@@ -1,0 +1,52 @@
+View details of an AWS Lambda durable execution
+View details about an AWS Lambda capacity provider
+View information about an AWS Lambda MicroVM
+View details about an AWS Lambda function
+View details about an AWS Lambda layer
+View details about an AWS Lambda customer-managed runtime
+View runtime management configuration of an AWS Lambda function
+Retrieve a list of tags for an AWS Lambda function
+Remove tags from an AWS Lambda function
+Add tags to an AWS Lambda function
+View current state of an AWS Lambda durable execution
+View details about an AWS Lambda network connector
+View the resource-based policy for a version of an AWS Lambda layer
+View details about an AWS Lambda customer-managed runtime version
+View execution history of an AWS Lambda durable execution
+View details about the version-specific settings of an AWS Lambda function or version
+View a policy for an AWS Lambda resource
+View details about an AWS Lambda code signing config
+View details about an account's limits and usage in an AWS Region
+Retrieve a list of AWS Lambda customer-managed runtime versions
+Retrieve a list of AWS Lambda functions, with the version-specific configuration of each function
+Retrieve a list of AWS Lambda functions by the code signing config assigned
+Retrieve a list of AWS Lambda functions by the capacity provider assigned
+Retrieve a list of AWS Lambda durable executions of an AWS Lambda function
+Retrieve a list of AWS Lambda MicroVMs
+Retrieve a list of AWS Lambda capacity providers
+Retrieve a list of AWS Lambda customer-managed runtimes
+Retrieve the list of the AWS services for which you enabled integration with your organization
+View the Lambda functions of an existing Amazon Connect instance
+View the scaling configuration of an AWS Lambda function running on a capacity provider
+View the resource-based policy for an AWS Lambda function, version, or alias
+Create an AWS Lambda function
+Create an AWS Lambda layer
+Create an AWS Lambda function version
+Update the runtime management configuration of an AWS Lambda function
+Update the code of an AWS Lambda function
+Update the configuration of an AWS Lambda layer
+Update an AWS Lambda capacity provider
+Update an AWS Lambda customer-managed runtime
+Configure reserved concurrency for an AWS Lambda function
+Modify the configuration for asynchronous invocation for an AWS Lambda function, version, or alias
+Send a successful response for a callback operation in an AWS Lambda durable execution
+Send a failure response for a callback operation in an AWS Lambda durable execution
+Save the progress of an AWS Lambda durable execution
+Pause an AWS Lambda durable execution
+Stop an AWS Lambda durable execution
+Pass an AWS Lambda capacity provider to a service
+Pass an AWS Lambda network connector to a service
+Attach a policy to an AWS Lambda resource
+Detach a policy from an AWS Lambda resource
+Add permissions to the resource-based policy of a version of an AWS Lambda layer
+Remove permissions from the resource-based policy of a version of an AWS Lambda layer

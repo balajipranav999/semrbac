@@ -8,7 +8,8 @@ in configs/miner.json; each run changes only the settings it lists.
     METRIC                         scoring rule for candidate roles (see semrbac/miner/README.md)
     NUM_CLUSTERS                   K-Means clusters the permissions are split into
     DELTA                          stop once (1 - DELTA) of the assignments are covered
-    STRATEGIES                     standard (per cluster) and/or global (one search over all)
+    STRATEGIES                     standard (per cluster), global (candidates per cluster, one
+                                   selection over all) and/or noclust (no clustering at all)
     OUTPUT_DIR                     results go to OUTPUT_DIR/<run name>/
 
 A run is a name plus the settings that differ from these defaults:

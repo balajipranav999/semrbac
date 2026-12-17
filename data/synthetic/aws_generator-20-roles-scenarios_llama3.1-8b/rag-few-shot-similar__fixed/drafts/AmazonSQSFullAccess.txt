@@ -1,0 +1,21 @@
+Grants permission to create a new Amazon SQS queue
+Grants permission to delete an Amazon SQS queue
+Grants permission to get attributes for the specified Amazon SQS queue
+Grants permission to get the URL of an existing Amazon SQS queue
+Grants permission to return a list of your Amazon SQS queues
+Grants permission to return a list of your Amazon SQS queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+Grants permission to return a list of your Amazon SQS queues that have the VisibilityTimeout queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the MessageRetentionPeriod queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentBasedDeduplication queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentCompression queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentEncoding queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentSHA256 queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentSHA512 queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentSHA256WithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentSHA512WithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentEncodingWithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentCompressionWithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the ContentBasedDeduplicationWithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the MessageRetentionPeriodWithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the VisibilityTimeoutWithReplicationQueues queue attribute configured
+Grants permission to return a list of your Amazon SQS queues that have the RedrivePolicyWithReplicationQueues queue attribute configured

@@ -1,0 +1,44 @@
+List SQS queues and get queue URLs.
+View SQS queue attributes.
+Get SQS queue policies.
+View SQS queue tags.
+List SQS queues by name.
+List SQS queues by prefix.
+List SQS queues by tag.
+List SQS queues by policy.
+Get SQS queue ARN.
+Get SQS queue URL.
+Get SQS queue name.
+Get SQS queue policy.
+Get SQS queue tags.
+Get SQS queue attributes.
+Get SQS queue policy ARN.
+Get SQS queue policy name.
+Get SQS queue policy document.
+Get SQS queue policy revision ID.
+Get SQS queue policy last updated date.
+Get SQS queue policy default version.
+Get SQS queue policy version ID.
+Get SQS queue policy version ARN.
+Get SQS queue policy version name.
+Get SQS queue policy version document.
+Get SQS queue policy version revision ID.
+Get SQS queue policy version last updated date.
+Get SQS queue policy version default version.
+List SQS queue policies.
+List SQS queue policy versions.
+List SQS queue policy revisions.
+List SQS queue policy versions by ARN.
+List SQS queue policy versions by name.
+List SQS queue policy versions by document.
+List SQS queue policy versions by revision ID.
+List SQS queue policy versions by last updated date.
+List SQS queue policy versions by default version.
+List SQS queue policy versions by version ID.
+List SQS queue policy versions by version ARN.
+List SQS queue policy versions by version name.
+List SQS queue policy versions by version document.
+List SQS queue policy versions by version revision ID.
+List SQS queue policy versions by version last updated date.
+List SQS queue policy versions by version default version.
+Get SQS

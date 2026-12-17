@@ -1,0 +1,17 @@
+Manage Skype for Business servers and services
+Configure and manage Skype for Business conferencing policies
+Create and manage Skype for Business user policies
+Assign and manage Skype for Business roles and permissions
+Configure and manage Skype for Business dial plans
+Create and manage Skype for Business voice policies
+Configure and manage Skype for Business meeting policies
+Manage Skype for Business user and group assignments
+Configure and manage Skype for Business PSTN conferencing
+Configure and manage Skype for Business hybrid configuration
+Manage Skype for Business on-premises and online settings
+Configure and manage Skype for Business QoS policies
+Create and manage Skype for Business contact groups
+Configure and manage Skype for Business presence policies
+Manage Skype for Business user and group permissions
+Configure and manage Skype for Business audio conferencing
+Configure and manage Skype for Business video conferencing

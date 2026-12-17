@@ -1,0 +1,10 @@
+Create custom security attribute definitions
+Read all properties of custom security attribute definitions
+Update all properties of custom security attribute definitions
+Delete custom security attribute definitions
+Create attribute sets for custom security attributes
+Read all properties of attribute sets for custom security attributes
+Update all properties of attribute sets for custom security attributes
+Delete attribute sets for custom security attributes
+Define custom security attribute inheritance rules
+View custom security attribute definition history

@@ -49,6 +49,7 @@ Meaning limits the permissions that may share a role; user access decides the co
 6. **Strategy:**
    - `standard` (`semantic_role_miner`) runs steps 4-5 inside each cluster and merges the roles; the coverage target is reached in every cluster.
    - `global` (`semantic_role_miner_global`) builds candidates per cluster the same way, pools them and runs step 5 once on the full UPA; one cluster can stay below the target.
+   - `noclust` (`noclust.py`, `semantic_role_miner_noclust`) skips K-Means: candidates come from FastMiner on the full UPA, so a candidate can mix permissions that K-Means would split, and step 5 runs once as in `global`. Runs `modified_sbert_noclust`, `modified_word2vec_noclust`, `modified_glove_noclust`, `modified_fasttext_noclust` and `unmodified_sbert_noclust`.
 7. **Evaluate** ([semrbac/evaluate/](../evaluate/README.md)). Coverage (`create_reconstructed_upa`), closest ground-truth role by Jaccard (`perform_jaccard_mapping`), cohesion (`calculate_role_cohesion`: mean cosine over all pairs of a role's permissions, with the same embedding), the same cohesion for Azure's own roles as a reference, and sanity checks (single-permission roles, roles nobody holds).
 
 ## The three metrics
@@ -113,12 +114,12 @@ Defaults in the `Config` class of [config.py](config.py):
 
 | Key | Default | Meaning |
 |---|---|---|
-| `USERS_FILE`, `PERMISSIONS_FILE` | `data/azure/Azure_User_Assignment.csv`, `data/azure/Azure_Permission_Assignment.csv` | user-role and role-permission CSVs (the role-permission file is also the ground truth) |
+| `USERS_FILE`, `PERMISSIONS_FILE` | `data/azure/Azure_User_Assignment.csv`, `data/azure/Azure_Permission_Assignment.csv` | user-role and role-permission CSVs (the role-permission file is also the ground truth; the Azure user file is available on request, see `data/azure/Azure_User_Assignment.README.md`) |
 | `EMBEDDING` | `sbert` | `sbert`, `glove`, `fasttext`, `word2vec` |
 | `METRIC` | `modified` | `modified`, `modified_no_delta`, `unmodified` |
 | `NUM_CLUSTERS` | `5` | number of K-Means clusters |
 | `DELTA` | `0.1` | share of user-permission pairs that may stay uncovered (ignored by `modified_no_delta`) |
-| `STRATEGIES` | `["standard", "global"]` | which miners to run |
+| `STRATEGIES` | `["standard", "global"]` | which miners to run (`noclust` also available) |
 | `OUTPUT_DIR` | `outputs/miner` | output folder |
 
 Fixed inside the notebook functions: α = 0.5, K-Means `random_state=42`, Jaccard bands 0.7 / 0.3 (High / Medium / Low), cohesion 1.0 for single-permission roles.
@@ -129,6 +130,7 @@ Fixed inside the notebook functions: α = 0.5, K-Means `random_state=42`, Jaccar
 outputs/miner/<run name>/
 ├── config.json              every setting used
 ├── roles_<strategy>.json    the mined roles
+├── ua_<strategy>.json       the mined UA: each user's role indices, a role given only to users who hold all of its permissions
 ├── jaccard_<strategy>.csv   perform_jaccard_mapping: closest ground-truth role for each mined role
 ├── cohesion_<strategy>.csv  cohesion of every mined role
 ├── metrics.json             all numbers, per strategy, plus ground-truth cohesion and PYTHONHASHSEED

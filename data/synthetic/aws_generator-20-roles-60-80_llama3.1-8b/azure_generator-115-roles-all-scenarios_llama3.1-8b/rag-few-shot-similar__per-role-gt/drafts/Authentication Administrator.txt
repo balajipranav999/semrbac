@@ -1,0 +1,19 @@
+Read authentication method information for any non-admin user
+View authentication method information for any non-admin user
+Update authentication method information for any non-admin user
+Reset authentication method information for any non-admin user
+Delete authentication methods for non-admin users
+Read temporary access pass authentication methods for non-admin users
+Update temporary access pass authentication methods for non-admin users
+Read password authentication methods for non-admin users
+Read security question authentication methods for non-admin users
+Read standard properties of authentication methods for non-admin users
+Read masked password authentication methods for non-admin users
+Read masked security question authentication methods for non-admin users
+Update password authentication methods for non-admin users
+Update security question authentication methods for non-admin users
+Delete password authentication methods for non-admin users
+Delete security question authentication methods for non-admin users
+Disable non-admin users
+Reset passwords for non-admin users
+Read Microsoft Authenticator app authentication methods for non-admin users

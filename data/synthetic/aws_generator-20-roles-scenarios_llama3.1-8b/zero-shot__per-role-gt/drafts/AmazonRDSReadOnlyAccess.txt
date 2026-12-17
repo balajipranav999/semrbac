@@ -1,0 +1,60 @@
+View RDS instances
+Describe RDS instances
+List RDS instances
+Create RDS snapshots
+Delete RDS snapshots
+Describe RDS snapshots
+List RDS snapshots
+View RDS instances in a specific region
+Describe RDS instances in a specific region
+List RDS instances in a specific region
+View RDS instances in a specific account
+Describe RDS instances in a specific account
+List RDS instances in a specific account
+View RDS instances in a specific VPC
+Describe RDS instances in a specific VPC
+List RDS instances in a specific VPC
+View RDS instances in a specific subnet
+Describe RDS instances in a specific subnet
+List RDS instances in a specific subnet
+View RDS instances in a specific security group
+Describe RDS instances in a specific security group
+List RDS instances in a specific security group
+View RDS instances in a specific parameter group
+Describe RDS instances in a specific parameter group
+List RDS instances in a specific parameter group
+View RDS instances in a specific option group
+Describe RDS instances in a specific option group
+List RDS instances in a specific option group
+View RDS instances in a specific DB instance class
+Describe RDS instances in a specific DB instance class
+List RDS instances in a specific DB instance class
+View RDS instances in a specific DB engine version
+Describe RDS instances in a specific DB engine version
+List RDS instances in a specific DB engine version
+View RDS instances in a specific DB parameter group
+Describe RDS instances in a specific DB parameter group
+List RDS instances in a specific DB parameter group
+View RDS instances in a specific DB option group
+Describe RDS instances in a specific DB option group
+List RDS instances in a specific DB option group
+View RDS instances in a specific DB subnet group
+Describe RDS instances in a specific DB subnet group
+List RDS instances in a specific DB subnet group
+View RDS instances in a specific DB security group
+Describe RDS instances in a specific DB security group
+List RDS instances in a specific DB security group
+View RDS instances in a specific DB instance identifier
+Describe RDS instances in a specific DB instance identifier
+List RDS instances in a specific DB instance identifier
+View RDS instances in a specific DB instance name
+Describe RDS instances in a specific DB instance name
+List RDS instances in a specific DB instance name
+View RDS instances in a specific DB instance status
+Describe RDS instances in a specific DB instance status
+List RDS instances in a specific DB instance status
+View RDS instances in a specific DB instance type
+Describe RDS instances in a specific DB instance type
+List RDS instances in a specific DB instance type
+View RDS instances in a specific DB instance availability zone
+Describe RDS instances in a specific DB instance availability zone

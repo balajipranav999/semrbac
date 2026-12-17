@@ -1,0 +1,46 @@
+View IAM entity usage and quotas in the AWS account
+Describe the IAM role that enables Amazon Inspector to access the AWS account
+Retrieve information about all IAM users, groups, roles, and policies in the AWS account
+View whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Create an IAM role that allows an AWS service to perform actions on behalf of the AWS account
+Change whether existing or fine-grained IAM actions will be used to control authorization to Billing, Cost Management, and Account consoles
+View account settings
+Retrieve a credential report for the AWS account
+Enable an account access manager instance and create an AWS account access application in the associated IAM Identity Center instance
+Retrieve the password policy for the AWS account
+List information about the IAM OpenID Connect (OIDC) provider resource objects defined in the AWS account
+Update the IAM role of an Amazon S3 integration
+Retrieve an AWS Organizations access report
+Modify the ARN and resource ID format of a resource type for all IAM users on an account
+Disassociate an AWS Identity and Access Management (IAM) service role from a specified resource
+View AWS usage reports
+Retrieve information about the specified instance profile
+View billing pages in the console
+List the account alias associated with the AWS account
+View payment methods
+Set whether all AWS Identity and Access Management (IAM) users in the AWS account can view a cluster
+Authenticate to the AWS Management Console
+Replace an IAM instance profile for an instance
+Remove an IAM role from the specified EC2 instance profile
+Register the IAM role that Amazon Inspector uses to list EC2 instances
+Add an IAM role to the specified instance profile
+Update the password policy settings for the AWS account
+Delete an IAM role that is linked to a specific AWS service
+Disable AWS Management Console access for identity in the AWS Directory
+Get information about an AWS Payments Manager integration
+Retrieve information about the specified IAM user
+Retrieve authorization details for a specific access denied request
+Remove the permissions boundary from the specified IAM user
+Retrieve a human readable summary for a given entity
+Delete an account access manager instance and its AWS account access application
+Retrieve a list of IAM users in the specified IAM group
+View information about an AWS Lambda MicroVM
+View related resource details about OpsItems across multiple AWS accounts
+Disable an account as the delegated Amazon Inspector administrator account for an AWS organization
+Modify the ARN and resource ID format of a resource for a specified IAM user, IAM role, or the root user
+Update the name or path of the specified IAM group
+Generate an access report for an AWS Organizations entity
+Update the status of an assessment in AWS Audit Manager
+Associate an IAM instance profile with a running or stopped instance
+Retrieve the list of the AWS services for which integration with the organization is enabled
+Add a grant to an AWS KMS key

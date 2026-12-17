@@ -1,0 +1,50 @@
+Create a new Lambda function
+Delete a Lambda function
+Update a Lambda function
+Get a Lambda function's configuration
+List all Lambda functions
+Create a new Lambda function version
+Delete a Lambda function version
+Update a Lambda function version
+Get a Lambda function version's configuration
+List all Lambda function versions
+Create a new Lambda function alias
+Delete a Lambda function alias
+Update a Lambda function alias
+Get a Lambda function alias's configuration
+List all Lambda function aliases
+Create a new Lambda execution role
+Delete a Lambda execution role
+Update a Lambda execution role
+Get a Lambda execution role's configuration
+List all Lambda execution roles
+Create a new Lambda layer
+Delete a Lambda layer
+Update a Lambda layer
+Get a Lambda layer's configuration
+List all Lambda layers
+Create a new Lambda permission
+Delete a Lambda permission
+Update a Lambda permission
+Get a Lambda permission's configuration
+List all Lambda permissions
+Create a new Lambda event source mapping
+Delete a Lambda event source mapping
+Update a Lambda event source mapping
+Get a Lambda event source mapping's configuration
+List all Lambda event source mappings
+Create a new Lambda function URL
+Delete a Lambda function URL
+Update a Lambda function URL
+Get a Lambda function URL's configuration
+List all Lambda function URLs
+Create a new Lambda function code signing configuration
+Delete a Lambda function code signing configuration
+Update a Lambda function code signing configuration
+Get a Lambda function code signing configuration's configuration
+List all Lambda function code signing configurations
+Create a new Lambda function concurrency limit
+Delete a Lambda function concurrency limit
+Update a Lambda function concurrency limit
+Get a Lambda function concurrency limit's configuration
+List all Lambda function concurrency limits

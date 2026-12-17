@@ -1,0 +1,45 @@
+View DynamoDB tables
+View DynamoDB streams
+View DynamoDB table status
+View DynamoDB table ARN
+View DynamoDB table shards
+View DynamoDB table composition
+View DynamoDB table tags
+View DynamoDB resource tags
+View DynamoDB table attributes
+View DynamoDB table global secondary indexes
+View DynamoDB table provisioned throughput
+View DynamoDB table DynamoDB Streams settings
+View DynamoDB table global table settings
+View DynamoDB table vector similarity search settings
+View DynamoDB table continuous backups status
+View DynamoDB table TTL status
+View DynamoDB table KMS-based encryption status
+View DynamoDB table replication settings
+View DynamoDB table data replication configurations
+View DynamoDB table export settings
+View DynamoDB table storage settings
+View DynamoDB table AWS RAM permission settings
+View DynamoDB table AWS KMS key settings
+View DynamoDB table AWS EMR system tables configuration
+View DynamoDB table AWS account settings
+View DynamoDB table AWS region settings
+View DynamoDB table AWS account-level settings
+View DynamoDB table AWS Kinesis Data Streams settings
+View DynamoDB table AWS Aurora DB cluster settings
+View DynamoDB table AWS DocumentDB cluster settings
+View DynamoDB table AWS Exascale DB storage vault settings
+View DynamoDB table AWS Exadata infrastructure settings
+View DynamoDB table AWS ODB network settings
+View DynamoDB table AWS Autonomous Database settings
+View DynamoDB table AWS Reserved Capacity settings
+View DynamoDB table AWS Reserved Capacity offerings
+View DynamoDB table AWS Reserved Capacity purchased
+View DynamoDB table AWS Exascale DB storage vaults
+View DynamoDB table AWS Exadata infrastructures
+View DynamoDB table AWS ODB networks
+View DynamoDB table AWS Autonomous Databases
+View DynamoDB table AWS Reserved Capacity purchased offerings
+View DynamoDB table AWS RAM permission contents
+View DynamoDB table AWS KMS key ARN
+View DynamoDB table AWS account-level settings for Kinesis Data Streams

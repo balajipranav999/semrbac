@@ -1,0 +1,10 @@
+Manage all aspects of Microsoft Entra ID
+Manage all aspects of Microsoft services that use Microsoft Entra identities
+Create and manage Microsoft Entra ID service requests
+Read and update all properties of Microsoft Entra ID resources
+Create and manage Microsoft Entra identity policies
+Read and update all properties of Microsoft Entra identity policies
+Manage all aspects of Microsoft Entra identity synchronization
+Read and update all properties of Microsoft Entra identity synchronization
+Create and manage Microsoft Entra identity federation
+Read and update all properties of Microsoft Entra identity federation

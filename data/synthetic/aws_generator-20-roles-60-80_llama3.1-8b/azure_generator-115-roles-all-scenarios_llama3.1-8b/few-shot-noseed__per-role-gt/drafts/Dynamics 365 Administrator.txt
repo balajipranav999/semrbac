@@ -1,0 +1,6 @@
+Manage all aspects of Dynamics 365, including configuration and customization
+Create and manage Dynamics 365 users and their roles
+Configure and manage Dynamics 365 security settings, including access control and permissions
+Monitor and troubleshoot Dynamics 365 performance and issues
+Manage Dynamics 365 data, including importing and exporting data
+Configure and manage Dynamics 365 integrations with other Microsoft products

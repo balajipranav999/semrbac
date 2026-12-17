@@ -1,0 +1,10 @@
+Read and manage all aspects of organizational branding in a tenant
+Create and manage tenant governance relationships for branding
+Update basic properties of a tenant's branding
+Read all properties for your organization's branded sign-in page
+Create and manage tenant governance policy templates for branding
+Update tenant governance policy templates for branding
+Read organization details of a tenant participating in a multi-tenant organization for branding
+Update the status of tenant governance requests related to branding
+Read and manage all aspects of SharePoint Advanced Management for branding
+Read and manage all aspects of Office 365 billing for branding

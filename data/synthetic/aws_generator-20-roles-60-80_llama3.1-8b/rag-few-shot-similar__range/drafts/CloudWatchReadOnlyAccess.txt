@@ -1,0 +1,68 @@
+Grants permission to list all CloudWatch metrics in your account
+Grants permission to get the details of a CloudWatch metric
+Grants permission to list all CloudWatch dashboards in your account
+Grants permission to get the details of a CloudWatch dashboard
+Grants permission to list all CloudWatch metric streams in your account
+Grants permission to get the details of a CloudWatch metric stream
+Grants permission to list all CloudWatch alarms in your account
+Grants permission to get the details of a CloudWatch alarm
+Grants permission to list all CloudWatch insights in your account
+Grants permission to get the details of a CloudWatch insight
+Grants permission to list all CloudWatch logs in your account
+Grants permission to get the details of a CloudWatch log
+Grants permission to list all CloudWatch metrics in a namespace
+Grants permission to get the details of a CloudWatch metric in a namespace
+Grants permission to list all CloudWatch metric data in your account
+Grants permission to get the details of a CloudWatch metric data point
+Grants permission to list all CloudWatch topologies in your account
+Grants permission to get the details of a CloudWatch topology
+Grants permission to list all CloudWatch integrations in your account
+Grants permission to get the details of a CloudWatch integration
+Grants permission to list all CloudWatch access profiles in your account
+Grants permission to get the details of a CloudWatch access profile
+Grants permission to list all CloudWatch experiments in your account
+Grants permission to get the details of a CloudWatch experiment
+Grants permission to list all CloudWatch runs in your account
+Grants permission to get the details of a CloudWatch run
+Grants permission to list all CloudWatch anomalies in your account
+Grants permission to get the details of a CloudWatch anomaly
+Grants permission to list all CloudWatch lookups in your account
+Grants permission to get the details of a CloudWatch lookup
+Grants permission to list all CloudWatch services in your account
+Grants permission to get the details of a CloudWatch service
+Grants permission to list all CloudWatch spaces in your account
+Grants permission to get the details of a CloudWatch space
+Grants permission to list all CloudWatch views in your account
+Grants permission to get the details of a CloudWatch view
+Grants permission to list all CloudWatch metrics configurations in your account
+Grants permission to get the details of a CloudWatch metrics configuration
+Grants permission to list all CloudWatch alarms in a namespace
+Grants permission to get the details of a CloudWatch alarm in a namespace
+Grants permission to list all CloudWatch insights in a namespace
+Grants permission to get the details of a CloudWatch insight in a namespace
+Grants permission to list all CloudWatch logs in a namespace
+Grants permission to get the details of a CloudWatch log in a namespace
+Grants permission to list all CloudWatch metric data in a namespace
+Grants permission to get the details of a CloudWatch metric data point in a namespace
+Grants permission to list all CloudWatch topologies in a namespace
+Grants permission to get the details of a CloudWatch topology in a namespace
+Grants permission to list all CloudWatch integrations in a namespace
+Grants permission to get the details of a CloudWatch integration in a namespace
+Grants permission to list all CloudWatch access profiles in a namespace
+Grants permission to get the details of a CloudWatch access profile in a namespace
+Grants permission to list all CloudWatch experiments in a namespace
+Grants permission to get the details of a CloudWatch experiment in a namespace
+Grants permission to list all CloudWatch runs in a namespace
+Grants permission to get the details of a CloudWatch run in a namespace
+Grants permission to list all CloudWatch anomalies in a namespace
+Grants permission to get the details of a CloudWatch anomaly in a namespace
+Grants permission to list all CloudWatch lookups in a namespace
+Grants permission to get the details of a CloudWatch lookup in a namespace
+Grants permission to list all CloudWatch services in a namespace
+Grants permission to get the details of a CloudWatch service in a namespace
+Grants permission to list all CloudWatch spaces in a namespace
+Grants permission to get the details of a CloudWatch space in a namespace
+Grants permission to list all CloudWatch views in a namespace
+Grants permission to get the details of a CloudWatch view in a namespace
+Grants permission to list all CloudWatch metrics configurations in a namespace
+Grants permission to get the details of a CloudWatch metrics configuration in a namespace

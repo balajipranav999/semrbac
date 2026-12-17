@@ -1,0 +1,17 @@
+Read service health information in the Microsoft 365 admin center
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Read basic properties of service principals
+Read all aspects of Windows Update Service
+Read and update notes of service tickets
+Read basic organization profile information
+Read service principal role assignments
+Read all properties in the Security and Compliance centers
+View and manage support requests in the Microsoft 365 admin center
+Read lifecycle information of users, such as employeeLeaveDateTime
+Read members of administrative units
+Read owned objects of service principals
+Read service endpoints of groups
+Read sponsors of applications
+Read owners of policies
+Read all the agents or applications the user is sponsor of

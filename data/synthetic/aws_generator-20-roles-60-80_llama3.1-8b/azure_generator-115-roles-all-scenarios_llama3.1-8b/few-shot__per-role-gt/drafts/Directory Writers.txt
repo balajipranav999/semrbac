@@ -1,0 +1,42 @@
+Read and write basic directory information
+Create and manage directory objects
+Update directory object attributes
+Delete directory objects
+Read directory object permissions
+Write directory object permissions
+Read and write directory group membership
+Create and manage directory groups
+Update directory group attributes
+Delete directory groups
+Read directory group permissions
+Write directory group permissions
+Read and write directory user membership
+Create and manage directory users
+Update directory user attributes
+Delete directory users
+Read directory user permissions
+Write directory user permissions
+Read and write directory contact information
+Create and manage directory contacts
+Update directory contact attributes
+Delete directory contacts
+Read directory contact permissions
+Write directory contact permissions
+Read and write directory organization information
+Create and manage directory organizations
+Update directory organization attributes
+Delete directory organizations
+Read directory organization permissions
+Write directory organization permissions
+Read and write directory role assignments
+Create and manage directory roles
+Update directory role attributes
+Delete directory roles
+Read directory role permissions
+Write directory role permissions
+Read and write directory application permissions
+Create and manage directory applications
+Update directory application attributes
+Delete directory applications
+Read directory application permissions
+Write directory application permissions

@@ -1,0 +1,27 @@
+Manage role assignments in Microsoft Entra ID
+Read and update all properties of Microsoft Entra roles
+Create and delete Microsoft Entra role templates
+Read all properties of access reviews of application role assignments in Microsoft Entra ID
+Manage access reviews of application role assignments in Microsoft Entra ID
+Manage access reviews for Microsoft Entra role assignments
+Read all resources in Privileged Identity Management
+Create and delete all resources, and read and update standard properties in Privileged Identity Management
+Manage all aspects of Entra Permissions Management
+Update basic properties in Microsoft Entra roles
+Read basic properties of Microsoft Entra roles
+Read the eligible members of Microsoft Entra roles
+Read all members of Microsoft Entra roles
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Read all resources in Microsoft Entra ID Protection
+Update all resources in Microsoft Entra ID Protection
+Read custom security attribute values for Microsoft Entra managed identities
+Update custom security attribute values for Microsoft Entra managed identities
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Manage all aspects of Agent Registry in Microsoft Entra ID
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Create and delete access reviews, and read and update all properties of access reviews in Microsoft Entra ID
+Read and configure all aspects of Privileged Identity Management
+Update agent identity role assignments
+Update agent identity blueprint principal role assignments
+Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups

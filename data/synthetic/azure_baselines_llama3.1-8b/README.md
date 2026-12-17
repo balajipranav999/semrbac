@@ -23,6 +23,8 @@ python -m semrbac.baselines --run llm llm_with_upa
 | `llm/` | `llm` | permission names and descriptions |
 | `llm_with_upa/` | `llm_with_upa` | the same, plus the UPA (user-permission assignment): the distinct permission sets users hold and the number of users holding each |
 
+The `llm_with_upa/` prompts are not public: they list the users' permission sets, which come from the Azure user file (available on request, see [Azure_User_Assignment.README.md](../../azure/Azure_User_Assignment.README.md)). Its answers, roles and numbers are included.
+
 Each folder's `config.json` lists every setting used. These runs were saved when the run name was stored as `CONFIG_NAME`; the command line now writes `RUN_NAME`.
 
 The numbers (roles, coverage, Jaccard, cohesion, roles nobody holds, permissions left out, run time) are in [docs/results.md](../../../docs/results.md#role-miner-and-baselines); each folder's `metrics.json` and `llm_log.json` hold them.
@@ -38,13 +40,13 @@ python -m semrbac.baselines --run llm_with_upa \
     --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm_with_upa
 ```
 
-`tests/test_baselines.py` checks that the roles rebuilt from the saved answers equal `roles.json`.
+`tests/test_baselines.py` checks that the roles rebuilt from the saved answers equal `roles.json`. Both commands need the Azure user file for scoring.
 
 ## Files (in each of `llm/` and `llm_with_upa/`)
 
 | File | Content |
 |---|---|
-| `prompts/batch_<n>.txt`, `responses/batch_<n>.json` | Every prompt and the model's answer to it |
+| `prompts/batch_<n>.txt`, `responses/batch_<n>.json` | Every prompt and the model's answer to it (`prompts/` only in `llm/`) |
 | `roles.json`, `role_names.json` | The roles (permission names) and the names the LLM gave them |
 | `jaccard.csv` | The closest ground-truth role for each role |
 | `metrics.json` | All the numbers above, with the sanity checks under `extra` |

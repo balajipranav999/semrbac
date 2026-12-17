@@ -91,7 +91,7 @@ Rules:
 
 - The prompt names no vendor or organisation. `PLATFORM_NAME`, if set, adds "The roles are for [platform]." to the first line. The released runs in `data/synthetic/` were made with the earlier opening "You are an access-control expert for Microsoft Entra ID (Azure)."; their exact prompts are saved next to each draft.
 - Example roles (`FEW_SHOT_ROLES`, default 2, with up to `FEW_SHOT_PERMISSIONS` permissions each) come from `EXAMPLES_FILE`; the role being generated is never one of them. `FEW_SHOT_SELECTION` decides which: `random` (default) draws them at random (seed `RANDOM_SEED`); `random-unseeded` draws them without a seed, so they change on every run (as in the original study; the prompts saved next to the drafts show which were used); `similar` takes the roles whose descriptions are closest in meaning (Sentence-BERT cosine similarity) to the description of the role being generated.
-- The reference holds the `RAG_TOP_K` (default 25) knowledge-base entries closest to the role description, as plain text, without action names.
+- The reference holds the `RAG_TOP_K` (default 25) knowledge-base entries closest to the role description, as plain text, without action names. `RAG_QUERY = "name+description"` searches with "role name: description" instead. For a CSV catalogue, `KB_CONTEXT_COLUMN` (for example `service`) puts that column before each entry when it is embedded (`dynamodb: Grants permission to ...`), so a search for a service finds its actions even when their text does not name it; the prompt still shows the plain text. The AWS runs use both (`run_scenarios.py --platform aws`).
 - The count line is "Write exactly N permissions." (`fixed`, `per-role`), "Write between MIN and MAX permissions." (`range`) or "Write as many permissions as the role needs, and no more than MAX. Do not pad the list." (`auto`).
 - The exact prompt of every role is saved as `drafts/<role>.prompt.txt`; the web UI shows it under **Preview prompt** before anything is sent.
 
@@ -147,17 +147,15 @@ Do not build a knowledge base from the ground-truth file, or from documentation 
 
 ## PA validation (reads the ground truth)
 
-For each role in both the role map and the ground truth, the generated and the real permissions are embedded with Sentence-BERT and every pair is compared by cosine similarity. The Hungarian method (linear sum assignment) picks the one-to-one pairing with the highest total similarity. The results go to `validation_results_<strategy>.json`, with a PDF report.
+For each role in both the role map and the ground truth, the generated and the real permissions are embedded with Sentence-BERT and every pair is compared by cosine similarity. The Hungarian method (linear sum assignment) picks the one-to-one pairing with the highest total similarity, so a role with $n_G$ generated and $n_R$ real permissions gets $\min(n_G, n_R)$ pairs; $S$ is the sum of their similarities. The results go to `validation_results_<strategy>.json`, with a PDF report.
 
-| Number | Meaning |
-|---|---|
-| Alignment score | Mean similarity of the matched pairs: the closeness in meaning of the generated permissions to the real ones |
-| Precision, recall | Matched pairs / generated permissions, matched pairs / real permissions |
-| Generated / real per role | Mean list lengths. Pairs are matched without a similarity cut-off, so precision and recall mostly follow these lengths. With `per-role-gt` (the model is told the real count) precision is 100% by construction; with `range` it drops for roles whose real list is shorter than `PERMISSION_COUNT_MIN`. |
-| Match precision, recall, F1 | The same, counting only pairs with similarity ≥ `MATCH_THRESHOLD` (0.7). Longer lists raise the alignment score (more chances of a close pair) but lower match precision, so read the two together. |
-| Keyword Jaccard | Overlap of the top `TOP_N_KEYWORDS` TF-IDF words of all generated vs all real permissions |
-| JS divergence | Jensen-Shannon divergence of the word distributions (lower = closer) |
-| Reuse rate | Role-permission assignments / distinct permissions |
+| Number | Formula | Meaning |
+|---|---|---|
+| Precision (= alignment score) | $S / \min(n_G, n_R)$ | Mean similarity of the matched pairs: the closeness in meaning of the generated permissions to the real ones |
+| Recall | $S / n_R$ | A real permission left without a partner adds 0 to $S$, so missing permissions lower recall |
+| F1 | $2PR / (P + R)$ | Per role. For a run, precision and recall are averaged over the roles and F1 is computed from the two averages, so it lies between them (the mean of the per-role F1 is saved as `mean_role_f1`) |
+
+Earlier versions counted every matched pair as 1 whatever its similarity (precision = pairs / generated, recall = pairs / real), so with `per-role-gt` precision was 100% by construction. `python semrbac/generator/pipeline_validation.py <results file or folder>` rescores saved results with the current formulas, without embedding anything again.
 
 `run_scenarios.py --revalidate` validates the saved role maps again without calling the model.
 
@@ -180,7 +178,7 @@ The UA part of the rbac-project prototype. It gives `NUM_USERS` synthetic users 
 
 `user_assignment.csv` (`UserPrincipalName`, `DirectoryRoles`) and `permission_assignment.csv` (`role`, `permission(action)`, `description`) have the format of `data/azure/`, so the role miner runs on the synthetic users: add a run with `"USERS_FILE": "outputs/generator/assignment/user_assignment.csv"` and `"PERMISSIONS_FILE": "outputs/generator/assignment/permission_assignment.csv"` to `configs/miner.json`.
 
-**Comparison with the Azure user-role assignment data** (`UA_REFERENCE_FILE`, default `data/azure/Azure_User_Assignment.csv`). As in the prototype: the Hamming similarity, Jaccard and cosine of the two UA matrices over the roles found in both files, user 1 vs real user 1 and so on (so it depends on the order of the users). Written to `assignment_summary.json`.
+**Comparison with the Azure user-role assignment data** (`UA_REFERENCE_FILE`, default `data/azure/Azure_User_Assignment.csv`, available on request; without it the comparison is skipped). Synthetic and real users are not paired, so the comparison uses distributions, over the roles found in both files: mean roles per user and the share of users with two or more roles; the Jensen-Shannon distance of the roles-per-user histograms (0 = the same); the Spearman correlation of users per role; the Jensen-Shannon distance of the share of assignments per role; and the Jaccard of the role pairs that some user holds together. Written to `assignment_summary.json`.
 
 Changes from the prototype: the role similarity is the same number, computed without the pair-by-pair loop; Affinity Propagation is given the similarity (the prototype passed 1 - similarity); the order of the groups is shuffled for every user (the prototype always started with the first group); and a fixed number of groups is honoured.
 
@@ -195,7 +193,7 @@ As the RBAC Role Permission Generator has scenarios (strategy x count rule), the
 | Users | 671 (as many as the Azure users who hold one of the roles), 1 to 3 roles each (`--users`, `--min-roles`, `--max-roles`) |
 | Seeds | 42-46 for `random` and the cluster methods (averaged); `llm` once (seed 42) |
 
-Every UA scenario is compared with the Azure user-role assignment data (Hamming similarity, Jaccard, cosine), and the semantic role miner runs on its synthetic users (coverage, Jaccard to the planted roles, cohesion). Results: one folder per `<role map>/<method>/seed_<n>/`, and `summary.md`.
+Every UA scenario is compared with the Azure user-role assignment data (roles-per-user distance, users-per-role Spearman, co-assigned role pairs), and the semantic role miner runs on its synthetic users (coverage, Jaccard to the planted roles, cohesion). Results: one folder per `<role map>/<method>/seed_<n>/`, and `summary.md`.
 
 ## Hosting the web UI (Streamlit Community Cloud)
 

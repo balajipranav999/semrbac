@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonS3ReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to all buckets via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AmazonS3FullAccess
+Description: "Provides full access to all buckets via the AWS Management Console."
+Permissions:
+- Grants permission to abort a multipart upload
+- Grants permission to remove the null version of an object and insert a delete marker, which becomes the current version of the object
+- Grants permission to use the tagging subresource to remove the entire tag set from the specified object
+
+Role: AmazonDynamoDBReadOnlyAccess
+Description: "Provides read only access to Amazon DynamoDB via the AWS Management Console."
+Permissions:
+- Grants permission to describe one or more scalable targets in the specified namespace
+- Grants permission to describe a set of scaling activities or all scaling activities in the specified namespace
+- Grants permission to describe a set of scaling policies or all scaling policies in the specified namespace
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to list some or all of the objects in an Amazon S3 bucket (up to 1000)
+- Grants permission to list some or all of the objects in an Amazon S3 bucket (up to 1000)
+- Grants permission to retrieve information about the types and amount of sensitive data that Amazon Macie found in an S3 bucket
+- Grants permission to store an AMI as a single object in an S3 bucket
+- Grants permission to list some or all of the objects in an Amazon S3 bucket (up to 1000)
+- Grants permission to retrieve aggregated statistical data for all the S3 buckets that Amazon Macie monitors and analyzes
+- Grants permission to return the bucket configuration associated with an Amazon S3 bucket
+- Grants permission to retrieve ownership controls on a bucket
+- Grants permission to retrieve the PublicAccessBlock configuration for an Amazon S3 bucket
+- Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+- Grants permission to upload files to your Amazon S3 bucket
+- Grants permission to list all buckets owned by the authenticated sender of the request
+- Grants permission to list all buckets owned by the authenticated sender of the request
+- Grants permission to return the Region that an Amazon S3 bucket resides in
+- Grants permission to retrieve the policy status for a specific Amazon S3 bucket, which indicates whether the bucket is public
+- Grants permission to get the Object Lock configuration of an Amazon S3 bucket
+- Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+- Grants permission to create an Amazon Aurora DB cluster from data stored in an Amazon S3 bucket
+- Grants permission to view metadata, such as bucket name, about an Amazon S3 bucket sync location
+- Grants permission to retrieve ABAC configuration for a general purpose bucket
+- Grants permission to create or modify the PublicAccessBlock configuration for a specific Amazon S3 bucket
+- Grants permission to retrieve objects from Amazon S3
+- Grants permission to return the tag set associated with an Amazon S3 bucket
+- Grants permission to return the versioning state of an Amazon S3 bucket
+- Grants permission to get a metrics configuration from an Amazon S3 bucket
+- Grants permission to retrieve information about objects that Amazon Macie selected from an S3 bucket for automated sensitive data discovery
+- Grants permission to create an ExportTask which allows you to efficiently export data from a Log Group to your Amazon S3 bucket
+- Grants permission to retrieve a table bucket
+- Grants permission to add, replace or delete ownership controls on a bucket
+- Grants permission to retrieve s3 buckets
+- Request a data set to be published to your Amazon S3 bucket.
+- Grants permission to set the permissions on an existing bucket using access control lists (ACLs)
+- Grants permission to get an or list all Amazon S3 Intelligent Tiering configuration in a S3 Bucket
+- Grants permission to return the logging status of an Amazon S3 bucket and the permissions users have to view or modify that status
+- Grants permission to get the notification configuration of an Amazon S3 bucket
+- Grants permission to Read Access Grants Instance
+- Grants permission to perform all the read operations in a batch. Each individual operation inside BatchRead needs to be granted permissions explicitly
+- Grants permission to list a summary of all the pipelines associated with your AWS account
+- Grants permission to set ABAC configuration for a general purpose bucket
+- Grants permission to get a list of the cache reports owned by your AWS account
+- Grants permission to delete the bucket named in the URI
+- Grants permission to delete the bucket named in the URI
+- Grants permission to retrieve objects from Amazon S3
+- Grants permission to return the tag set associated with an Amazon S3 bucket
+- Grants permission to set the access control list (ACL) permissions for an object that already exists in a bucket
+- Grants permission to return the versioning state of an Amazon S3 bucket
+- Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to describe the storage tier status for Amazon EBS snapshots
+- Grants permission to use the acl subresource to return the access control list (ACL) of an Amazon S3 bucket
+- Grants permission to create a snapshot of an EBS volume and store it in Amazon S3
+- Grants permission to return the descriptions of all volumes owned by your AWS account in the AWS Region of the endpoint that you're calling
+- Grants permission to export a running or stopped instance to an Amazon S3 bucket
+- Grants permission to get information about one or more Amazon Lightsail buckets
+- Grants permission to add or replace a bucket policy on a bucket
+- Grants permission to view the descriptions of Amazon EFS access points
+- Grants permission to create a new bucket
+- Grants permission to add an object to a bucket
+- Grants permission to add or replace a bucket policy on a bucket
+- Grants permission to retrieve objects from Amazon S3
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 60 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

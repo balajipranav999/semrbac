@@ -1,0 +1,41 @@
+Grants permission to create an AWS Lambda function
+Grants permission to update an AWS Lambda function
+Grants permission to delete an AWS Lambda function
+Grants permission to view details about an AWS Lambda function
+Grants permission to retrieve a list of AWS Lambda functions
+Grants permission to view the runtime management configuration of an AWS Lambda function
+Grants permission to update the runtime management configuration of an AWS Lambda function
+Grants permission to view details about an AWS Lambda customer-managed runtime
+Grants permission to create an AWS Lambda customer-managed runtime
+Grants permission to update an AWS Lambda customer-managed runtime
+Grants permission to restore an AWS Lambda customer-managed runtime
+Grants permission to view details about an AWS Lambda durable execution
+Grants permission to view current state of an AWS Lambda durable execution
+Grants permission to stop an AWS Lambda durable execution
+Grants permission to save the progress of an AWS Lambda durable execution
+Grants permission to view execution history of an AWS Lambda durable execution
+Grants permission to view details about an AWS Lambda layer
+Grants permission to create an AWS Lambda layer
+Grants permission to view the resource-based policy for a version of an AWS Lambda layer
+Grants permission to add permissions to the resource-based policy of a version of an AWS Lambda layer
+Grants permission to view details about an AWS Lambda network connector
+Grants permission to pass an AWS Lambda network connector to a service
+Grants permission to retrieve a list of AWS Lambda network connectors
+Grants permission to view details about an AWS Lambda MicroVM
+Grants permission to retrieve a list of AWS Lambda MicroVMs
+Grants permission to view details about an AWS Lambda capacity provider
+Grants permission to view details about an AWS Lambda customer-managed runtime version
+Grants permission to retrieve a list of AWS Lambda customer-managed runtime versions
+Grants permission to view details about the version-specific settings of an AWS Lambda function or version
+Grants permission to create an AWS Lambda function version
+Grants permission to update an AWS Lambda function version
+Grants permission to delete an AWS Lambda function version
+Grants permission to view the resource-based policy for an AWS Lambda function, version, or alias
+Grants permission to attach a policy to an AWS Lambda resource
+Grants permission to detach a policy from an AWS Lambda resource
+Grants permission to view a policy for an AWS Lambda resource
+Grants permission to invoke an AWS Lambda function
+Grants permission to retrieve a list of AWS Lambda function versions by the capacity provider assigned
+Grants permission to view the scaling configuration of an AWS Lambda function running on a capacity provider
+Grants permission to list AWS services and categories that applies to each service
+Grants permission to list the AWS services for which you enabled integration with your organization

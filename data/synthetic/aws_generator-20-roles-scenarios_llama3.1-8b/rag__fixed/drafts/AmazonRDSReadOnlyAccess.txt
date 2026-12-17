@@ -1,0 +1,37 @@
+Describe Amazon RDS instances
+Deregister an Amazon RDS instance
+List all tags on an Amazon RDS resource
+List the set of CA certificates provided by Amazon RDS for this AWS account
+Return a list of the source AWS Regions where the current AWS Region can create a Read Replica or copy a DB snapshot from
+Return information about endpoints for an Amazon Aurora DB cluster
+Register an Amazon RDS instance with a stack
+Add metadata tags to an Amazon RDS resource
+Remove metadata tags from an Amazon RDS resource
+Retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+View the current configuration related to the Amazon Detective integration with AWS Organizations
+View the security keys of an existing Amazon Connect instance
+View the descriptions of Amazon EFS access points
+View the storage configurations of an existing Amazon Connect instance
+View the attributes of an existing Amazon Connect instance
+View the instance storage configuration for an existing Amazon Connect instance
+View the database schema metadata of an RDS resource that is opted in to AWS Schema Catalog schema discovery
+View the Amazon Connect instances associated with an AWS account
+View the Lex bots of an existing Amazon Connect instance
+View the Lambda functions of an existing Amazon Connect instance
+View the query results through the Amazon Redshift console
+View the databases through the Amazon Redshift console
+View the information about a specific Amazon Q connector
+View the information about the Autonomous Databases owned by your Amazon Web Services account
+View the information about the Exadata infrastructures owned by your Amazon Web Services account
+View the information about the ODB networks owned by your Amazon Web Services account
+List the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+List the databases through the Amazon Redshift console
+List the data tables in an Amazon Connect instance
+List the prompt resources in an Amazon Connect instance
+List the available modifications you can make to your DB instance
+List the information about the provisioned RDS instances
+List the information about the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+List the information about the Exadata infrastructures owned by your Amazon Web Services account
+List the information about the Autonomous Databases owned by your Amazon Web Services account
+List the information about the ODB networks owned by your Amazon Web Services account
+List the information about the Amazon Connect instances associated with an AWS account

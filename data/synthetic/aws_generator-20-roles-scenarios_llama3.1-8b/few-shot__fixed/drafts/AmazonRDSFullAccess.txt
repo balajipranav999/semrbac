@@ -1,0 +1,13 @@
+Grants permission to create a DB instance
+Grants permission to delete a DB instance
+Grants permission to describe a DB instance
+Grants permission to describe a DB parameter group
+Grants permission to describe a DB snapshot
+Grants permission to describe a DB subnet group
+Grants permission to create a DB parameter group
+Grants permission to delete a DB parameter group
+Grants permission to create a DB snapshot
+Grants permission to delete a DB snapshot
+Grants permission to create a DB subnet group
+Grants permission to delete a DB subnet group
+Grants permission

@@ -1,0 +1,47 @@
+Grants permission to view the details of all EC2 instances
+Grants permission to view the descriptions of all EC2 security groups
+Grants permission to view the details of all EC2 key pairs
+Grants permission to view the details of all EC2 images
+Grants permission to view the details of all EC2 instances in a specific region
+Grants permission to view the details of all EC2 instances in a specific availability zone
+Grants permission to view the details of all EC2 instances in a specific VPC
+Grants permission to view the details of all EC2 instances in a specific subnet
+Grants permission to view the details of all EC2 instances with a specific tag
+Grants permission to view the details of all EC2 instances with a specific attribute
+Grants permission to view the details of all EC2 instances with a specific instance type
+Grants permission to view the details of all EC2 instances with a specific operating system
+Grants permission to view the details of all EC2 instances with a specific architecture
+Grants permission to view the details of all EC2 instances with a specific platform
+Grants permission to view the details of all EC2 instances with a specific virtualization type
+Grants permission to view the details of all EC2 instances with a specific storage type
+Grants permission to view the details of all EC2 instances with a specific network interface
+Grants permission to view the details of all EC2 instances with a specific security group
+Grants permission to view the details of all EC2 instances with a specific key pair
+Grants permission to view the details of all EC2 instances with a specific image
+Grants permission to view the details of all EC2 instances with a specific instance status
+Grants permission to view the details of all EC2 instances with a specific instance lifecycle
+Grants permission to view the details of all EC2 instances with a specific instance action
+Grants permission to view the details of all EC2 instances with a specific instance event
+Grants permission to view the details of all EC2 instances with a specific instance metric
+Grants permission to view the details of all EC2 instances with a specific instance log
+Grants permission to view the details of all EC2 instances with a specific instance alarm
+Grants permission to view the details of all EC2 instances with a specific instance notification
+Grants permission to view the details of all EC2 instances with a specific instance tag
+Grants permission to view the details of all EC2 instances with a specific instance attribute
+Grants permission to view the details of all EC2 instances with a specific instance operating system
+Grants permission to view the details of all EC2 instances with a specific instance architecture
+Grants permission to view the details of all EC2 instances with a specific instance platform
+Grants permission to view the details of all EC2 instances with a specific instance virtualization type
+Grants permission to view the details of all EC2 instances with a specific instance storage type
+Grants permission to view the details of all EC2 instances with a specific instance network interface
+Grants permission to view the details of all EC2 instances with a specific instance security group
+Grants permission to view the details of all EC2 instances with a specific instance key pair
+Grants permission to view the details of all EC2 instances with a specific instance image
+Grants permission to view the details of all EC2 instances with a specific instance instance status
+Grants permission to view the details of all EC2 instances with a specific instance instance lifecycle
+Grants permission to view the details of all EC2 instances with a specific instance instance action
+Grants permission to view the details of all EC2 instances with a specific instance instance event
+Grants permission to view the details of all EC2 instances with a specific instance instance metric
+Grants permission to view the details of all EC2 instances with a specific instance instance log
+Grants permission to view the details of all EC2 instances with a specific instance instance alarm
+Grants permission to view the details of all EC2 instances with a specific instance instance notification

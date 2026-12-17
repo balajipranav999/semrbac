@@ -1,0 +1,7 @@
+Create and manage Microsoft Viva Glint settings in the Microsoft 365 admin center
+Read basic properties on all resources in the Microsoft 365 admin center related to Viva Glint
+Configure Viva Glint integration with other Microsoft 365 services
+Manage user access to Viva Glint features and settings
+View and manage Viva Glint usage and analytics
+Create and manage custom Viva Glint dashboards and reports
+Configure Viva Glint notifications and alerts in the Microsoft 365 admin center

@@ -1,0 +1,9 @@
+Create and manage attack payloads in Attack Simulator
+Create attack payloads that can be initiated by administrators
+Read all properties of attack payloads, excluding custom attributes
+Update basic properties of attack payloads
+Delete attack payloads
+Create and manage policies that govern external access to attack payloads
+Enable service principals to initiate attack payloads
+Read security messages in Message Center in the Microsoft 365 admin center
+Manage all aspects of Azure Advanced Threat Protection

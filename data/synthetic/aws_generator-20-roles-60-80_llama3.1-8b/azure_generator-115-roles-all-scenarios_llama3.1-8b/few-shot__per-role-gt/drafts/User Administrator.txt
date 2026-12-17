@@ -1,0 +1,48 @@
+Create and manage user accounts
+Create and manage groups
+Reset passwords for all users
+Reset passwords for limited administrators
+View and edit user properties
+View and edit group properties
+Assign and manage user roles
+Assign and manage group roles
+View and edit user permissions
+View and edit group permissions
+Create and manage user licenses
+Create and manage group licenses
+View and edit user settings
+View and edit group settings
+Manage user authentication methods
+Manage group authentication methods
+View and edit user profiles
+View and edit group profiles
+Create and manage user roles
+Create and manage group roles
+Assign and manage user permissions
+Assign and manage group permissions
+View and edit user groups
+View and edit group users
+View and edit user account status
+View and edit group account status
+Create and manage user notifications
+Create and manage group notifications
+View and edit user activity logs
+View and edit group activity logs
+Manage user access to resources
+Manage group access to resources
+View and edit user access policies
+View and edit group access policies
+Create and manage user access requests
+Create and manage group access requests
+View and edit user access history
+View and edit group access history
+View and edit user account information
+View and edit group account information
+Create and manage user account templates
+Create and manage group account templates
+View and edit user account settings
+View and edit group account settings
+Manage user account security
+Manage group account security
+View and edit user account permissions
+View and edit group account permissions

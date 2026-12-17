@@ -1,0 +1,10 @@
+Read basic directory information
+Read all properties on groups
+Read all properties on applications
+Read all properties on contacts
+Read all properties on users
+Read all properties on service principals
+Read all properties on groups of assigned membership type
+Read all properties on groups of unassigned membership type
+Read all properties on roles
+Read all properties on service providers

@@ -15,7 +15,7 @@ Follows *Datasheets for Datasets* (Gebru et al., 2021).
 | `Azure_Example_Roles.csv` | 1,602 | `role`, `permission(action)`, `description` | The generator's few-shot example roles: the same rows as `Azure_Permission_Assignment.csv` (identical checksum), kept as a separate file so the examples can be replaced without touching the ground truth. The role being generated is never shown as its own example |
 | `Azure_Roles_Description.csv` | 115 | `Role`, `Description` | One description per built-in role |
 | `Azure_Role_Permission_Counts.csv` | 115 | `role`, `count` | The number of permissions of each role in `Azure_Permission_Assignment.csv` (1,602 in total), without the permissions themselves. Read by the generator for per-role counts, so generation never opens the ground truth |
-| `Azure_User_Assignment.csv` | 673 | `UserPrincipalName`, `DirectoryRoles` | One row per user. `UserPrincipalName` is an anonymised integer ID; `DirectoryRoles` is a comma-separated list of role names |
+| `Azure_User_Assignment.csv` | 673 | `UserPrincipalName`, `DirectoryRoles` | **Not in the public repository; available on request** (see `Azure_User_Assignment.README.md`). One row per user. `UserPrincipalName` is an anonymised integer ID; `DirectoryRoles` is a comma-separated list of role names |
 | `knowledge_base/entra_resource_actions.csv` | 913 | `action`, `description`, `namespace`, `privileged` | Catalogue of every Microsoft Entra resource action (61 namespaces), the source of the generator's default knowledge base. No role column: it does not say which role holds which action |
 | `knowledge_base/entra_actions_chunks.json` | 913 | `name`, `text` | One entry per action: the action name and its description |
 | `knowledge_base/entra_actions_embeddings.npy` | 913 | 384 | `all-MiniLM-L6-v2` embedding of each entry's `text` |
@@ -25,10 +25,6 @@ Follows *Datasheets for Datasets* (Gebru et al., 2021).
 
 Summary statistics (computed from the released files):
 
-- 673 users, all with unique IDs; 671 have at least one role and 2 have none.
-- 287 users list more than one role; 1,271 user-role pairs in total. 6 of them repeat a role already listed for the same user (always `Intune Administrator`), so there are 1,265 distinct pairs and 286 users with two or more distinct roles.
-- The UPA built from these files (671 users x 528 held permissions) has 35,505 ones (density 0.100).
-- 58 of the 115 roles are assigned to at least one user. Every assigned role appears in the permission catalogue.
 - 4 permission descriptions are each shared by two different permissions. Code that removes duplicates **by description** therefore silently drops 4 permissions; remove duplicates by permission name instead.
 
 **Format notes:**
@@ -38,13 +34,14 @@ Summary statistics (computed from the released files):
 ## Collection process
 
 - **Role, permission and description text:** collected from the Microsoft Learn page "Microsoft Entra built-in roles".
-- **User assignments:** anonymised user-role assignments; one row per user with the directory roles they hold.
+- **User assignments:** exported in August 2025 from the Microsoft Entra ID directory of one organisation, which is not named. Only the assignment pattern is kept: one row per user with the built-in directory roles the user holds.
 - **Knowledge base (default):** `entra_resource_actions.csv` was read from the Microsoft Graph API (`GET /roleManagement/directory/resourceNamespaces/{ns}/resourceActions`, read-only) by `semrbac/generator/fetch_entra_actions.py`, then turned into entries with `python semrbac/generator/main.py build-kb`. It contains all 571 actions of the ground truth plus 342 others, and 563 of the 571 descriptions are worded as in the ground truth. It gives the model the platform's vocabulary, but not role membership: which actions a role holds is not in it. Graph lists the consent actions `managePermissionGrantsForAll.{policy}` and `managePermissionGrantsForSelf.{policy}` once per permission grant policy of the signed-in tenant, including the tenant's own policies, whose ids can name the organisation; only Microsoft's built-in policies (`microsoft-...`) are kept. Version 1.0.0 removed 4 such tenant-specific entries (917 to 913); none was among the entries retrieved for any role, so every released generator prompt is unchanged. Refresh it with `az login` followed by `python semrbac/generator/fetch_entra_actions.py` (or set `GRAPH_TOKEN`).
 - **Knowledge base (earlier):** `knowledge_base_chunks.json` was built from pages 1-336 of `graph-api.pdf` (the Graph permissions reference, `KB_MODE` `auto`). The PDF's "Microsoft Entra built-in roles" section, which lists the real role permissions, is not included. Its Graph scope wording differs from the Entra action wording, so RAG with it scored below few-shot.
 
 ## Preprocessing and anonymisation
 
-- User principal names were replaced by integer IDs.
+- User principal names were replaced by integer IDs 1 to 673, in file order.
+- No other user attribute is kept: no name, e-mail, group, department, sign-in data, tenant identifier or assignment date.
 - One shared copy of the CSVs is used by the package and the generator.
 
 ## Uses
@@ -54,7 +51,7 @@ Summary statistics (computed from the released files):
 
 ## Distribution
 
-- Licence: CC BY 4.0 (see `LICENSE-DATA`). Third-party text keeps its own terms (see `THIRD_PARTY.md`).
+- Licence: CC BY 4.0 (see `LICENSE-DATA`). Third-party text keeps its own terms (see `THIRD_PARTY.md`). The user file is not public; it is shared with researchers on request (see `Azure_User_Assignment.README.md`).
 - Integrity: check `SHA256SUMS` with `python -m pytest tests/test_data.py`.
 
 ## Maintenance

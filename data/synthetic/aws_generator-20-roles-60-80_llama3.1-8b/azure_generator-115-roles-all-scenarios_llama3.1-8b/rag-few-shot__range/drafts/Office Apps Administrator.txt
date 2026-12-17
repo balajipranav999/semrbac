@@ -1,0 +1,10 @@
+Update basic properties on mobile device management and mobile app management policies
+Manage all aspects of Office 365 Compliance Manager
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+Update policies of applications
+Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+Manage all aspects of Office 365 billing
+Manage all aspects of organizational data in Microsoft 365
+Create and manage Microsoft 365 service requests
+Manage all aspects of Azure Information Protection
+Manage all aspects of Microsoft 365 Backup

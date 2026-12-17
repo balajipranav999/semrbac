@@ -1,0 +1,60 @@
+Grants permission to create a new stack in AWS CloudFormation.
+Grants permission to create a new stack set in AWS CloudFormation.
+Grants permission to create a new parameter in AWS CloudFormation.
+Grants permission to create a new template in AWS CloudFormation.
+Grants permission to delete a stack in AWS CloudFormation.
+Grants permission to delete a stack set in AWS CloudFormation.
+Grants permission to describe a stack in AWS CloudFormation.
+Grants permission to describe a stack set in AWS CloudFormation.
+Grants permission to describe a template in AWS CloudFormation.
+Grants permission to describe a stack's events in AWS CloudFormation.
+Grants permission to describe a stack set's events in AWS CloudFormation.
+Grants permission to describe a stack's imports in AWS CloudFormation.
+Grants permission to describe a stack set's imports in AWS CloudFormation.
+Grants permission to describe a stack's notifications in AWS CloudFormation.
+Grants permission to describe a stack set's notifications in AWS CloudFormation.
+Grants permission to describe a stack's outputs in AWS CloudFormation.
+Grants permission to describe a stack set's outputs in AWS CloudFormation.
+Grants permission to describe a stack's parameters in AWS CloudFormation.
+Grants permission to describe a stack set's parameters in AWS CloudFormation.
+Grants permission to describe a stack's resources in AWS CloudFormation.
+Grants permission to describe a stack set's resources in AWS CloudFormation.
+Grants permission to describe a stack's stack policy in AWS CloudFormation.
+Grants permission to describe a stack set's stack policy in AWS CloudFormation.
+Grants permission to describe a stack's tags in AWS CloudFormation.
+Grants permission to describe a stack set's tags in AWS CloudFormation.
+Grants permission to describe a stack's template in AWS CloudFormation.
+Grants permission to describe a stack set's template in AWS CloudFormation.
+Grants permission to describe a stack's triggers in AWS CloudFormation.
+Grants permission to describe a stack set's triggers in AWS CloudFormation.
+Grants permission to describe a stack's update stack in AWS CloudFormation.
+Grants permission to describe a stack set's update stack in AWS CloudFormation.
+Grants permission to get a stack's configuration in AWS CloudFormation.
+Grants permission to get a stack set's configuration in AWS CloudFormation.
+Grants permission to get a stack's drift information in AWS CloudFormation.
+Grants permission to get a stack set's drift information in AWS CloudFormation.
+Grants permission to get a stack's events in AWS CloudFormation.
+Grants permission to get a stack set's events in AWS CloudFormation.
+Grants permission to get a stack's imports in AWS CloudFormation.
+Grants permission to get a stack set's imports in AWS CloudFormation.
+Grants permission to get a stack's notifications in AWS CloudFormation.
+Grants permission to get a stack set's notifications in AWS CloudFormation.
+Grants permission to get a stack's outputs in AWS CloudFormation.
+Grants permission to get a stack set's outputs in AWS CloudFormation.
+Grants permission to get a stack's parameters in AWS CloudFormation.
+Grants permission to get a stack set's parameters in AWS CloudFormation.
+Grants permission to get a stack's resources in AWS CloudFormation.
+Grants permission to get a stack set's resources in AWS CloudFormation.
+Grants permission to get a stack's stack policy in AWS CloudFormation.
+Grants permission to get a stack set's stack policy in AWS CloudFormation.
+Grants permission to get a stack's tags in AWS CloudFormation.
+Grants permission to get a stack set's tags in AWS CloudFormation.
+Grants permission to get a stack's template in AWS CloudFormation.
+Grants permission to get a stack set's template in AWS CloudFormation.
+Grants permission to get a stack's triggers in AWS CloudFormation.
+Grants permission to get a stack set's triggers in AWS CloudFormation.
+Grants permission to get a stack's update stack in AWS CloudFormation.
+Grants permission to get a stack set's update stack in AWS CloudFormation.
+Grants permission to list the stacks in AWS CloudFormation.
+Grants permission to list the stack sets in AWS CloudFormation.
+Grants permission to list the templates in AWS CloudFormation.

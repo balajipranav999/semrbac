@@ -1,0 +1,20 @@
+Grants permission to view the IAM dashboard in the AWS Management Console.
+Grants permission to view the IAM users in the AWS Management Console.
+Grants permission to view the IAM groups in the AWS Management Console.
+Grants permission to view the IAM roles in the AWS Management Console.
+Grants permission to view the IAM policies in the AWS Management Console.
+Grants permission to view the IAM policy versions in the AWS Management Console.
+Grants permission to view the IAM policy attachments in the AWS Management Console.
+Grants permission to view the IAM users' access keys in the AWS Management Console.
+Grants permission to view the IAM users' security credentials in the AWS Management Console.
+Grants permission to view the IAM groups' membership in the AWS Management Console.
+Grants permission to view the IAM roles' trust relationships in the AWS Management Console.
+Grants permission to view the IAM policies' document in the AWS Management Console.
+Grants permission to view the IAM policy's JSON in the AWS Management Console.
+Grants permission to view the IAM policy's attachments in the AWS Management Console.
+Grants permission to view the IAM users' login profiles in the AWS Management Console.
+Grants permission to view the IAM users' MFA devices in the AWS Management Console.
+Grants permission to view the IAM groups' policies in the AWS Management Console.
+Grants permission to view the IAM roles' policies in the AWS Management Console.
+Grants permission to view the IAM policies' versions in the AWS Management Console.
+Grants permission to view the IAM policies

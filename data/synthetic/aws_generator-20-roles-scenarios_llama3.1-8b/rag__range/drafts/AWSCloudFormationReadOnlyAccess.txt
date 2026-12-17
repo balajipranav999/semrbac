@@ -1,0 +1,35 @@
+View AWS CloudFormation limits for your account.
+Upload templates to Amazon S3 buckets for use with AWS CloudFormation.
+Update the list of AWS CloudFormation stacks used by DevOps Guru.
+Get information about running and deleted stacks in your account.
+Get information about CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots.
+Get information about a specific CloudFormation type.
+Get information about the stack instance associated with a specified stack set.
+List AWS CloudFormation stacks used by DevOps Guru.
+Generate a CloudFormation template for integrating VPC flow logs with Amazon Athena.
+View the health of operations for each AWS CloudFormation stack in DevOps Guru.
+List available CloudFormation types.
+List the related resources for a list of resources from a resource scan.
+Get the specified AWS CloudFormation template.
+Get information about the registration process for a CloudFormation type.
+Get resources in your account.
+Get resource requests in your account.
+List versions of a particular CloudFormation type.
+Return descriptions of all resources of the specified stack.
+Publish the specified extension to the CloudFormation registry as a public extension.
+Describe a generated template.
+Create an AWS CloudFormation template.
+List resource requests in your account.
+Return the description of the specified stack set operation.
+Return summary information about stack instances associated with the specified stack set.
+Return the description for the specified change set.
+Return information about a CloudFormation extension publisher.
+Create a list of changes for a stack.
+Describe details of a resource scan.
+Return configuration data for the specified CloudFormation extensions.
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie.
+List resources in your account.
+Tag cloudformation resources.
+Set the configuration data for a registered CloudFormation extension.
+Rollback the stack to the last stable state.
+Delete the specified server with its corresponding CloudFormation stack and possibly the S3 bucket.

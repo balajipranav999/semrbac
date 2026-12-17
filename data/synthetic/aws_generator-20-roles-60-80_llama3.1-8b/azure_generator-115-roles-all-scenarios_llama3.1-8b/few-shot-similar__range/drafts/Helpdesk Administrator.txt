@@ -1,0 +1,14 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+View user account information for non-administrators
+View user account information for Helpdesk Administrators
+Read basic properties on all resources in the Microsoft 365 admin center
+Manage access reviews of application role assignments in Microsoft Entra ID
+Create and manage Azure support tickets
+Read and configure Azure Service Health
+View and reset passwords for users in their own group
+View and reset passwords for users in other groups
+View and reset passwords for users in the organization
+View and reset passwords for users in the organization, excluding administrators
+View and reset passwords for users in the organization, excluding Helpdesk Administrators
+View and reset passwords for users in the organization, excluding administrators and Helpdesk Administrators

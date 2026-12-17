@@ -1,0 +1,10 @@
+Access and manage Desktop Analytics tool
+View and configure Desktop management tool settings
+Create and manage Desktop management tool users
+Assign and manage Desktop management tool roles
+View and manage Desktop management tool logs
+Configure and manage Desktop management tool integrations
+Create and manage Desktop management tool reports
+View and manage Desktop management tool dashboards
+Configure and manage Desktop management tool alerts
+Export and manage Desktop management tool data

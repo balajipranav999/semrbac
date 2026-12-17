@@ -1,0 +1,10 @@
+Create and manage authentication methods policy.
+Configure tenant-wide MFA settings.
+Edit password protection policy.
+View and edit verifiable credentials.
+Create new authentication methods policy.
+Delete existing authentication methods policy.
+Update tenant-wide MFA settings.
+View password protection policy.
+Issue or revoke verifiable credentials.
+Configure password expiration policy.

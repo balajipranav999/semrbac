@@ -1,0 +1,29 @@
+Read directory object
+Read directory attribute
+Read directory user
+Read directory group
+Read directory contact
+Read directory organizational unit
+Read directory group membership
+Read directory group policy
+Read directory fine-grained password policy
+Read directory Kerberos settings
+Read directory DNS settings
+Read directory site
+Read directory subnet
+Read directory server
+Read directory site link
+Read directory subnet link
+Read directory server link
+Read directory server group
+Read directory server group membership
+Read directory server group policy
+Read directory server fine-grained password policy
+Read directory server Kerberos settings
+Read directory server DNS settings
+Read directory server site
+Read directory server subnet
+Read directory server server
+Read directory server site link
+Read directory server subnet link
+Read directory server server link

@@ -1,0 +1,29 @@
+View IAM users and their details.
+View IAM groups and their details.
+View IAM roles and their details.
+View IAM policies and their details.
+View IAM policy versions and their details.
+View IAM policy attachments and their details.
+View IAM user access keys and their details.
+View IAM user login profiles and their details.
+View IAM user MFA devices and their details.
+View IAM user MFA activation status.
+View IAM user password policies.
+View IAM user tags and their details.
+View IAM group tags and their details.
+View IAM role tags and their details.
+View IAM policy tags and their details.
+View IAM policy attachments for a resource.
+View IAM policy permissions boundary.
+View IAM policy resource-based permissions.
+View IAM policy condition keys.
+View IAM policy condition values.
+View IAM policy condition operators.
+View IAM policy condition keys for a resource.
+View IAM policy condition values for a resource.
+View IAM policy condition operators for a resource.
+View IAM policy resource-based permissions for a resource.
+View IAM policy permissions boundary for a resource.
+View IAM policy versions for a resource.
+View IAM policy details for a resource.
+View IAM policy

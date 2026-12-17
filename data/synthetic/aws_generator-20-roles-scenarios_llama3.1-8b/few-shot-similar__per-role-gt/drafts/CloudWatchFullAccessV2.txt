@@ -1,0 +1,13 @@
+Grants permission to create a CloudWatch dashboard
+Grants permission to create a metric
+Grants permission to create a namespace
+Grants permission to create a metric alarm
+Grants permission to create a contribution graph
+Grants permission to create a metric stream
+Grants permission to create a composite alarm
+Grants permission to create a dashboard
+Grants permission to create a metric filter
+Grants permission to create a namespace policy
+Grants permission to create a metric stream policy
+Grants permission to create a metric alarm action
+Grants permission to

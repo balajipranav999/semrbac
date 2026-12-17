@@ -1,0 +1,80 @@
+Read security information in Microsoft Entra ID
+Read security reports in Microsoft Entra ID
+Read security information in Office 365
+Read security reports in Office 365
+Manage Microsoft Entra ID configuration
+Manage Office 365 configuration
+Read Microsoft Entra ID configuration settings
+Read Office 365 configuration settings
+Update Microsoft Entra ID configuration settings
+Update Office 365 configuration settings
+Delete Microsoft Entra ID configuration settings
+Delete Office 365 configuration settings
+Create new Microsoft Entra ID configuration settings
+Create new Office 365 configuration settings
+Read Microsoft Entra ID security policies
+Read Office 365 security policies
+Update Microsoft Entra ID security policies
+Update Office 365 security policies
+Delete Microsoft Entra ID security policies
+Delete Office 365 security policies
+Create new Microsoft Entra ID security policies
+Create new Office 365 security policies
+Read Microsoft Entra ID conditional access policies
+Read Office 365 conditional access policies
+Update Microsoft Entra ID conditional access policies
+Update Office 365 conditional access policies
+Delete Microsoft Entra ID conditional access policies
+Delete Office 365 conditional access policies
+Create new Microsoft Entra ID conditional access policies
+Create new Office 365 conditional access policies
+Read Microsoft Entra ID identity protection policies
+Read Office 365 identity protection policies
+Update Microsoft Entra ID identity protection policies
+Update Office 365 identity protection policies
+Delete Microsoft Entra ID identity protection policies
+Delete Office 365 identity protection policies
+Create new Microsoft Entra ID identity protection policies
+Create new Office 365 identity protection policies
+Read Microsoft Entra ID access reviews
+Read Office 365 access reviews
+Update Microsoft Entra ID access reviews
+Update Office 365 access reviews
+Delete Microsoft Entra ID access reviews
+Delete Office 365 access reviews
+Create new Microsoft Entra ID access reviews
+Create new Office 365 access reviews
+Read Microsoft Entra ID access packages
+Read Office 365 access packages
+Update Microsoft Entra ID access packages
+Update Office 365 access packages
+Delete Microsoft Entra ID access packages
+Delete Office 365 access packages
+Create new Microsoft Entra ID access packages
+Create new Office 365 access packages
+Read Microsoft Entra ID access reviews history
+Read Office 365 access reviews history
+Update Microsoft Entra ID access reviews history
+Update Office 365 access reviews history
+Delete Microsoft Entra ID access reviews history
+Delete Office 365 access reviews history
+Create new Microsoft Entra ID access reviews history
+Create new Office 365 access reviews history
+Read Microsoft Entra ID access reviews assignments
+Read Office 365 access reviews assignments
+Update Microsoft Entra ID access reviews assignments
+Update Office 365 access reviews assignments
+Delete Microsoft Entra ID access reviews assignments
+Delete Office 365 access reviews assignments
+Create new Microsoft Entra ID access reviews assignments
+Create new Office 365 access reviews assignments
+Read Microsoft Entra ID access reviews settings
+Read Office 365 access reviews settings
+Update Microsoft Entra ID access reviews settings
+Update Office 365 access reviews settings
+Delete Microsoft Entra ID access reviews settings
+Delete Office 365 access reviews settings
+Create new Microsoft Entra ID access reviews settings
+Create new Office 365 access reviews settings
+Read Microsoft Entra ID access reviews notifications
+Read Office 365 access reviews notifications

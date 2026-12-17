@@ -1,0 +1,53 @@
+View information about a DynamoDB table
+View the current status of a DynamoDB stream
+View the composition of a DynamoDB stream's shards
+View the DynamoDB table associated with a stream
+View the current provisioned-capacity limits for your AWS account
+View the current provisioned-capacity limits for a DynamoDB table
+View the Reserved Capacity purchased for your account
+View the current status of Attribute Based Access Control for the account
+View the settings information about a global table
+View the settings information about a DynamoDB table
+View the status of a global table
+View the status of a DynamoDB table
+View the tags associated with a DynamoDB resource
+List all tags on a DynamoDB resource
+Remove the association of tags from a DynamoDB resource
+View the regional endpoint information
+Retrieve statistical data and other information about AWS resources
+View a resource-based policy for a DynamoDB resource
+View the key ID and ARN of all AWS KMS keys in the account
+Retrieve the Amazon EMR system tables configuration for the AWS account
+View the descriptions of Amazon EFS access points
+List information about the Exadata infrastructures owned by your AWS account
+List information about the Autonomous Databases owned by your AWS account
+List information about the ODB networks owned by your AWS account
+List information about the Exascale DB storage vaults owned by your AWS account
+List information about the VM clusters owned by your AWS account
+List information about the WirelessDevices based on the AWS account
+Get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Get a list of the bulk operations associated with the account and endpoint
+Retrieve the current status and future status of all offerings purchased by an AWS account
+Get the contents of an AWS RAM permission
+Cancel an in-progress bulk operation
+Initiate an Export of a DynamoDB table to S3
+Configure storage settings for the AWS account
+Update the account-level settings for Amazon Kinesis Data Streams
+Enable or disable continuous backups for a DynamoDB table
+Enable or disable TTL for a DynamoDB table
+Enable or disable KMS-based encryption for the AWS account
+Update the status of Attribute Based Access Control for the account
+Update the settings of a global table
+Update the settings of a DynamoDB table
+Update data replication configurations for a Kinesis data stream
+Create an Amazon Aurora DB cluster from data stored in an Amazon S3 bucket
+Edit an existing item's attributes in a DynamoDB table
+Describe an existing Export of a table
+Describe an existing bulk operation
+Describe Reserved Capacity offerings that are available for purchase
+Describe the storage configuration for the AWS account
+Describe the account-level settings for Amazon Kinesis Data Streams
+Describe the properties of an endpoint in an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Retrieve the stream records from a given shard
+Retrieve the details of a memory store, its memories, or its memory versions
+Get KMS-based encryption status for the AWS account

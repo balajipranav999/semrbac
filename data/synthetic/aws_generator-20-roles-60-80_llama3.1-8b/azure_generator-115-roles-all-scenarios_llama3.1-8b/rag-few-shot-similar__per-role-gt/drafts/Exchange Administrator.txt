@@ -1,0 +1,25 @@
+Manage all aspects of Exchange Online
+Manage all tasks in message tracking in Exchange Online
+Create and delete all recipients, and read and update all properties of recipients in Exchange Online
+Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup
+Manage all aspects of Exchange Online mail flow
+Manage all aspects of Exchange Online transport rules
+Manage all aspects of Exchange Online retention policies
+Manage all aspects of Exchange Online data loss prevention
+Manage all aspects of Exchange Online compliance
+Manage all aspects of Exchange Online security
+Manage all aspects of Exchange Online auditing
+Manage all aspects of Exchange Online reporting
+Manage all aspects of Exchange Online user accounts
+Manage all aspects of Exchange Online groups
+Manage all aspects of Exchange Online mailboxes
+Manage all aspects of Exchange Online calendar
+Manage all aspects of Exchange Online contacts
+Manage all aspects of Exchange Online tasks
+Manage all aspects of Exchange Online settings
+Manage all aspects of Exchange Online permissions
+Manage all aspects of Exchange Online authentication
+Manage all aspects of Exchange Online password policies
+Manage all aspects of Exchange Online mobile device access
+Manage all aspects of Exchange Online mobile device management
+Manage all aspects of Exchange Online mobile device security

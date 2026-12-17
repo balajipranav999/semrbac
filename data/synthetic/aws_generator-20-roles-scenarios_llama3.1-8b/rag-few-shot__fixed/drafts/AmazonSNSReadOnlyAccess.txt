@@ -1,0 +1,50 @@
+Grants permission to list all Amazon SNS topics
+Grants permission to view details of an Amazon SNS topic
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to add tags to the specified Amazon SNS topic
+Grants permission to remove tags from the specified Amazon SNS topic
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to set an Amazon Simple Notification Service (Amazon SNS) topic to use when delivering notifications for a verified identity
+Grants permission to configure WorkDocs to use Amazon SNS notifications
+Grants permission to update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline
+Grants permission to set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity (an email address or a domain)
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+Grants permission to return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+Grants permission to view the Amazon Connect instances associated with an AWS account
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Grants permission to list gateways owned by an AWS account in a region specified in the request
+Grants permission to delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic that is used to notify the FM administrator about major FM events and errors across the organization
+Grants permission to add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions
+Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+Grants permission to list all Amazon EKS access entries
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to retrieve the Amazon resource name (ARN) of the view that is the default for the AWS Region in which you call this operation
+Grants permission to retrieve descriptive information about an Amazon EKS add-on
+Grants permission to add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+Grants permission to get information about AWS tags for a specified Amazon Resource Name (ARN) in AWS Shield
+Grants permission to update the IAM role of an Amazon S3 integration
+Grants permission to retrieve descriptive information about an Amazon EKS cluster
+Grants permission to return detailed information about an Amazon Managed Blockchain network
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to view detailed information about an AWS KMS key
+Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+Grants permission to return the CORS configuration information set for an Amazon S3 bucket
+Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic
+Grants permission to update an AWS Supply Chain instance
+Grants permission to return information about a stream, including the current status of the stream, its Amazon Resource Name (ARN), the composition of its shards, and its corresponding DynamoDB table
+Grants permission to view the security keys of an existing Amazon Connect instance
+Grants permission to view storage configurations of an existing Amazon Connect instance
+Grants permission to list AWS Supply Chain administrators of an instance
+Grants permission to list the Amazon Managed Blockchain networks in which the current AWS account participates
+Grants permission to retrieve objects from Amazon S3
+Grants permission to retrieve the Amazon EMR system tables configuration for the AWS account in the Region
+Grants permission to view notifications sent by AWS related to your accounts billing information
+Grants permission to describe one or more Amazon ECS capacity providers
+Grants permission to view approved origins of an existing Amazon Connect instance

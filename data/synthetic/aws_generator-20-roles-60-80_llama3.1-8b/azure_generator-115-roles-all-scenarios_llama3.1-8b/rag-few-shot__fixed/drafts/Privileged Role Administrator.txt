@@ -1,0 +1,10 @@
+Read and manage role assignments in Microsoft Entra ID
+Read and update all properties of Privileged Identity Management resources
+Create and delete all resources in Privileged Identity Management
+Read and manage all aspects of Entra Permissions Management
+Read and update all properties of Microsoft Entra roles
+Read and manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Read and manage all aspects of Agent Registry in Microsoft Entra ID
+Read and manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Read and manage all aspects of hybrid authentication policy in Microsoft Entra ID
+Read and manage all access reviews of application role assignments in Microsoft Entra ID

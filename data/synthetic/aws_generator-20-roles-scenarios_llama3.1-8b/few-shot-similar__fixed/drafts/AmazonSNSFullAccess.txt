@@ -1,0 +1,11 @@
+Grants permission to create a new Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to describe an Amazon SNS topic
+Grants permission to list all Amazon SNS topics
+Grants permission to set the display name for an Amazon SNS topic
+Grants permission to set the subscription filter policy for an Amazon SNS topic
+Grants permission to set the subscription protocol for an Amazon SNS topic
+Grants permission to set the subscription endpoint for an Amazon SNS topic
+Grants permission to set the subscription protocol action for an Amazon SNS topic
+Grants permission to set the subscription redrive policy for an Amazon SNS topic
+Grants permission to set the subscription filter policy for

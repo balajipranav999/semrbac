@@ -1,0 +1,59 @@
+Retrieve account's AWS CloudFormation limits
+Get information about CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Upload templates to Amazon S3 buckets
+Return information about a CloudFormation type
+Create a CloudFormation web ACL template in an S3 bucket for migrating web ACL from AWS WAF Classic to AWS WAF v2
+Update list of AWS CloudFormation stacks used to specify resources analyzed by DevOps Guru
+Return AWS resource descriptions for running and deleted stacks
+Generate a CloudFormation template to integrate VPC flow logs with Amazon Athena
+Return information about registration process for a CloudFormation type
+List available CloudFormation types
+Register a new CloudFormation type
+Get resources in your account
+Get resource requests in your account
+Create CloudFormation deployment to cooperate orchestration for a CloudFormation stack update
+Set version of a CloudFormation type that applies to CloudFormation operations
+Return stack instance associated with a specified stack set, AWS account, and region
+Return information about a CloudFormation extension publisher
+Create an AWS CloudFormation ChangeSet for a given application
+Publish a specified extension to the CloudFormation registry as a public extension in this region
+View health of operations for each AWS CloudFormation stack specified in DevOps Guru
+List resource requests in your account
+Tag cloudformation resources
+View health of operations for each AWS CloudFormation stack or AWS Services or accounts specified in DevOps Guru in your organization
+Test a registered extension to ensure it meets necessary requirements for being published in the CloudFormation registry
+Return descriptions of all resources of a specified stack
+List AWS CloudFormation stacks that DevOps Guru is configured to use
+Record handler progress
+List related resources for a list of resources from a resource scan
+Deregister an existing CloudFormation type or type version
+Describe details of a resource scan
+List resources in your account
+Start recording AWS API calls and log file delivery for a trail
+List CloudFormation type registration attempts
+Return configuration data for specified CloudFormation extensions
+Update resources in your account
+Return ID and status of each active change set for a stack
+Request a data set to be published to your Amazon S3 bucket
+Create resources in your account
+Register account as a publisher of public extensions in the CloudFormation registry
+Describe a generated template
+Return description of a specified resource in a specified stack
+Get a specified AWS CloudFormation template
+Create an AWS CloudFormation template
+List versions of a particular CloudFormation type
+Return policy that shares a private CloudFormation resource type with accounts in the caller's organization
+Create an AWS GovCloud (US) account
+Set configuration data for a registered CloudFormation extension
+Activate a public third-party extension, making it available for use in stack templates
+Stop an in-progress operation on a stack set and its associated stack instances
+Stop recording AWS API calls and log file delivery for a trail
+Request a support data set to be published to your Amazon S3 bucket
+Create or update policy that shares a private CloudFormation resource type with accounts in the caller's organization
+Return description of a specified stack set
+Start a scan of resources in this account in this Region
+Cancel resource requests in your account
+Create a list of changes for a stack
+Retrieve a generated template
+Set an alias for a specified stack
+Return summary information about operations performed on a stack set

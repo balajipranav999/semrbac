@@ -1,0 +1,34 @@
+Create and manage all types of applications
+Create and manage application policies
+Create and manage application provisioning synchronization jobs and schema
+Create and manage application provisioning secrets and credentials
+Create and manage enterprise apps
+Create and manage all aspects of app registrations
+Create all types of applications, and creator is added as the first owner
+Create application policies
+Read all the agents or applications the user is sponsor of
+Read owners of applications
+Read standard properties on mobile device management and mobile app management policies
+Read standard properties on all resources in the Microsoft 365 admin center
+Read standard properties on device registration policies
+Read standard properties of authorization policy
+Update basic properties on device registration policies
+Update basic properties on mobile device management and mobile app management policies
+Update notes of applications
+Update basic properties on all resources in the Microsoft 365 admin center
+Deploy and manage programs in Insights app
+Manage all aspects of Dynamics 365
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Microsoft Edge
+Manage all aspects of Power Apps
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Windows 365
+Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app
+Manage application provisioning secrets and credentials
+Manage application provisioning synchronization jobs and schema
+Manage application policies
+Manage all aspects of app registrations
+Manage all aspects of enterprise apps
+Manage all aspects of Insights app
+Start, restart, and pause application provisioning synchronization jobs.

@@ -1,0 +1,18 @@
+Create and manage Intune device enrollment policies
+Create and manage Intune device configuration policies
+Create and manage Intune mobile app configuration policies
+Create and manage Intune endpoint protection policies
+Create and manage Intune conditional access policies
+Create and manage Intune endpoint protection reports
+Create and manage Intune device compliance policies
+Create and manage Intune device inventory
+Create and manage Intune device health reports
+Create and manage Intune user and device groups
+Create and manage Intune role-based access control (RBAC) roles
+Read and configure Intune service health
+Create and manage Intune support tickets
+Create and manage Intune audit logs
+Create and manage Intune device compliance reports
+Create and manage Intune device security baselines
+Create and manage Intune endpoint protection settings
+Create and manage Intune mobile app management policies

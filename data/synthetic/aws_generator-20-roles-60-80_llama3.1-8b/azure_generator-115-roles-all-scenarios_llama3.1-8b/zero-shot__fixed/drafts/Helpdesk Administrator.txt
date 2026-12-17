@@ -1,0 +1,10 @@
+Reset password for non-administrators.
+Reset password for Helpdesk Administrators.
+View user account information for non-administrators.
+View user account information for Helpdesk Administrators.
+Change password for non-administrators.
+Change password for Helpdesk Administrators.
+Unlock user account for non-administrators.
+Unlock user account for Helpdesk Administrators.
+View account lockout status for non-administrators.
+View account lockout status for Helpdesk Administrators.

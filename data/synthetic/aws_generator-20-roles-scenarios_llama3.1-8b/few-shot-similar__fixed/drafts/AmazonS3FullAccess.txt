@@ -1,0 +1,41 @@
+Grants permission to create a new bucket
+Grants permission to delete a bucket
+Grants permission to update a bucket's properties
+Grants permission to get a bucket's properties
+Grants permission to list all buckets
+Grants permission to create a new object
+Grants permission to delete an object
+Grants permission to update an object's properties
+Grants permission to get an object's properties
+Grants permission to get an object's ACL
+Grants permission to get an object's Legal Hold status
+Grants permission to put an object's Legal Hold status
+Grants permission to get an object's version history
+Grants permission to list all objects in a bucket
+Grants permission to list all objects in a bucket with a specific prefix
+Grants permission to list all objects in a bucket with a specific delimiter
+Grants permission to get an object's metadata
+Grants permission to get an object's tag
+Grants permission to put an object's tag
+Grants permission to get an object's storage class
+Grants permission to put an object's storage class
+Grants permission to get an object's replication status
+Grants permission to put an object's replication status
+Grants permission to get an object's lifecycle configuration
+Grants permission to put an object's lifecycle configuration
+Grants permission to get an object's bucket policy
+Grants permission to put an object's bucket policy
+Grants permission to get an object's ACL policy
+Grants permission to put an object's ACL policy
+Grants permission to get an object's bucket notification configuration
+Grants permission to put an object's bucket notification configuration
+Grants permission to get an object's bucket analytics configuration
+Grants permission to put an object's bucket analytics configuration
+Grants permission to get an object's bucket inventory configuration
+Grants permission to put an object's bucket inventory configuration
+Grants permission to get an object's bucket access logging configuration
+Grants permission to put an object's bucket access logging configuration
+Grants permission to get an object's bucket versioning configuration
+Grants permission to put an object's bucket versioning configuration
+Grants permission to get an object's bucket replication configuration
+Grants permission to put an object's bucket replication configuration

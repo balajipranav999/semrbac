@@ -1,0 +1,18 @@
+Create new attack payload
+Edit existing attack payload
+Delete attack payload
+View all attack payloads
+Assign attack payload to administrator
+Unassign attack payload from administrator
+View attack payload details
+View attack payload history
+Trigger attack payload execution
+Cancel pending attack payload execution
+View pending attack payload executions
+View executed attack payload results
+View failed attack payload executions
+View successful attack payload executions
+Export attack payload data
+Import attack payload data
+View attack payload configuration
+Update attack payload configuration

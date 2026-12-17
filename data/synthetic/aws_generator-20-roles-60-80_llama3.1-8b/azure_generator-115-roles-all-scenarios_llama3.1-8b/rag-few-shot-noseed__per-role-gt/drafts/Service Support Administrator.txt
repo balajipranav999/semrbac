@@ -1,0 +1,6 @@
+View service health information in the Microsoft 365 admin center
+Create and manage support tickets
+View details of existing support tickets
+Update notes on support tickets
+View Azure Service Health information
+View subscription information

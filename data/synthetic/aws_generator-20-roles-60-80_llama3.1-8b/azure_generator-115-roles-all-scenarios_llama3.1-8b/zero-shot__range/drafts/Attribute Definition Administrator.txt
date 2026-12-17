@@ -1,0 +1,17 @@
+Create new custom security attributes.
+Edit existing custom security attributes.
+Delete custom security attributes.
+View all custom security attributes.
+Assign custom security attributes to attribute sets.
+Unassign custom security attributes from attribute sets.
+View attribute set assignments for custom security attributes.
+Define attribute data types for custom security attributes.
+Define attribute data formats for custom security attributes.
+Define attribute validation rules for custom security attributes.
+Define attribute display names for custom security attributes.
+Define attribute descriptions for custom security attributes.
+Define attribute visibility settings for custom security attributes.
+Define attribute inheritance settings for custom security attributes.
+View attribute definition history for custom security attributes.
+Restore previous versions of custom security attributes.
+Lock custom security attributes to prevent changes.

@@ -1,0 +1,24 @@
+View RDS instances in the AWS Management Console
+View RDS instance details in the AWS Management Console
+View RDS instance parameters in the AWS Management Console
+View RDS instance events in the AWS Management Console
+View RDS instance performance metrics in the AWS Management Console
+View RDS instance database instance status in the AWS Management Console
+View RDS instance database instance identifier in the AWS Management Console
+View RDS instance database instance type in the AWS Management Console
+View RDS instance database instance storage in the AWS Management Console
+View RDS instance database instance IOPS in the AWS Management Console
+View RDS instance database instance instance class in the AWS Management Console
+View RDS instance database instance master username in the AWS Management Console
+View RDS instance database instance master password in the AWS Management Console
+View RDS instance database instance database name in the AWS Management Console
+View RDS instance database instance database user in the AWS Management Console
+View RDS instance database instance database password in the AWS Management Console
+View RDS instance database instance database port in the AWS Management Console
+View RDS instance database instance database connection in the AWS Management Console
+View RDS instance database instance database endpoint in the AWS Management Console
+View RDS instance database instance database instance in the AWS Management Console
+View RDS instance database instance database parameter group in the AWS Management Console
+View RDS instance database instance database option group in the AWS Management Console
+View RDS instance database instance database snapshot in the AWS Management Console
+View RDS instance

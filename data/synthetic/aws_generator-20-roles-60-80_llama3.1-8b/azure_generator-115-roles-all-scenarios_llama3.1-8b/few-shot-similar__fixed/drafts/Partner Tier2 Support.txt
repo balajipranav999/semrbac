@@ -1,0 +1,10 @@
+View and manage support tickets for partner organizations
+Configure Azure Service Health for partner-facing services
+Update support contact information for partner organizations
+Create and manage Azure support plans for partners
+Read and analyze Azure usage data for partner organizations
+Configure Azure monitoring and logging for partner-facing services
+Update partner organization details in the Azure portal
+Manage Azure subscriptions for partner organizations
+View and manage Azure resource access for partner organizations
+Configure Azure security and compliance settings for partner-facing services

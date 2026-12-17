@@ -1,0 +1,10 @@
+Create and manage user accounts
+Create and manage groups
+Reset passwords for all users
+View and edit user properties
+View and edit group properties
+Assign and manage user roles
+Assign and manage group roles
+View and manage user login history
+View and manage group membership
+View and reset passwords for limited admins

@@ -1,0 +1,50 @@
+Grants permission to describe the current DynamoDB tables for your AWS account
+Grants permission to describe the current DynamoDB global tables for your account
+Grants permission to describe the current DynamoDB streams for your account
+Grants permission to describe the current DynamoDB tables in a specific region for your account
+Grants permission to describe the current DynamoDB global tables in a specific region for your account
+Grants permission to describe the current DynamoDB streams in a specific region for your account
+Grants permission to describe the current DynamoDB tables for a specific AWS account
+Grants permission to describe the current DynamoDB global tables for a specific AWS account
+Grants permission to describe the current DynamoDB streams for a specific AWS account
+Grants permission to describe the current DynamoDB tables in a specific region for a specific AWS account
+Grants permission to describe the current DynamoDB global tables in a specific region for a specific AWS account
+Grants permission to describe the current DynamoDB streams in a specific region for a specific AWS account
+Grants permission to describe the current DynamoDB table attributes for your AWS account
+Grants permission to describe the current DynamoDB global table attributes for your account
+Grants permission to describe the current DynamoDB stream attributes for your account
+Grants permission to describe the current DynamoDB table attributes in a specific region for your account
+Grants permission to describe the current DynamoDB global table attributes in a specific region for your account
+Grants permission to describe the current DynamoDB stream attributes in a specific region for your account
+Grants permission to describe the current DynamoDB table key schema for your AWS account
+Grants permission to describe the current DynamoDB global table key schema for your account
+Grants permission to describe the current DynamoDB stream key schema for your account
+Grants permission to describe the current DynamoDB table key schema in a specific region for your account
+Grants permission to describe the current DynamoDB global table key schema in a specific region for your account
+Grants permission to describe the current DynamoDB stream key schema in a specific region for your account
+Grants permission to describe the current DynamoDB table indexes for your AWS account
+Grants permission to describe the current DynamoDB global table indexes for your account
+Grants permission to describe the current DynamoDB stream indexes for your account
+Grants permission to describe the current DynamoDB table indexes in a specific region for your account
+Grants permission to describe the current DynamoDB global table indexes in a specific region for your account
+Grants permission to describe the current DynamoDB stream indexes in a specific region for your account
+Grants permission to describe the current DynamoDB table items for your AWS account
+Grants permission to describe the current DynamoDB global table items for your account
+Grants permission to describe the current DynamoDB stream items for your account
+Grants permission to describe the current DynamoDB table items in a specific region for your account
+Grants permission to describe the current DynamoDB global table items in a specific region for your account
+Grants permission to describe the current DynamoDB stream items in a specific region for your account
+Grants permission to describe the current DynamoDB table statistics for your AWS account
+Grants permission to describe the current DynamoDB global table statistics for your account
+Grants permission to describe the current DynamoDB stream statistics for your account
+Grants permission to describe the current DynamoDB table statistics in a specific region for your account
+Grants permission to describe the current DynamoDB global table statistics in a specific region for your account
+Grants permission to describe the current DynamoDB stream statistics in a specific region for your account
+Grants permission to describe the current DynamoDB table tags for your AWS account
+Grants permission to describe the current DynamoDB global table tags for your account
+Grants permission to describe the current DynamoDB stream tags for your account
+Grants permission to describe the current DynamoDB table tags in a specific region for your account
+Grants permission to describe the current DynamoDB global table tags in a specific region for your account
+Grants permission to describe the current DynamoDB stream tags in a specific region for your account
+Grants permission to describe the current DynamoDB table version history for your AWS account
+Grants permission to describe the current DynamoDB global table version history for your account

@@ -1,0 +1,60 @@
+Grants permission to view the list of DB instances
+Grants permission to view the list of DB parameter groups
+Grants permission to view the list of DB security groups
+Grants permission to view the list of DB snapshots
+Grants permission to view the list of DB instances in a specific region
+Grants permission to view the details of a specific DB instance
+Grants permission to view the details of a specific DB parameter group
+Grants permission to view the details of a specific DB security group
+Grants permission to view the details of a specific DB snapshot
+Grants permission to view the list of DB instances in a specific VPC
+Grants permission to view the list of DB instances in a specific subnet
+Grants permission to view the list of DB parameter groups in a specific region
+Grants permission to view the list of DB security groups in a specific region
+Grants permission to view the list of DB snapshots in a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier
+Grants permission to view the list of DB instances with a specific DB instance identifier in a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier
+Grants permission to view the list of DB security groups with a specific DB security group identifier
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier
+Grants permission to view the list of DB instances with a specific DB instance identifier in a specific VPC
+Grants permission to view the list of DB instances with a specific DB instance identifier in a specific subnet
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier in a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier in a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier in a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific VPC
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific subnet
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific subnet
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region and a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region and a specific region and a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB parameter groups with a specific DB parameter group identifier and a specific DB parameter group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB security groups with a specific DB security group identifier and a specific DB security group identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB snapshots with a specific DB snapshot identifier and a specific DB snapshot identifier in a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region
+Grants permission to view the list of DB instances with a specific DB instance identifier and a specific DB instance identifier in a specific region and a specific VPC and a specific subnet and a specific region and a specific region and a specific region and a specific region and a specific region and a specific region

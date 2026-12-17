@@ -1,0 +1,10 @@
+Read and configure Azure Service Health
+Read and configure Service Health in the Microsoft 365 admin center
+Read standard properties of authorization policy
+Create and manage Azure support tickets
+Read and configure Teams network settings
+Read and configure Teams audio and video settings
+Read and configure Teams meeting settings
+Read and configure Teams user permissions
+Read and configure Teams communication policies
+Read and configure Teams advanced troubleshooting tools

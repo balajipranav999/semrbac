@@ -1,0 +1,37 @@
+List all buckets in the AWS account.
+List all objects in an S3 bucket.
+Retrieve information about the types and amount of sensitive data in an S3 bucket.
+Retrieve aggregated statistical data for all S3 buckets.
+Retrieve ownership controls on a bucket.
+Retrieve the PublicAccessBlock configuration for an S3 bucket.
+Retrieve statistical data and other information about S3 buckets.
+List all buckets owned by the authenticated sender of the request.
+Retrieve the Region that an S3 bucket resides in.
+Retrieve the policy status for a specific S3 bucket.
+Get the Object Lock configuration of an S3 bucket.
+View metadata about an S3 bucket sync location.
+Retrieve ABAC configuration for a general purpose bucket.
+Retrieve objects from Amazon S3.
+Return the tag set associated with an S3 bucket.
+Return the versioning state of an S3 bucket.
+Get a metrics configuration from an S3 bucket.
+Retrieve information about objects selected by Amazon Macie from an S3 bucket.
+Retrieve a table bucket.
+Add, replace or delete ownership controls on a bucket.
+Retrieve s3 buckets.
+Request a data set to be published to an S3 bucket.
+Set the permissions on an existing bucket using access control lists (ACLs).
+Get an or list all Amazon S3 Intelligent Tiering configuration in a S3 Bucket.
+Return the logging status of an S3 bucket and the permissions users have to view or modify that status.
+Get the notification configuration of an S3 bucket.
+Set the access control list (ACL) permissions for an object that already exists in a bucket.
+Describe the current role and list of Amazon S3 log buckets used by the DDoS Response team.
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie.
+Describe the storage tier status for Amazon EBS snapshots.
+Return the descriptions of all volumes owned by the AWS account.
+Export a running or stopped instance to an S3 bucket.
+Get information about one or more Amazon Lightsail buckets.
+Add or replace a bucket policy on a bucket.
+View the descriptions of Amazon EFS access points.
+Create a new bucket.
+Add an object to a bucket.

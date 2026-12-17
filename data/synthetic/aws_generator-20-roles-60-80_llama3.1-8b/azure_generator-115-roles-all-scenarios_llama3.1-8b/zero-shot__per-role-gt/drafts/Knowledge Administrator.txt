@@ -1,0 +1,13 @@
+Configure knowledge base settings.
+Manage learning paths and modules.
+Create and edit knowledge articles.
+Assign permissions to knowledge administrators.
+Configure intelligent search functionality.
+Set up knowledge analytics and reporting.
+Manage user access to knowledge content.
+Configure content approval and review workflows.
+Set up knowledge categorization and tagging.
+Manage knowledge content types and formats.
+Configure knowledge sharing and collaboration features.
+Set up knowledge content translation and localization.
+Configure knowledge content versioning and history.

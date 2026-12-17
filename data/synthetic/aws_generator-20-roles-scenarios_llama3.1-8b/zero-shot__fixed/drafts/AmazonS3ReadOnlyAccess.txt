@@ -1,0 +1,25 @@
+GetObject: Get objects from any S3 bucket.
+ListObjects: List objects in any S3 bucket.
+ListBuckets: List all S3 buckets.
+GetBucketLocation: Get the location of any S3 bucket.
+GetBucketPolicy: Get the policy of any S3 bucket.
+GetBucketTagging: Get the tags of any S3 bucket.
+GetBucketNotification: Get the notification configuration of any S3 bucket.
+GetBucketLogging: Get the logging configuration of any S3 bucket.
+GetBucketVersioning: Get the versioning configuration of any S3 bucket.
+GetBucketWebsite: Get the website configuration of any S3 bucket.
+GetBucketAnalyticsConfiguration: Get the analytics configuration of any S3 bucket.
+GetBucketInventoryConfiguration: Get the inventory configuration of any S3 bucket.
+GetBucketMetricsConfiguration: Get the metrics configuration of any S3 bucket.
+GetBucketLifecycleConfiguration: Get the lifecycle configuration of any S3 bucket.
+GetBucketPolicyStatus: Get the policy status of any S3 bucket.
+GetBucketAcl: Get the access control list of any S3 bucket.
+GetBucketCors: Get the CORS configuration of any S3 bucket.
+GetBucketRequestPayment: Get the request payment configuration of any S3 bucket.
+GetBucketReplication: Get the replication configuration of any S3 bucket.
+GetBucketS3KeyAccessLogs: Get the S3 key access logs of any S3 bucket.
+GetBucketS3BucketOwnershipControls: Get the S3 bucket ownership controls of any S3 bucket.
+GetBucketS3AccessPointPolicy: Get the S3 access point policy of any S3 bucket.
+GetBucketS3AccessPointConfiguration: Get the S3 access point configuration of any S3 bucket.
+GetBucketS3AccessPoint: Get the S3 access point of any S3 bucket.
+GetBucketS3AccessPoint: Get the S3 access point of any S3 bucket

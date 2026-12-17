@@ -1,0 +1,33 @@
+Create and manage Microsoft Teams channels
+Create and manage Microsoft Teams apps
+Create and manage Microsoft Teams meetings
+Create and manage Microsoft Teams messaging policies
+Create and manage Microsoft Teams org-wide default settings
+Create and manage Microsoft Teams policies
+Create and manage Microsoft Teams rooms
+Create and manage Microsoft Teams schedules
+Create and manage Microsoft Teams teams
+Delete Microsoft Teams channels
+Delete Microsoft Teams apps
+Delete Microsoft Teams meetings
+Delete Microsoft Teams messaging policies
+Delete Microsoft Teams org-wide default settings
+Delete Microsoft Teams policies
+Delete Microsoft Teams rooms
+Delete Microsoft Teams schedules
+Delete Microsoft Teams teams
+Edit Microsoft Teams channel settings
+Edit Microsoft Teams meeting settings
+Edit Microsoft Teams messaging policy settings
+Edit Microsoft Teams org-wide default settings
+Edit Microsoft Teams policy settings
+Edit Microsoft Teams room settings
+Edit Microsoft Teams schedule settings
+Edit Microsoft Teams team settings
+Manage Microsoft Teams app permissions
+Manage Microsoft Teams channel permissions
+Manage Microsoft Teams meeting permissions
+Manage Microsoft Teams messaging policy permissions
+Manage Microsoft Teams org-wide default settings permissions
+Manage Microsoft Teams policy permissions
+Manage Microsoft Teams room permissions

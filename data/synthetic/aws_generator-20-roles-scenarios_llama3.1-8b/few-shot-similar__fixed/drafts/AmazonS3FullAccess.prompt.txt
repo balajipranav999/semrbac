@@ -1,0 +1,26 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonS3FullAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to all buckets via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AmazonS3ReadOnlyAccess
+Description: "Provides read only access to all buckets via the AWS Management Console."
+Permissions:
+- Grants permission to retrieve objects from Amazon S3
+- Grants permission to return the access control list (ACL) of an object
+- Grants permission to get an object's current Legal Hold status
+
+Role: AmazonDynamoDBFullAccess
+Description: "Provides full access to Amazon DynamoDB via the AWS Management Console."
+Permissions:
+- Grants permission to delete a scaling policy
+- Grants permission to deregister a scalable target
+- Grants permission to describe one or more scalable targets in the specified namespace
+--- END OF EXAMPLES ---
+
+Rules:
+- Write exactly 50 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

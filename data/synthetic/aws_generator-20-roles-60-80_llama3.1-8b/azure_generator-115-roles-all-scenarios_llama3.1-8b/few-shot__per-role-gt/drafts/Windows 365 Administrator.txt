@@ -1,0 +1,25 @@
+Create and manage Cloud PCs in the Microsoft 365 admin center
+Read and configure Azure Service Health for Cloud PCs
+Create and manage Azure support tickets for Cloud PCs
+Create and manage Cloud PC images in the Microsoft 365 admin center
+Create and manage Cloud PC settings in the Microsoft 365 admin center
+Create and manage Cloud PC user assignments in the Microsoft 365 admin center
+Create and manage Cloud PC groups in the Microsoft 365 admin center
+Create and manage Cloud PC user licenses in the Microsoft 365 admin center
+Create and manage Cloud PC device settings in the Microsoft 365 admin center
+Create and manage Cloud PC device configuration in the Microsoft 365 admin center
+Read and configure Cloud PC usage reports in the Microsoft 365 admin center
+Create and manage Cloud PC usage policies in the Microsoft 365 admin center
+Create and manage Cloud PC security policies in the Microsoft 365 admin center
+Create and manage Cloud PC compliance policies in the Microsoft 365 admin center
+Create and manage Cloud PC conditional access policies in the Microsoft 365 admin center
+Create and manage Cloud PC access reviews in the Microsoft 365 admin center
+Create and manage Cloud PC access packages in the Microsoft 365 admin center
+Create and manage Cloud PC access requests in the Microsoft 365 admin center
+Read and configure Cloud PC user activity in the Microsoft 365 admin center
+Create and manage Cloud PC user sessions in the Microsoft 365 admin center
+Create and manage Cloud PC user data in the Microsoft 365 admin center
+Create and manage Cloud PC user settings in the Microsoft 365 admin center
+Create and manage Cloud PC user groups in the Microsoft 365 admin center
+Create and manage Cloud PC device inventory in the Microsoft 365 admin center
+Create and manage Cloud PC device health in the Microsoft 365 admin center

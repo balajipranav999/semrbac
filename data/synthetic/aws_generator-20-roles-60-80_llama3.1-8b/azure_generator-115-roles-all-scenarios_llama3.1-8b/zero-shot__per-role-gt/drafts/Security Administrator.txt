@@ -1,0 +1,80 @@
+Read security information from Microsoft Entra ID
+View security reports from Microsoft Entra ID
+Read security information from Office 365
+View security reports from Office 365
+Manage Microsoft Entra ID configuration
+Configure Microsoft Entra ID settings
+Update Microsoft Entra ID policies
+Delete Microsoft Entra ID policies
+Create new Microsoft Entra ID policies
+Edit Microsoft Entra ID policy details
+View Microsoft Entra ID policy history
+Read Office 365 configuration
+View Office 365 settings
+Update Office 365 policies
+Delete Office 365 policies
+Create new Office 365 policies
+Edit Office 365 policy details
+View Office 365 policy history
+Manage Microsoft Entra ID users
+View Microsoft Entra ID user details
+Update Microsoft Entra ID user information
+Delete Microsoft Entra ID users
+Create new Microsoft Entra ID users
+Assign Microsoft Entra ID roles to users
+Remove Microsoft Entra ID roles from users
+Manage Office 365 users
+View Office 365 user details
+Update Office 365 user information
+Delete Office 365 users
+Create new Office 365 users
+Assign Office 365 roles to users
+Remove Office 365 roles from users
+Read Microsoft Entra ID user permissions
+View Microsoft Entra ID user access
+Update Microsoft Entra ID user permissions
+Delete Microsoft Entra ID user permissions
+Create new Microsoft Entra ID user permissions
+Edit Microsoft Entra ID user permission details
+View Microsoft Entra ID user permission history
+Read Office 365 user permissions
+View Office 365 user access
+Update Office 365 user permissions
+Delete Office 365 user permissions
+Create new Office 365 user permissions
+Edit Office 365 user permission details
+View Office 365 user permission history
+Manage Microsoft Entra ID groups
+View Microsoft Entra ID group details
+Update Microsoft Entra ID group information
+Delete Microsoft Entra ID groups
+Create new Microsoft Entra ID groups
+Assign Microsoft Entra ID roles to groups
+Remove Microsoft Entra ID roles from groups
+Manage Office 365 groups
+View Office 365 group details
+Update Office 365 group information
+Delete Office 365 groups
+Create new Office 365 groups
+Assign Office 365 roles to groups
+Remove Office 365 roles from groups
+Read Microsoft Entra ID group permissions
+View Microsoft Entra ID group access
+Update Microsoft Entra ID group permissions
+Delete Microsoft Entra ID group permissions
+Create new Microsoft Entra ID group permissions
+Edit Microsoft Entra ID group permission details
+View Microsoft Entra ID group permission history
+Read Office 365 group permissions
+View Office 365 group access
+Update Office 365 group permissions
+Delete Office 365 group permissions
+Create new Office 365 group permissions
+Edit Office 365 group permission details
+View Office 365 group permission history
+Manage Microsoft Entra ID service principals
+View Microsoft Entra ID service principal details
+Update Microsoft Entra ID service principal information
+Delete Microsoft Entra ID service principals
+Create new Microsoft Entra ID service principals
+Assign Microsoft Entra ID roles to service principals

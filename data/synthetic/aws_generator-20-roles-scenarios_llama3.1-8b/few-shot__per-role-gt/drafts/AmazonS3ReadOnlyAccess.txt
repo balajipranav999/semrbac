@@ -1,0 +1,20 @@
+Grants permission to list all buckets in the AWS account
+Grants permission to get an object's ACL
+Grants permission to get an object's metadata
+Grants permission to get bucket ACL
+Grants permission to get bucket metadata
+Grants permission to get bucket policy
+Grants permission to get bucket versioning configuration
+Grants permission to get bucket website configuration
+Grants permission to get bucket logging configuration
+Grants permission to get bucket notification configuration
+Grants permission to get bucket analytics configuration
+Grants permission to get bucket request payment configuration
+Grants permission to get bucket tagging configuration
+Grants permission to get bucket inventory configuration
+Grants permission to get bucket replication configuration
+Grants permission to get bucket S3 Object Lambda Access configuration
+Grants permission to get bucket S3 Object Lock configuration
+Grants permission to get bucket S3 Transfer Acceleration configuration
+Grants permission to get bucket S3 Bucket Policy configuration
+Grants permission to

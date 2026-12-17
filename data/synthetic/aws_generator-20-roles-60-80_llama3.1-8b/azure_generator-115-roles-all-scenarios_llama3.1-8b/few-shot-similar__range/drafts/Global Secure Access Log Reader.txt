@@ -1,0 +1,10 @@
+Read network traffic logs in Microsoft Entra Internet Access
+Read network traffic logs in Microsoft Entra Private Access
+View detailed network traffic logs for analysis
+Filter network traffic logs by date and time
+Filter network traffic logs by user or device
+Search network traffic logs for specific keywords
+Export network traffic logs to CSV or JSON
+View network traffic logs for specific applications or services
+View network traffic logs for specific IP addresses or subnets
+View network traffic logs for specific protocols or ports

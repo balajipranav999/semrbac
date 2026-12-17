@@ -1,0 +1,42 @@
+Create a DynamoDB table
+Delete a DynamoDB table
+Update a DynamoDB table's provisioned throughput settings
+Update a DynamoDB table's global secondary indexes
+Update a DynamoDB table's DynamoDB Streams settings
+Modify a DynamoDB table's settings
+Return information about a DynamoDB table
+Return settings information about a global table
+Update a global table's settings
+Return information about a global table
+List all DynamoDB tables
+Describe a DynamoDB table
+Return information about a DynamoDB table's stream
+Start a DynamoDB table's stream
+Stop a DynamoDB table's stream
+List all DynamoDB streams
+Describe a DynamoDB stream
+Return information about a DynamoDB table's shards
+List all DynamoDB tables' shards
+Describe a DynamoDB table's shards
+Return information about a DynamoDB table's ARN
+List all DynamoDB tables' ARNs
+Describe a DynamoDB table's ARN
+Return information about a DynamoDB table's tags
+List all DynamoDB tables' tags
+Describe a DynamoDB table's tags
+Associate tags with a DynamoDB table
+Remove tags from a DynamoDB table
+List all DynamoDB tables' backups
+Describe a DynamoDB table's backup
+Restore a DynamoDB table from a backup
+Enable continuous backups for a DynamoDB table
+Disable continuous backups for a DynamoDB table
+List all DynamoDB tables' backups associated with the account and endpoint
+Describe a DynamoDB table's auto scaling settings
+List all DynamoDB tables' auto scaling settings
+Describe a DynamoDB table's auto scaling settings across all replicas of the global table
+List all DynamoDB tables' auto scaling settings across all replicas of the global table
+Update a DynamoDB table's auto scaling settings
+List all DynamoDB tables' ContributorInsightsSummary
+List all DynamoDB tables' ContributorInsightsSummary for all tables and global secondary indexes associated with the current account and endpoint
+List all DynamoDB tables' ContributorInsightsSummary for all tables and global secondary indexes associated with the current account and

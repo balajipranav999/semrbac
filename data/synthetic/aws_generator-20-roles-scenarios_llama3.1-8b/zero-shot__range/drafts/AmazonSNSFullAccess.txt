@@ -1,0 +1,47 @@
+Create a new Amazon SNS topic.
+Delete an existing Amazon SNS topic.
+Create a new Amazon SNS subscription.
+Delete an existing Amazon SNS subscription.
+Create a new Amazon SNS policy.
+Delete an existing Amazon SNS policy.
+Create a new Amazon SNS platform application.
+Delete an existing Amazon SNS platform application.
+Create a new Amazon SNS mobile push platform application.
+Delete an existing Amazon SNS mobile push platform application.
+Create a new Amazon SNS SMS platform application.
+Delete an existing Amazon SNS SMS platform application.
+Create a new Amazon SNS email platform application.
+Delete an existing Amazon SNS email platform application.
+Create a new Amazon SNS platform application platform.
+Delete an existing Amazon SNS platform application platform.
+Create a new Amazon SNS endpoint.
+Delete an existing Amazon SNS endpoint.
+Create a new Amazon SNS endpoint filter.
+Delete an existing Amazon SNS endpoint filter.
+Create a new Amazon SNS endpoint action.
+Delete an existing Amazon SNS endpoint action.
+Create a new Amazon SNS endpoint configuration.
+Delete an existing Amazon SNS endpoint configuration.
+Create a new Amazon SNS endpoint health check.
+Delete an existing Amazon SNS endpoint health check.
+Create a new Amazon SNS endpoint metric.
+Delete an existing Amazon SNS endpoint metric.
+Create a new Amazon SNS endpoint policy.
+Delete an existing Amazon SNS endpoint policy.
+Create a new Amazon SNS endpoint subscription.
+Delete an existing Amazon SNS endpoint subscription.
+Create a new Amazon SNS endpoint topic.
+Delete an existing Amazon SNS endpoint topic.
+Create a new Amazon SNS event.
+Delete an existing Amazon SNS event.
+Create a new Amazon SNS event source.
+Delete an existing Amazon SNS event source.
+Create a new Amazon SNS event subscription.
+Delete an existing Amazon SNS event subscription.
+Create a new Amazon SNS event target.
+Delete an existing Amazon SNS event target.
+Create a new Amazon SNS filter.
+Delete an existing Amazon SNS filter.
+Create a new Amazon SNS filter policy.
+Delete an existing Amazon SNS filter policy.
+Create a new Amazon SNS platform

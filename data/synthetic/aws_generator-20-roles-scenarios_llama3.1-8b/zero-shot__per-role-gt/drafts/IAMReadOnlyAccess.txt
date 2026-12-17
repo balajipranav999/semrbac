@@ -1,0 +1,12 @@
+View IAM users
+View IAM groups
+View IAM roles
+View IAM policies
+View IAM users in a group
+View IAM groups in a role
+View IAM roles in a group
+View IAM policies in a role
+View IAM policies in a group
+View IAM users in a role
+View IAM roles in a role
+View IAM groups in a group

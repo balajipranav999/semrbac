@@ -1,0 +1,6 @@
+Manage Fabric product settings.
+Configure Power BI product settings.
+Assign and manage user roles within Fabric and Power BI.
+Monitor and view Fabric and Power BI product performance metrics.
+Perform backups and restores of Fabric and Power BI data.
+Manage user access to Fabric and Power BI features and data.

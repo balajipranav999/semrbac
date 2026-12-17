@@ -1,0 +1,4 @@
+Access Desktop management tools.
+Manage Desktop management services.
+View Desktop management tool logs.
+Configure Desktop management tool settings.

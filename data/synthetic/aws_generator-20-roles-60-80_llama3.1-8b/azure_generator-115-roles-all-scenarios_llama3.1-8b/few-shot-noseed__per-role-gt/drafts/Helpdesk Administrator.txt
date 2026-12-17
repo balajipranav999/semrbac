@@ -1,0 +1,9 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+View user account information for non-administrators
+View user account information for Helpdesk Administrators
+Change user account information for non-administrators
+Change user account information for Helpdesk Administrators
+View user group membership for non-administrators
+View user group membership for Helpdesk Administrators
+Remove user group membership for non-administrators

@@ -1,0 +1,9 @@
+Create and manage compliance content in the Security and Compliance centers.
+Update basic properties of all compliance content in the Security and Compliance centers.
+Read all properties of compliance content in the Security and Compliance centers.
+Create and delete all compliance resources in the Security and Compliance Center.
+Create tenant governance policy templates for compliance.
+Create and manage policies that govern external access to compliance content.
+Manage all aspects of Azure Information Protection for compliance.
+Update all compliance resources in Microsoft 365 Security and Compliance Center.
+Create and manage application provisioning synchronization jobs for compliance.

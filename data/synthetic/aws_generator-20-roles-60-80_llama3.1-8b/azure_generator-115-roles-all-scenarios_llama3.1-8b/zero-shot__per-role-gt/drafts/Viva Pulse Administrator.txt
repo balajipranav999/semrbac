@@ -1,0 +1,6 @@
+Manage Viva Pulse app settings.
+View and edit Viva Pulse app configuration.
+Create, edit, and delete Viva Pulse app integrations.
+Configure Viva Pulse app user settings.
+Manage Viva Pulse app data retention policies.
+View and edit Viva Pulse app analytics settings.

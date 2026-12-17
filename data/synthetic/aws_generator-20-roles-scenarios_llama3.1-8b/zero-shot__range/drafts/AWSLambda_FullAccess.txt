@@ -1,0 +1,60 @@
+Create a new Lambda function
+Delete a Lambda function
+Update a Lambda function's code
+Update a Lambda function's environment variables
+Update a Lambda function's handler
+Update a Lambda function's memory size
+Update a Lambda function's timeout
+Update a Lambda function's role
+Update a Lambda function's VPC configuration
+Update a Lambda function's subnet
+Update a Lambda function's security group
+Create a new Lambda function version
+Delete a Lambda function version
+Update a Lambda function version's alias
+Create a new Lambda function alias
+Delete a Lambda function alias
+Update a Lambda function's event source mapping
+Create a new Lambda function event source mapping
+Delete a Lambda function event source mapping
+Update a Lambda function's execution role
+Create a new Lambda function execution role
+Delete a Lambda function execution role
+Update a Lambda function's VPC endpoint
+Create a new Lambda function VPC endpoint
+Delete a Lambda function VPC endpoint
+Update a Lambda function's subnet group
+Create a new Lambda function subnet group
+Delete a Lambda function subnet group
+Update a Lambda function's security group rule
+Create a new Lambda function security group rule
+Delete a Lambda function security group rule
+Update a Lambda function's network configuration
+Create a new Lambda function network configuration
+Delete a Lambda function network configuration
+Update a Lambda function's resource-based IAM policy
+Create a new Lambda function resource-based IAM policy
+Delete a Lambda function resource-based IAM policy
+Update a Lambda function's service role
+Create a new Lambda function service role
+Delete a Lambda function service role
+Update a Lambda function's execution role policy
+Create a new Lambda function execution role policy
+Delete a Lambda function execution role policy
+Update a Lambda function's VPC ID
+Create a new Lambda function VPC ID
+Delete a Lambda function VPC ID
+Update a Lambda function's subnet ID
+Create a new Lambda function subnet ID
+Delete a Lambda function subnet ID
+Update a Lambda function's security group ID
+Create a new Lambda function security group ID
+Delete a Lambda function security group ID
+Update a Lambda function's network ACL ID
+Create a new Lambda function network ACL ID
+Delete a Lambda function network ACL ID
+Update a Lambda function's route table ID
+Create a new Lambda function route table ID
+Delete a Lambda function route table ID
+Update a Lambda function's VPC endpoint ID
+Create a new Lambda function VPC endpoint ID

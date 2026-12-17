@@ -1,0 +1,17 @@
+Manage Azure DevOps organization settings
+Create and manage Azure DevOps policies
+Configure Azure DevOps security settings
+Manage Azure DevOps users and groups
+Assign and manage Azure DevOps roles
+View and manage Azure DevOps project collections
+Configure Azure DevOps service connections
+Manage Azure DevOps pipelines and builds
+Configure Azure DevOps repositories and version control
+Manage Azure DevOps work items and boards
+Configure Azure DevOps reporting and analytics
+View and manage Azure DevOps audit logs
+Configure Azure DevOps service hooks and webhooks
+Manage Azure DevOps external services and integrations
+Configure Azure DevOps project templates and settings
+Assign and manage Azure DevOps permissions and access
+View and manage Azure DevOps organization-wide settings

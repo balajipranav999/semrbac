@@ -26,6 +26,16 @@ secrets.toml
 # --- Local run outputs (released runs go in data/synthetic/) ---
 outputs/
 Experiment_Results/
+# --- Private data: the Azure user file is shared on request only (see data/azure/Azure_User_Assignment.README.md) ---
+data/azure/Azure_User_Assignment.csv
+data/synthetic/azure_baselines_llama3.1-8b/llm_with_upa/prompts/
+legacy/**/Azure_User_Assignment.csv
+legacy/Semantic_RBAC_Project/notebooks/**/upa.csv
+legacy/Semantic_RBAC_Project/notebooks/**/test.csv
+
+# --- AWS knowledge base: built from data/aws/knowledge_base/aws_service_actions.csv on first use ---
+data/aws/knowledge_base/aws_actions_chunks.json
+data/aws/knowledge_base/aws_actions_embeddings.npy
 
 # --- Editors / OS ---
 .vs/

@@ -1,0 +1,58 @@
+View information about Amazon SNS topics
+Enable sending SNS notifications about a specified event to a specified SNS topic
+Disable sending SNS notifications about a specified event to a specified SNS topic
+Delete an endpoint for a device and mobile app from Amazon SNS
+View details of an AWS Supply Chain instance
+Add tags to an Amazon SNS topic
+Remove tags from an Amazon SNS topic
+List all tags added to an Amazon SNS topic
+View the AWS Supply Chain instances associated with an AWS account
+View the key ID and ARN of all AWS KMS keys in the account
+Designate the IAM role and Amazon SNS topic for AWS Firewall Manager notifications
+List information about ODB networks owned by your AWS account
+Set an Amazon SNS topic to use when delivering notifications for a verified identity
+Configure WorkDocs to use Amazon SNS notifications
+Update Amazon SNS notifications for a pipeline
+Set whether Amazon SES includes original email headers in SNS notifications
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie
+View the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+View the Amazon Connect instances associated with an AWS account
+List the ARNs of all views available in the AWS Region
+Get details about a prompt's presigned S3 URL in an Amazon Connect instance
+List gateways owned by an AWS account in a specified region
+Delete an AWS Firewall Manager association with the IAM role and SNS topic
+Add a statement to a topic's access control policy, granting access for specified AWS accounts
+Update a prompt's name, description, and S3 URI in an Amazon Connect instance
+List all Amazon EKS access entries
+Describe the resources associated with an Amazon ECS gateway
+Retrieve descriptive information about an Amazon EKS nodegroup
+View the current configuration related to the Amazon Detective integration with AWS Organizations
+Retrieve the ARN of the default view for the AWS Region
+Retrieve descriptive information about an Amazon EKS add-on
+Add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+Get information about AWS tags for a specified ARN in AWS Shield
+Update the IAM role of an Amazon S3 integration
+Retrieve descriptive information about an Amazon EKS cluster
+Return detailed information about an Amazon Managed Blockchain network
+Retrieve statistical data and other information about S3 buckets monitored by Amazon Macie
+View detailed information about an AWS KMS key
+Describe the current role and list of Amazon S3 log buckets used by the DDoS Response team
+Return the CORS configuration information set for an Amazon S3 bucket
+Query the protocol and endpoint provided when subscribing to SNS topics for exception notifications
+View the Lambda functions of an existing Amazon Connect instance
+Create a delivery channel object to deliver configuration information to an Amazon S3 bucket and SNS topic
+Update an AWS Supply Chain instance
+Return information about a stream, including its current status and composition of its shards
+View the security keys of an existing Amazon Connect instance
+View storage configurations of an existing Amazon Connect instance
+List AWS Supply Chain administrators of an instance
+List the Amazon Managed Blockchain networks in which the current AWS account participates
+Retrieve objects from Amazon S3
+Retrieve the Amazon EMR system tables configuration for the AWS account in the Region
+View notifications sent by AWS related to your accounts billing information
+Describe one or more Amazon ECS capacity providers
+View approved origins of an existing Amazon Connect instance
+Return all properties of a subscription
+List information about the Exadata infrastructures owned by your Amazon Web Services account
+Create a private namespace based on DNS, visible only inside a specified Amazon VPC
+Get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account

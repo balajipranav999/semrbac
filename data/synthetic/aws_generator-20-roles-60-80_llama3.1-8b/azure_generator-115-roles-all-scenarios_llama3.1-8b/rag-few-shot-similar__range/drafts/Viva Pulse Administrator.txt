@@ -1,0 +1,9 @@
+Manage all settings for Microsoft Viva Pulse
+Read all settings for Microsoft Viva Pulse
+Create and manage all settings for Microsoft Viva Pulse
+Update all settings for Microsoft Viva Pulse
+Delete all settings for Microsoft Viva Pulse
+View all audit logs for Microsoft Viva Pulse
+Export all settings for Microsoft Viva Pulse
+Import all settings for Microsoft Viva Pulse
+Reset all settings for Microsoft Viva Pulse to their default values

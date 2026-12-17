@@ -1,0 +1,74 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonSQSReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to Amazon SQS via the AWS Management Console."
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to view information about a specific Amazon Q connector
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to retrieve descriptive information about an Amazon EKS cluster
+- Grants permission to list information about the Exascale DB storage vaults owned by your Amazon Web Services account
+- Grants permission to get troubleshooting results with Amazon Q
+- Grants permission to create saved SQL queries through the Amazon Redshift console
+- Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+- Grants permission to describe saved queries through the Amazon Redshift console
+- Grants permission to view information about a specific configured Amazon Q plugin
+- Grants permission to describe a data table in an Amazon Connect instance
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+- Grants permission to list the stored queries for an AWS account in an AWS Region
+- Grants permission to retrieve statistical data and other information about the resources Amazon Inspector monitors
+- Grants permission to search data tables in an Amazon Connect instance
+- Grants permission to view storage configurations of an existing Amazon Connect instance
+- Grants permission to read metrics to populate Amazon Q dashboard
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to create an Amazon Connect Analytics Connector in the AWS account (tag-based access controls are only supported on voice-chime.<region>.amazonaws.com endpoints)
+- Grants permission to see queries in the Amazon Redshift console
+- Grants permission to list data tables in an Amazon Connect instance
+- Grants permission to describe a capability for an Amazon EKS cluster
+- Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to retrieve descriptive information about an Amazon EKS add-on
+- Grants permission to create an Amazon Connect Call Transfer Connector in the AWS account (tag-based access controls are only supported on voice-chime.<region>.amazonaws.com endpoints)
+- Grants permission to associate an AWS resource with an Amazon Q connector
+- Grants permission to view an Amazon Q artifact
+- Grants permission to create a channel for an app instance in the AWS account (tag-based access controls are only supported on messaging-chime.<region>.amazonaws.com endpoints)
+- Grants permission to list all Amazon EKS access entries
+- Grants permission to list saved queries through the Amazon Redshift console
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to retrieve information about the Amazon Inspector configuration settings for an AWS account
+- Grants permission to create a channel flow for an app instance in the AWS account (tag-based access controls are only supported on messaging-chime.<region>.amazonaws.com endpoints)
+- Grants permission to view the Lambda functions of an existing Amazon Connect instance
+- Grants permission to create a Voice Connector in the AWS account (tag-based access controls are only supported on voice-chime.<region>.amazonaws.com endpoints)
+- Grants permission to start a troubleshooting analysis with Amazon Q
+- Grants permission to view the instance storage configuration for an existing Amazon Connect instance
+- Grants permission to list databases through the Amazon Redshift console
+- Grants permission to delete saved SQL queries through the Amazon Redshift console
+- Grants permission to update the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to get global settings related to Amazon Chime for the AWS account
+- Grants permission to describe one or more Amazon ECS capacity providers
+- Grants permission to get details of Amazon Chime SIP media application under the administrator's AWS account
+- Grants permission to list the Amazon Chime Voice Connectors under the administrator's AWS account
+- Grants permission to retrieve information about the Amazon Inspector configuration settings for an AWS organization
+- Grants permission to describe a query through the Amazon Redshift console
+- Grants permission to list Amazon Chime account usage reporting data
+- Grants permission to describe an attribute of a data table in an Amazon Connect instance
+- Grants permission to describe an Amazon EKS access entry
+- Grants permission to view the attributes of an existing Amazon Connect instance
+- Grants permission to retrieve the types of statistics Amazon Inspector can generate for resources Inspector monitors
+- Grants permission to view query results through the Amazon Redshift console
+- Grants permission to view details about an Amazon MWAA environment
+- Grants permission to list the Amazon Chime Voice Connector Groups under the administrator's AWS account
+- Grants permission to obtain a set of temporary security credentials for experts which they can use to access buyers' AWS resources
+- Grants permission to retrieve historical metric data for queues in an Amazon Connect instance
+- Grants permission to list attributes of a data table in an Amazon Connect instance
+- Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+- Grants permission to retrieve statistical data and other information about Amazon Inspector findings
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 50 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

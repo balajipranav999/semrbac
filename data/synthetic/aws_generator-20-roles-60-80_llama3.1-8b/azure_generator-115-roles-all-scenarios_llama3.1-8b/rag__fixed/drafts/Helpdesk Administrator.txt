@@ -1,0 +1,10 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+Change passwords for non-administrators
+Change passwords for Helpdesk Administrators
+Delete password authentication methods for non-administrators
+Delete password authentication methods for Helpdesk Administrators
+Update password authentication methods for non-administrators
+Update password authentication methods for Helpdesk Administrators
+Read password authentication methods for non-administrators
+Read password authentication methods for Helpdesk Administrators

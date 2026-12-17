@@ -1,0 +1,57 @@
+Grants permission to create a new stack in AWS CloudFormation
+Grants permission to create a new stack set in AWS CloudFormation
+Grants permission to create a new parameter in AWS CloudFormation
+Grants permission to create a new output in AWS CloudFormation
+Grants permission to create a new resource in AWS CloudFormation
+Grants permission to create a new stack instance in AWS CloudFormation
+Grants permission to create a new template in AWS CloudFormation
+Grants permission to delete a stack in AWS CloudFormation
+Grants permission to delete a stack instance in AWS CloudFormation
+Grants permission to delete a template in AWS CloudFormation
+Grants permission to describe a stack in AWS CloudFormation
+Grants permission to describe a stack instance in AWS CloudFormation
+Grants permission to describe a template in AWS CloudFormation
+Grants permission to describe a stack set in AWS CloudFormation
+Grants permission to describe a stack set instance in AWS CloudFormation
+Grants permission to get a stack's configuration in AWS CloudFormation
+Grants permission to get a stack instance's configuration in AWS CloudFormation
+Grants permission to get a template's configuration in AWS CloudFormation
+Grants permission to get a stack set's configuration in AWS CloudFormation
+Grants permission to get a stack set instance's configuration in AWS CloudFormation
+Grants permission to list all stacks in AWS CloudFormation
+Grants permission to list all stack instances in AWS CloudFormation
+Grants permission to list all templates in AWS CloudFormation
+Grants permission to list all stack sets in AWS CloudFormation
+Grants permission to list all stack set instances in AWS CloudFormation
+Grants permission to publish a new template in AWS CloudFormation
+Grants permission to publish a new template version in AWS CloudFormation
+Grants permission to read a stack's configuration in AWS CloudFormation
+Grants permission to read a stack instance's configuration in AWS CloudFormation
+Grants permission to read a template's configuration in AWS CloudFormation
+Grants permission to read a stack set's configuration in AWS CloudFormation
+Grants permission to read a stack set instance's configuration in AWS CloudFormation
+Grants permission to register a new template in AWS CloudFormation
+Grants permission to register a new template version in AWS CloudFormation
+Grants permission to update a stack in AWS CloudFormation
+Grants permission to update a stack instance in AWS CloudFormation
+Grants permission to update a template in AWS CloudFormation
+Grants permission to update a stack set in AWS CloudFormation
+Grants permission to update a stack set instance in AWS CloudFormation
+Grants permission to validate a stack in AWS CloudFormation
+Grants permission to validate a stack instance in AWS CloudFormation
+Grants permission to validate a template in AWS CloudFormation
+Grants permission to validate a stack set in AWS CloudFormation
+Grants permission to validate a stack set instance in AWS CloudFormation
+Grants permission to view a stack's configuration in AWS CloudFormation
+Grants permission to view a stack instance's configuration in AWS CloudFormation
+Grants permission to view a template's configuration in AWS CloudFormation
+Grants permission to view a stack set's configuration in AWS CloudFormation
+Grants permission to view a stack set instance's configuration in AWS CloudFormation
+Grants permission to view the AWS CloudFormation console in AWS CloudFormation
+Grants permission to view the AWS CloudFormation dashboard in AWS CloudFormation
+Grants permission to view the AWS CloudFormation events in AWS CloudFormation
+Grants permission to view the AWS CloudFormation history in AWS CloudFormation
+Grants permission to view the AWS CloudFormation resources in AWS CloudFormation
+Grants permission to view the AWS CloudFormation stacks in AWS CloudFormation
+Grants permission to view the AWS CloudFormation stack sets in AWS CloudFormation
+Grants permission to view the AWS CloudFormation templates in AWS CloudFormation

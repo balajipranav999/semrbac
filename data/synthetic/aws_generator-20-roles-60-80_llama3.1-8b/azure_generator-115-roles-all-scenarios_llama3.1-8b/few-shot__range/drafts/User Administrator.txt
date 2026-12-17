@@ -1,0 +1,16 @@
+Create and manage user accounts
+Reset passwords for all users
+Create and manage groups
+Assign users to groups
+Remove users from groups
+View and edit user properties
+View and edit group properties
+Manage user licenses
+Manage group membership for limited admins
+View user activity and sign-in history
+View group activity and sign-in history
+View and manage user permissions
+View and manage group permissions
+Create and manage user roles
+Assign user roles to users
+Remove user roles from users

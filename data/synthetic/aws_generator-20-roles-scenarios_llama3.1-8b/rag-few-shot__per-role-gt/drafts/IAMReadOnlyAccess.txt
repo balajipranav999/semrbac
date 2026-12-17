@@ -1,0 +1,20 @@
+Grants permission to view IAM entity usage and IAM quotas in the AWS account
+Allows IAM users to view account settings
+Grants permission to retrieve a credential report for the AWS account
+Grants permission to list information about the IAM OpenID Connect (OIDC) provider resource objects that are defined in the AWS account
+Grants permission to retrieve the password policy for the AWS account
+Grants permission to list the account alias that is associated with the AWS account
+Grants permission to view whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Grants permission to retrieve information about all IAM users, groups, roles, and policies in your AWS account, including their relationships to one another
+Grants permission to view information about an AWS Lambda MicroVM
+Grants permission to retrieve information about the specified instance profile, including the instance profile's path, GUID, ARN, and role
+Grants permission to retrieve information about the specified IAM user, including the user's creation date, path, unique ID, and ARN
+Grants permission to view billing pages in the console
+Grants permission to view payment methods
+Grants permission to retrieve a list of IAM users in the specified IAM group
+Grants permission to retrieve the list of the AWS services for which you enabled integration with your organization
+Grants permission to retrieve authorization details for a specific access denied request
+Grants permission to retrieve information about the IAM role that enables Amazon Inspector to access your AWS account
+Grants permission to retrieve information about IAM entity usage and IAM quotas in the AWS account
+Grants permission to view account settings
+Grants permission to retrieve information about the specified instance

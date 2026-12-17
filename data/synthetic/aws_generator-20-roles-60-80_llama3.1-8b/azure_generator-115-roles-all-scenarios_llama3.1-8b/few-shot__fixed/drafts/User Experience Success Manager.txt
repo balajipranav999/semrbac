@@ -1,0 +1,10 @@
+View all product feedback
+View all survey results
+View all reports related to product usage
+View training opportunities for users
+View communication plans for users
+View user engagement metrics
+View product usage metrics
+View user feedback by product feature
+View user feedback by product category
+View user feedback by user segment

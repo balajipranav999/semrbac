@@ -1,0 +1,50 @@
+Get the status of a monitoring assessment
+Get the progress of a monitoring assessment
+Get the scope of a monitoring assessment
+Get the retention of a monitoring assessment
+Get the details of a CloudWatch metric stream
+Get an integration
+Get the status of a CloudWatch topology discovery
+Share CloudWatch resources with a monitoring account
+Enable a CloudWatch topology discovery
+Invoke an integration
+Get the details of a metric data query definition
+Get a list of all CloudWatch metric streams in your account
+Get the details of an alert
+Get the resource metrics configuration and detailed monitoring status for a resource
+Get information about a service
+Create an integration
+Get an access grant
+Get the details of a CloudWatch topology map
+Get the details of an experiment
+Create a resource metrics configuration that enables detailed monitoring for a resource
+List the monitoring assessments in an account
+Get the details of a view
+Display the details of a CloudWatch dashboard
+Get an access profile
+Get a domain
+Get a CloudWatch alarm template
+Start a monitoring assessment that produces recommendations to improve observability
+Create or update an anomaly detection model for a CloudWatch metric
+Create or update a log-based alarm and associate it with a CloudWatch Logs Insights scheduled query
+Start all CloudWatch metric streams that you specify
+Get space credentials
+Create or update a CloudWatch metric data query definition
+Publish metric data points to Amazon CloudWatch using CloudWatch and OTLP formats
+Get an intelligence configuration
+Fetch logs and traces
+Get service data
+Get telemetry query results
+List the recommendations produced by a monitoring assessment
+Stop all CloudWatch metric streams that you specify
+Get statistics for a specified metric
+Get a space
+Create an alert
+Get a list of all CloudWatch dashboards in your account
+Create or update an alarm and associate it with a specified Amazon CloudWatch metric
+Put logs and traces
+Enable CloudWatch discovery
+Get temporary credentials for working with data in a space
+Get a run of an experiment
+Make API calls to CloudWatch using bearer token authentication
+Stop a CloudWatch Logs Insights query that is in progress

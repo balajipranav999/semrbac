@@ -1,0 +1,9 @@
+Create and manage bookmarks in Microsoft Search
+Create and manage Q and As in Microsoft Search
+Create and manage locations in Microsoft Search
+Create and manage floorplans in Microsoft Search
+Read and update all properties of content in Microsoft Search
+Manage all aspects of Microsoft Places service
+Update notes of applications related to editorial content
+Read and update all properties of content understanding in Microsoft 365 admin center
+Manage topic visibility of knowledge network in Microsoft 365 admin center

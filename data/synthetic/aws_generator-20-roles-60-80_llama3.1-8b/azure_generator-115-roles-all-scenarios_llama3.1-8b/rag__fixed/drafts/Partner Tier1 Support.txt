@@ -1,0 +1,10 @@
+View resource policy definitions.
+Read standard properties of authentication methods for users.
+Read standard properties of applications.
+Delete resource policy assignments.
+Delete users.
+Delete contacts.
+Delete application policies.
+Delete SMS number authentication methods for users.
+Delete email address authentication methods for users.
+Delete security question authentication methods for users.

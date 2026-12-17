@@ -1,0 +1,7 @@
+Register a new printer in the system
+Unregister an existing printer from the system
+Update the status of a printer to indicate it is online
+Update the status of a printer to indicate it is offline
+View the list of all registered printers
+View the details of a specific registered printer
+Update the details of a specific registered printer

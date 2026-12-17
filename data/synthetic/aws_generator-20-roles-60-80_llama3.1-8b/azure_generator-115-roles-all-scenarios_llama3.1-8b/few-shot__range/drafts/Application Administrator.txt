@@ -1,0 +1,16 @@
+Create and manage app registrations
+Create and manage enterprise apps
+Read and update app registration properties
+Update app registration permissions
+Create and manage API permissions for app registrations
+Read and update enterprise app properties
+Update enterprise app permissions
+Create and manage API permissions for enterprise apps
+Read and update app registration permissions
+Update app registration permissions for users and groups
+Create and manage service principals for app registrations
+Read and update enterprise app permissions for users and groups
+Update enterprise app permissions for users and groups
+Create and manage app registration certificates
+Read and update enterprise app certificates
+Update enterprise app certificates

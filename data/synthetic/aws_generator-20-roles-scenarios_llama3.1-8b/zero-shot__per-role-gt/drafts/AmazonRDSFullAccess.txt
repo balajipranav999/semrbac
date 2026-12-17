@@ -1,0 +1,60 @@
+Create database instance
+Delete database instance
+Modify database instance
+Describe database instances
+List database instances
+Create DB parameter group
+Delete DB parameter group
+Modify DB parameter group
+Describe DB parameter groups
+List DB parameter groups
+Create DB snapshot
+Delete DB snapshot
+Describe DB snapshots
+List DB snapshots
+Create DB cluster
+Delete DB cluster
+Modify DB cluster
+Describe DB clusters
+List DB clusters
+Create DB cluster parameter group
+Delete DB cluster parameter group
+Modify DB cluster parameter group
+Describe DB cluster parameter groups
+List DB cluster parameter groups
+Create DB cluster snapshot
+Delete DB cluster snapshot
+Describe DB cluster snapshots
+List DB cluster snapshots
+Create DB instance snapshot
+Delete DB instance snapshot
+Describe DB instance snapshots
+List DB instance snapshots
+Create DB parameter group family
+Delete DB parameter group family
+Modify DB parameter group family
+Describe DB parameter group families
+List DB parameter group families
+Create DB security group
+Delete DB security group
+Modify DB security group
+Describe DB security groups
+List DB security groups
+Create DB subnet group
+Delete DB subnet group
+Modify DB subnet group
+Describe DB subnet groups
+List DB subnet groups
+Create DB user
+Delete DB user
+Modify DB user
+Describe DB users
+List DB users
+Create DB user group
+Delete DB user group
+Modify DB user group
+Describe DB user groups
+List DB user groups
+Create DB user group membership
+Delete DB user group membership
+Modify DB user group membership

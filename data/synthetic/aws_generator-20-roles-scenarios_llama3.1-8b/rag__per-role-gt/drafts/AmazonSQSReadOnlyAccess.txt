@@ -1,0 +1,6 @@
+View information about an Amazon SQS queue
+List information about all Amazon SQS queues in the AWS account
+Retrieve statistical data and other information about an Amazon SQS queue
+View the configuration of an Amazon SQS queue
+List the queues in an Amazon SQS queue group
+Describe the attributes of an Amazon SQS queue

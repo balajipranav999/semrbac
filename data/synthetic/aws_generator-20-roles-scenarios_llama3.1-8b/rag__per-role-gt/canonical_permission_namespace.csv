@@ -1,0 +1,646 @@
+Permission Description
+Retrieve list of AWS services for which integration with organization is enabled
+Get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Get information about CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Retrieve a CloudWatch metric stream
+Request a data set to be published to your Amazon S3 bucket.
+Retrieve statistical data about AWS resources monitored by Amazon Macie
+View DynamoDB table AWS Reserved Capacity purchased
+View Lambda functions of an existing Amazon Connect instance
+View storage configurations of an existing Amazon Connect instance
+View the attributes of an existing Amazon Connect instance
+View descriptions of Amazon EFS access points
+Connect an agent with the Amazon ECS service to report status and get commands
+Attach policy to an AWS Lambda resource
+Configure WorkDocs to use Amazon SNS notifications
+Get a CloudWatch alarm template
+Create an Amazon Aurora DB cluster from S3 data
+Create an IAM role that allows an AWS service to perform actions on your behalf
+Create or update an alarm and associate it with a specified Amazon CloudWatch metric
+Delete an Amazon SQS queue
+Delete an IAM role that is linked to a specific AWS service
+Describe Amazon ECS task sets
+Describe Amazon RDS instances
+Describe an Amazon ECS gateway
+Describe one or more Amazon ECS capacity providers
+Describe one or more linked EC2-Classic instances
+Describe the IAM role that enables Amazon Inspector to access the AWS account
+Describe the progress of the AMI store tasks
+Describe the resources associated with an Amazon ECS gateway
+Describe the running instances for an EC2 Fleet
+Disable sending SNS notifications about a specified event to a specified topic
+Disassociate a resource discovery from an Amazon VPC IPAM
+Disassociate an AWS Identity and Access Management (IAM) service role from a specified resource
+Get a CloudWatch topology map
+Get details about Amazon Honeycode teams for your AWS Account
+Get details about the Amazon EC2 instances in a cluster
+Get service data
+Get statistics for a specified metric
+Get the console output for an instance
+Retrieve a CloudWatch metric data query definition
+Get the resource metrics configuration and detailed monitoring status for a resource
+Get the status of a CloudWatch topology discovery
+List all CloudWatch metric streams in your account
+List all DynamoDB tables' ContributorInsightsSummary for all tables and global secondary indexes associated with the current account and
+List all tags added to an Amazon SNS topic
+List gateways owned by an AWS account in a specified region
+List information about the Autonomous Databases owned by your Amazon Web Services account
+List information about the Exadata infrastructures owned by your Amazon Web Services account
+List information about the IAM OpenID Connect (OIDC) provider resource objects defined in the AWS account
+List information about the ODB networks owned by your Amazon Web Services account
+List prompt resources in an Amazon Connect instance
+List the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+List the account alias associated with the AWS account
+Modify a setting for an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Obtain a set of temporary security credentials to access AWS resources.
+Publish a specified extension to the CloudFormation registry as a public extension in this region
+Send messages to an Amazon SQS queue
+Register the IAM role that Amazon Inspector uses to list EC2 instances
+Remove tags from an Amazon SNS topic
+Request a data set to be published to an S3 bucket
+Retrieve list of AWS Lambda capacity providers
+Retrieve list of AWS Lambda customer-managed runtime versions
+Retrieve list of AWS Lambda customer-managed runtimes
+Retrieve list of AWS Lambda function versions by capacity provider
+Retrieve list of AWS Lambda functions with version-specific configuration
+Retrieve list of tags for an AWS Lambda function
+View IAM entity usage and quotas in the AWS account
+"Retrieve information about all IAM users, groups, roles, and policies in the AWS account"
+Retrieve information about the Amazon Inspector configuration settings for an AWS account.
+Retrieve information about the Amazon Macie configuration settings for an AWS organization
+Retrieve the current configuration and status of EC2 Capacity Manager
+Return descriptions of all resources of a specified stack
+Return information about a CloudFormation type
+Return the description of the specified stack set
+"Return the stack instance associated with a specified stack set, AWS account, and region"
+Save progress of an AWS Lambda durable execution
+Send failure response for a callback operation in an AWS Lambda durable execution
+Set an Amazon SNS topic to use when delivering notifications for a verified identity
+Update runtime management configuration of an AWS Lambda function
+View DynamoDB table AWS RAM permission contents
+View DynamoDB table AWS account settings
+View policy for an AWS Lambda resource
+View account's limits and usage in an AWS Region
+View details of an AWS Lambda durable execution
+View version-specific settings of an AWS Lambda function
+View details of an AWS Supply Chain instance
+View resource-based policy for a version of an AWS Lambda layer
+View runtime management configuration of an AWS Lambda function
+View the current configuration related to the Amazon Detective integration with AWS Organizations
+"Accept a delegation request resource, granting the requested temporary access"
+Access a resource in the remote Region when executing cross-Region operations
+"Activate a public third-party extension, making it available for use in stack templates"
+Add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account.
+Add a grant to an AWS KMS key
+"Add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions."
+Add an IAM role to the specified instance profile
+Add an object to a bucket
+Add metadata tags to an Amazon RDS resource
+Add or replace a bucket policy on a bucket
+Add permissions to the resource-based policy of a version of an AWS Lambda layer
+Add tags to an AWS Lambda function
+Add tags to an Amazon SNS topic.
+"Add, replace, or delete ownership controls on a bucket"
+Allocate a Dedicated Host to your account
+Allocate an Elastic IP address (EIP) to your account
+Allow secondary services to attach attributes to AWS Support cases
+Allow secondary services to read AWS Support case attributes
+Associate a Lambda function for an existing Amazon Connect instance
+Associate an AWS Identity and Access Management (IAM) role with a DB instance
+Associate an AWS Identity and Access Management (IAM) service role with a specified resource to enable AWS service integration
+Associate an IAM instance profile with a running or stopped instance
+Associate tags with a DynamoDB table
+Assume an access profile
+Attach an IAM policy that enables cross-account sharing to a resource
+Authenticate to the AWS Management Console
+Cancel resource requests in your account
+Change message visibility in an Amazon SQS queue
+"Change whether existing or fine-grained IAM actions will be used to control authorization to Billing, Cost Management, and Account consoles"
+Check whether a domain name can be transferred to Amazon Route 53.
+Complete a run of an experiment
+Configure reserved concurrency for an AWS Lambda function
+Connect to an RDS database from an IAM role or user
+Create AWS IAM Identity center Trusted Token Issuer based DataAccessor to the application
+Create a CloudFormation deployment to cooperate orchestration for a CloudFormation stack update
+Create a CloudFormation web ACL template in an S3 bucket for migrating a web ACL from AWS WAF Classic to AWS WAF v2
+"Create a CloudWatch metric stream, or update an existing metric stream if it already exists"
+Create a DB instance that acts as a Read Replica of a source DB instance
+Create a DataSource object from an Amazon RDS
+Create a DynamoDB table
+"Create a customer gateway, which provides information to AWS about your customer gateway device"
+Create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic.
+Create a list of changes for a stack
+Create a new Amazon RDS instance
+Create a new DB instance from an Amazon S3 bucket
+Create a new bucket
+Create a new custom endpoint and associate it with an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+"Create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC."
+Create a public IPv4 address pool for public IPv4 CIDRs that you own and bring to Amazon to manage with Amazon VPC IP Address Manager (IPAM)
+Create a resource metrics configuration that enables detailed monitoring for a resource
+Create a snapshot of an EBS volume and store it in S3
+Create a view
+Create an AWS CloudFormation ChangeSet for a given application
+Create an AWS CloudFormation template
+Create an AWS GovCloud (US) account
+Create an AWS Lambda capacity provider
+Create an AWS Lambda customer-managed runtime
+Create an AWS Lambda function
+Create an AWS Lambda function version
+Create an AWS Lambda layer
+Create an Amazon Connect Analytics Connector in the AWS account
+Create an Amazon Connect Call Transfer Connector in the AWS account
+Create an Amazon SNS topic to record AWS Firewall Manager SNS logs.
+Create an Amazon SQS FIFO queue
+Create an Amazon SQS dead-letter queue
+Create an Amazon SQS queue
+Create an Amazon SQS queue with a specified policy
+Create an EC2 Instance Connect Endpoint that allows you to connect to an instance without a public IPv4 address
+Create an ExportTask to export data to S3
+Create an IAM delegation request resource for temporary access delegation
+"Create an IP address pool for Amazon VPC IP Address Manager (IPAM), which is a collection of contiguous IP address CIDRs"
+Create an access grant
+Create an alert
+Create an alias for your AWS account
+Create an association between a notification rule and an Amazon SNS topic.
+Create an experiment
+Create an integration
+Create or modify PublicAccessBlock configuration
+Create or update a CloudWatch metric data query definition
+Create or update a log-based alarm and associate it with a CloudWatch Logs Insights scheduled query
+Create or update an anomaly detection model for a CloudWatch metric
+Create or update the policy that shares a private CloudFormation resource type with accounts in the caller's organization
+Create resources in your account
+Delete a CloudWatch metric data query definition
+Delete a DynamoDB table
+Delete a bucket
+Delete a custom endpoint and remove it from an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic.
+Delete an AWS Lambda capacity provider
+Delete an account access manager instance and its AWS account access application
+Delete an account access manager instance and its AWS account access application in the associated IAM Identity Center instance
+Delete an endpoint for a device and mobile app from Amazon SNS.
+Delete messages from an Amazon SQS queue
+Delete queue tags
+Delete the bucket named in
+Delete the bucket named in the URI
+Delete the password policy for the AWS account
+Delete the specified AWS account alias
+Delete the specified server with its corresponding CloudFormation stack and possibly the S3 bucket
+Deregister an Amazon RDS instance
+Deregister an existing CloudFormation type or type version
+Describe EC2 Instance Connect Endpoints
+Describe a DataSource object from an Amazon RDS
+Describe a DynamoDB stream
+Describe a DynamoDB table
+Describe a DynamoDB table's ARN
+Describe a DynamoDB table's auto scaling settings
+Describe a DynamoDB table's auto scaling settings across all replicas of the global table
+Describe a DynamoDB table's backup
+Describe a DynamoDB table's shards
+Describe a DynamoDB table's tags
+Describe a System Integrity Protection (SIP) modification task or volume ownership delegation task for an Amazon EC2 Mac instance.
+Describe a data table in an Amazon Connect instance
+Describe a generated template
+Describe an Amazon EKS access entry.
+Describe an Amazon VPC IP Address Manager (IPAM)
+Describe an Elastic IP address transfer
+Describe an IAM policy that enables cross-account sharing
+Describe an extraction definition in an Amazon Connect instance.
+Describe details about Capacity Blocks in the AWS Region that you're currently using
+Describe details of a resource scan
+Describe one or more Dedicated Hosts
+Describe one or more Spot Instance requests
+Describe one or more of the Availability Zones that are available to you
+Describe phone number resources in an Amazon Connect instance or traffic distribution group.
+Describe requests and associated products in the Private Marketplace
+Describe resource discovery associations with an Amazon VPC IPAM
+Describe saved queries through the Amazon Redshift console
+Describe the Amazon Inspector vulnerability findings for an Amazon Machine Image (AMI).
+Describe the ClassicLink DNS support status of one or more VPCs.
+Describe the IAM instance profile associations
+Describe the attributes of an Amazon SQS queue
+Describe the available options for a single AWS Support case
+Describe the configuration and status of an AMI usage report
+Describe the current role and S3 log buckets used by the DDoS Response team
+Describe the details about Capacity Blocks in the AWS Region.
+Describe the hierarchy structure for an Amazon Connect instance
+Describe the running instances for a Spot Fleet
+"Describe the status of forecasting, planning, and scheduling integration on an Amazon Connect instance"
+Describe the status of one or more instances
+Describe the storage tier status for EBS snapshots
+Describe your EC2 Mac Dedicated hosts
+DescribeImportTasks API.
+Designate the IAM role and Amazon Simple Notification Service (SNS) topic that AWS Firewall Manager (FM) could use to notify the FM administrator about major FM events and errors across the organization.
+Detach a policy from an AWS Lambda resource
+Disable AWS Management Console access for identity in the AWS Directory
+Disable EC2 Capacity Manager for your account
+Disable EC2 Capacity Manager for your account.
+Disable access to the EC2 serial console for all instances.
+Disable access to the EC2 serial console of all instances for your account
+Disable an AMI.
+Disable an account as the delegated Amazon Inspector administrator account for an AWS organization
+Disable an account as the delegated Amazon Inspector administrator account for an AWS organization.
+Disable continuous backups for a DynamoDB table
+Disable detailed monitoring for a running instance.
+Disable integration of an AWS service with AWS Organizations
+Disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+Disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+Disassociate an IAM instance profile from a running or stopped instance
+Disassociate instance storage for an existing Amazon Connect instance.
+Display the details of a CloudWatch dashboard
+Enable AWS Management Console access for identity in your AWS Directory
+Enable CloudWatch discovery
+Enable EC2 Capacity Manager for your account
+Enable EC2 Capacity Manager for your account.
+Enable a CloudWatch topology discovery
+Enable access to the EC2 serial console for all instances.
+Enable access to the EC2 serial console of all instances for your account
+Enable an account access manager instance and create an AWS account access application in the associated IAM Identity Center instance
+Enable continuous backups for a DynamoDB table
+Enable detailed monitoring for a running instance
+Enable detailed monitoring for a running instance.
+Enable http endpoint for a DB cluster
+Enable integration of an AWS service with AWS Organizations
+Enable sending SNS notifications about a specified event to a specified SNS topic.
+Enable sending SNS notifications about a specified event to a specified topic
+Export a running or stopped instance to an S3 bucket
+Federate into an Amazon Connect instance
+Federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+Fetch logs and traces
+Fetch query results through the Amazon Redshift console
+Generate a CloudFormation template to integrate VPC flow logs with Amazon Athena
+Generate a credential report for the AWS account
+Generate an access report for an AWS Organizations entity
+Get a CloudWatch alarm template group
+Get a dataset
+Get a domain
+Get a list of cache reports owned by an AWS account
+Get a lookup
+Get a run of an experiment
+Get a space
+Get a view
+Get an access grant
+Get an access profile
+Get an alert
+Get an attached file from an Amazon Connect instance.
+Get an experiment
+Get an integration
+Get an intelligence configuration
+"Get details about the connection to the EC2 development environment, including host, user, and port"
+Get details of a Call Detail Record S3 bucket associated with your Amazon Chime account.
+Get effective hours of operation resources in an Amazon Connect instance
+"Get information about a Resolver rule policy, which specifies the Resolver operations and resources that you want to allow another AWS account to use."
+Get information about a service
+Get information about a specified Resolver query logging policy.
+Get information about a specified association between a Resolver query logging configuration and an Amazon VPC.
+Get information about an AWS Payments Manager integration
+Get information about one or more Amazon Lightsail buckets
+Get information about the resources in an Amazon VPC IP Address Manager (IPAM) scope
+Get metrics configuration from an S3 bucket
+Get notification configuration of an S3 bucket
+Get or list S3 Intelligent Tiering configuration
+Get preferences
+Get queue URLs
+Get queue attributes
+Get queue configuration
+Get queue messages
+Get queue performance metrics
+Get queue permissions
+Get queue statistics
+Get queue tags
+Get resource requests in your account
+Get resources in your account
+Get space credentials
+Get telemetry query results
+Get temporary credentials for working with data in a space
+Get the progress of a monitoring assessment
+Get the retention of a monitoring assessment
+Get the scope of a monitoring assessment
+Get the specified AWS CloudFormation template
+Get the status of a monitoring assessment
+"Get the status, progress, scope and retention of a monitoring assessment"
+Get usage information about a Capacity Reservation
+Give an AWS service or another account permission to use an AWS Lambda function
+Grants permission to retrieve your account's AWS CloudFormation limits
+Import single or multi-volume disk images or EBS snapshots into an Amazon Machine Image (AMI).
+Ingest CloudWatch application profiling data
+Invoke an AWS Lambda function
+Invoke an integration
+List AWS CloudFormation stacks that DevOps Guru is configured to use
+List AWS services and categories that applies to each service
+List CloudFormation type registration attempts
+List CloudWatch metric data query definitions
+List a summary of pipelines associated with an AWS account
+List access to a space
+List agent statuses in an Amazon Connect instance
+List all Amazon EKS access entries.
+List all Amazon Honeycode domains and their verification status for your AWS Account.
+List all CloudWatch dashboards in your account
+List all DynamoDB streams
+List all DynamoDB tables
+List all DynamoDB tables' ARNs
+List all DynamoDB tables' ContributorInsightsSummary
+List all DynamoDB tables' auto scaling settings
+List all DynamoDB tables' auto scaling settings across all replicas of the global table
+List all DynamoDB tables' backups
+List all DynamoDB tables' backups associated with the account and endpoint
+List all DynamoDB tables' shards
+List all DynamoDB tables' tags
+"List all origination numbers, and their metadata."
+List all tags on an Amazon RDS resource
+List all the domain names registered with Amazon Route 53 for the current AWS account.
+List available CloudFormation types
+List available modifications you can make to your DB instance
+List buckets owned by the authenticated sender
+List data tables in an Amazon Connect instance
+List databases through the Amazon Redshift console
+List extraction definitions associated with an Amazon Connect instance.
+List file shares for a file gateway
+List information about all Amazon SQS queues in the AWS account
+List information about the ODB networks owned by your AWS account
+List integrations
+List objects in an S3 bucket
+List observations
+List resource requests in your account
+List resources in your account
+List services
+List telemetry query sessions
+List the ARNs of all views available in the AWS Region
+List the AWS services available in Service Quotas
+List the account settings for an Amazon ECS resource for a specified principal.
+List the monitoring assessments in an account
+List the queues in an Amazon SQS queue group
+List the recommendations produced by a monitoring assessment
+List the related resources for a list of resources from a resource scan
+List the resources from a resource scan
+List the runs of an experiment
+List the set of CA certificates provided by Amazon RDS for this AWS account
+List the sites for your AWS account
+List the website authorization providers for an Amazon WorkLink fleet
+List versions of a particular CloudFormation type
+Make API calls to CloudWatch using bearer token authentication
+Modify Account Settings
+Modify a DynamoDB table's settings
+Modify configuration for asynchronous invocation for an AWS Lambda function
+Modify current cluster capacity for an Amazon Aurora Serverless DB cluster
+"Modify the ARN and resource ID format of a resource for a specified IAM user, IAM role, or the root user"
+Modify the ARN and resource ID format of a resource type for all IAM users on an account
+Modify the properties of an endpoint in an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Modify the system-default Secure Sockets Layer/Transport Layer Security (SSL/TLS) certificate for Amazon RDS for new DB instances
+Move an Elastic IP address from the EC2-Classic platform to the EC2-VPC platform
+Obtain the regions where your organization has enabled AWS IAM Identity Center
+Pass an AWS Lambda capacity provider to a service
+Pass an AWS Lambda network connector to a service
+Pause an AWS Lambda durable execution
+Perform read operations in a batch
+Publish metric data points to Amazon CloudWatch using CloudWatch and OTLP formats
+Put logs and traces
+Query and retrieve CloudWatch application profiling data
+Query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications.
+Query traces
+Read Access Grants Instance
+Record the handler progress
+Register AWS provided data collectors to the Application Discovery Service
+Register a new CloudFormation type
+Register account as a publisher of public extensions in the CloudFormation registry
+Register an Amazon RDS instance with a stack
+Register the specified member account to administer the Organizations features of an AWS service
+Release an Elastic IP address
+Release one or more On-Demand Dedicated Hosts
+Remove an IAM policy that enables cross-account sharing from a resource
+Remove an IAM role from the specified EC2 instance profile
+Remove metadata tags from an Amazon RDS resource
+Remove tags from a DynamoDB table
+Remove tags from an AWS Lambda function
+Remove the permissions boundary from the specified IAM user
+Repair the studio's AWS IAM Identity Center configuration
+Replace an IAM instance profile for an instance
+Request verification of the Amazon Honeycode domains for your AWS Account.
+Restore a DynamoDB table from a backup
+Restore an AWS Lambda customer-managed runtime
+Restrict cluster access using an IAM policy
+Retrieve ABAC configuration for a general purpose bucket
+Retrieve Object Lock configuration
+Retrieve PublicAccessBlock configuration
+Retrieve S3 buckets
+Retrieve a credential report for the AWS account
+Retrieve a generated template
+Retrieve a human readable summary for a given entity
+Retrieve a list of AWS Lambda MicroVMs
+Retrieve a list of AWS Lambda durable executions of an AWS Lambda function
+Retrieve a list of AWS Lambda network connectors
+Retrieve a list of IAM users in the specified IAM group
+Retrieve a table bucket
+Retrieve account's AWS CloudFormation limits
+Retrieve aggregated statistical data for S3 buckets
+Retrieve an AWS Organizations access report
+Retrieve authorization details for a specific access denied request
+Retrieve bucket configuration
+Retrieve capacity usage metrics for your EC2 resources
+Retrieve descriptions of all volumes owned by an AWS account
+Retrieve descriptive information about an Amazon EKS nodegroup.
+Retrieve details about the directory connected to AWS IAM Identity Center
+"Retrieve details, events, or resources of a managed agent session"
+Retrieve information about a service
+Retrieve information about objects selected by Amazon Macie
+Retrieve information about sensitive data in an S3 bucket
+Retrieve information about the delegated Amazon Inspector administrator account for an AWS organization.
+Retrieve information about the specified IAM user
+Retrieve information about the specified instance profile
+Retrieve list of AWS Lambda functions by code signing config assigned
+Retrieve logging status and permissions for an S3 bucket
+Retrieve objects from S3
+Retrieve ownership controls on a bucket
+Retrieve policy status for an S3 bucket
+Retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes.
+Retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes.
+Retrieve statistical data and other information about an Amazon SQS queue
+Retrieve statistical data and other information about the resources Amazon Inspector monitors.
+Retrieve statistical data for S3 buckets
+Retrieve tag set associated with an S3 bucket
+Retrieve the Region of an S3 bucket
+Retrieve the password policy for the AWS account
+Retrieve versioning state of an S3 bucket
+Return AWS resource descriptions for running and deleted stacks
+Return a description of the specified resource in the specified stack
+Return a list of the available DB engines
+Return a list of the source AWS Regions where the current AWS Region can create a Read Replica or copy a DB snapshot from
+Return configuration data for the specified CloudFormation extensions
+Return information about Aurora global database clusters or DocumentDB global database clusters
+Return information about a CloudFormation extension publisher
+Return information about a DynamoDB table
+Return information about a DynamoDB table's ARN
+Return information about a DynamoDB table's shards
+Return information about a DynamoDB table's stream
+Return information about a DynamoDB table's tags
+Return information about a global table
+Return information about all Aurora Limitless Database DB shard groups for this account
+Return information about endpoints for an Amazon Aurora DB cluster
+Return information about provisioned Aurora DB clusters or DocumentDB clusters
+Return information about provisioned RDS instances
+Return information about the registration process for a CloudFormation type
+Return settings information about a global table
+Return summary information about operations performed on a stack set
+Return summary information about stack instances that are associated with the specified stack set
+Return the ID and status of each active change set for a stack
+Return the Region that an Amazon S3 bucket resides in.
+Return the access control list (ACL) of an S3 bucket
+Return the database schema metadata of an RDS resource that is opted in to AWS Schema Catalog schema discovery
+Return the description for the specified change set
+Return the description for the specified stack
+Return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system.
+Return the policy that shares a private CloudFormation resource type with accounts in the caller's organization
+Rollback the stack to the last stable state
+Search agent status resources in an Amazon Connect instance
+Search phone number resources in an Amazon Connect instance or traffic distribution group.
+Search queue resources in an Amazon Connect instance
+See queries in the Amazon Redshift console
+Set ABAC configuration for a general purpose bucket
+Set ACL permissions for an existing object
+Set an alias for the specified stack
+Set permissions on an existing bucket using ACLs
+Set the configuration data for a registered CloudFormation extension
+"Set the configuration data for a registered CloudFormation extension, in the given account and region"
+Set whether Amazon SES includes original email headers in Amazon SNS notifications
+Set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity.
+Set whether all AWS Identity and Access Management (IAM) users in the AWS account can view a cluster
+Set which version of a CloudFormation type applies to CloudFormation operations
+Share CloudWatch resources with a monitoring account
+Share a profile with other AWS accounts and IAM users
+Start a DynamoDB table's stream
+Start a monitoring assessment that produces recommendations to improve observability
+Start a run of an experiment
+Start a scan of the resources in this account in this Region
+Start a telemetry query
+Start a telemetry query session
+Start all CloudWatch metric streams that you specify
+Start replication of automated backups to a different AWS Region
+Start the recording of AWS API calls and log file delivery for a trail
+Stop a CloudWatch Logs Insights query that is in progress
+Stop a DynamoDB table's stream
+Stop a run of an experiment
+Stop all CloudWatch metric streams that you specify
+Stop an AWS Lambda durable execution
+Stop an Amazon EBS-backed instance.
+Stop an in-progress operation on a stack set and its associated stack instances
+Stop the recording of AWS API calls and log file delivery for a trail
+Store an AMI as a single object in an S3 bucket
+Tag cloudformation resources
+Test a registered extension to ensure it meets all necessary requirements for being published in the CloudFormation registry
+Update Amazon SNS notifications for a pipeline
+Update a DynamoDB table's DynamoDB Streams settings
+Update a DynamoDB table's auto scaling settings
+Update a DynamoDB table's global secondary indexes
+Update a DynamoDB table's provisioned throughput settings
+Update a global table's settings
+"Update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance."
+Update an AWS Lambda capacity provider
+Update an AWS Lambda customer-managed runtime
+Update an Amazon RDS instance
+Update an experiment
+Update an integration
+Update code of an AWS Lambda function
+Update configuration of an AWS Lambda layer
+Update information about the Amazon Inspector configuration settings for an AWS account.
+Update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline.
+Update preferences
+Update resources in your account
+Update the IAM role of an Amazon S3 integration
+Update the current configuration related to the Amazon Detective integration with AWS Organizations
+Update the list of AWS CloudFormation stacks used to analyze AWS resources in your account by DevOps Guru
+Update the name or path of the specified IAM group
+Update the name or the path of the specified IAM user
+"Update the parameter values for stack instances for the specified accounts, within the specified regions"
+Update the password policy settings for the AWS account
+Update the status of an assessment in AWS Audit Manager
+Upload files to an S3 bucket
+Upload templates to Amazon S3 buckets
+Verify a destination phone number with a one-time password (OTP) for an AWS account.
+View AWS usage reports
+View DynamoDB resource tags
+View DynamoDB streams
+View DynamoDB table ARN
+View DynamoDB table AWS Aurora DB cluster settings
+View DynamoDB table AWS Autonomous Database settings
+View DynamoDB table AWS Autonomous Databases
+View DynamoDB table AWS DocumentDB cluster settings
+View DynamoDB table AWS EMR system tables configuration
+View DynamoDB table AWS Exadata infrastructure settings
+View DynamoDB table AWS Exadata infrastructures
+View DynamoDB table AWS Exascale DB storage vault settings
+View DynamoDB table AWS Exascale DB storage vaults
+View DynamoDB table AWS KMS key ARN
+View DynamoDB table AWS KMS key settings
+View DynamoDB table AWS Kinesis Data Streams settings
+View DynamoDB table AWS ODB network settings
+View DynamoDB table AWS ODB networks
+View DynamoDB table AWS Reserved Capacity settings
+View DynamoDB table AWS account-level settings for Kinesis Data Streams
+View DynamoDB table AWS region settings
+View DynamoDB table DynamoDB Streams settings
+View DynamoDB table KMS-based encryption status
+View DynamoDB table TTL status
+View DynamoDB table attributes
+View DynamoDB table composition
+View DynamoDB table continuous backups status
+View DynamoDB table data replication configurations
+View DynamoDB table export settings
+View DynamoDB table global secondary indexes
+View DynamoDB table global table settings
+View DynamoDB table provisioned throughput
+View DynamoDB table replication settings
+View DynamoDB table shards
+View DynamoDB table status
+View DynamoDB table storage settings
+View DynamoDB table tags
+View DynamoDB table vector similarity search settings
+View DynamoDB tables
+View account settings
+View approved origins of an existing Amazon Connect instance
+View billing pages in the console
+View current state of an AWS Lambda durable execution
+View details about an AWS Lambda capacity provider
+View details about an AWS Lambda code signing config
+View details about an AWS Lambda customer-managed runtime
+View details about an AWS Lambda customer-managed runtime version
+View details about an AWS Lambda function
+View details about an AWS Lambda layer
+View details about an AWS Lambda network connector
+View details of an Amazon Connect instance
+View details of an Amazon Connect instance and is also required to create an instance
+View execution history of an AWS Lambda durable execution
+View information about Amazon SNS topics
+View information about a specific Amazon Q connector
+View information about an AWS Lambda MicroVM
+View information about an Amazon SQS queue
+View information about one or more of your Amazon Lightsail content delivery network (CDN) distributions.
+View metadata about an S3 bucket sync location
+View payment methods
+View query results through the Amazon Redshift console
+View related resource details about OpsItems across multiple AWS accounts
+View resource-based policy for an AWS Lambda function
+View scaling configuration of an AWS Lambda function
+View tags added to an Amazon SNS topic
+View the AWS Supply Chain instances associated with an AWS account
+View the AWS Supply Chain instances associated with an AWS account.
+View the Amazon Connect instances associated with an AWS account
+View the Amazon Connect instances associated with an AWS account.
+View the IAM role and Amazon SNS topic used by AWS Firewall Manager
+View the Lex bots of an existing Amazon Connect instance
+View the access status of the EC2 serial console for all instances.
+View the configuration of an Amazon SQS queue
+View the data points of a specific metric for an Amazon Lightsail content delivery network (CDN) distribution.
+View the description of an Amazon EFS file system.
+View the details of an Amazon Connect instance.
+View the details of the CloudWatch dashboard you specify
+View the health of operations for each AWS CloudFormation stack or AWS Services or accounts specified in DevOps Guru in your organization
+View the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+View the health of operations in your AWS account
+View the instance storage configuration for an existing Amazon Connect instance.
+View the key ID and ARN of all AWS KMS keys in the account
+"View the resource-based policy for an AWS Lambda function, version, or alias"
+View the resource-level policy for an Amazon EFS file system.
+View the scaling configuration of an AWS Lambda function running on a capacity provider
+View the security keys of an existing Amazon Connect instance
+View the security keys of an existing Amazon Connect instance.
+"View whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles"

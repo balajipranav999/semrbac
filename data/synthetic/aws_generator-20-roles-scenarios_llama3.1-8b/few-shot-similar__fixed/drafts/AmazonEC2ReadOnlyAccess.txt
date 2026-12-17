@@ -1,0 +1,16 @@
+Grants permission to view EC2 instances in the AWS Management Console
+Grants permission to view EC2 volumes in the AWS Management Console
+Grants permission to view EC2 snapshots in the AWS Management Console
+Grants permission to view EC2 key pairs in the AWS Management Console
+Grants permission to view EC2 security groups in the AWS Management Console
+Grants permission to view EC2 network ACLs in the AWS Management Console
+Grants permission to view EC2 subnets in the AWS Management Console
+Grants permission to view EC2 VPCs in the AWS Management Console
+Grants permission to view EC2 VPC peering connections in the AWS Management Console
+Grants permission to view EC2 VPC route tables in the AWS Management Console
+Grants permission to view EC2 VPC flow logs in the AWS Management Console
+Grants permission to view EC2 VPC endpoints in the AWS Management Console
+Grants permission to view EC2 VPC endpoint services in the AWS Management Console
+Grants permission to view EC2 VPC network interfaces in the AWS Management Console
+Grants permission to view EC2 VPC elastic network interfaces in the AWS Management Console
+Grants permission to view EC2

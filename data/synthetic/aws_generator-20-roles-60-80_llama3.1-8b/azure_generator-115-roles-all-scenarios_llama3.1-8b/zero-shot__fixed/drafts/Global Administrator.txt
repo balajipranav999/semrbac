@@ -1,0 +1,10 @@
+Manage Microsoft Entra ID
+Manage Microsoft Entra identities
+Manage Microsoft services using Microsoft Entra identities
+Configure Microsoft Entra ID settings
+View and edit Microsoft Entra identity attributes
+Manage Microsoft Entra identity policies
+Assign and manage Microsoft Entra identities to services
+Configure and manage Microsoft Entra identity authentication methods
+View and manage Microsoft Entra identity access reviews
+Manage Microsoft Entra identity conditional access policies

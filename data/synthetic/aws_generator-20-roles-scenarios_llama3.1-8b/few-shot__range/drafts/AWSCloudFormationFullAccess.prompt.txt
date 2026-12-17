@@ -1,0 +1,26 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AWSCloudFormationFullAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to AWS CloudFormation."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AWSLambda_FullAccess
+Description: "Grants full access to AWS Lambda service, AWS Lambda console features, and other related AWS services."
+Permissions:
+- Grants permission to return the description for the specified stack, and to all stacks when used in combination with the ListStacks action
+- Grants permission to return descriptions of all resources of the specified stack
+- Grants permission to retrieve batch amounts of CloudWatch classic metric data and perform metric math on retrieved data; and grants permission to retrieve OTLP metric data using PromQL
+
+Role: AmazonSQSReadOnlyAccess
+Description: "Provides read only access to Amazon SQS via the AWS Management Console."
+Permissions:
+- Grants permission to get attributes for the specified queue
+- Grants permission to return the URL of an existing queue
+- Grants permission to return a list of your queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+--- END OF EXAMPLES ---
+
+Rules:
+- Write between 40 and 60 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

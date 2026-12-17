@@ -1,0 +1,10 @@
+Read all properties of content understanding in Microsoft 365 admin center
+Read all properties of knowledge network in Microsoft 365 admin center
+Read members of administrative units
+Read basic properties on administrative units
+Read all aspects of Windows Update Service
+Read basic properties on users
+Read and update all properties for an organization
+Read basic properties in Microsoft Entra roles
+Read organization settings of authorization policy
+Read basic properties of the tenant-wide resource policy configuration

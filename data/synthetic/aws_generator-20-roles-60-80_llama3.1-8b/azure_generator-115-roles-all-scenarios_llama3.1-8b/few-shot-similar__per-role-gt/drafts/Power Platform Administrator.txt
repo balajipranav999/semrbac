@@ -1,0 +1,8 @@
+Create and manage Power Apps environments
+Create and manage Power Automate flows
+Manage all aspects of Microsoft Dynamics 365
+Configure and manage Power Apps portals
+Create and manage Power Automate gateways
+Read and configure Azure Service Health for Power Platform
+Manage all aspects of Power Automate
+Create and manage Power Apps custom connectors

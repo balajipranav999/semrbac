@@ -1,0 +1,10 @@
+Update payment method for a customer.
+View customer billing information.
+Add new payment method for a customer.
+Remove existing payment method for a customer.
+Update billing address for a customer.
+View billing history for a customer.
+Update billing contact information for a customer.
+View customer payment schedules.
+Update payment terms for a customer.
+View customer billing summaries.

@@ -1,0 +1,10 @@
+Read custom security attribute definitions.
+View attribute definition details.
+List all custom security attributes.
+View attribute definition history.
+Read attribute definition metadata.
+View attribute definition permissions.
+List attribute definitions by category.
+View attribute definition relationships.
+Read attribute definition documentation.
+View attribute definition audit logs.

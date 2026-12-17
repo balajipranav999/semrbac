@@ -1,0 +1,17 @@
+Manage all aspects of Azure Information Protection
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Create and manage Azure support tickets
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Office 365 billing
+Read all resources in Microsoft Entra ID Protection
+Read all aspects of Microsoft 365 Backup
+Read all aspects of organizational data in Microsoft 365
+Manage all aspects of Microsoft Intune
+Manage all aspects of Windows 365
+Manage all aspects of Microsoft Defender for Endpoint
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Microsoft Edge
+Create and manage Exchange Online protection policy in Microsoft 365 Backup
+Create and manage SharePoint protection policy in Microsoft 365 Backup
+Create and manage all aspects of Microsoft hardware warranty claims
+Update all resources in Microsoft 365 Security and Compliance Center

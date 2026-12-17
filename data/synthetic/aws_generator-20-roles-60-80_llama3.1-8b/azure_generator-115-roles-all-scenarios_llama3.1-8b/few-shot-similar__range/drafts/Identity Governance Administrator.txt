@@ -1,0 +1,10 @@
+Manage access reviews for Microsoft Entra role assignments
+Read all properties of access reviews of application role assignments in Microsoft Entra ID
+Read all properties of access reviews for membership in Security and Microsoft 365 groups, including role-assignable groups
+Manage access using Microsoft Entra ID for identity governance scenarios
+Configure identity governance policies in Microsoft Entra ID
+Read and configure identity governance settings in Microsoft Entra ID
+View and manage access packages in Microsoft Entra ID
+Read and manage access reviews for membership in Security and Microsoft 365 groups
+Configure conditional access policies in Microsoft Entra ID
+Read and configure conditional access settings in Microsoft Entra ID

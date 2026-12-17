@@ -1,0 +1,10 @@
+Create and manage groups
+Create and manage group settings
+View group activity
+View group audit reports
+Read group members
+Read group owners
+Create role-assignable groups
+Read group settings
+Create and manage administrative units
+Read all aspects of Entra Permissions Management

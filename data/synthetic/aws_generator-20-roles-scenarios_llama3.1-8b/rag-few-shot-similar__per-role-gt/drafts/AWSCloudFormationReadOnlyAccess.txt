@@ -1,0 +1,10 @@
+Grants permission to retrieve your account's AWS CloudFormation limits
+Grants permission to list AWS CloudFormation stacks that DevOps Guru is configured to use
+Grants permission to view the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+Grants permission to list available CloudFormation types
+Grants permission to list versions of a particular CloudFormation type
+Grants permission to list CloudFormation type registration attempts
+Grants permission to list the resources from a resource scan
+Grants permission to list resources in your account
+Grants permission to list resource requests in your account
+Grants permission to list

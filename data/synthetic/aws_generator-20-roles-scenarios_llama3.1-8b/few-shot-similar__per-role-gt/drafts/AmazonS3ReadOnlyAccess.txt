@@ -1,0 +1,10 @@
+Grants permission to list all buckets in the AWS account
+Grants permission to list all objects in a bucket
+Grants permission to get an object's metadata
+Grants permission to get an object's ACL
+Grants permission to get an object's tag set
+Grants permission to get an object's version
+Grants permission to get an object's replication configuration
+Grants permission to get an object's bucket key
+Grants permission to get an object's bucket key version
+Grants permission to get an object's bucket key version ID

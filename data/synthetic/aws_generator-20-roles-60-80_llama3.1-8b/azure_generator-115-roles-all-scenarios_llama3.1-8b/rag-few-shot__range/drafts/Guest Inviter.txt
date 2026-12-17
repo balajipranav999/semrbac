@@ -1,0 +1,7 @@
+Invite guest users
+Read the user that invited an external user to a tenant
+Read basic guest profile properties of a specific user, but cannot enumerate users
+Create guest users
+Update guest user settings of authorization policy
+Enable guest users
+Disable guest users

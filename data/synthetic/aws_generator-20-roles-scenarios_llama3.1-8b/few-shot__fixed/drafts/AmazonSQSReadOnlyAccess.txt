@@ -1,0 +1,21 @@
+List the queues in the specified AWS region
+List the queues in the specified AWS account
+List the queues in the specified AWS organization
+List the queues in the specified AWS organization and account
+List the queues in the specified AWS account and region
+List the queues in the specified AWS region and organization
+List the queues in the specified AWS account and organization
+List the queues in the specified AWS organization and region
+List the queues in the specified AWS region and account
+List the queues in the specified AWS account and account
+List the queues in the specified AWS organization and organization
+List the queues in the specified AWS region and region
+List the queues in the specified AWS account and AWS account
+List the queues in the specified AWS organization and AWS organization
+List the queues in the specified AWS region and AWS region
+List the queues in the specified AWS account and AWS organization
+List the queues in the specified AWS organization and AWS account
+List the queues in the specified AWS region and AWS account
+List the queues in the specified AWS account and AWS region
+List the queues in the specified AWS organization and AWS region
+List the queues in the specified AWS region and AWS organization

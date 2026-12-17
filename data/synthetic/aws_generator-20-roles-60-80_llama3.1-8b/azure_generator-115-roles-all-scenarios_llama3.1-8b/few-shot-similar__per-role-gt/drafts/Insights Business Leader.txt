@@ -1,0 +1,2 @@
+View dashboards in the Microsoft 365 Insights app
+Share dashboards with others via the Microsoft 365 Insights app

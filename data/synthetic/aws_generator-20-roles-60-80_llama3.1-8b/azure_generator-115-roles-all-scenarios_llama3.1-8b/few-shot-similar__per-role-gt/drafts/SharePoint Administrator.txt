@@ -1,0 +1,23 @@
+Manage all aspects of the SharePoint service
+Create and manage SharePoint sites
+Configure and manage SharePoint site collections
+Assign and manage permissions for SharePoint sites and site collections
+Create and manage SharePoint groups
+Add and remove users from SharePoint groups
+Configure and manage SharePoint permissions inheritance
+Create and manage SharePoint content types
+Configure and manage SharePoint content type fields
+Create and manage SharePoint lists and libraries
+Configure and manage SharePoint list and library settings
+Create and manage SharePoint workflows
+Configure and manage SharePoint workflow settings
+Create and manage SharePoint site columns
+Configure and manage SharePoint site column settings
+Manage all aspects of SharePoint search
+Configure and manage SharePoint search settings
+Create and manage SharePoint search scopes
+Configure and manage SharePoint search scopes settings
+Manage all aspects of SharePoint security
+Configure and manage SharePoint security settings
+Create and manage SharePoint audit logs
+Configure and manage SharePoint audit log settings

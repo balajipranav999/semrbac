@@ -1,0 +1,10 @@
+Access Viva Insights analytical capabilities.
+Run custom queries in Viva Insights.
+View user activity data in Viva Insights.
+View team activity data in Viva Insights.
+View meeting and event data in Viva Insights.
+View user and team engagement metrics in Viva Insights.
+Run ad-hoc queries in Viva Insights.
+View user and team collaboration metrics in Viva Insights.
+Export data from Viva Insights for analysis.
+View Viva Insights dashboard and reports.

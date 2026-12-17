@@ -1,0 +1,18 @@
+Create new groups
+Delete existing groups
+Edit group settings
+Set group naming policies
+Set group expiration policies
+View group activity logs
+View group audit reports
+Assign users to groups
+Remove users from groups
+View group membership
+Create group templates
+Clone existing groups
+Edit group templates
+Delete group templates
+View group template history
+Export group data
+Import group data
+View group settings history

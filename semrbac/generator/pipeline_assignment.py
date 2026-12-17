@@ -31,7 +31,9 @@ AssignmentPipeline, for a role map {role: [permissions]}:
                  so the miner can run on the synthetic users.
 
 compare_with_reference() compares the result with the Azure user-role
-assignment data (UA_REFERENCE_FILE).
+assignment data (UA_REFERENCE_FILE) by distributions (roles per user, users
+per role, roles held together); synthetic and real users are not paired, so
+nothing is compared user by user.
 
 Changes from the prototype: the role similarity is computed exactly but
 without the pair-by-pair loop (mean pairwise cosine = dot product of the mean
@@ -44,6 +46,7 @@ groups is honoured.
 
 import copy
 import glob
+import itertools
 import os
 import re
 import warnings
@@ -310,25 +313,56 @@ def _round(value, digits=4):
     return None if value is None or (isinstance(value, float) and np.isnan(value)) else round(float(value), digits)
 
 
+def _histogram(values, size):
+    counts = np.bincount(np.asarray(values, dtype=int), minlength=size)[:size].astype(float)
+    return counts / counts.sum() if counts.sum() else counts
+
+
+def _co_assigned_pairs(assignments, roles):
+    keep = set(roles)
+    return {pair for rs in assignments.values()
+            for pair in itertools.combinations(sorted(r for r in set(rs) if r in keep), 2)}
+
+
 def compare_with_reference(generated, reference, roles):
-    """Generated vs real user assignments ({user: [roles]}), as in the prototype: the UA matrices of the
-    first N users of both, cell by cell over the roles found in both (Hamming similarity, Jaccard, cosine)."""
+    """Generated vs real user assignments ({user: [roles]}) by their distributions. Synthetic and real users
+    are not paired (User_1 is not real user 1), so nothing is compared user by user. Returns:
+      roles_per_user / reference_roles_per_user   mean roles per user
+      multi_role_share / reference_multi_role_share  share of users with two or more roles
+      roles_per_user_distance       Jensen-Shannon distance (base 2) of the roles-per-user histograms (0 = same)
+      role_popularity_spearman      Spearman correlation of users per role, over the roles found in both
+      role_distribution_distance    Jensen-Shannon distance of the share of assignments per shared role
+      co_assigned_pairs_jaccard     Jaccard of the sets of shared-role pairs held together by some user"""
+    from scipy.spatial.distance import jensenshannon
+    from scipy.stats import spearmanr
+
     reference_roles = {r for rs in reference.values() for r in rs}
     shared = [r for r in roles if r in reference_roles]
-    result = {"generated_roles": len(roles), "shared_roles": len(shared), "reference_users": len(reference)}
+    result = {"generated_roles": len(roles), "shared_roles": len(shared), "reference_users": len(reference),
+              "generated_users": len(generated)}
     if not shared:
         result["note"] = "No generated role appears in the reference file; check that the role names match."
         return result
-    n = min(len(generated), len(reference))
-    g = ua_matrix(dict(list(generated.items())[:n]), shared).to_numpy().ravel()
-    r = ua_matrix(dict(list(reference.items())[:n]), shared).to_numpy().ravel()
-    either = np.logical_or(g, r).sum()
-    norms = np.linalg.norm(g) * np.linalg.norm(r)
+    g_sizes = [len(set(rs)) for rs in generated.values()] or [0]
+    r_sizes = [len(set(rs)) for rs in reference.values()] or [0]
+    width = max(max(g_sizes), max(r_sizes)) + 1
+    g_hold = Counter(r for rs in generated.values() for r in set(rs) if r in reference_roles)
+    r_hold = Counter(r for rs in reference.values() for r in set(rs))
+    g_pop = np.array([g_hold[r] for r in shared], dtype=float)
+    r_pop = np.array([r_hold[r] for r in shared], dtype=float)
+    rho = float(spearmanr(g_pop, r_pop)[0]) if len(shared) > 1 and g_pop.std() and r_pop.std() else None
+    g_pairs, r_pairs = _co_assigned_pairs(generated, shared), _co_assigned_pairs(reference, shared)
+    either = g_pairs | r_pairs
     result.update({
-        "users_compared": n,
-        "hamming_similarity": _round(np.mean(g == r)) if n else None,
-        "jaccard": _round(np.logical_and(g, r).sum() / either) if either else None,
-        "cosine": _round(float(g @ r) / norms) if norms else None,
+        "roles_per_user": _round(np.mean(g_sizes), 3),
+        "reference_roles_per_user": _round(np.mean(r_sizes), 3),
+        "multi_role_share": _round(np.mean(np.array(g_sizes) >= 2)),
+        "reference_multi_role_share": _round(np.mean(np.array(r_sizes) >= 2)),
+        "roles_per_user_distance": _round(jensenshannon(_histogram(g_sizes, width), _histogram(r_sizes, width), base=2)),
+        "role_popularity_spearman": _round(rho),
+        "role_distribution_distance": (_round(jensenshannon(g_pop / g_pop.sum(), r_pop / r_pop.sum(), base=2))
+                                       if g_pop.sum() and r_pop.sum() else None),
+        "co_assigned_pairs_jaccard": _round(len(g_pairs & r_pairs) / len(either)) if either else None,
     })
     return result
 

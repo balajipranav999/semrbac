@@ -1,0 +1,74 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "IAMReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to IAM via the AWS Management Console."
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve information about IAM entity usage and IAM quotas in the AWS account
+- Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+- Grants permission to retrieve information about all IAM users, groups, roles, and policies in your AWS account, including their relationships to one another
+- Grants permission to view whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+- Grants permission to create an IAM role that allows an AWS service to perform actions on your behalf
+- Grants permission to change whether existing or fine-grained IAM actions will be used to control authorization to Billing, Cost Management, and Account consoles
+- Allow or deny IAM users permission to view account settings
+- Grants permission to retrieve a credential report for the AWS account
+- Grants permission to enable an account access manager instance and create an AWS account access application in the associated IAM Identity Center instance
+- Grants permission to retrieve the password policy for the AWS account
+- Grants permission to list information about the IAM OpenID Connect (OIDC) provider resource objects that are defined in the AWS account
+- Grants permission to update the IAM role of an Amazon S3 integration
+- Grants permission to retrieve an AWS Organizations access report
+- Grants permission to modify the ARN and resource ID format of a resource type for all IAM users on an account for which no individual account setting has been set. Enabling this setting is required to use new Amazon ECS features such as resource tagging
+- Grants permission to disassociate an AWS Identity and Access Management (IAM) service role from a specified resource to disable AWS service integration
+- Allow or deny IAM users permission to modify Account Settings
+- Grants permission to disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+- Grants permission to disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+- Grants permission to generate a credential report for the AWS account
+- Grants permission to associate an AWS Identity and Access Management (IAM) role with a DB instance
+- Grants permission to associate an AWS Identity and Access Management (IAM) service role with a specified resource to enable AWS service integration
+- Grants permission to create an alias for your AWS account
+- Allow or deny IAM users permission to view AWS usage reports
+- Grants permission to retrieve information about the specified instance profile, including the instance profile's path, GUID, ARN, and role
+- Allow or deny IAM users permission to view billing pages in the console
+- Grants permission to list the account alias that is associated with the AWS account
+- Allow or deny IAM users permission to view payment methods
+- Grants permission to set whether all AWS Identity and Access Management (IAM) users in the AWS account can view a cluster. This API is deprecated and your cluster may be visible to all users in your account. To restrict cluster access using an IAM policy, see AWS Identity and Access Management for Amazon EMR (https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-plan-access-iam.html)
+- Grants permission to authenticate to the AWS Management Console
+- Grants permission to replace an IAM instance profile for an instance
+- Grants permission to remove an IAM role from the specified EC2 instance profile
+- Grants permission to register the IAM role that Amazon Inspector uses to list your EC2 instances at the start of the assessment run or when you call the PreviewAgents action
+- Grants permission to add an IAM role to the specified instance profile
+- Grants permission to update the password policy settings for the AWS account
+- Grants permission to delete an IAM role that is linked to a specific AWS service, if the service is no longer using it
+- Grants permission to disable AWS Management Console access for identity in your AWS Directory
+- Grants permission to get information about an AWS Payments Manager integration
+- Grants permission to retrieve information about the specified IAM user, including the user's creation date, path, unique ID, and ARN
+- Grants permission to Resource Explorer to access account level data within your AWS Organization
+- Allow or deny IAM users permission to modify payment methods
+- Grants permission to update the name or the path of the specified IAM user
+- Allow or deny IAM users permission to modify billing settings
+- Grants permission to describe the IAM instance profile associations
+- Grants permission to create AWS IAM Identity center Trusted Token Issuer based DataAccessor to the application
+- Grants permission to retrieve authorization details for a specific access denied request
+- Grants permission to remove the permissions boundary from the specified IAM user
+- Retrieves a human readable summary for a given entity. At this time, only delegation request are supported
+- Grants permission to delete an account access manager instance and its AWS account access application in the associated IAM Identity Center instance
+- Grants permission to retrieve a list of IAM users in the specified IAM group
+- Grants permission to view information about an AWS Lambda MicroVM
+- Grants permission to a Systems Manager delegated administrator to view related resource details about OpsItems across multiple AWS accounts in the AWS Management Console
+- Grants permission to disable an account as the delegated Amazon Inspector administrator account for an AWS organization
+- Grants permission to modify the ARN and resource ID format of a resource for a specified IAM user, IAM role, or the root user for an account. You can specify whether the new ARN and resource ID format are disabled for new resources that are created
+- Grants permission to update the name or path of the specified IAM group
+- Grants permission to generate an access report for an AWS Organizations entity
+- Grants permission to update the status of an assessment in AWS Audit Manager
+- Grants permission to associate an IAM instance profile with a running or stopped instance
+- Grants permission to retrieve the list of the AWS services for which you enabled integration with your organization
+- Grants permission to modify the ARN and resource ID format of a resource for a specified IAM user, IAM role, or the root user for an account. You can specify whether the new ARN and resource ID format are enabled for new resources that are created. Enabling this setting is required to use new Amazon ECS features such as resource tagging
+- Controls permission to add a grant to an AWS KMS key. You can use grants to add permissions without changing the key policy or IAM policy
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 50 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

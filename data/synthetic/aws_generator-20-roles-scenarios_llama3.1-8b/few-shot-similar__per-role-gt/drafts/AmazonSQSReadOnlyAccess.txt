@@ -1,0 +1,6 @@
+Grants permission to list all queues in your AWS account
+Grants permission to describe the configuration settings for a specific queue
+Grants permission to get the attributes of a specific queue
+Grants permission to get the queue URL
+Grants permission to get the queue's approximate number of messages
+Grants permission to get the queue's approximate number of messages, delayed messages, and visibility window

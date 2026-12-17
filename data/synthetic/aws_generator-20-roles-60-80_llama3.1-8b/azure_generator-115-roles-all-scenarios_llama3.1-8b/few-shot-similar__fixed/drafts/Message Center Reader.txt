@@ -1,0 +1,10 @@
+Read messages in the Office 365 Message Center
+Read updates in the Office 365 Message Center
+Read message headers in the Office 365 Message Center
+Read message bodies in the Office 365 Message Center
+Read message attachments in the Office 365 Message Center
+Read message metadata in the Office 365 Message Center
+Read message delivery status in the Office 365 Message Center
+Read message sender information in the Office 365 Message Center
+Read message recipient information in the Office 365 Message Center
+Read message timestamps in the Office 365 Message Center

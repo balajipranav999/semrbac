@@ -1,0 +1,10 @@
+Create and manage identity governance policies in Microsoft Entra ID
+View and manage access reviews in Microsoft Entra ID
+Configure and manage access requests in Microsoft Entra ID
+View and manage access packages in Microsoft Entra ID
+Create and manage access packages in Microsoft Entra ID
+Configure and manage access package assignments in Microsoft Entra ID
+View and manage access package assignments in Microsoft Entra ID
+Configure and manage conditional access policies in Microsoft Entra ID
+View and manage conditional access policies in Microsoft Entra ID
+Manage access to Microsoft Entra ID administrative roles

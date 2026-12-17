@@ -1,0 +1,10 @@
+Manage all aspects of the Yammer service
+Create new Yammer groups
+Update basic properties on all Yammer groups
+Delete all Yammer groups
+Manage all Yammer users and their permissions
+Update basic properties on all Yammer users
+Read all Yammer activity and engagement metrics
+Configure all Yammer settings and features
+Manage all Yammer integrations with other Microsoft services
+Reset all Yammer passwords for users

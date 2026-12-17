@@ -1,0 +1,16 @@
+Grants permission to list functions in AWS Lambda
+Grants permission to get function configuration
+Grants permission to get function code signing configuration
+Grants permission to get function execution role
+Grants permission to get function environment variables
+Grants permission to get function event source mapping
+Grants permission to get function invocation
+Grants permission to get function layer version
+Grants permission to get function policy
+Grants permission to get function revision
+Grants permission to get function snapshot
+Grants permission to get function snapshot configuration
+Grants permission to get function snapshot configuration version
+Grants permission to get function snapshot revision
+Grants permission to get function snapshot revision configuration
+Grants permission to get function snapshot revision configuration version

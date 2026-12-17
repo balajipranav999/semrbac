@@ -1,0 +1,52 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to delete an existing Amazon EC2 instance
+Grants permission to start an Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an existing Amazon EC2 key pair
+Grants permission to import a new Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an existing Amazon EC2 security group
+Grants permission to modify an existing Amazon EC2 security group
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to delete an existing Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 volume
+Grants permission to delete an existing Amazon EC2 volume
+Grants permission to attach an existing Amazon EC2 volume to an instance
+Grants permission to detach an existing Amazon EC2 volume from an instance
+Grants permission to create a new Amazon EC2 instance profile
+Grants permission to delete an existing Amazon EC2 instance profile
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to delete an existing Amazon EC2 placement group
+Grants permission to create a new Amazon EC2 transit gateway
+Grants permission to delete an existing Amazon EC2 transit gateway
+Grants permission to create a new Amazon EC2 transit gateway attachment
+Grants permission to delete an existing Amazon EC2 transit gateway attachment
+Grants permission to create a new Amazon EC2 transit gateway route
+Grants permission to delete an existing Amazon EC2 transit gateway route
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to delete an existing Amazon EC2 VPC
+Grants permission to modify an existing Amazon EC2 VPC
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to delete an existing Amazon EC2 subnet
+Grants permission to modify an existing Amazon EC2 subnet
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to delete an existing Amazon EC2 network interface
+Grants permission to modify an existing Amazon EC2 network interface
+Grants permission to create a new Amazon EC2 elastic network interface
+Grants permission to delete an existing Amazon EC2 elastic network interface
+Grants permission to modify an existing Amazon EC2 elastic network interface
+Grants permission to create a new Amazon EC2 elastic IP address
+Grants permission to delete an existing Amazon EC2 elastic IP address
+Grants permission to modify an existing Amazon EC2 elastic IP address
+Grants permission to create a new Amazon EC2 instance type
+Grants permission to delete an existing Amazon EC2 instance type
+Grants permission to modify an existing Amazon EC2 instance type
+Grants permission to create a new Amazon EC2 block device mapping
+Grants permission to delete an existing Amazon EC2 block device mapping
+Grants permission to modify an existing Amazon EC2 block device mapping
+Grants permission to create a new Amazon EC2 instance attribute
+Grants permission to delete an existing Amazon EC2 instance attribute
+Grants permission to modify an existing Amazon EC2 instance attribute

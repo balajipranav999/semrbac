@@ -1,0 +1,6 @@
+Read all properties of Microsoft Teams
+Read and configure Azure Service Health
+Read standard properties of authorization policy
+Read all aspects of Entra Network Access
+Read reports of attack simulation, responses, and associated training
+Manage all tasks in message tracking in Exchange Online

@@ -1,0 +1,10 @@
+Reset passwords for all users
+Change passwords for all users
+Update password policies of users
+Disable users
+Enable users
+Delete users
+Manage user licenses
+Read manager of users
+Read the group memberships of users
+Update parental controls of users

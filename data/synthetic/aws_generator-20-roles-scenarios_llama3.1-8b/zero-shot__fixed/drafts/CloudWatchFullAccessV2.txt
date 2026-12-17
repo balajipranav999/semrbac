@@ -1,0 +1,50 @@
+Create a CloudWatch dashboard
+Delete a CloudWatch dashboard
+Delete a CloudWatch dashboard widget
+Delete a CloudWatch metric
+Delete a CloudWatch namespace
+Delete a CloudWatch metric alarm
+Delete a CloudWatch event pattern
+Delete a CloudWatch event bus
+Delete a CloudWatch event bus policy
+Delete a CloudWatch event bus rule
+Delete a CloudWatch event bus target
+Delete a CloudWatch event bus event
+Delete a CloudWatch event bus event pattern
+Delete a CloudWatch event bus event bus
+Delete a CloudWatch event bus event bus policy
+Delete a CloudWatch event bus event bus rule
+Delete a CloudWatch event bus event bus target
+Delete a CloudWatch event bus event bus event
+Delete a CloudWatch event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus
+Delete a CloudWatch event bus event bus event bus policy
+Delete a CloudWatch event bus event bus event bus rule
+Delete a CloudWatch event bus event bus event bus target
+Delete a CloudWatch event bus event bus event bus event
+Delete a CloudWatch event bus event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus event bus
+Delete a CloudWatch event bus event bus event bus event bus policy
+Delete a CloudWatch event bus event bus event bus event bus rule
+Delete a CloudWatch event bus event bus event bus event bus target
+Delete a CloudWatch event bus event bus event bus event bus event
+Delete a CloudWatch event bus event bus event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus event bus event bus
+Delete a CloudWatch event bus event bus event bus event bus event bus policy
+Delete a CloudWatch event bus event bus event bus event bus event bus rule
+Delete a CloudWatch event bus event bus event bus event bus event bus target
+Delete a CloudWatch event bus event bus event bus event bus event bus event
+Delete a CloudWatch event bus event bus event bus event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus policy
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus rule
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus target
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus policy
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus rule
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus target
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus event
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus event pattern
+Delete a CloudWatch event bus event bus event bus event bus event bus event bus event bus event bus

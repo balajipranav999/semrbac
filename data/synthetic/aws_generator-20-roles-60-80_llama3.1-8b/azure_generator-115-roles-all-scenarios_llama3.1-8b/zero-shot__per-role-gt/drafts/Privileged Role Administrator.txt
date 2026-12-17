@@ -1,0 +1,27 @@
+Manage role assignments in Microsoft Entra ID.
+Assign roles to users in Microsoft Entra ID.
+Remove role assignments from users in Microsoft Entra ID.
+View role assignments for all users in Microsoft Entra ID.
+Create new roles in Microsoft Entra ID.
+Delete existing roles in Microsoft Entra ID.
+Edit role properties in Microsoft Entra ID.
+View role properties in Microsoft Entra ID.
+Assign users to privileged identity management (PIM) groups.
+Remove users from PIM groups.
+View PIM group membership.
+Create new PIM groups.
+Delete existing PIM groups.
+Edit PIM group properties.
+View PIM group properties.
+Manage PIM approval workflows.
+Assign PIM approval workflows to PIM groups.
+Remove PIM approval workflows from PIM groups.
+View PIM approval workflow assignments.
+Create new PIM approval workflows.
+Delete existing PIM approval workflows.
+Edit PIM approval workflow properties.
+View PIM approval workflow properties.
+Manage PIM activation policies.
+Assign PIM activation policies to PIM groups.
+Remove PIM activation policies from PIM groups.
+View PIM activation policy assignments.

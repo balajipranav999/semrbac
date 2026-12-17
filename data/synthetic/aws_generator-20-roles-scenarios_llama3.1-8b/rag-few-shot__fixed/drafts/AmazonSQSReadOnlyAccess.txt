@@ -1,0 +1,33 @@
+View information about an Amazon SQS queue
+View information about an Amazon SQS queue's attributes
+View information about an Amazon SQS queue's dead-letter queue
+View information about an Amazon SQS queue's delivery statistics
+View information about an Amazon SQS queue's message retention period
+View information about an Amazon SQS queue's policy
+View information about an Amazon SQS queue's tags
+View information about an Amazon SQS queue's visibility timeout
+View information about an Amazon SQS queue's maximum message size
+View information about an Amazon SQS queue's message retention limit
+View information about an Amazon SQS queue's delay seconds
+View information about an Amazon SQS queue's delay minutes
+View information about an Amazon SQS queue's delay hours
+View information about an Amazon SQS queue's delay days
+View information about an Amazon SQS queue's redrive policy
+View information about an Amazon SQS queue's dead-letter queue configuration
+View information about an Amazon SQS queue's delivery delay
+View information about an Amazon SQS queue's queue's attributes
+View information about an Amazon SQS queue's queue's dead-letter queue
+View information about an Amazon SQS queue's queue's delivery statistics
+View information about an Amazon SQS queue's queue's message retention period
+View information about an Amazon SQS queue's queue's policy
+View information about an Amazon SQS queue's queue's tags
+View information about an Amazon SQS queue's queue's visibility timeout
+View information about an Amazon SQS queue's queue's maximum message size
+View information about an Amazon SQS queue's queue's message retention limit
+View information about an Amazon SQS queue's queue's delay seconds
+View information about an Amazon SQS queue's queue's delay minutes
+View information about an Amazon SQS queue's queue's delay hours
+View information about an Amazon SQS queue's queue's delay days
+View information about an Amazon SQS queue's queue's redrive policy
+View information about an Amazon SQS queue's queue's dead-letter queue configuration
+View information about an Amazon SQS queue's queue's delivery delay

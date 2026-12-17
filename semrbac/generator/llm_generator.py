@@ -114,7 +114,7 @@ class LLMGenerator:
         if self.config.uses_knowledge_base:
             parts.append("--- PERMISSION REFERENCE (from the documentation; use it to stay factual, "
                          "and leave out entries the role does not need) ---\n"
-                         + self._reference_text(role_description) + "\n--- END OF REFERENCE ---")
+                         + self._reference_text(role_name, role_description) + "\n--- END OF REFERENCE ---")
         grounding = "the role description and the reference" if self.config.uses_knowledge_base else "the role description"
         rules = [self._count_rule(role_name), f"Base every permission on {grounding}. Do not invent capabilities."]
         if self.config.uses_knowledge_base:
@@ -183,9 +183,12 @@ class LLMGenerator:
             blocks.append("\n".join(lines))
         return "\n\n".join(blocks)
 
-    def _reference_text(self, role_description):
+    def _reference_text(self, role_name, role_description):
         """The RAG_TOP_K closest entries, as plain descriptions (identifiers are left out)."""
-        hits = top_k_entries(role_description, self.kb_entries, self.kb_embeddings, self.sbert_model,
+        query = role_description or role_name
+        if getattr(self.config, "RAG_QUERY", "description") == "name+description":
+            query = f"{role_name}: {role_description}" if role_description else role_name
+        hits = top_k_entries(query, self.kb_entries, self.kb_embeddings, self.sbert_model,
                              self.config.RAG_TOP_K)
         return "\n".join(f"- {entry['text']}" for entry, _ in hits)
 

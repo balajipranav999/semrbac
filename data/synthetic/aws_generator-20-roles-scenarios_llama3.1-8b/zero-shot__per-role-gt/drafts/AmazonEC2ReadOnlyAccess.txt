@@ -1,0 +1,41 @@
+View EC2 instances
+View EC2 instance details
+View EC2 instance types
+View EC2 instance sizes
+View EC2 instance availability
+View EC2 instance status
+View EC2 instance security groups
+View EC2 instance network interfaces
+View EC2 instance volumes
+View EC2 instance snapshots
+View EC2 instance key pairs
+View EC2 instance launch templates
+View EC2 instance AMIs
+View EC2 instance EBS volumes
+View EC2 instance EBS snapshots
+View EC2 instance EBS volume attachments
+View EC2 instance EBS volume detachments
+View EC2 instance EBS volume modifications
+View EC2 instance EBS volume actions
+View EC2 instance EBS volume permissions
+View EC2 instance EBS volume tags
+View EC2 instance EBS volume attributes
+View EC2 instance EBS volume performance
+View EC2 instance EBS volume usage
+View EC2 instance EBS volume capacity
+View EC2 instance EBS volume limits
+View EC2 instance EBS volume quotas
+View EC2 instance EBS volume reservations
+View EC2 instance EBS volume allocations
+View EC2 instance EBS volume utilization
+View EC2 instance EBS volume efficiency
+View EC2 instance EBS volume performance metrics
+View EC2 instance EBS volume usage metrics
+View EC2 instance EBS volume capacity metrics
+View EC2 instance EBS volume limits metrics
+View EC2 instance EBS volume quotas metrics
+View EC2 instance EBS volume reservations metrics
+View EC2 instance EBS volume allocations metrics
+View EC2 instance EBS volume utilization metrics
+View EC2 instance EBS volume efficiency metrics
+View EC2

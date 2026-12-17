@@ -21,10 +21,15 @@ Sources (KB_SOURCE_FILE):
         KB_PAGES               limits the pages read, e.g. "1-336" (1-based).
   .csv  A permission catalogue: one row per permission, with a name column and a
         description column. Do not use the ground-truth role-permission file here.
+        KB_CONTEXT_COLUMN      optional column (e.g. "service" in the AWS catalogue)
+                               whose value is put before the text when it is
+                               embedded ("dynamodb: Grants permission to ..."), so
+                               a search for a service finds its actions even when
+                               their description does not name the service.
 
 Output:
-  KNOWLEDGE_BASE_CHUNKS      JSON list of {"name": ..., "text": ...}
-  KNOWLEDGE_BASE_EMBEDDINGS  Sentence-BERT vector of every "text" (NPY)
+  KNOWLEDGE_BASE_CHUNKS      JSON list of {"name": ..., "text": ...} (+ "context")
+  KNOWLEDGE_BASE_EMBEDDINGS  Sentence-BERT vector of every "context: text" (NPY)
 
     python semrbac/generator/main.py build-kb
 ================================================================================
@@ -59,7 +64,8 @@ def build(cfg=None, sbert_model=None, log=print):
     if not source or not os.path.exists(source):
         raise FileNotFoundError(f"Knowledge-base source not found: {source}")
 
-    entries = extract_entries(source, cfg.KB_MODE, cfg.KB_PAGES, cfg.KB_CHUNK_SIZE, cfg.KB_CHUNK_OVERLAP, log)
+    entries = extract_entries(source, cfg.KB_MODE, cfg.KB_PAGES, cfg.KB_CHUNK_SIZE, cfg.KB_CHUNK_OVERLAP, log,
+                              getattr(cfg, "KB_CONTEXT_COLUMN", None))
     if not entries:
         raise ValueError("No entries were extracted. Check KB_MODE, KB_PAGES and the source file.")
 
@@ -68,7 +74,7 @@ def build(cfg=None, sbert_model=None, log=print):
         log(f"Loading Sentence-BERT model '{cfg.SBERT_MODEL_NAME}'...")
         sbert_model = SentenceTransformer(cfg.SBERT_MODEL_NAME)
     log(f"Embedding {len(entries)} entries...")
-    embeddings = sbert_model.encode([e["text"] for e in entries], show_progress_bar=False)
+    embeddings = sbert_model.encode([embedding_text(e) for e in entries], show_progress_bar=False)
 
     os.makedirs(os.path.dirname(cfg.KNOWLEDGE_BASE_CHUNKS), exist_ok=True)
     with open(cfg.KNOWLEDGE_BASE_CHUNKS, "w", encoding="utf-8") as f:
@@ -78,10 +84,16 @@ def build(cfg=None, sbert_model=None, log=print):
     return entries
 
 
-def extract_entries(source, mode="auto", pages=None, chunk_size=5, chunk_overlap=2, log=print):
+def embedding_text(entry):
+    """The text that is embedded: the entry text, after its context if it has one."""
+    return f"{entry['context']}: {entry['text']}" if entry.get("context") else entry["text"]
+
+
+def extract_entries(source, mode="auto", pages=None, chunk_size=5, chunk_overlap=2, log=print,
+                    context_column=None):
     """Source file -> list of {"name", "text"} entries (no embeddings)."""
     if source.lower().endswith(".csv"):
-        return _csv_entries(source, log)
+        return _csv_entries(source, log, context_column)
     import pymupdf
     doc = pymupdf.open(source)
     try:
@@ -231,15 +243,22 @@ NAME_COLUMNS = ("permission", "permission(action)", "action", "name", "permissio
 TEXT_COLUMNS = ("description", "permission description", "permission_description", "displaytext")
 
 
-def _csv_entries(path, log):
+def _csv_entries(path, log, context_column=None):
     df = pd.read_csv(path)
     lower = {c.lower().strip(): c for c in df.columns}
     text_col = next((lower[c] for c in TEXT_COLUMNS if c in lower), df.columns[-1])
     name_col = next((lower[c] for c in NAME_COLUMNS if c in lower and lower[c] != text_col), None)
+    context_col = lower.get(context_column.lower().strip()) if context_column else None
+    if context_column and context_col is None:
+        raise ValueError(f"KB_CONTEXT_COLUMN '{context_column}' is not a column of {path}")
     df = df.dropna(subset=[text_col])
     df = df.drop_duplicates(subset=[name_col] if name_col else [text_col])
-    entries = [{"name": (str(row[name_col]) if name_col else None), "text": str(row[text_col]).strip()}
-               for _, row in df.iterrows()]
+    entries = []
+    for _, row in df.iterrows():
+        entry = {"name": (str(row[name_col]) if name_col else None), "text": str(row[text_col]).strip()}
+        if context_col is not None and pd.notna(row[context_col]):
+            entry["context"] = str(row[context_col]).strip()
+        entries.append(entry)
     log(f"  -> Catalogue entries: {len(entries)}")
     return entries
 

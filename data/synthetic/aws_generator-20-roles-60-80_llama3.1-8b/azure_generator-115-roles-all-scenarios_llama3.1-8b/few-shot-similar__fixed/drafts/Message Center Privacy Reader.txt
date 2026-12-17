@@ -1,0 +1,10 @@
+Read security messages in Office 365 Message Center
+Read security updates in Office 365 Message Center
+View Message Center settings in the Microsoft 365 admin center
+Read all properties on security messages in Office 365 Message Center
+Read all properties on security updates in Office 365 Message Center
+Read security message delivery status in Office 365 Message Center
+Read security message delivery history in Office 365 Message Center
+Read security update delivery status in Office 365 Message Center
+Read security update delivery history in Office 365 Message Center
+View Message Center activity in the Microsoft 365 admin center

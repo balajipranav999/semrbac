@@ -1,0 +1,8 @@
+Manage all aspects of Dynamics 365
+Manage all aspects of Power Automate
+Manage all aspects of Power Apps
+Create and manage all settings for Power Automate
+Create and manage all settings for Power Apps
+Create and manage all settings for Dynamics 365
+Read and configure Azure Service Health
+Manage all aspects of Microsoft 365 Backup

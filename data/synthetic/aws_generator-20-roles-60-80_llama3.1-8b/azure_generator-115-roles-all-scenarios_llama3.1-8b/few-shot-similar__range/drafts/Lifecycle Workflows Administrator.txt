@@ -1,0 +1,15 @@
+Create and manage lifecycle workflows
+View and edit workflow tasks
+Assign and manage workflow task owners
+Configure workflow triggers and conditions
+Manage workflow approvals and escalations
+View and edit workflow forms and fields
+Configure workflow notifications and alerts
+Manage workflow history and audit logs
+Create and manage workflow templates
+Assign and manage workflow permissions
+Configure workflow security settings
+View and edit workflow analytics and reporting
+Manage workflow integrations with other services
+Configure workflow custom actions and scripts
+View and edit workflow documentation and notes

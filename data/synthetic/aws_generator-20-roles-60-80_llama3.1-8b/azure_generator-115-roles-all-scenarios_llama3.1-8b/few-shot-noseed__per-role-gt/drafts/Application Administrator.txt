@@ -1,0 +1,53 @@
+Create new app registrations
+Read and manage existing app registrations
+Update existing app registrations
+Delete existing app registrations
+Create new enterprise apps
+Read and manage existing enterprise apps
+Update existing enterprise apps
+Delete existing enterprise apps
+Assign permissions to app registrations
+Revoke permissions from app registrations
+View app registration permissions
+Manage app registration API access
+Manage app registration delegated permissions
+Manage app registration OAuth permissions
+Manage app registration service principal permissions
+Create new app registration certificates
+Read and manage existing app registration certificates
+Update existing app registration certificates
+Delete existing app registration certificates
+Create new app registration keys
+Read and manage existing app registration keys
+Update existing app registration keys
+Delete existing app registration keys
+Manage app registration API connections
+Manage app registration API subscriptions
+View app registration API usage
+Manage app registration API quotas
+Create new app registration API keys
+Read and manage existing app registration API keys
+Update existing app registration API keys
+Delete existing app registration API keys
+Manage app registration API permissions
+View app registration API logs
+Manage app registration API analytics
+Create new app registration API subscriptions
+Read and manage existing app registration API subscriptions
+Update existing app registration API subscriptions
+Delete existing app registration API subscriptions
+Manage app registration API usage
+View app registration API quotas
+Manage app registration API logs
+Create new app registration API connections
+Read and manage existing app registration API connections
+Update existing app registration API connections
+Delete existing app registration API connections
+View app registration API access
+Manage app registration API delegated permissions
+Manage app registration API OAuth permissions
+Manage app registration API service principal permissions
+Create new app registration API certificates
+Read and manage existing app registration API certificates
+Update existing app registration API certificates
+Delete existing app registration API certificates

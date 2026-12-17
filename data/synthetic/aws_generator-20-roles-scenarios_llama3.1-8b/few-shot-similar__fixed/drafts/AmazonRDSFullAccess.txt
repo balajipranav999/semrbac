@@ -1,0 +1,49 @@
+Grants permission to create a new DB instance
+Grants permission to delete a DB instance
+Grants permission to modify a DB instance
+Grants permission to reboot a DB instance
+Grants permission to restore a DB instance from a DB snapshot
+Grants permission to create a new DB parameter group
+Grants permission to delete a DB parameter group
+Grants permission to modify a DB parameter group
+Grants permission to create a new DB option group
+Grants permission to delete a DB option group
+Grants permission to modify a DB option group
+Grants permission to create a new DB snapshot
+Grants permission to delete a DB snapshot
+Grants permission to create a new DB cluster
+Grants permission to delete a DB cluster
+Grants permission to modify a DB cluster
+Grants permission to create a new DB cluster parameter group
+Grants permission to delete a DB cluster parameter group
+Grants permission to modify a DB cluster parameter group
+Grants permission to create a new DB cluster option group
+Grants permission to delete a DB cluster option group
+Grants permission to modify a DB cluster option group
+Grants permission to create a new DB instance identifier
+Grants permission to delete a DB instance identifier
+Grants permission to modify a DB instance identifier
+Grants permission to create a new DB subnet group
+Grants permission to delete a DB subnet group
+Grants permission to modify a DB subnet group
+Grants permission to create a new DB security group
+Grants permission to delete a DB security group
+Grants permission to modify a DB security group
+Grants permission to create a new DB instance class
+Grants permission to delete a DB instance class
+Grants permission to modify a DB instance class
+Grants permission to create a new DB parameter group family
+Grants permission to delete a DB parameter group family
+Grants permission to modify a DB parameter group family
+Grants permission to create a new DB option group option
+Grants permission to delete a DB option group option
+Grants permission to modify a DB option group option
+Grants permission to create a new DB cluster identifier
+Grants permission to delete a DB cluster identifier
+Grants permission to modify a DB cluster identifier
+Grants permission to create a new DB cluster parameter group family
+Grants permission to delete a DB cluster parameter group family
+Grants permission to modify a DB cluster parameter group family
+Grants permission to create a new DB cluster option group option
+Grants permission to delete a DB cluster option group option
+Grants permission to modify a DB cluster option group option

@@ -1,0 +1,19 @@
+Create and manage the authentication methods policy
+Manage tenant-wide MFA settings
+Create and manage the password protection policy
+Create credential policies for users
+Manage application provisioning secrets and credentials
+Update basic properties of authentication methods for users
+Add password authentication methods for users
+Add Passwordless Microsoft Authenticator authentication methods for users
+Add Microsoft Authenticator app authentication methods for users
+Read standard properties of authentication methods for users
+Read configuration required to create and manage verifiable credentials
+Create configuration required to create and manage verifiable credentials
+Update authentication methods for users
+Create and manage custom authentication extensions
+Create cross-tenant access policy for partners
+Manage hybrid authentication policy in Microsoft Entra ID
+Update basic settings of cross-tenant access policy
+Create tenant governance policy templates
+Manage all aspects of strong authentication properties of an organization

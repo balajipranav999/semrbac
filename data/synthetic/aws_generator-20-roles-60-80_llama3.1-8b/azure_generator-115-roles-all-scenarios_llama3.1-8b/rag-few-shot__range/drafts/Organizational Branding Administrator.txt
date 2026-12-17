@@ -1,0 +1,14 @@
+Create tenant governance policy templates
+Update tenant governance policy templates
+Read all properties for your organization's branded sign-in page
+Read organization details of a tenant participating in a multi-tenant organization
+Update basic properties of a tenant participating in a multi-tenant organization
+Read basic properties of a tenant participating in a multi-tenant organization
+Delete a tenant participating in a multi-tenant organization
+Update the status of tenant governance requests
+Manage all aspects of organizational data in Microsoft 365
+Create a multi-tenant organization
+Update basic properties of a multi-tenant organization
+Read basic properties of a multi-tenant organization
+Join a multi-tenant organization
+Create a tenant in a multi-tenant organization

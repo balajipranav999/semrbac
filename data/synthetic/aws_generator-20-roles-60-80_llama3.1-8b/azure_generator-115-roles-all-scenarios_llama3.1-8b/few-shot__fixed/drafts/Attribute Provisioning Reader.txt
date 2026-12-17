@@ -1,0 +1,10 @@
+Read provisioning configuration of all active custom security attributes for an application
+View list of all active custom security attributes for an application
+Read attribute provisioning configuration for a specific application
+View attribute provisioning history for an application
+Read attribute provisioning settings for a specific application
+View list of all applications with custom security attributes
+Read attribute provisioning status for a specific application
+View attribute provisioning logs for an application
+Read attribute provisioning configuration for a specific custom security attribute
+View attribute provisioning permissions for an application

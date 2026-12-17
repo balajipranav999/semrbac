@@ -1,0 +1,17 @@
+Create and manage Cloud PCs in the Microsoft 365 admin center
+Read and configure Azure Service Health for Cloud PCs
+Create and manage Azure support tickets for Cloud PCs
+Provision and manage Cloud PC images
+Provision and manage Cloud PC settings
+Provision and manage Cloud PC user assignments
+Read and manage Cloud PC usage and analytics
+Configure and manage Cloud PC security settings
+Configure and manage Cloud PC network settings
+Configure and manage Cloud PC storage settings
+Create and manage Cloud PC groups
+Create and manage Cloud PC policies
+Read and manage Cloud PC inventory
+Configure and manage Cloud PC updates and patches
+Configure and manage Cloud PC backup and restore
+Read and manage Cloud PC audit logs
+Configure and manage Cloud PC authentication settings

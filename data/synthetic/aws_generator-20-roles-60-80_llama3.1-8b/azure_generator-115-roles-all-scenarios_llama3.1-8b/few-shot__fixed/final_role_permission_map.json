@@ -1,0 +1,1137 @@
+{
+  "AI Administrator": [
+    "Configure and manage AI-related security policies",
+    "Configure and manage AI-related user access and permissions",
+    "Configure and manage Microsoft 365 Copilot settings",
+    "Manage AI model deployment and scaling",
+    "Manage AI-related data storage and retention policies",
+    "Manage AI-related service updates and patches",
+    "Monitor and troubleshoot AI-related service performance",
+    "View and edit AI model metadata and documentation",
+    "View and edit AI model training and deployment logs",
+    "View and edit AI model training data sources"
+  ],
+  "Application Administrator": [
+    "Create and manage API permissions for app registrations",
+    "Create and manage enterprise apps",
+    "Create and manage service principals for app registrations",
+    "Create application registrations",
+    "Read and update app registration certificates",
+    "Read and update app registration properties",
+    "Read and update enterprise app properties",
+    "Update app registration authentication settings",
+    "Update app registration permissions and settings",
+    "Update enterprise app permissions and settings"
+  ],
+  "Application Developer": [
+    "Create and manage service principals for app registrations",
+    "Create application registrations",
+    "Create application registrations for any group",
+    "Create application registrations in any tenant",
+    "Create application registrations with any scope",
+    "Create application registrations without user approval"
+  ],
+  "Attack Payload Author": [
+    "Cancel an ongoing attack payload",
+    "Create new attack payloads",
+    "Delete attack payloads",
+    "Edit attack payload details",
+    "Export attack payload details for auditing",
+    "Initiate an attack payload",
+    "Read existing attack payloads",
+    "Update attack payload configuration settings",
+    "View attack payload configuration settings",
+    "View attack payload execution history"
+  ],
+  "Attack Simulation Administrator": [
+    "Assign users to attack simulation campaigns",
+    "Configure notification settings for attack simulation campaigns",
+    "Create new attack simulation campaigns",
+    "Delete existing attack simulation campaigns",
+    "Export results of attack simulation campaigns to CSV",
+    "Pause or resume ongoing attack simulation campaigns",
+    "Read all properties of existing attack simulation campaigns",
+    "Unassign users from attack simulation campaigns"
+  ],
+  "Attribute Assignment Administrator": [
+    "Read basic properties on supported Microsoft Entra objects",
+    "Read custom security attribute keys for supported Microsoft Entra objects",
+    "View all custom security attributes for supported Microsoft Entra objects"
+  ],
+  "Attribute Assignment Reader": [
+    "Read custom security attribute keys for supported Microsoft Entra objects",
+    "Search custom security attributes for supported Microsoft Entra objects",
+    "View all custom security attributes for supported Microsoft Entra objects",
+    "View attribute assignment history for supported Microsoft Entra objects",
+    "View attribute assignment settings for supported Microsoft Entra objects"
+  ],
+  "Attribute Definition Administrator": [
+    "Assign attribute definitions to users or groups",
+    "Create new attribute definitions",
+    "Define custom security attributes",
+    "Delete attribute definitions",
+    "Export attribute definitions",
+    "Import attribute definitions",
+    "Revoke attribute definitions from users or groups",
+    "Update existing attribute definitions",
+    "View and manage attribute definitions",
+    "View attribute definition history"
+  ],
+  "Attribute Definition Reader": [
+    "Define custom security attributes",
+    "Read all custom security attributes",
+    "Read the custom security attributes used in a specific policy",
+    "Read the history of changes made to a custom security attribute",
+    "Read the permissions assigned to a custom security attribute",
+    "View the custom security attributes assigned to a specific resource",
+    "View the custom security attributes that are being used across the organization",
+    "View the relationships between custom security attributes"
+  ],
+  "Attribute Log Administrator": [
+    "Configure custom security attributes in the Microsoft 365 admin center",
+    "Configure diagnostic settings for events in the Microsoft 365 admin center",
+    "Configure event logging for custom security attributes in the Microsoft 365 admin center",
+    "Read and write Office 365 audit logs",
+    "Read audit log retention settings in the Microsoft 365 admin center",
+    "Read custom security attributes in the Microsoft 365 admin center"
+  ],
+  "Attribute Log Reader": [
+    "Filter attribute log events by date",
+    "Read attribute log events",
+    "Search attribute log events by attribute name",
+    "View attribute log details",
+    "View custom security attributes in audit logs"
+  ],
+  "Attribute Provisioning Administrator": [
+    "Edit all properties of all active custom security attributes for an application",
+    "Read all custom security attributes",
+    "Read attribute provisioning configuration for a specific custom security attribute"
+  ],
+  "Attribute Provisioning Reader": [
+    "Read all custom security attributes",
+    "Read attribute provisioning configuration for a specific custom security attribute",
+    "Read attribute provisioning settings for a specific application",
+    "Read attribute provisioning status for a specific application",
+    "View attribute provisioning history for an application",
+    "View attribute provisioning logs for an application",
+    "View attribute provisioning permissions for an application"
+  ],
+  "Authentication Administrator": [
+    "Reset authentication method information for any user",
+    "Set authentication method information for non-admin users",
+    "Set default authentication method for any non-admin user",
+    "View authentication method information for any user"
+  ],
+  "Authentication Extensibility Administrator": [
+    "Configure sign in experience for custom authentication extensions",
+    "Create custom authentication extensions",
+    "Delete authentication extension properties",
+    "Delete custom authentication extensions",
+    "Read and manage authentication extension properties",
+    "Read and manage custom authentication extensions",
+    "Update authentication extension properties",
+    "Update custom authentication extensions",
+    "View authentication extension usage statistics"
+  ],
+  "Authentication Policy Administrator": [
+    "Configure password protection policy settings for password expiration",
+    "Create and manage the authentication methods policy",
+    "Create and manage the password protection policy",
+    "Delete existing authentication methods policy configurations",
+    "Read and update all properties of the tenant-wide MFA settings",
+    "Read and update all properties of the verifiable credentials",
+    "Update tenant-wide MFA settings to enforce stronger authentication",
+    "Update the authentication methods policy to require MFA for all users",
+    "View and manage verifiable credentials issued to users"
+  ],
+  "Azure DevOps Administrator": [
+    "Assign and manage Azure DevOps roles",
+    "Create and manage Azure DevOps pipelines",
+    "Create and manage Azure DevOps policies",
+    "Create and manage Azure DevOps service connections",
+    "Create and manage Azure DevOps users and groups",
+    "Manage Azure DevOps permissions and access",
+    "Read and update Azure DevOps settings"
+  ],
+  "Azure Information Protection Administrator": [
+    "Configure Azure Information Protection access reviews",
+    "Configure Azure Information Protection data loss prevention rules",
+    "Configure Azure Information Protection policies",
+    "Create and manage Azure Information Protection access packages",
+    "Create and manage Azure Information Protection labels",
+    "Read and manage Azure Information Protection audit logs",
+    "Read and manage Azure Information Protection encryption keys",
+    "Read and manage Azure Information Protection usage reports"
+  ],
+  "B2C IEF Keyset Administrator": [
+    "Create and manage federation metadata in the Identity Experience Framework (IEF)",
+    "Create and manage secrets for encryption in the Identity Experience Framework (IEF)",
+    "Read and configure encryption settings in the Identity Experience Framework (IEF)",
+    "Read and configure token signing and encryption certificates in the Identity Experience Framework (IEF)"
+  ],
+  "B2C IEF Policy Administrator": [
+    "Delete trust framework policies in the Identity Experience Framework (IEF)"
+  ],
+  "Billing Administrator": [
+    "Cancel a subscription",
+    "Update billing address for a subscription",
+    "Update payment method for a subscription",
+    "Update payment method for a user",
+    "Update payment terms for a subscription",
+    "View billing details for a user",
+    "View billing history for a subscription",
+    "View billing notifications for a subscription",
+    "View subscription renewal dates"
+  ],
+  "Cloud App Security Administrator": [
+    "Configure Defender for Cloud Apps data retention and export",
+    "Configure Defender for Cloud Apps policies",
+    "Create and manage Defender for Cloud Apps alerts",
+    "Create and manage Defender for Cloud Apps service requests",
+    "Manage Defender for Cloud Apps users and roles",
+    "Read Defender for Cloud Apps resource properties and metadata",
+    "Read Defender for Cloud Apps settings and configuration",
+    "View Defender for Cloud Apps activity and audit reports",
+    "View Defender for Cloud Apps resource usage and billing"
+  ],
+  "Cloud Application Administrator": [
+    "Create and manage API connections",
+    "Create and manage enterprise apps",
+    "Create application registrations",
+    "Manage app permissions and consent",
+    "Manage app security settings",
+    "Read and configure API connection properties",
+    "Read and configure app authentication flows",
+    "Read and configure app usage and analytics",
+    "Read and update app registration properties",
+    "Read and update enterprise app properties"
+  ],
+  "Cloud Device Administrator": [
+    "Create and manage device groups in Microsoft Entra ID",
+    "Delete devices in Microsoft Entra ID",
+    "Read device access policies in Microsoft Entra ID",
+    "Read device authentication methods in Microsoft Entra ID",
+    "Read device properties in Microsoft Entra ID"
+  ],
+  "Compliance Administrator": [
+    "Create and manage compliance dashboards in Microsoft 365",
+    "Export compliance reports from Microsoft Entra ID",
+    "Read and manage compliance data in Microsoft Entra ID",
+    "Read and write Office 365 audit logs",
+    "View and manage compliance settings in Microsoft 365",
+    "View compliance reports in Microsoft 365"
+  ],
+  "Compliance Data Administrator": [
+    "Configure compliance content retention policies",
+    "Create new compliance content",
+    "Delete compliance content",
+    "Export compliance content for auditing",
+    "Manage compliance content categories",
+    "Unassign compliance content from policies",
+    "Update existing compliance content",
+    "View compliance content metadata",
+    "View compliance content usage reports"
+  ],
+  "Conditional Access Administrator": [
+    "Configure Conditional Access authentication methods",
+    "Configure Conditional Access session controls",
+    "Configure conditional access policies",
+    "Create and manage Conditional Access reports",
+    "Manage Conditional Access user and group assignments",
+    "Read and configure Conditional Access alerts",
+    "Read and configure Conditional Access settings",
+    "Update Conditional Access policy conditions",
+    "View Conditional Access policy history"
+  ],
+  "Customer LockBox Access Approver": [
+    "Approve or reject Microsoft support requests to access customer organizational data",
+    "View and manage Microsoft support requests",
+    "View and manage customer organizational data access requests history",
+    "View customer organizational data access request details",
+    "View customer organizational data access request status",
+    "View customer organizational data that is subject to support requests"
+  ],
+  "Desktop Analytics Administrator": [
+    "Access Desktop management tools",
+    "Configure Desktop management tool notifications",
+    "Create and delete Desktop management tool instances",
+    "Export Desktop management tool data for reporting",
+    "Integrate Desktop management tools with other services",
+    "Manage Desktop management tool users and groups",
+    "Read and update Desktop management tool properties",
+    "View and manage Desktop management tool logs",
+    "View and manage Desktop management tool settings"
+  ],
+  "Directory Readers": [
+    "Read directory attributes",
+    "Read directory group membership",
+    "Read directory information",
+    "Read directory objects",
+    "Read directory organizational unit information",
+    "Read directory permissions",
+    "Read directory quota information"
+  ],
+  "Directory Synchronization Accounts": [
+    "Configure account deletion for Microsoft Entra Connect",
+    "Manage Microsoft Entra Connect",
+    "Read all properties of Microsoft Entra Connect accounts",
+    "Read and configure Microsoft Entra Connect Health settings",
+    "Read and configure Microsoft Entra Connect settings",
+    "Update the status of Microsoft Entra Connect accounts",
+    "View synchronization logs for Microsoft Entra Connect accounts"
+  ],
+  "Directory Writers": [
+    "Create and manage directory objects",
+    "Create and manage directory users",
+    "Manage directory access for applications",
+    "Read and manage directory groups",
+    "Read and write basic directory information",
+    "Read and write directory settings",
+    "Read directory permissions",
+    "Update directory attributes",
+    "Update directory user information",
+    "Write directory permissions"
+  ],
+  "Domain Name Administrator": [
+    "Create and manage domain names in cloud",
+    "Create and manage domain names on-premises",
+    "Delete domain names in cloud",
+    "Delete domain names on-premises",
+    "Read basic properties on all domain names in cloud",
+    "Update domain name properties in cloud",
+    "Update domain name properties on-premises",
+    "View domain name DNS settings in cloud",
+    "View domain name DNS settings on-premises"
+  ],
+  "Dynamics 365 Administrator": [
+    "Assign and manage Dynamics 365 licenses",
+    "Assign and manage Dynamics 365 user roles",
+    "Configure and manage Dynamics 365 data retention policies",
+    "Configure and manage Dynamics 365 security roles",
+    "Manage all aspects of Dynamics 365 data",
+    "Manage all aspects of Dynamics 365 product",
+    "Read and configure Dynamics 365 audit logs",
+    "Read and configure Dynamics 365 service health"
+  ],
+  "Dynamics 365 Business Central Administrator": [
+    "Assign and manage permissions for Dynamics 365 Business Central environments",
+    "Configure and manage Dynamics 365 Business Central access control",
+    "Configure and manage Dynamics 365 Business Central authentication methods",
+    "Configure and manage Dynamics 365 Business Central data encryption",
+    "Configure and manage Dynamics 365 security roles",
+    "Create and manage Dynamics 365 Business Central custom security attributes",
+    "Create and manage Dynamics 365 Business Central roles",
+    "Create and manage Dynamics 365 Business Central users and groups",
+    "Manage Dynamics 365 Business Central environment settings and configuration",
+    "Read and configure Dynamics 365 audit logs"
+  ],
+  "Edge Administrator": [
+    "Configure Microsoft Edge browser permissions",
+    "Configure Microsoft Edge browser search settings",
+    "Configure Microsoft Edge settings",
+    "Manage Microsoft Edge browser add-ons",
+    "Manage Microsoft Edge browser pinned sites",
+    "Read and update Microsoft Edge browser bookmarks",
+    "Read and update Microsoft Edge browser history",
+    "Update Microsoft Edge browser default search engine",
+    "Update Microsoft Edge browser extensions",
+    "Update Microsoft Edge browser homepage"
+  ],
+  "Exchange Administrator": [
+    "Configure Exchange calendar and scheduling settings",
+    "Configure Exchange mailboxes and user accounts",
+    "Configure Exchange mobile device and client access",
+    "Create and manage Exchange distribution groups",
+    "Manage Exchange servers and services",
+    "Manage Exchange storage and database settings",
+    "Manage Exchange transport and delivery settings",
+    "Monitor and troubleshoot Exchange server performance",
+    "Set up and manage Exchange mail flow and routing",
+    "Set up and manage Exchange security and compliance settings"
+  ],
+  "Exchange Recipient Administrator": [
+    "Create and manage Exchange distribution groups",
+    "Create new Exchange Online mail contacts",
+    "Create new Exchange Online mailboxes",
+    "Delete Exchange Online distribution groups",
+    "Delete Exchange Online mail contacts",
+    "Delete Exchange Online mailboxes",
+    "Update Exchange Online distribution group properties",
+    "Update Exchange Online mail contact properties",
+    "Update Exchange Online mailbox properties",
+    "Update Exchange Online recipient permissions"
+  ],
+  "Extended Directory User Administrator": [
+    "Assign permissions to external user profiles in the extended directory",
+    "Create new external user profiles in the extended directory",
+    "Delete external user profiles in the extended directory",
+    "Revoke permissions from external user profiles in the extended directory",
+    "Update basic properties on external user profiles in the extended directory",
+    "Update external user profile membership in the extended directory",
+    "View all external user profiles in the extended directory"
+  ],
+  "External ID User Flow Administrator": [
+    "Add and manage user flow steps",
+    "Configure user flow conditions and logic",
+    "Configure user flow notifications",
+    "Create new user flows",
+    "Delete user flows",
+    "Export and import user flow configurations",
+    "Manage user flow triggers and actions",
+    "Read and edit user flow properties",
+    "View and manage user flow history",
+    "View and manage user flow settings"
+  ],
+  "External ID User Flow Attribute Administrator": [
+    "Delete attribute schema for all user flows",
+    "View and manage attribute schema history for all user flows",
+    "View attribute schema for all user flows"
+  ],
+  "External Identity Provider Administrator": [
+    "Add and remove identity providers",
+    "Configure identity provider authentication protocols",
+    "Configure identity providers for direct federation",
+    "Edit identity provider settings",
+    "Manage identity provider user mappings",
+    "Test identity provider connections",
+    "View and edit identity provider metadata",
+    "View and manage identity provider connections",
+    "View identity provider logs"
+  ],
+  "Fabric Administrator": [
+    "Configure security settings for Fabric and Power BI",
+    "Create and manage Fabric environments",
+    "Create and manage Power BI workspaces",
+    "Create and manage users and groups for Fabric and Power BI",
+    "Export and import Fabric and Power BI configurations",
+    "Manage all aspects of the Fabric product",
+    "Manage all aspects of the Power BI product",
+    "Monitor and troubleshoot Fabric and Power BI performance",
+    "Read and update all properties of Fabric environments",
+    "Read and update all properties of Power BI workspaces"
+  ],
+  "Global Administrator": [
+    "Configure Microsoft Entra ID settings",
+    "Create and manage Microsoft Entra ID service requests",
+    "Create and manage Microsoft Entra identity federation",
+    "Create and manage Microsoft Entra identity policies",
+    "Manage all aspects of Microsoft Entra identity synchronization",
+    "Manage all aspects of Microsoft services that use Microsoft Entra identities",
+    "Read and update all properties of Microsoft Entra ID resources",
+    "Read and update all properties of Microsoft Entra identity federation",
+    "Read and update all properties of Microsoft Entra identity policies"
+  ],
+  "Global Reader": [
+    "Read all audit logs",
+    "Read all configuration settings",
+    "Read all custom security attributes",
+    "Read all group information",
+    "Read all permissions and access control settings",
+    "Read all role information",
+    "Read all security attributes",
+    "Read all service information",
+    "Read all system and application logs",
+    "Read all user information"
+  ],
+  "Global Secure Access Administrator": [
+    "Configure and manage authentication methods for Global Secure Private Access",
+    "Create and manage Global Secure Internet Access policies",
+    "Create and manage Global Secure Private Access policies",
+    "Create and manage user access to Global Secure Private Access",
+    "Read and manage access logs for Global Secure Private Access",
+    "Read and manage access to public endpoints"
+  ],
+  "Global Secure Access Log Reader": [
+    "Export network traffic logs to CSV in Microsoft Entra Private Access",
+    "Filter network traffic logs by date and time in Microsoft Entra Private Access",
+    "Read network traffic logs in Microsoft Entra Private Access",
+    "Search network traffic logs by keyword in Microsoft Entra Private Access"
+  ],
+  "Groups Administrator": [
+    "Configure group expiration policies",
+    "Configure group naming policies",
+    "Create new group settings",
+    "Create new groups",
+    "Delete existing group settings",
+    "Delete existing groups",
+    "Update group settings",
+    "View group activity logs",
+    "View group audit reports",
+    "View group membership"
+  ],
+  "Guest Inviter": [
+    "Cancel pending guest user invitations",
+    "Create new guest user invitations",
+    "Delete guest user invitations",
+    "Invite guest users to the organization",
+    "Send guest user invitations to specific groups",
+    "Update guest user invitation settings",
+    "View guest user invitation logs",
+    "View guest user invitation settings"
+  ],
+  "Helpdesk Administrator": [
+    "Change user account status",
+    "Configure password reset notifications",
+    "Manage password reset policies",
+    "Reset passwords for non-administrators",
+    "Unlock user accounts",
+    "Update user account information",
+    "View Helpdesk Administrator account information",
+    "View password reset history",
+    "View user account information"
+  ],
+  "Hybrid Identity Administrator": [
+    "Configure Active Directory to Microsoft Entra cloud provisioning",
+    "Configure federation settings",
+    "Configure pass-through authentication (PTA)",
+    "Configure password hash synchronization (PHS)",
+    "Configure seamless single sign-on (seamless SSO)",
+    "Create and manage Microsoft Entra Connect service requests",
+    "Manage Microsoft Entra Connect",
+    "Read and update all properties of Active Directory",
+    "Read basic properties on all resources in the Microsoft Entra admin center",
+    "View and manage Microsoft Entra Connect Health (read-only)"
+  ],
+  "Identity Governance Administrator": [
+    "Configure access package templates",
+    "Configure conditional access policies",
+    "Configure identity governance policies",
+    "Configure identity governance reporting",
+    "Create and manage access packages",
+    "Manage access package requests",
+    "Manage access reviews",
+    "Manage identity governance audit logs",
+    "Manage user access to sensitive resources"
+  ],
+  "Insights Administrator": [
+    "Configure data refresh schedules for Insights",
+    "Configure data retention policies for Insights",
+    "Configure data sources for Insights",
+    "Create and manage custom alerts in Insights",
+    "Create and manage user roles in Insights",
+    "View and manage Insights app settings",
+    "View and manage all Insights dashboards",
+    "View and manage data quality settings for Insights",
+    "View and manage user access to Insights"
+  ],
+  "Insights Analyst": [
+    "Configure data refresh schedules for Insights",
+    "Create and manage custom datasets in Microsoft Viva Insights",
+    "Create and manage custom visualizations in Microsoft Viva Insights",
+    "Run ad-hoc queries on Microsoft Viva Insights data",
+    "Run custom queries on Microsoft Viva Insights data",
+    "Run scheduled queries on Microsoft Viva Insights data",
+    "View and manage all Insights dashboards",
+    "View and manage data connectors in Microsoft Viva Insights",
+    "View and manage data models in Microsoft Viva Insights"
+  ],
+  "Insights Business Leader": [
+    "Delete dashboards in the Microsoft 365 Insights app",
+    "Export insights data from the Microsoft 365 Insights app",
+    "Share insights with other users in the Microsoft 365 Insights app",
+    "View dashboards in the Microsoft 365 Insights app",
+    "View insights in the Microsoft 365 Insights app"
+  ],
+  "Intune Administrator": [
+    "Create and manage Intune device compliance policies",
+    "Create and manage Intune device configuration profiles",
+    "Create and manage Intune device enrollment policies",
+    "Create and manage Intune device inventory reports",
+    "Create and manage Intune endpoint analytics policies",
+    "Create and manage Intune endpoint protection policies",
+    "Create and manage Intune endpoint protection reports",
+    "Create and manage Intune mobile app management policies",
+    "Create and manage Intune mobile threat defense policies"
+  ],
+  "IoT Device Administrator": [
+    "Configure and update device certificates",
+    "Create and manage device templates",
+    "Delete IoT devices",
+    "Provision new IoT devices",
+    "Revoke device certificates",
+    "Update device configuration",
+    "View and manage all IoT devices",
+    "View and manage device certificate configurations",
+    "View and manage device lifecycle"
+  ],
+  "Kaizala Administrator": [
+    "Assign Kaizala user roles",
+    "Delete Kaizala settings",
+    "Revoke Kaizala user roles",
+    "Update Kaizala user permissions",
+    "View Kaizala settings",
+    "View Kaizala user permissions",
+    "View Kaizala user roles"
+  ],
+  "Knowledge Administrator": [
+    "Assign knowledge articles to categories",
+    "Assign knowledge articles to tags",
+    "Configure analytics and reporting for knowledge articles",
+    "Configure intelligent features for the organization",
+    "Configure knowledge base settings",
+    "Configure learning paths for users",
+    "Create new knowledge articles",
+    "Delete knowledge articles",
+    "Manage knowledge article permissions for users",
+    "Update existing knowledge articles"
+  ],
+  "Knowledge Manager": [
+    "Assign owners to knowledge topics",
+    "Assign permissions to knowledge topics",
+    "Configure knowledge topic settings",
+    "Create and manage knowledge content",
+    "Create and manage knowledge topics",
+    "Delete knowledge content",
+    "Edit and update existing knowledge content",
+    "Organize knowledge topics into categories",
+    "Promote knowledge topics to featured status",
+    "View and manage knowledge topic analytics"
+  ],
+  "License Administrator": [
+    "Assign product licenses to groups",
+    "Assign product licenses to users",
+    "Revoke product licenses from users",
+    "Update product license settings for the organization",
+    "View product license details for groups",
+    "View product license usage reports"
+  ],
+  "Lifecycle Workflows Administrator": [
+    "Create new Lifecycle Workflows",
+    "Create new tasks within Lifecycle Workflows",
+    "Delete task assignments for Lifecycle Workflows",
+    "Delete workflow definitions for Lifecycle Workflows",
+    "Delete workflow instances for Lifecycle Workflows",
+    "Read and update task assignments for Lifecycle Workflows",
+    "Read and update workflow definitions for Lifecycle Workflows",
+    "Read and update workflow instance status for Lifecycle Workflows",
+    "View audit logs for Lifecycle Workflows"
+  ],
+  "Message Center Privacy Reader": [
+    "Filter security updates by category in Office 365 Message Center",
+    "Read messages in Office 365 Message Center",
+    "Search security updates in Office 365 Message Center",
+    "View security update details in Office 365 Message Center"
+  ],
+  "Message Center Reader": [
+    "Filter messages by organization in Office 365 Message Center",
+    "Read message attachments in Office 365 Message Center",
+    "Read messages in Office 365 Message Center",
+    "Search for messages in Office 365 Message Center",
+    "View message delivery status in Office 365 Message Center",
+    "View message details in Office 365 Message Center",
+    "View message updates in Office 365 Message Center"
+  ],
+  "Microsoft 365 Backup Administrator": [
+    "Configure backup schedules for supported services in Microsoft 365 Backup",
+    "Create backups of Exchange Online content in Microsoft 365 Backup",
+    "Create backups of OneDrive content in Microsoft 365 Backup",
+    "Create backups of SharePoint content in Microsoft 365 Backup",
+    "Read backup status for all supported services in Microsoft 365 Backup",
+    "View and manage backup policies for all supported services in Microsoft 365 Backup"
+  ],
+  "Microsoft 365 Migration Administrator": [
+    "Configure and manage migration security and compliance settings",
+    "Configure data retention and deletion policies for migrated content",
+    "Configure migration schedules and workflows in Migration Manager",
+    "Create and manage migration policies in Migration Manager",
+    "Manage migration user accounts and permissions in Microsoft 365",
+    "Monitor and troubleshoot migration progress in Migration Manager",
+    "Perform all types of content migrations to Microsoft 365",
+    "Perform bulk operations on migrated content in Microsoft 365",
+    "Read and analyze migration reports and analytics in Migration Manager",
+    "Read and configure migration settings in Migration Manager"
+  ],
+  "Microsoft Entra Joined Device Local Administrator": [
+    "Reset the local administrators group on Microsoft Entra joined devices"
+  ],
+  "Microsoft Graph Data Connect Administrator": [
+    "Create and manage data connectors for Microsoft Graph Data Connect",
+    "Read and manage Microsoft Graph Data Connect service settings",
+    "Read and manage data usage reports for Microsoft Graph Data Connect",
+    "Update and delete existing data connectors for Microsoft Graph Data Connect",
+    "View and manage data connector logs for Microsoft Graph Data Connect",
+    "View and manage data quality settings for Microsoft Graph Data Connect"
+  ],
+  "Microsoft Hardware Warranty Administrator": [
+    "Assign and manage warranty administrators for specific hardware products",
+    "Assign and manage warranty entitlements for specific hardware products",
+    "Create and manage warranty notifications for Microsoft manufactured hardware",
+    "Create new warranty claims for Microsoft manufactured hardware",
+    "View and update warranty entitlements for Microsoft manufactured hardware"
+  ],
+  "Microsoft Hardware Warranty Specialist": [
+    "Assign or reassign warranty claims to other specialists",
+    "Create new warranty claims for Microsoft manufactured hardware",
+    "Delete warranty claims that are no longer needed or valid",
+    "Export warranty claim data to CSV or Excel for reporting",
+    "Search for warranty claims by customer name or hardware serial number",
+    "View customer information associated with warranty claims"
+  ],
+  "Network Administrator": [
+    "Configure network security settings for Microsoft 365 applications",
+    "Create and manage network access policies for Microsoft 365 applications",
+    "Create and manage network locations",
+    "Manage network device connections and configurations",
+    "Read and analyze network performance metrics",
+    "Read and export network design and configuration data",
+    "Read and modify network location properties",
+    "Review and troubleshoot network connectivity issues",
+    "View and manage network usage and analytics reports",
+    "View enterprise network design insights for Microsoft 365 Software as a Service applications"
+  ],
+  "Office Apps Administrator": [
+    "Configure Office apps cloud services authentication",
+    "Manage Office apps cloud services policies",
+    "Manage Office apps cloud services user permissions",
+    "Publish 'what's new' feature content to end-users",
+    "Publish 'what's new' feature content to specific user groups",
+    "Select 'what's new' feature content for end-users",
+    "View and edit Office apps cloud services feature toggles",
+    "View and edit Office apps cloud services settings",
+    "View and manage Office apps cloud services usage"
+  ],
+  "Organizational Branding Administrator": [
+    "Assign organizational branding templates to users and groups",
+    "Configure organizational branding settings for specific applications",
+    "Configure organizational branding settings for specific user groups",
+    "Create and edit organizational branding templates",
+    "Create and manage organizational branding reports",
+    "Manage organizational branding permissions for other users and groups",
+    "Manage organizational branding settings",
+    "Upload and manage organizational branding assets (e.g. logos, images)",
+    "View and manage organizational branding audit logs",
+    "View and manage organizational branding template versions"
+  ],
+  "Organizational Data Source Administrator": [
+    "Configure data governance and compliance policies for organizational data",
+    "Configure data ingestion schedules for organizational data",
+    "Configure data retention and archiving policies for organizational data",
+    "Create and manage data sources for organizational data ingestion",
+    "Manage data connectors and integrations for organizational data",
+    "Manage data quality and validation rules for organizational data",
+    "Monitor and troubleshoot data ingestion for organizational data",
+    "Set up data security and access controls for organizational data",
+    "Set up data transformation and mapping for organizational data",
+    "View and analyze data ingestion metrics and reports for organizational data"
+  ],
+  "Organizational Messages Approver": [
+    "Cancel the approval or rejection of organizational messages in the Microsoft 365 admin center",
+    "Review new organizational messages for delivery in the Microsoft 365 admin center",
+    "View all organizational messages awaiting approval in the Microsoft 365 admin center",
+    "View the list of organizational message templates in the Microsoft 365 admin center",
+    "View the list of users who can send organizational messages in the Microsoft 365 admin center"
+  ],
+  "Organizational Messages Writer": [
+    "Create and publish organizational messages",
+    "Delete published organizational messages",
+    "Edit and manage organizational message settings",
+    "Edit and update existing organizational messages",
+    "Manage organizational message permissions and access",
+    "Publish organizational messages to Microsoft product surfaces",
+    "Review and approve organizational message content",
+    "View and manage organizational message drafts",
+    "View and track organizational message analytics"
+  ],
+  "Partner Tier1 Support": [
+    "Access and view partner support analytics and reporting",
+    "Access and view partner support request history",
+    "Configure and update partner support contact information",
+    "Configure and update partner support notification settings",
+    "Create and update partner support knowledge base articles",
+    "Escalate partner support tickets to higher tiers",
+    "Manage partner support team members and roles",
+    "View and manage partner support SLA (Service Level Agreement) settings",
+    "View and manage partner support request types and categories",
+    "View and manage partner support tickets"
+  ],
+  "Partner Tier2 Support": [
+    "Create and manage partner support cases",
+    "Create and update partner support knowledge base articles",
+    "Create and update partner support requests",
+    "Read and update partner organization details",
+    "Read and update partner service level agreements",
+    "Read and update partner support analytics",
+    "View and manage partner support contacts",
+    "View and manage partner support escalation policies",
+    "View and manage partner support notifications",
+    "View and manage partner support tickets"
+  ],
+  "Password Administrator": [
+    "Manage password reset policies",
+    "Reset passwords for non-administrators",
+    "Unlock user accounts",
+    "View password reset history",
+    "View user account information for Password Administrators",
+    "View user account information for non-administrators"
+  ],
+  "People Administrator": [
+    "Delete people settings for specific users",
+    "Delete profile photos for specific users",
+    "Export user profile photos and people settings",
+    "Update people settings for specific users",
+    "Update profile photos for specific users",
+    "View user list with profile photos and people settings",
+    "View user profile photos and people settings in bulk"
+  ],
+  "Permissions Management Administrator": [
+    "Create and manage permission assignments",
+    "Create and manage permission groups",
+    "Create and manage permission policies",
+    "Manage all aspects of permission reporting",
+    "Manage all aspects of permission requests",
+    "Manage all aspects of permission scopes",
+    "Read and write all permission settings",
+    "Read and write all permission settings templates",
+    "Update basic properties on permission settings"
+  ],
+  "Places Administrator": [
+    "Assign and manage Microsoft Places service roles",
+    "Configure Microsoft Places service integrations",
+    "Configure Microsoft Places service user access",
+    "Create and manage Microsoft Places service groups",
+    "Create and manage Microsoft Places service policies",
+    "Manage Microsoft Places service notifications",
+    "Manage Microsoft Places service settings",
+    "View and manage Microsoft Places service audit logs",
+    "View and manage Microsoft Places service usage reports",
+    "View and manage Microsoft Places service user data"
+  ],
+  "Power Platform Administrator": [
+    "Create and manage all aspects of Power Apps",
+    "Create and manage all aspects of Power Automate",
+    "Create and manage custom connectors in Power Automate",
+    "Create and manage custom entities in Microsoft Dynamics 365",
+    "Manage all aspects of Dynamics 365 product",
+    "Read and configure all settings for Microsoft Dynamics 365",
+    "Read and configure all settings for Power Apps",
+    "Read and configure all settings for Power Automate",
+    "Read and manage all data in Microsoft Dynamics 365",
+    "Read and manage all data in Power Apps and Power Automate"
+  ],
+  "Printer Administrator": [
+    "Assign printer roles to users",
+    "Configure printer security settings",
+    "Configure printer settings",
+    "Manage printer connectors",
+    "Manage printer queues",
+    "Monitor printer performance",
+    "Monitor printer usage",
+    "Reset printer connections",
+    "Update printer firmware"
+  ],
+  "Printer Technician": [
+    "Register a new printer in the system",
+    "Unregister a printer from the system",
+    "View the details of a registered printer",
+    "View the history of printer status updates",
+    "View the list of unregistered printers"
+  ],
+  "Privileged Authentication Administrator": [
+    "Reset authentication method information for any user",
+    "Set authentication method information for any user",
+    "Set authentication method information for non-admin users",
+    "View authentication method information for any user"
+  ],
+  "Privileged Role Administrator": [
+    "Create and manage Privileged Identity Management policies",
+    "Create and manage Privileged Identity Management sessions",
+    "Manage role assignments in Microsoft Entra ID",
+    "Read and configure Privileged Identity Management approvals",
+    "View and manage Privileged Identity Management access reviews"
+  ],
+  "Reports Reader": [
+    "Export audit reports to CSV",
+    "Export sign-in reports to CSV",
+    "Read audit reports",
+    "Read report data processing and storage locations",
+    "Read report generation schedules",
+    "Read sign-in reports",
+    "View report access and sharing permissions",
+    "View report data retention policies",
+    "View report filters and settings",
+    "View report recipients and delivery settings"
+  ],
+  "Search Administrator": [
+    "Create and manage Microsoft Search settings",
+    "Create and manage search indexes",
+    "Create and manage search query rules",
+    "Create and manage search query templates",
+    "Create and manage search result types",
+    "Create and manage search sources",
+    "Read and write all Microsoft Search configuration properties",
+    "View and manage search analytics settings"
+  ],
+  "Search Editor": [
+    "Create Q and As",
+    "Create bookmarks",
+    "Create floorplan",
+    "Create locations",
+    "Delete Q and As",
+    "Delete bookmarks",
+    "Read and manage Q and As",
+    "Read and manage bookmarks",
+    "Read and manage floorplan",
+    "Read and manage locations"
+  ],
+  "Security Administrator": [
+    "Configure Microsoft Entra ID settings",
+    "Configure Office 365 security settings",
+    "Read and write Microsoft Entra ID audit logs",
+    "Read and write Office 365 audit logs",
+    "Read security reports in Microsoft Entra ID",
+    "Read security reports in Office 365",
+    "View and manage Office 365 configuration"
+  ],
+  "Security Operator": [
+    "Configure security event notification settings",
+    "Configure security event retention policies",
+    "Create and manage security events",
+    "Create custom security event categories",
+    "Delete security events",
+    "Export security event data",
+    "Update security event severity levels",
+    "View security event audit reports",
+    "View security event details"
+  ],
+  "Security Reader": [
+    "Read audit log retention settings in the Microsoft 365 admin center",
+    "Read messages in Office 365 Message Center",
+    "Read security reports generated by Microsoft Entra ID and Office 365",
+    "Read security reports in Microsoft Entra ID",
+    "Read security reports in Office 365",
+    "Read security-related information in the Microsoft 365 compliance center",
+    "View security settings in the Microsoft 365 admin center"
+  ],
+  "Service Support Administrator": [
+    "Assign support tickets to team members",
+    "Close resolved support tickets",
+    "Create new support tickets",
+    "Manage support ticket notifications",
+    "Read service configuration settings",
+    "Read service performance metrics",
+    "View service health dashboard",
+    "View service incident reports",
+    "View support ticket history"
+  ],
+  "SharePoint Administrator": [
+    "Configure and manage SharePoint service monitoring and analytics",
+    "Configure and manage SharePoint service security and compliance",
+    "Configure and manage SharePoint service settings and features",
+    "Create and manage SharePoint content types and metadata",
+    "Create and manage SharePoint site collections",
+    "Create and manage SharePoint site templates and layouts",
+    "Manage all aspects of SharePoint content and data management",
+    "Manage all aspects of SharePoint search and indexing",
+    "Manage all aspects of SharePoint service configuration",
+    "Manage all aspects of SharePoint user permissions and access"
+  ],
+  "SharePoint Embedded Administrator": [
+    "Create and manage SharePoint Embedded containers",
+    "Create and manage container roles and assignments",
+    "Manage container access and permissions",
+    "Manage container backups and restores",
+    "Manage container security and compliance policies",
+    "Manage container updates and patches",
+    "Read and configure container network settings",
+    "Read and configure container performance and monitoring",
+    "Read and configure container security settings",
+    "Read and configure container settings"
+  ],
+  "Skype for Business Administrator": [
+    "Assign and manage Skype for Business licenses",
+    "Configure and manage Skype for Business audio and video conferencing",
+    "Configure and manage Skype for Business dial-in and dial-out settings",
+    "Configure and manage Skype for Business integration with other Microsoft services",
+    "Configure and manage Skype for Business policies",
+    "Create and manage Skype for Business users and groups",
+    "Manage Skype for Business online meetings and conferences",
+    "Manage all aspects of Skype for Business, including configuration and settings",
+    "Read and manage Skype for Business usage and analytics"
+  ],
+  "Teams Administrator": [
+    "Configure Microsoft Teams external access",
+    "Configure Microsoft Teams policies",
+    "Create and manage Microsoft Teams apps",
+    "Create and manage Microsoft Teams channels",
+    "Create and manage Microsoft Teams teams",
+    "Manage Microsoft Teams guest access",
+    "Manage Microsoft Teams user assignments",
+    "Read and manage Microsoft Teams usage reports"
+  ],
+  "Teams Communications Administrator": [
+    "Delete calling policies in Microsoft Teams",
+    "Delete meeting policies in Microsoft Teams",
+    "Manage calling features within Microsoft Teams",
+    "View and manage Teams meeting settings",
+    "View and manage calling settings for all users in Microsoft Teams"
+  ],
+  "Teams Communications Support Engineer": [
+    "Access and analyze Teams service logs for troubleshooting purposes",
+    "Access and analyze Teams usage and performance metrics for troubleshooting",
+    "Configure and manage Teams service health settings",
+    "Read and update Teams user and group properties for troubleshooting",
+    "Restart and reconfigure Teams servers to resolve connectivity issues",
+    "Use Microsoft 365 service requests to escalate complex issues",
+    "Use advanced diagnostic tools to troubleshoot Teams client issues",
+    "Use advanced network monitoring tools to identify communication problems",
+    "View and troubleshoot Teams network connectivity issues"
+  ],
+  "Teams Communications Support Specialist": [
+    "Configure Microsoft Teams policies",
+    "Create and manage support tickets for Teams communications issues",
+    "Troubleshoot Teams audio and video issues using Audio and Video Troubleshooter",
+    "View Teams service health in Azure Service Health",
+    "View Teams usage and analytics reports",
+    "View and manage Teams app permissions",
+    "View and manage Teams channel permissions",
+    "View and manage Teams meeting recordings",
+    "View and manage Teams meeting settings",
+    "View and troubleshoot Teams network connectivity issues"
+  ],
+  "Teams Devices Administrator": [
+    "Manage Teams certified devices",
+    "Perform remote wipe on Teams certified devices",
+    "Read device health information for Teams certified devices",
+    "Read device information for Teams certified devices",
+    "Remove Teams certified devices from the organization",
+    "Reset device passwords for Teams certified devices",
+    "Update device settings for Teams certified devices"
+  ],
+  "Teams Reader": [
+    "Read all channels in the Teams admin center",
+    "Read all chat messages in the Teams admin center",
+    "Read all teams in the Teams admin center"
+  ],
+  "Teams Telephony Administrator": [
+    "Assign and manage Teams phone licenses for users",
+    "Assign and manage phone numbers for users",
+    "Configure and manage Teams audio conferencing settings",
+    "Configure and manage Teams telephony policies",
+    "Configure call settings for all users in the organization",
+    "Manage voice and telephony features in Microsoft Teams",
+    "Troubleshoot Teams meeting issues for all users",
+    "Troubleshoot communication issues for all users in the organization",
+    "View and manage Teams meeting settings",
+    "View and manage call logs for all users"
+  ],
+  "Tenant Creator": [
+    "Configure and manage tenant creation settings",
+    "Create and manage tenant resource groups",
+    "Create new Azure AD B2C tenants",
+    "Create new Microsoft Entra tenants",
+    "Delete existing Azure AD B2C tenants",
+    "Delete existing Microsoft Entra tenants",
+    "Read and update tenant properties",
+    "Read and update tenant subscription information",
+    "View and manage tenant billing and pricing information",
+    "View and manage tenant creation history"
+  ],
+  "Usage Summary Reports Reader": [
+    "Export Usage reports to CSV or PDF",
+    "Read Adoption Score",
+    "Read Usage reports",
+    "View report data for all users",
+    "View report data for specific groups",
+    "View report data for specific locations",
+    "View report data for specific services",
+    "View report data for specific time periods",
+    "View report filters and time ranges"
+  ],
+  "User Administrator": [
+    "Assign and manage user roles",
+    "Create and manage groups",
+    "Create and manage user accounts",
+    "Reset passwords for all users",
+    "View and edit group properties",
+    "View and edit user properties",
+    "View and manage user login history",
+    "View and reset passwords for limited admins",
+    "View group membership"
+  ],
+  "User Experience Success Manager": [
+    "View all product feedback",
+    "View all reports related to product usage",
+    "View all survey results",
+    "View communication plans for users",
+    "View product usage metrics",
+    "View training opportunities for users",
+    "View user engagement metrics",
+    "View user feedback by product category",
+    "View user feedback by product feature",
+    "View user feedback by user segment"
+  ],
+  "Virtual Visits Administrator": [
+    "Configure Virtual Visits settings in admin centers",
+    "Create new Virtual Visits sessions",
+    "Delete Virtual Visits sessions",
+    "Export Virtual Visits data for analysis",
+    "Manage Virtual Visits user roles and permissions",
+    "Share Virtual Visits information with other users",
+    "Update existing Virtual Visits sessions",
+    "View Virtual Visits metrics and reports",
+    "View Virtual Visits session recordings",
+    "View Virtual Visits user activity and engagement"
+  ],
+  "Viva Glint Tenant Administrator": [
+    "Assign and manage Microsoft Viva Glint licenses for users",
+    "Configure Microsoft V365 admin center settings for Microsoft Viva Glint",
+    "Configure Microsoft Viva Glint notifications and alerts for administrators",
+    "View and manage Microsoft Viva Glint analytics and reporting",
+    "View and manage Microsoft Viva Glint content and resources",
+    "View and manage Microsoft Viva Glint user activity and engagement",
+    "View and manage Microsoft Viva Glint user settings"
+  ],
+  "Viva Goals Administrator": [
+    "Assign and manage Viva Goals roles and permissions",
+    "Configure and manage Viva Goals data and analytics",
+    "Configure and manage Viva Goals integrations with other Microsoft products",
+    "Configure and manage Viva Goals notifications and alerts",
+    "Configure and manage Viva Goals workflows and tasks",
+    "Create and manage Viva Goals goals and objectives",
+    "Manage and configure Viva Goals user experience and interface",
+    "Read and manage Viva Goals settings and preferences",
+    "Read and manage Viva Goals user and team information"
+  ],
+  "Viva Pulse Administrator": [
+    "Assign and manage Viva Pulse permissions for users",
+    "Configure Viva Pulse data retention policies",
+    "Configure Viva Pulse integration with other Microsoft apps",
+    "Create and manage Viva Pulse custom dashboards",
+    "Create and manage Viva Pulse user roles",
+    "Read and configure Viva Pulse app settings",
+    "Reset and manage Viva Pulse user passwords",
+    "View and manage Viva Pulse user activity logs"
+  ],
+  "Windows 365 Administrator": [
+    "Configure and manage Cloud PC security settings",
+    "Configure and manage Cloud PC settings",
+    "Create and manage Azure support tickets for Cloud PCs",
+    "Create and manage Cloud PC user assignments",
+    "Create and manage Cloud PCs in the Microsoft 365 admin center",
+    "Manage and monitor Cloud PC usage and performance",
+    "Provision and manage Cloud PC applications",
+    "Provision and manage Cloud PC images",
+    "Read and configure Azure Service Health for Cloud PCs",
+    "Read and manage Cloud PC audit logs"
+  ],
+  "Windows Update Deployment Administrator": [
+    "Assign and manage Windows Update deployment packages to devices.",
+    "Create and manage Windows Update deployment groups.",
+    "Create new Windows Update deployments through the Windows Update for Business deployment service.",
+    "Delete Windows Update deployments through the Windows Update for Business deployment service.",
+    "Read and update all Windows Update deployment settings.",
+    "View and manage Windows Update deployment status."
+  ],
+  "Yammer Administrator": [
+    "Configure all Yammer settings and features",
+    "Create new Yammer groups",
+    "Delete all Yammer groups",
+    "Manage all Yammer integrations with other Microsoft services",
+    "Manage all Yammer users and their permissions",
+    "Manage all aspects of the Yammer service",
+    "Read all Yammer activity and engagement metrics",
+    "Reset all Yammer passwords for users",
+    "Update basic properties on all Yammer groups",
+    "Update basic properties on all Yammer users"
+  ]
+}

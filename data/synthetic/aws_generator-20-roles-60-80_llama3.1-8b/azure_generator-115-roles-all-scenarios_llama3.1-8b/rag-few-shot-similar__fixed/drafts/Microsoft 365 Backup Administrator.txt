@@ -1,0 +1,10 @@
+Read all aspects of Microsoft 365 Backup
+Manage all aspects of Microsoft 365 Backup
+Read and configure restore session for SharePoint in Microsoft 365 Backup
+Read and configure restore session for OneDrive in Microsoft 365 Backup
+Create and manage Exchange Online protection policy in Microsoft 365 Backup
+Create and manage SharePoint protection policy in Microsoft 365 Backup
+Create and manage OneDrive protection policy in Microsoft 365 Backup
+Manage sites added to restore session for SharePoint in Microsoft 365 Backup
+Manage mailboxes added to Exchange Online protection policy in Microsoft 365 Backup
+Manage all restore points associated with selected Exchange Online mailboxes in M365 Backup

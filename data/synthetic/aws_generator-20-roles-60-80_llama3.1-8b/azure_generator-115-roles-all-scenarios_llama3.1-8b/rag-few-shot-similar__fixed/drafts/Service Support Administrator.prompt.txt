@@ -1,0 +1,54 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Service Support Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can read service health information and manage support tickets."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Customer LockBox Access Approver
+Description: "Can approve Microsoft support requests to access customer organizational data."
+Permissions:
+- Manage all aspects of Customer Lockbox
+- Read basic properties on all resources in the Microsoft 365 admin center
+
+Role: Reports Reader
+Description: "Can read sign-in and audit reports."
+Permissions:
+- Read and configure Azure Service Health
+- Read all properties on audit logs, excluding custom security attributes audit logs
+- Read all properties of provisioning logs
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read and configure Service Health in the Microsoft 365 admin center
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Read policies of service principals
+- Read owners of service principals
+- Read the group memberships on service principals
+- Read purchase services in Microsoft 365 admin center.
+- Read members of administrative units
+- Read lifecycle information of users, such as employeeLeaveDateTime
+- Read basic properties of service principals
+- Read all aspects of Windows Update Service
+- Read device memberships
+- Update notes of service principals
+- Read basic organization profile information
+- Read service principal role assignments
+- Read basic properties on subscriptions
+- Read owned objects of service principals
+- Read service endpoints of groups
+- Read sponsors of applications
+- Read owners of policies
+- Read all the agents or applications the user is sponsor of
+- Read all aspects of Virtual Visits
+- Read role assignments assigned to service principals
+- Read lifecycle information of agent users, such as employeeLeaveDateTime
+- Read all properties in the Security and Compliance centers
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 10 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

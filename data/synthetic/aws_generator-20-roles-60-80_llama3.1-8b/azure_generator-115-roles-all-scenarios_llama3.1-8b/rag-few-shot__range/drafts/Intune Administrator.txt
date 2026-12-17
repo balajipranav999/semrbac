@@ -1,0 +1,13 @@
+Manage all aspects of Microsoft Intune
+Read all resources in Microsoft Intune
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of Exchange Online
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of Desktop Analytics
+Manage all aspects of Dynamics 365
+Manage all aspects of Entra Network Access
+Manage all aspects of authorization policy
+Create all types of applications
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of Microsoft Defender for Endpoint

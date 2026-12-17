@@ -1,0 +1,26 @@
+Create and manage SharePoint site collections
+Create and manage SharePoint site collections in a specific tenant
+Create and manage SharePoint sites
+Create and manage SharePoint subsites
+Create and manage SharePoint lists
+Create and manage SharePoint libraries
+Create and manage SharePoint document libraries
+Create and manage SharePoint picture libraries
+Create and manage SharePoint discussion boards
+Create and manage SharePoint surveys
+Create and manage SharePoint wikis
+Create and manage SharePoint blogs
+Create and manage SharePoint content types
+Create and manage SharePoint content types in a specific site collection
+Create and manage SharePoint site columns
+Create and manage SharePoint site columns in a specific site collection
+Create and manage SharePoint list templates
+Create and manage SharePoint list templates in a specific site collection
+Create and manage SharePoint library templates
+Create and manage SharePoint library templates in a specific site collection
+Read and manage SharePoint site collection settings
+Read and manage SharePoint site settings
+Read and manage SharePoint site collection features
+Read and manage SharePoint site features
+Read and manage SharePoint site collection permissions
+Read and manage SharePoint site permissions

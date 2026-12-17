@@ -1,0 +1,51 @@
+Grants permission to create a public IPv4 address pool for public IPv4 CIDRs that you own and bring to Amazon to manage with Amazon VPC IP Address Manager (IPAM)
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to get details about the Amazon EC2 instances in a cluster
+Grants permission to describe details about Capacity Blocks in the AWS Region that you're currently using
+Grants permission to create a customer gateway, which provides information to AWS about your customer gateway device
+Grants permission to federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+Grants permission to describe an Elastic IP address transfer
+Grants permission to release an Elastic IP address
+Grants permission to describe an Amazon VPC IP Address Manager (IPAM)
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to describe one or more Dedicated Hosts
+Grants permission to describe the running instances for a Spot Fleet
+Grants permission to describe one or more Spot Instance requests
+Grants permission to describe EC2 Instance Connect Endpoints
+Grants permission to describe the configuration and status of an AMI usage report
+Grants permission to create an IP address pool for Amazon VPC IP Address Manager (IPAM), which is a collection of contiguous IP address CIDRs
+Grants permission to describe one or more of the Availability Zones that are available to you
+Grants permission to retrieve information about the Amazon Macie configuration settings for an AWS organization
+Grants permission to obtain a set of temporary security credentials that you can use to access AWS resources that you might not normally have access to
+Grants permission to get details about the connection to the EC2 development environment, including host, user, and port
+Grants permission to disable EC2 Capacity Manager for your account
+Grants permission to describe resource discovery associations with an Amazon VPC IPAM
+Grants permission to describe one or more linked EC2-Classic instances
+Grants permission to update the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to describe the hierarchy structure for an Amazon Connect instance
+Grants permission to describe the status of forecasting, planning, and scheduling integration on an Amazon Connect instance
+Grants permission to describe requests and associated products in the Private Marketplace
+Grants permission to describe Amazon ECS task sets
+Grants permission to create an EC2 Instance Connect Endpoint that allows you to connect to an instance without a public IPv4 address
+Grants permission to move an Elastic IP address from the EC2-Classic platform to the EC2-VPC platform
+Grants permission to retrieve the protection status of tasks in an Amazon ECS service
+Grants permission to delete a public IPv4 address pool for public IPv4 CIDRs that you own and brought to Amazon to manage with Amazon VPC IP Address Manager (IPAM)
+Grants permission to describe Amazon VPC IP Address Manager (IPAM) policies
+Grants permission to disassociate an Elastic IP address from an instance or network interface
+Grants permission to list Amazon ECS gateways
+Grants permission to list the sites for your AWS account
+Grants permission to create a path to analyze for reachability
+Grants permission to create an Amazon VPC IP Address Manager (IPAM) scope, which is the highest-level container within IPAM
+Grants permission to get details about Amazon Honeycode teams for your AWS Account
+Grants permission to send outbound web notifications using the Amazon Connect API
+Grants permission to initiate outbound calls using the Amazon Connect API
+Grants permission to create a replica of an Amazon Connect instance
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to describe hours of operation in an Amazon Connect instance
+Grants permission to describe the rules that define how Amazon VPC IP Address Manager (IPAM) pools allocate IP addresses to AWS resource types within an IPAM policy
+Grants permission to describe one or more AWS Regions that are currently available in your account
+Grants permission to exchange an authorization code, refresh token, SigV4 credentials, or JWT for OAuth 2 access token that can be used to access AWS services from developer tools and applications
+Grants permission to create an Amazon ECS gateway
+Grants permission to list the capacity tasks for your AWS account
+Grants permission to run a command remotely on an Amazon ECS container

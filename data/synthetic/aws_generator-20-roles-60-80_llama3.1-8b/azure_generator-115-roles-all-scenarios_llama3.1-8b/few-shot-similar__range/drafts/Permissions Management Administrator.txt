@@ -1,0 +1,20 @@
+Create and manage permission policies in Microsoft Entra Permissions Management
+Read and manage permission policy assignments
+Read all properties of permission policies
+Create and manage permission scopes in Microsoft Entra Permissions Management
+Read and manage permission scope assignments
+Read all properties of permission scopes
+Create and manage permission sets in Microsoft Entra Permissions Management
+Read and manage permission set assignments
+Read all properties of permission sets
+Create and manage permission assignments in Microsoft Entra Permissions Management
+Read and manage permission assignments
+Read all properties of permission assignments
+View and manage permission requests in Microsoft Entra Permissions Management
+Read and manage permission request assignments
+Read all properties of permission requests
+Create and manage permission templates in Microsoft Entra Permissions Management
+Read and manage permission template assignments
+Read all properties of permission templates
+View and manage permission usage in Microsoft Entra Permissions Management
+Read and manage permission usage reports

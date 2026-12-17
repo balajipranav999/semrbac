@@ -1,0 +1,10 @@
+Manage learning sources and all their properties in Learning App.
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Microsoft Intune
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Insights app
+Read and update all properties of knowledge network in Microsoft 365 admin center
+Manage topic visibility of knowledge network in Microsoft 365 admin center
+Manage all aspects of attribute sets
+Create and manage all settings for Microsoft 365 Copilot
+Manage all aspects of organizational data in Microsoft 365

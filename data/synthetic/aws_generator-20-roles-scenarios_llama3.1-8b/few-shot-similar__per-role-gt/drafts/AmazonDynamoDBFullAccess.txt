@@ -1,0 +1,24 @@
+Grants permission to create a new table in Amazon DynamoDB
+Grants permission to delete a table in Amazon DynamoDB
+Grants permission to describe a table in Amazon DynamoDB
+Grants permission to describe a table's attributes in Amazon DynamoDB
+Grants permission to describe a table's global secondary indexes in Amazon DynamoDB
+Grants permission to describe a table's local secondary indexes in Amazon DynamoDB
+Grants permission to describe a table's streams in Amazon DynamoDB
+Grants permission to describe a table's table status in Amazon DynamoDB
+Grants permission to describe a table's table settings in Amazon DynamoDB
+Grants permission to describe a table's table metrics in Amazon DynamoDB
+Grants permission to describe a table's table performance in Amazon DynamoDB
+Grants permission to describe a table's table capacity in Amazon DynamoDB
+Grants permission to describe a table's table size in Amazon DynamoDB
+Grants permission to describe a table's table storage in Amazon DynamoDB
+Grants permission to describe a table's table throughput in Amazon DynamoDB
+Grants permission to describe a table's table read capacity in Amazon DynamoDB
+Grants permission to describe a table's table write capacity in Amazon DynamoDB
+Grants permission to describe a table's table read throughput in Amazon DynamoDB
+Grants permission to describe a table's table write throughput in Amazon DynamoDB
+Grants permission to describe a table's table read capacity units in Amazon DynamoDB
+Grants permission to describe a table's table write capacity units in Amazon DynamoDB
+Grants permission to describe a table's table read throughput units in Amazon DynamoDB
+Grants permission to describe a table's table write throughput units in Amazon DynamoDB
+Grants permission

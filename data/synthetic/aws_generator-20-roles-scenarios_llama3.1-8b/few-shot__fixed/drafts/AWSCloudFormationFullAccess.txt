@@ -1,0 +1,50 @@
+Grants permission to create a new stack
+Grants permission to update an existing stack
+Grants permission to delete a stack
+Grants permission to list all stacks in the account
+Grants permission to describe a specific stack
+Grants permission to describe all stacks in the account
+Grants permission to list all resources in a stack
+Grants permission to list all resources in all stacks
+Grants permission to get the configuration for a stack
+Grants permission to get the configuration for all stacks
+Grants permission to get the drift information for a stack
+Grants permission to get the drift information for all stacks
+Grants permission to detect drift for a stack
+Grants permission to detect drift for all stacks
+Grants permission to get the stack policy for a stack
+Grants permission to get the stack policy for all stacks
+Grants permission to get the stack policy for a stack and all stacks
+Grants permission to list all stack policies
+Grants permission to list all stack policies for a stack
+Grants permission to list all stack policies for all stacks
+Grants permission to get the stack set for a stack
+Grants permission to get the stack set for all stacks
+Grants permission to list all stack sets
+Grants permission to list all stack sets for a stack
+Grants permission to list all stack sets for all stacks
+Grants permission to get the stack instance for a stack
+Grants permission to get the stack instance for all stacks
+Grants permission to list all stack instances
+Grants permission to list all stack instances for a stack
+Grants permission to list all stack instances for all stacks
+Grants permission to get the stack export for a stack
+Grants permission to get the stack export for all stacks
+Grants permission to list all stack exports
+Grants permission to list all stack exports for a stack
+Grants permission to list all stack exports for all stacks
+Grants permission to get the stack resource for a stack
+Grants permission to get the stack resource for all stacks
+Grants permission to list all stack resources
+Grants permission to list all stack resources for a stack
+Grants permission to list all stack resources for all stacks
+Grants permission to get the stack resource drift for a stack
+Grants permission to get the stack resource drift for all stacks
+Grants permission to list all stack resource drifts
+Grants permission to list all stack resource drifts for a stack
+Grants permission to list all stack resource drifts for all stacks
+Grants permission to get the stack resource drift information for a stack
+Grants permission to get the stack resource drift information for all stacks
+Grants permission to list all stack resource drift information
+Grants permission to list all stack resource drift information for a stack
+Grants permission to list all stack resource drift information for all stacks

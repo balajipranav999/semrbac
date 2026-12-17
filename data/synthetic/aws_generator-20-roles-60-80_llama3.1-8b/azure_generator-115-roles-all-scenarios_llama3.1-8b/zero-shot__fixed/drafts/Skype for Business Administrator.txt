@@ -1,0 +1,10 @@
+Manage Skype for Business servers
+Configure Skype for Business conferencing settings
+Assign Skype for Business licenses to users
+Create and manage Skype for Business policies
+Configure Skype for Business dial-in conferencing
+Manage Skype for Business meeting settings
+Assign Skype for Business roles to users
+Configure Skype for Business audio conferencing
+Manage Skype for Business user settings
+Configure Skype for Business online meeting settings

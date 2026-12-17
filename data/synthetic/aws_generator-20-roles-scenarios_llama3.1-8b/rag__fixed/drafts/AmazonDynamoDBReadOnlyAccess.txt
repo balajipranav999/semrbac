@@ -1,0 +1,42 @@
+View information about a DynamoDB table
+View information about a DynamoDB stream
+View the composition of a DynamoDB stream's shards
+View the DynamoDB table associated with a stream
+View the current status of a DynamoDB stream
+View the ARN of a DynamoDB stream
+View the tags on a DynamoDB resource
+View the tags on a DynamoDB table
+View the tags on a DynamoDB stream
+View the tags on a DynamoDB index
+View the current provisioned-capacity limits for your AWS account
+View the current provisioned-capacity limits for a DynamoDB table
+View the current provisioned-capacity limits for a region
+View the Reserved Capacity purchased for your account
+View the Reserved Capacity purchased for a region
+View the Reserved Capacity purchased for a DynamoDB table
+Read a set of attributes for items from a table
+Read a set of attributes for items from an index
+Read a set of attributes for items from a stream
+Associate a set of tags with a DynamoDB resource
+Associate a set of tags with a DynamoDB table
+Associate a set of tags with a DynamoDB stream
+Associate a set of tags with a DynamoDB index
+Remove the association of tags from a DynamoDB resource
+Remove the association of tags from a DynamoDB table
+Remove the association of tags from a DynamoDB stream
+Remove the association of tags from a DynamoDB index
+View the settings information about a global table
+View the settings information about a DynamoDB table
+View the settings information about a DynamoDB stream
+View the settings information about a DynamoDB index
+View the status of Attribute Based Access Control for the account
+View the status of Attribute Based Access Control for a DynamoDB table
+View the status of Attribute Based Access Control for a DynamoDB stream
+View the status of Attribute Based Access Control for a DynamoDB index
+View the current status and future status of all offerings purchased by an AWS account
+View the current status and future status of all Reserved Capacity purchased by an AWS account
+View the current status and future status of all Reserved Capacity purchased for a DynamoDB table
+View the current status and future status of all Reserved Capacity purchased for a region
+View the current status and future status of all Reserved Capacity purchased for a DynamoDB stream
+View the current status and future status of all Reserved Capacity purchased for a DynamoDB index
+View the current status and future status of all Reserved Capacity purchased for a DynamoDB resource

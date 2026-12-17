@@ -1,0 +1,60 @@
+View SNS topics
+View SNS topics in all regions
+View SNS topics in a specific region
+View SNS topic attributes
+View SNS topic attributes in all regions
+View SNS topic attributes in a specific region
+View SNS topic policies
+View SNS topic policies in all regions
+View SNS topic policies in a specific region
+View SNS topic subscriptions
+View SNS topic subscriptions in all regions
+View SNS topic subscriptions in a specific region
+View SNS topic subscription filters
+View SNS topic subscription filters in all regions
+View SNS topic subscription filters in a specific region
+View SNS topic delivery policies
+View SNS topic delivery policies in all regions
+View SNS topic delivery policies in a specific region
+View SNS topic tags
+View SNS topic tags in all regions
+View SNS topic tags in a specific region
+View SNS topics in a specific AWS account
+View SNS topics in all AWS accounts
+View SNS topics in a specific AWS organization
+View SNS topics in all AWS organizations
+View SNS topics in a specific AWS organization unit
+View SNS topics in all AWS organization units
+View SNS topics in a specific AWS account alias
+View SNS topics in all AWS account aliases
+View SNS topics in a specific AWS organization alias
+View SNS topics in all AWS organization aliases
+View SNS topics in a specific AWS organization unit alias
+View SNS topics in all AWS organization unit aliases
+View SNS topics in a specific AWS account ID
+View SNS topics in all AWS account IDs
+View SNS topics in a specific AWS organization ID
+View SNS topics in all AWS organization IDs
+View SNS topics in a specific AWS organization unit ID
+View SNS topics in all AWS organization unit IDs
+View SNS topics in a specific AWS account name
+View SNS topics in all AWS account names
+View SNS topics in a specific AWS organization name
+View SNS topics in all AWS organization names
+View SNS topics in a specific AWS organization unit name
+View SNS topics in all AWS organization unit names
+View SNS topics in a specific AWS account ARN
+View SNS topics in all AWS account ARNs
+View SNS topics in a specific AWS organization ARN
+View SNS topics in all AWS organization ARNs
+View SNS topics in a specific AWS organization unit ARN
+View SNS topics in all AWS organization unit ARNs
+View SNS topic ARNs
+View SNS topic ARNs in all regions
+View SNS topic ARNs in a specific region
+View SNS topic tags ARNs
+View SNS topic tags ARNs in all regions
+View SNS topic tags ARNs in a specific region
+View SNS topic policies ARNs
+View SNS topic policies ARNs in all regions
+View SNS topic policies ARNs in a specific region

@@ -1,0 +1,5 @@
+Register new printers
+Unregister existing printers
+Update printer status
+View printer registration status
+View printer status history

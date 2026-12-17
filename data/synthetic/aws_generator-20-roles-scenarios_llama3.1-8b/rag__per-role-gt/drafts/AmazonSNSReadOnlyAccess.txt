@@ -1,0 +1,20 @@
+View information about Amazon SNS topics
+Enable sending SNS notifications about a specified event to a specified topic
+Disable sending SNS notifications about a specified event to a specified topic
+View details of an AWS Supply Chain instance
+View tags added to an Amazon SNS topic
+Remove tags from an Amazon SNS topic
+List all tags added to an Amazon SNS topic
+View the AWS Supply Chain instances associated with an AWS account
+View the key ID and ARN of all AWS KMS keys in the account
+View the IAM role and Amazon SNS topic used by AWS Firewall Manager
+List information about the ODB networks owned by your AWS account
+Set an Amazon SNS topic to use when delivering notifications for a verified identity
+Configure WorkDocs to use Amazon SNS notifications
+Update Amazon SNS notifications for a pipeline
+Set whether Amazon SES includes original email headers in Amazon SNS notifications
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie
+View the Amazon Connect instances associated with an AWS account
+List the ARNs of all views available in the AWS Region
+Retrieve details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+List gateways owned by an AWS account in a specified region

@@ -1,0 +1,50 @@
+Create a new CloudFormation stack
+Delete a CloudFormation stack
+Update a CloudFormation stack
+Describe a CloudFormation stack
+List all CloudFormation stacks
+List all CloudFormation stack sets
+Create a new CloudFormation stack set
+Update a CloudFormation stack set
+Delete a CloudFormation stack set
+Describe a CloudFormation stack set
+List all CloudFormation stack instances
+Create a new CloudFormation export
+Update a CloudFormation export
+Delete a CloudFormation export
+Describe a CloudFormation export
+List all CloudFormation exports
+Create a new CloudFormation notification
+Update a CloudFormation notification
+Delete a CloudFormation notification
+Describe a CloudFormation notification
+List all CloudFormation notifications
+Create a new CloudFormation output
+Update a CloudFormation output
+Delete a CloudFormation output
+Describe a CloudFormation output
+List all CloudFormation outputs
+Create a new CloudFormation parameter
+Update a CloudFormation parameter
+Delete a CloudFormation parameter
+Describe a CloudFormation parameter
+List all CloudFormation parameters
+Create a new CloudFormation resource
+Update a CloudFormation resource
+Delete a CloudFormation resource
+Describe a CloudFormation resource
+List all CloudFormation resources
+Create a new CloudFormation tag
+Update a CloudFormation tag
+Delete a CloudFormation tag
+Describe a CloudFormation tag
+List all CloudFormation tags
+Create a new CloudFormation template
+Update a CloudFormation template
+Delete a CloudFormation template
+Describe a CloudFormation template
+List all CloudFormation templates
+Create a new CloudFormation type
+Update a CloudFormation type
+Delete a CloudFormation type
+Describe a CloudFormation type

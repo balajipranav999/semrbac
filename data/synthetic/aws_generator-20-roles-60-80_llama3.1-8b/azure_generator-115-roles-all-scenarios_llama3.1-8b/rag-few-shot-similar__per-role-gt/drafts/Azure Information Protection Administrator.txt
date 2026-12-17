@@ -1,0 +1,7 @@
+Manage all aspects of Azure Information Protection
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Read all aspects of organizational data in Microsoft 365
+Update all resources in Microsoft 365 Security and Compliance Center
+Create and manage all aspects of Azure Information Protection
+Read and configure Azure Information Protection
+Create and manage protection policies in Azure Information Protection

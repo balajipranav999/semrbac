@@ -1,0 +1,10 @@
+Manage all aspects of Entra Permissions Management
+Read all aspects of Entra Permissions Management
+Create and delete resources, and read and update all properties in Microsoft Entra entitlement management
+Create and delete Microsoft Entra role templates, and read and update all properties
+Manage admin consent request policies in Microsoft Entra ID
+Manage access reviews of application role assignments in Microsoft Entra ID
+Update basic properties in Microsoft Entra roles
+Read all properties of access reviews of application role assignments in Microsoft Entra ID
+Create policies in Microsoft Entra ID
+List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.

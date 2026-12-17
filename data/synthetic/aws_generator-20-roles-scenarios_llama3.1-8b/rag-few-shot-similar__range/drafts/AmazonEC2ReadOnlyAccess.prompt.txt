@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonEC2ReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to Amazon EC2 via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AmazonRDSReadOnlyAccess
+Description: "Provides read only access to Amazon RDS via the AWS Management Console."
+Permissions:
+- Grants permission to retrieve batch amounts of CloudWatch classic metric data and perform metric math on retrieved data; and grants permission to retrieve OTLP metric data using PromQL
+- Grants permission to retrieve statistics for the specified metric
+- Grants permission to retrieve a list of valid metrics stored for the AWS account owner
+
+Role: AmazonSQSReadOnlyAccess
+Description: "Provides read only access to Amazon SQS via the AWS Management Console."
+Permissions:
+- Grants permission to get attributes for the specified queue
+- Grants permission to return the URL of an existing queue
+- Grants permission to return a list of your queues that have the RedrivePolicy queue attribute configured with a dead letter queue
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve the access status of your account to the EC2 serial console of all instances
+- Grants permission to enable access to the EC2 serial console of all instances for your account
+- Grants permission to disable access to the EC2 serial console of all instances for your account
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to view the descriptions of Amazon EFS access points
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to get details about the Amazon EC2 instances in a cluster
+- Grants permission to describe details about Capacity Blocks in the AWS Region that you're currently using
+- Grants permission to describe the Amazon Inspector vulnerability findings for an Amazon Machine Image (AMI)
+- Grants permission to federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+- Grants permission to call read-only tools in MCP service
+- Grants permission to view details of an Amazon Connect instance and is also required to create an instance
+- Grants permission to get the console output for an instance
+- Grants permission to view the Lambda functions of an existing Amazon Connect instance
+- Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+- Grants permission to retrieve information about the Amazon Inspector configuration settings for an AWS account
+- Grants permission to disable an AMI
+- Grants permission to view the security keys of an existing Amazon Connect instance
+- Grants permission to view the instance storage configuration for an existing Amazon Connect instance
+- Grants permission to describe a System Integrity Protection (SIP) modification task or volume ownership delegation task for an Amazon EC2 Mac instance
+- Grants permission to get an attached file from an Amazon Connect instance
+- Grants permission to retrieve the current configuration and status of EC2 Capacity Manager
+- Grants permission to view storage configurations of an existing Amazon Connect instance
+- Grants permission to describe an Amazon ECS gateway
+- Grants permission to retrieve information about the Amazon Inspector configuration settings for an AWS organization
+- Grants permission to retrieve statistical data and other information about the resources Amazon Inspector monitors
+- Grants permission to retrieve information about the delegated Amazon Inspector administrator account for an AWS organization
+- Grants permission to describe Amazon ECS task sets
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to obtain a set of temporary security credentials that you can use to access AWS resources that you might not normally have access to
+- Grants permission to disassociate a resource discovery from an Amazon VPC IPAM
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to view the resource-level policy for an Amazon EFS file system
+- Grants permission to describe one or more Amazon ECS capacity providers
+- Grants permission to update information about the Amazon Inspector configuration settings for an AWS account
+- Grants permission to view the attributes of an existing Amazon Connect instance
+- Grants permission to disable EC2 Capacity Manager for your account
+- Grants permission to view the description of an Amazon EFS file system specified by file system CreationToken or FileSystemId; or to view the description of all file systems owned by the caller's AWS account in the AWS region of the endpoint that is being called
+- Grants permission to describe the progress of the AMI store tasks
+- Grants permission to list all Amazon EKS access entries
+- Grants permission to enable EC2 Capacity Manager for your account
+- Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+- Grants permission to enable detailed monitoring for a running instance
+- Grants permission to disable detailed monitoring for a running instance
+- Grants permission to import single or multi-volume disk images or EBS snapshots into an Amazon Machine Image (AMI)
+- Grants permission to stop an Amazon EBS-backed instance
+- Grants permission to describe an extraction definition in an Amazon Connect instance
+- Grants permission to describe one or more linked EC2-Classic instances
+- Grants permission to disable an account as the delegated Amazon Inspector administrator account for an AWS organization
+- Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+- Grants permission to list prompt resources in an Amazon Connect instance
+- Grants permission to disassociate instance storage for an existing Amazon Connect instance
+- Grants permission to list extraction definitions associated with an Amazon Connect instance
+- Grants permission to list the account settings for an Amazon ECS resource for a specified principal
+- Grants permission to retrieve information about the Amazon Macie configuration settings for an AWS organization
+- Grants permission to view the attribute details of an existing Amazon Connect instance
+- Grants permission to describe the running instances for an EC2 Fleet
+- Grants permission to describe an Amazon EKS access entry
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 40 and 60 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

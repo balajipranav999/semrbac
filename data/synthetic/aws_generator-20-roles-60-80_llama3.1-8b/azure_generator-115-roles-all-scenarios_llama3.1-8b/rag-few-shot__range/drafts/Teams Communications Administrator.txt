@@ -1,0 +1,9 @@
+Manage meetings including meeting policies, configurations, and conference bridges
+Manage voice including calling policies and phone number inventory and assignment
+Read all properties of Microsoft Teams
+Create and manage Microsoft 365 service requests
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all resources in Teams
+Create and manage all settings for Microsoft 365 Copilot
+Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+Create access reviews for membership in Security and Microsoft 365 groups.

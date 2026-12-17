@@ -1,0 +1,15 @@
+Access Desktop Analytics data
+View and manage Desktop Analytics settings
+Configure data collection for Desktop Analytics
+View and manage Desktop Analytics reports
+Create and manage Desktop Analytics dashboards
+Configure data retention for Desktop Analytics
+View and manage Desktop Analytics alerts
+Configure data export for Desktop Analytics
+View and manage Desktop Analytics users
+Configure data sharing for Desktop Analytics
+View and manage Desktop Analytics permissions
+Configure data security for Desktop Analytics
+View and manage Desktop Analytics audit logs
+Configure data backup for Desktop Analytics
+View and manage Desktop Analytics integrations

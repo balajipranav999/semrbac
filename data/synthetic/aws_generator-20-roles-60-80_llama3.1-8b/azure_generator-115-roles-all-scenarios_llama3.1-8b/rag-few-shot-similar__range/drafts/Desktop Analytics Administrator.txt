@@ -1,0 +1,13 @@
+Manage all aspects of Desktop Analytics
+Manage all aspects of Microsoft Intune
+Read all aspects of Microsoft Dragon admin center
+Manage all aspects of Windows 365
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of Entra Permissions Management
+Manage all aspects of Microsoft Edge
+Manage all aspects of Power Apps
+Manage all aspects of Dynamics 365
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of the Microsoft Places service
+Deploy and manage programs in Insights app
+Manage all aspects of Insights app

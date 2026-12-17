@@ -1,0 +1,52 @@
+Create, edit, and manage Amazon SNS topics
+Enable or disable sending notifications to an SNS topic
+Add or remove tags from an SNS topic
+List all tags added to an SNS topic
+Delete an endpoint for a device or mobile app from Amazon SNS
+Set an SNS topic to use when delivering notifications for a verified identity
+Update only Amazon SNS notifications for a pipeline
+Designate the IAM role and SNS topic for AWS Firewall Manager notifications
+Create a delivery channel object to deliver configuration information to an SNS topic
+Configure WorkDocs to use Amazon SNS notifications
+Create a private namespace based on DNS, visible only inside a specified VPC
+Request a data set to be published to an S3 bucket
+Update a prompt's name, description, and S3 URI in an Amazon Connect instance
+View information about one or more of your Amazon Lightsail content delivery network (CDN) distributions
+Request a support data set to be published to an S3 bucket
+Return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+Get information about a Resolver rule policy
+Request verification of the Amazon Honeycode domains for your AWS Account
+Query the protocol and endpoint provided when subscribing to SNS topics for exception notifications
+Retrieve statistical data and other information about AWS resources monitored by Amazon Macie
+Verify a destination phone number with a one-time password (OTP) for an AWS account
+Add a statement to a topic's access control policy, granting access for specified AWS accounts to specified actions
+Get details about Amazon Honeycode teams for your AWS Account
+List all origination numbers and their metadata
+Describe the resources associated with an Amazon ECS gateway
+View details of an AWS Supply Chain instance
+Describe one or more Amazon ECS capacity providers
+Create an association between a notification rule and an SNS topic
+Retrieve statistical data and other information about S3 buckets monitored by Amazon Macie
+Get information about a specified association between a Resolver query logging configuration and an Amazon VPC
+Get information about a specified Resolver query logging policy
+List all the domain names registered with Amazon Route 53 for the current AWS account
+Search phone number resources in an Amazon Connect instance or traffic distribution group
+List the ARNs of all views available in the AWS Region
+View the AWS Supply Chain instances associated with an AWS account
+View the current configuration related to the Amazon Detective integration with AWS Organizations
+Check whether a domain name can be transferred to Amazon Route 53
+Describe phone number resources in an Amazon Connect instance or traffic distribution group
+List gateways owned by an AWS account in a specified region
+Return the Region that an S3 bucket resides in
+Describe the ClassicLink DNS support status of one or more VPCs
+Delete an AWS Firewall Manager association with the IAM role and SNS topic
+Get details of a Call Detail Record S3 bucket associated with your Amazon Chime account
+View the Amazon Connect instances associated with an AWS account
+DescribeImportTasks API to list import tasks for your user
+View the data points of a specific metric for an Amazon Lightsail content delivery network (CDN) distribution
+Get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Describe the current role and list of Amazon S3 log buckets used by the DDoS Response team
+Update the IAM role of an Amazon S3 integration
+List the configurations for DNS query logging associated with the current AWS account or a specified hosted zone
+Specify an AWS account to share rules with, the Resolver rules to share, and the operations to allow on those rules
+List the sites for your AWS account

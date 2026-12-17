@@ -1,0 +1,7 @@
+Create and manage the authentication methods policy
+Manage tenant-wide MFA settings
+Create and manage password protection policy
+Create and manage verifiable credentials
+Update basic properties of authentication methods for users
+Read configuration required to create and manage verifiable credentials
+Update Conditional Access authentication context of Microsoft 365 role-based access control (RBAC) resource actions

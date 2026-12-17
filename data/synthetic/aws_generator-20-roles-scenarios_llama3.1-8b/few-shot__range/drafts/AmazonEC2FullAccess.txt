@@ -1,0 +1,29 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to start a stopped Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to modify the security group for an Amazon EC2 instance
+Grants permission to modify the key pair for an Amazon EC2 instance
+Grants permission to modify the instance type for an Amazon EC2 instance
+Grants permission to modify the Amazon Machine Image (AMI) for an Amazon EC2 instance
+Grants permission to modify the subnet for an Amazon EC2 instance
+Grants permission to modify the Elastic IP address for an Amazon EC2 instance
+Grants permission to modify the network ACL for an Amazon EC2 instance
+Grants permission to modify the route table for an Amazon EC2 instance
+Grants permission to modify the VPC for an Amazon EC2 instance
+Grants permission to modify the placement group for an Amazon EC2 instance
+Grants permission to modify the launch template for an Amazon EC2 instance
+Grants permission to modify the instance profile for an Amazon EC2 instance
+Grants permission to modify the IAM role for an Amazon EC2 instance
+Grants permission to modify the S3 bucket for an Amazon EC2 instance
+Grants permission to modify the S3 object for an Amazon EC2 instance
+Grants permission to modify the S3 bucket policy for an Amazon EC2 instance
+Grants permission to modify the S3 object ACL for an Amazon EC2 instance
+Grants permission to modify the S3 bucket ACL for an Amazon EC2 instance
+Grants permission to modify the S3 bucket notification for an Amazon EC2 instance
+Grants permission to modify the S3 bucket logging for an Amazon EC2 instance
+Grants permission to modify the S3 bucket versioning for an Amazon EC2 instance
+Grants permission to modify the S3 bucket replication for an Amazon EC2 instance
+Grants permission to modify the S3 bucket server-side encryption for an Amazon EC2 instance
+Grants permission to modify the S3 bucket access control for an Amazon EC2 instance
+Grants permission to modify the S3 bucket server-side encryption for an Amazon

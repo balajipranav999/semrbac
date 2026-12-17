@@ -1,0 +1,3 @@
+Access Viva Insights analytical capabilities.
+Run custom queries in Viva Insights.
+View results of custom queries in Viva Insights.

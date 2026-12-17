@@ -1,0 +1,54 @@
+Grants permission to create a new function
+Grants permission to update an existing function
+Grants permission to delete a function
+Grants permission to publish a function version
+Grants permission to invoke a function
+Grants permission to create an alias for a function
+Grants permission to update an alias for a function
+Grants permission to delete an alias for a function
+Grants permission to create a layer
+Grants permission to update an existing layer
+Grants permission to delete a layer
+Grants permission to create a version of a function
+Grants permission to update an existing version of a function
+Grants permission to delete a version of a function
+Grants permission to create a code signing configuration
+Grants permission to update an existing code signing configuration
+Grants permission to delete a code signing configuration
+Grants permission to create a function URL
+Grants permission to update an existing function URL
+Grants permission to delete a function URL
+Grants permission to create an event source mapping
+Grants permission to update an existing event source mapping
+Grants permission to delete an event source mapping
+Grants permission to create a VPC configuration
+Grants permission to update an existing VPC configuration
+Grants permission to delete a VPC configuration
+Grants permission to create a function event invoke configuration
+Grants permission to update an existing function event invoke configuration
+Grants permission to delete a function event invoke configuration
+Grants permission to create a function URL authentication configuration
+Grants permission to update an existing function URL authentication configuration
+Grants permission to delete a function URL authentication configuration
+Grants permission to create a function URL authorization configuration
+Grants permission to update an existing function URL authorization configuration
+Grants permission to delete a function URL authorization configuration
+Grants permission to create a function URL domain configuration
+Grants permission to update an existing function URL domain configuration
+Grants permission to delete a function URL domain configuration
+Grants permission to create a function URL prefix configuration
+Grants permission to update an existing function URL prefix configuration
+Grants permission to delete a function URL prefix configuration
+Grants permission to create a function URL redirect configuration
+Grants permission to update an existing function URL redirect configuration
+Grants permission to delete a function URL redirect configuration
+Grants permission to create a function URL security configuration
+Grants permission to update an existing function URL security configuration
+Grants permission to delete a function URL security configuration
+Grants permission to create a function URL tag configuration
+Grants permission to update an existing function URL tag configuration
+Grants permission to delete a function URL tag configuration
+Grants permission to create a function URL usage plan configuration
+Grants permission to update an existing function URL usage plan configuration
+Grants permission to delete a function URL usage plan configuration
+Grants permission

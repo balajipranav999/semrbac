@@ -1,0 +1,60 @@
+List S3 buckets
+Get bucket location
+Get bucket logging status
+Get bucket notification configuration
+Get bucket policy
+Get bucket replication configuration
+Get bucket versioning configuration
+Get bucket website configuration
+Get object
+Get object ACL
+Get object ACL for bucket owner
+Get object ACL for other owners
+Get object metadata
+Get object tag
+Get object version
+Get object versioning configuration
+Get replication configuration
+Get replication status
+Get replication status for bucket owner
+Get replication status for other owners
+Get replication status for source bucket
+Get replication status for target bucket
+Get replication status for target bucket owner
+Get replication status for target bucket other owners
+Get replication status for target bucket source bucket
+Get replication status for target bucket target bucket owner
+Get replication status for target bucket target bucket other owners
+Get replication status for target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket source bucket
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket owner
+Get replication status for target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket target bucket other owners

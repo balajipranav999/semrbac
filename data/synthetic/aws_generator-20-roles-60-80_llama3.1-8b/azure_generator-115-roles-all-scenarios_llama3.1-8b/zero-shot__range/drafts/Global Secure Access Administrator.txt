@@ -1,0 +1,18 @@
+Create new Global Secure Internet Access policies.
+Manage existing Global Secure Internet Access policies.
+Delete Global Secure Internet Access policies.
+Create new Global Secure Private Access policies.
+Manage existing Global Secure Private Access policies.
+Delete Global Secure Private Access policies.
+Configure public endpoint access controls.
+Configure private endpoint access controls.
+Assign users to Global Secure Internet Access policies.
+Assign users to Global Secure Private Access policies.
+Revoke user access to Global Secure Internet Access policies.
+Revoke user access to Global Secure Private Access policies.
+View Global Secure Internet Access policy assignments.
+View Global Secure Private Access policy assignments.
+Monitor Global Secure Internet Access policy usage.
+Monitor Global Secure Private Access policy usage.
+Configure Global Secure Internet Access reporting.
+Configure Global Secure Private Access reporting.

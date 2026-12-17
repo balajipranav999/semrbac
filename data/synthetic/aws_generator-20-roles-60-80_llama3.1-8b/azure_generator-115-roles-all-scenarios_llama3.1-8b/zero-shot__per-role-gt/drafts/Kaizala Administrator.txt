@@ -1,0 +1,4 @@
+Manage Kaizala settings.
+Configure Kaizala user roles.
+View and edit Kaizala organization settings.
+Update Kaizala feature permissions.

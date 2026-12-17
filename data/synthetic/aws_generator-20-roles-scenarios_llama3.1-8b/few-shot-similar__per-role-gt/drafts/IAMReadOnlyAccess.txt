@@ -1,0 +1,60 @@
+Grants permission to view the IAM dashboard
+Grants permission to view the IAM users list
+Grants permission to view the IAM groups list
+Grants permission to view the IAM roles list
+Grants permission to view the IAM policies list
+Grants permission to view the IAM users details
+Grants permission to view the IAM groups details
+Grants permission to view the IAM roles details
+Grants permission to view the IAM policies details
+Grants permission to view the IAM users list in a specific region
+Grants permission to view the IAM groups list in a specific region
+Grants permission to view the IAM roles list in a specific region
+Grants permission to view the IAM policies list in a specific region
+Grants permission to view the IAM users details in a specific region
+Grants permission to view the IAM groups details in a specific region
+Grants permission to view the IAM roles details in a specific region
+Grants permission to view the IAM policies details in a specific region
+Grants permission to view the IAM user password policies
+Grants permission to view the IAM group password policies
+Grants permission to view the IAM role password policies
+Grants permission to view the IAM policy password policies
+Grants permission to view the IAM user access keys
+Grants permission to view the IAM group access keys
+Grants permission to view the IAM role access keys
+Grants permission to view the IAM policy access keys
+Grants permission to view the IAM user login profiles
+Grants permission to view the IAM group login profiles
+Grants permission to view the IAM role login profiles
+Grants permission to view the IAM policy login profiles
+Grants permission to view the IAM user MFA devices
+Grants permission to view the IAM group MFA devices
+Grants permission to view the IAM role MFA devices
+Grants permission to view the IAM policy MFA devices
+Grants permission to view the IAM user access keys in a specific region
+Grants permission to view the IAM group access keys in a specific region
+Grants permission to view the IAM role access keys in a specific region
+Grants permission to view the IAM policy access keys in a specific region
+Grants permission to view the IAM user login profiles in a specific region
+Grants permission to view the IAM group login profiles in a specific region
+Grants permission to view the IAM role login profiles in a specific region
+Grants permission to view the IAM policy login profiles in a specific region
+Grants permission to view the IAM user MFA devices in a specific region
+Grants permission to view the IAM group MFA devices in a specific region
+Grants permission to view the IAM role MFA devices in a specific region
+Grants permission to view the IAM policy MFA devices in a specific region
+Grants permission to view the IAM user password policies in a specific region
+Grants permission to view the IAM group password policies in a specific region
+Grants permission to view the IAM role password policies in a specific region
+Grants permission to view the IAM policy password policies in a specific region
+Grants permission to view the IAM user access keys list
+Grants permission to view the IAM group access keys list
+Grants permission to view the IAM role access keys list
+Grants permission to view the IAM policy access keys list
+Grants permission to view the IAM user login profiles list
+Grants permission to view the IAM group login profiles list
+Grants permission to view the IAM role login profiles list
+Grants permission to view the IAM policy login profiles list
+Grants permission to view the IAM user MFA devices list
+Grants permission to view the IAM group MFA devices list
+Grants permission to view the IAM role MFA devices list

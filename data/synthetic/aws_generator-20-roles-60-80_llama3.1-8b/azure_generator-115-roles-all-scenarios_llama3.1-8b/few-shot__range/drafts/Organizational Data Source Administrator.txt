@@ -1,0 +1,16 @@
+Create and manage data sources for organizational data ingestion
+Configure data ingestion schedules for organizational data
+Set up data transformation and mapping for organizational data
+Manage data quality and validation rules for organizational data
+Monitor and troubleshoot data ingestion for organizational data
+Configure data retention and archiving policies for organizational data
+Set up data security and access controls for organizational data
+Manage data source connections and credentials for organizational data
+Configure data processing and analytics for organizational data
+Monitor data usage and consumption for organizational data
+Set up data governance and compliance policies for organizational data
+Configure data backup and recovery for organizational data
+Manage data source permissions and access for organizational data
+Set up data quality and profiling for organizational data
+Configure data encryption and key management for organizational data
+Monitor data freshness and update schedules for organizational data

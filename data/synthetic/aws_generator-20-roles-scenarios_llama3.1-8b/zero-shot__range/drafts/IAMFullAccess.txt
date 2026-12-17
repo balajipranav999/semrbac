@@ -1,0 +1,46 @@
+Create and manage IAM users
+Create and manage IAM groups
+Create and manage IAM roles
+Create and manage IAM policies
+Create and manage IAM users' access keys
+Create and manage IAM users' login profiles
+Create and manage IAM users' MFA devices
+Create and manage IAM users' password policies
+Create and manage IAM users' security credentials
+Create and manage IAM users' tags
+Create and manage IAM users' user groups
+Create and manage IAM users' user names
+Create and manage IAM users' user policies
+Create and manage IAM users' virtual MFA devices
+Create and manage IAM users' virtual MFA devices' certificates
+Create and manage IAM users' virtual MFA devices' serial numbers
+Create and manage IAM users' virtual MFA devices' status
+Create and manage IAM users' virtual MFA devices' status history
+Create and manage IAM users' virtual MFA devices' status history details
+Create and manage IAM users' virtual MFA devices' status history events
+Create and manage IAM users' virtual MFA devices' status history events details
+Create and manage IAM users' virtual MFA devices' status history events details history
+Create and manage IAM users' virtual MFA devices' status history events details history details
+Create and manage IAM users' virtual MFA devices' status history events details history details history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history history history history
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history history history history history

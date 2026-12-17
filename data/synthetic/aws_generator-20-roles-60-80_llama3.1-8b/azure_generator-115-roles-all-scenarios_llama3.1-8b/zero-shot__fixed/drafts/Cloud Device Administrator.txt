@@ -1,0 +1,10 @@
+View device details in Microsoft Entra ID.
+Create new devices in Microsoft Entra ID.
+Delete devices in Microsoft Entra ID.
+Update device attributes in Microsoft Entra ID.
+Assign policies to devices in Microsoft Entra ID.
+Unassign policies from devices in Microsoft Entra ID.
+View device assignments in Microsoft Entra ID.
+View device policy assignments in Microsoft Entra ID.
+Enable or disable devices in Microsoft Entra ID.
+View device status in Microsoft Entra ID.

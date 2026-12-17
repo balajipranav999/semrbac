@@ -1,0 +1,10 @@
+Manage SharePoint service settings.
+Create and manage SharePoint sites.
+Assign and manage permissions for SharePoint sites.
+Configure SharePoint site collections.
+Manage SharePoint user profiles.
+Create and manage SharePoint groups.
+Configure SharePoint permissions inheritance.
+Manage SharePoint site templates.
+Configure SharePoint search settings.
+Monitor and troubleshoot SharePoint service performance.

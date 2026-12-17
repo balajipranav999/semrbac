@@ -1,0 +1,10 @@
+Manage voice and video conferencing settings.
+Configure call forwarding rules.
+Assign and manage phone numbers for users.
+Troubleshoot and resolve communication issues.
+Manage Teams telephony policies.
+Configure call queues and routing.
+Assign and manage phone devices for users.
+Monitor and analyze Teams telephony usage.
+Configure and manage audio conferencing settings.
+Troubleshoot and resolve issues with Teams meetings.

@@ -1,0 +1,6 @@
+View information about an Amazon SQS queue
+List all Amazon SQS queues in the AWS account
+Get the configuration settings for an Amazon SQS queue
+View the permissions and policies attached to an Amazon SQS queue
+List the messages in an Amazon SQS queue
+View the attributes of an Amazon SQS queue

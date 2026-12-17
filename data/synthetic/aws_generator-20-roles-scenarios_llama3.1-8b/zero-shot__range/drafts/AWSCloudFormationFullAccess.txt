@@ -1,0 +1,52 @@
+Create and manage stacks in any region.
+Create and manage stacks in a specific region.
+Delete stacks in any region.
+Delete stacks in a specific region.
+Update stacks in any region.
+Update stacks in a specific region.
+Roll back stacks in any region.
+Roll back stacks in a specific region.
+Validate stacks in any region.
+Validate stacks in a specific region.
+Describe stacks in any region.
+Describe stacks in a specific region.
+List stacks in any region.
+List stacks in a specific region.
+Create and manage change sets in any region.
+Create and manage change sets in a specific region.
+Execute change sets in any region.
+Execute change sets in a specific region.
+Import stacks from AWS CloudFormation templates.
+Export stacks to AWS CloudFormation templates.
+Read stack policies.
+Write stack policies.
+Read stack tags.
+Write stack tags.
+Read stack outputs.
+Write stack outputs.
+Read stack parameters.
+Write stack parameters.
+Read stack resources.
+Write stack resources.
+Read stack metadata.
+Write stack metadata.
+Read stack drift detection status.
+Write stack drift detection status.
+Read stack drift detection history.
+Write stack drift detection history.
+Read stack resource types.
+Write stack resource types.
+Read stack resource properties.
+Write stack resource properties.
+Read stack resource tags.
+Write stack resource tags.
+Read stack resource outputs.
+Write stack resource outputs.
+Read stack resource parameters.
+Write stack resource parameters.
+Read stack resource metadata.
+Write stack resource metadata.
+Read stack resource drift detection status.
+Write stack resource drift detection status.
+Read stack resource drift detection history.
+Write stack resource drift detection history.

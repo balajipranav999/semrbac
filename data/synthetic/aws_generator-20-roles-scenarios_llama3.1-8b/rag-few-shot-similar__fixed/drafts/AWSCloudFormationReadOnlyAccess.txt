@@ -1,0 +1,4 @@
+Grants permission to view the list of AWS CloudFormation stacks in your account
+Grants permission to view the list of AWS CloudFormation stacks that are used to specify which AWS resources in your account are analyzed by DevOps Guru
+Grants permission to view the list of AWS CloudFormation stacks that are used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants

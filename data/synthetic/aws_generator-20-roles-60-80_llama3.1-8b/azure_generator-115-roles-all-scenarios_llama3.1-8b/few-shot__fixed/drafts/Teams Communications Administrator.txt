@@ -1,0 +1,10 @@
+Manage calling features within Microsoft Teams
+Manage meetings features within Microsoft Teams
+Create new meeting policies in Microsoft Teams
+Update existing meeting policies in Microsoft Teams
+Delete meeting policies in Microsoft Teams
+Create new calling policies in Microsoft Teams
+Update existing calling policies in Microsoft Teams
+Delete calling policies in Microsoft Teams
+View and manage meeting settings for all users in Microsoft Teams
+View and manage calling settings for all users in Microsoft Teams

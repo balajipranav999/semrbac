@@ -1,0 +1,42 @@
+Grants permission to list all queues in an AWS account
+Grants permission to view information about a specific Amazon SQS queue
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon SQS monitors
+Grants permission to describe the policy adjustment types for use with Amazon SQS
+Grants permission to list information about the Amazon SQS queues owned by your AWS account
+Grants permission to get troubleshooting results with Amazon SQS
+Grants permission to view information about a specific configured Amazon SQS plugin
+Grants permission to describe a data queue in an Amazon SQS instance
+Grants permission to list the stored queues for an AWS account in an AWS Region
+Grants permission to retrieve statistical data and other information about the resources Amazon SQS monitors
+Grants permission to read metrics to populate Amazon SQS dashboard
+Grants permission to view the current configuration related to the Amazon SQS integration with AWS Organizations
+Grants permission to list data queues in an Amazon SQS instance
+Grants permission to describe a capability for an Amazon SQS queue
+Grants permission to retrieve descriptive information about an Amazon SQS queue
+Grants permission to view the Amazon SQS queues associated with an AWS account
+Grants permission to retrieve descriptive information about an Amazon SQS add-on
+Grants permission to view an Amazon SQS artifact
+Grants permission to list all Amazon SQS access entries
+Grants permission to list saved queues through the Amazon SQS console
+Grants permission to describe the resources associated with an Amazon SQS gateway
+Grants permission to retrieve information about the Amazon SQS configuration settings for an AWS account
+Grants permission to view the instance storage configuration for an existing Amazon SQS instance
+Grants permission to list databases through the Amazon SQS console
+Grants permission to delete saved queues through the Amazon SQS console
+Grants permission to update the current configuration related to the Amazon SQS integration with AWS Organizations
+Grants permission to get global settings related to Amazon SQS for the AWS account
+Grants permission to describe one or more Amazon SQS capacity providers
+Grants permission to get details of Amazon SQS under the administrator's AWS account
+Grants permission to list the Amazon SQS queues under the administrator's AWS account
+Grants permission to retrieve information about the Amazon SQS configuration settings for an AWS organization
+Grants permission to describe a queue through the Amazon SQS console
+Grants permission to list Amazon SQS account usage reporting data
+Grants permission to describe an attribute of a data queue in an Amazon SQS instance
+Grants permission to describe an Amazon SQS access entry
+Grants permission to view the attributes of an existing Amazon SQS instance
+Grants permission to retrieve the types of statistics Amazon SQS can generate for resources SQS monitors
+Grants permission to view query results through the Amazon SQS console
+Grants permission to view details about an Amazon SQS environment
+Grants permission to obtain a set of temporary security credentials for experts which they can use to access buyers' AWS resources
+Grants permission to retrieve historical metric data for queues in an Amazon SQS instance
+Grants permission to list attributes of a data queue in an Amazon SQS instance

@@ -1,0 +1,10 @@
+View resource policy definitions.
+Read standard properties of authentication methods for users.
+Read standard properties of applications.
+Delete resource policy assignments.
+Delete users.
+Delete contacts.
+Delete security question authentication methods for users.
+Delete SMS number authentication methods for users.
+Delete phone number authentication methods for users.
+Delete access reviews for membership in Security and Microsoft 365 groups.

@@ -1,0 +1,43 @@
+Grants permission to retrieve your account's AWS CloudFormation limits
+View information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Return information about the CloudFormation type requested
+Return the stack instance that's associated with the specified stack set, AWS account, and region
+List AWS CloudFormation stacks that DevOps Guru is configured to use
+View the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+Return the ID and status of each active change set for a stack
+List available CloudFormation types
+Set which version of a CloudFormation type applies to CloudFormation operations
+Register a new CloudFormation type
+List the related resources for a list of resources from a resource scan
+Get the specified AWS CloudFormation template
+Return the description of the specified stack set
+Get resource requests in your account
+Return information about the registration process for a CloudFormation type
+Get resources in your account
+Create an AWS GovCloud (US) account
+Return a description of the specified resource in the specified stack
+List versions of a particular CloudFormation type
+Return descriptions of all resources of the specified stack
+Publish the specified extension to the CloudFormation registry as a public extension in this region
+Describe a generated template
+Create an AWS CloudFormation template
+List resource requests in your account
+Return the description of the specified stack set operation
+Return summary information about stack instances that are associated with the specified stack set
+Return the description for the specified change set
+Return information about a CloudFormation extension publisher
+Create a list of changes for a stack
+Describe details of a resource scan
+Return configuration data for the specified CloudFormation extensions
+Retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+List the resources from a resource scan
+Update the parameter values for stack instances for the specified accounts, within the specified regions
+Tag cloudformation resources
+List resources in your account
+Set the configuration data for a registered CloudFormation extension, in the given account and region
+Rollback the stack to the last stable state
+Delete the specified server with its corresponding CloudFormation stack and possibly the S3 bucket
+Return summary information about operations performed on a stack set
+Return the description for the specified stack
+List CloudFormation type registration attempts
+View the health of operations in your AWS account

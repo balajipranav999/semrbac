@@ -1,0 +1,19 @@
+Grants permission to list all Amazon SNS topics
+Grants permission to view details of an Amazon SNS topic
+Grants permission to retrieve information about the Amazon SNS topic that is used to record AWS Firewall Manager SNS logs
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to add tags to the specified Amazon SNS topic
+Grants permission to remove tags from the specified Amazon SNS topic
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to view the descriptions of Amazon EFS access points
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to list information about the Amazon Managed Blockchain networks in which the current AWS account participates
+Grants permission to list gateways owned by an AWS account in a region specified in the request
+Grants permission to list all Amazon EKS access entries
+Grants permission to list all Amazon EKS add-ons
+Grants permission to list all Amazon EKS clusters
+Grants permission to list all Amazon EKS nodegroups
+Grants permission to

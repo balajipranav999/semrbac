@@ -1,0 +1,33 @@
+Grants permission to return information about a DynamoDB table
+Grants permission to list all tags on a DynamoDB resource
+Grants permission to return information about a DynamoDB table's current provisioned-capacity limits
+Grants permission to read a set of attributes for items from a table
+Grants permission to list information about a DynamoDB table's global secondary indexes
+Grants permission to return information about a DynamoDB table's settings
+Grants permission to read data from a DynamoDB table
+Grants permission to list information about a DynamoDB table's streams
+Grants permission to return information about a DynamoDB table's shards
+Grants permission to list information about a DynamoDB table's attributes
+Grants permission to return information about a DynamoDB table's table status
+Grants permission to list information about a DynamoDB table's reserved capacity
+Grants permission to return information about a DynamoDB table's storage configuration
+Grants permission to list information about a DynamoDB table's replication configurations
+Grants permission to return information about a DynamoDB table's key schema
+Grants permission to list information about a DynamoDB table's global tables
+Grants permission to return information about a DynamoDB table's vector similarity search settings
+Grants permission to list information about a DynamoDB table's experiments
+Grants permission to return information about a DynamoDB table's continuous backups status
+Grants permission to list information about a DynamoDB table's TTL settings
+Grants permission to return information about a DynamoDB table's KMS-based encryption status
+Grants permission to list information about a DynamoDB table's access points
+Grants permission to return information about a DynamoDB table's RAM permission
+Grants permission to list information about a DynamoDB table's data replication configurations
+Grants permission to return information about a DynamoDB table's export settings
+Grants permission to list information about a DynamoDB table's storage settings
+Grants permission to return information about a DynamoDB table's bulk operation status
+Grants permission to list information about a DynamoDB table's in-progress bulk operations
+Grants permission to return information about a DynamoDB table's AWS RAM permission
+Grants permission to list information about a DynamoDB table's system tables configuration
+Grants permission to return information about a DynamoDB table's EMR system tables configuration
+Grants permission to list information about a DynamoDB table's export status
+Grants permission to return information about a DynamoDB table's export details

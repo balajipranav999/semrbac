@@ -1,0 +1,26 @@
+Grants permission to create a CloudWatch dashboard
+Grants permission to delete a CloudWatch dashboard
+Grants permission to delete a CloudWatch dashboard widget
+Grants permission to delete a CloudWatch metric alarm
+Grants permission to delete a CloudWatch metric stream
+Grants permission to delete a CloudWatch namespace
+Grants permission to delete a CloudWatch namespace policy
+Grants permission to delete a CloudWatch resource
+Grants permission to delete a CloudWatch resource metric
+Grants permission to delete a CloudWatch resource metric policy
+Grants permission to delete a CloudWatch resource policy
+Grants permission to delete a CloudWatch stream
+Grants permission to delete a CloudWatch stream record
+Grants permission to delete a CloudWatch stream record shard
+Grants permission to delete a CloudWatch stream shard
+Grants permission to delete a CloudWatch stream shard iterator
+Grants permission to delete a CloudWatch stream subscription filter
+Grants permission to delete a CloudWatch stream subscription filter rule
+Grants permission to delete a CloudWatch stream subscription filter rule filter
+Grants permission to delete a CloudWatch stream subscription filter rule filter pattern
+Grants permission to delete a CloudWatch stream subscription filter rule filter pattern value
+Grants permission to delete a CloudWatch stream subscription filter rule filter rule
+Grants permission to delete a CloudWatch stream subscription filter rule filter rule value
+Grants permission to delete a CloudWatch stream subscription filter rule filter rule pattern
+Grants permission to delete a CloudWatch stream subscription filter rule filter rule pattern value
+Grants permission to delete a CloudWatch stream subscription

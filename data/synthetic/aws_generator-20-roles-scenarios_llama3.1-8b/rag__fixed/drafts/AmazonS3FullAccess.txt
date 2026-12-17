@@ -1,0 +1,14 @@
+Create a new bucket
+Delete the bucket named in the URI
+Get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Get a metrics configuration from an Amazon S3 bucket
+Get a metrics configuration on a bucket
+Get a table bucket replication configuration on a bucket
+Get a table bucket
+Get an or list all Amazon S3 Intelligent Tiering configuration in a S3 Bucket
+Get details of a Call Detail Record S3 bucket associated with your Amazon Chime account
+Get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Get information about one or more Amazon Lightsail buckets
+Get the notification configuration of an Amazon S3 bucket
+Get the policy of the specified bucket
+Get

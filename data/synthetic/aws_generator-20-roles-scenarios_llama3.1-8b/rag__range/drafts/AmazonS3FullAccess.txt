@@ -1,0 +1,35 @@
+Create a new bucket
+Delete a bucket
+Get information about all buckets owned by the authenticated sender
+Get information about one or more Amazon Lightsail buckets
+Get a list of the file shares for a specific file gateway
+Get a metrics configuration from an Amazon S3 bucket
+Get a metrics configuration on a bucket
+Get a table bucket replication configuration on a bucket
+Get a table bucket
+Get details of a Call Detail Record S3 bucket associated with your Amazon Chime account
+Get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Get information about objects that Amazon Macie selected from an S3 bucket for automated sensitive data discovery
+Get the notification configuration of an Amazon S3 bucket
+Get the policy of the specified bucket
+Get the policy status for a specific Amazon S3 bucket
+Get the tag set associated with an Amazon S3 bucket
+Get the versioning state of an Amazon S3 bucket
+List all buckets owned by the authenticated sender of the request
+List all directory buckets owned by the authenticated sender of the request
+List all S3 buckets that Amazon Macie monitors and analyzes
+List some or all of the objects in an Amazon S3 bucket
+Publish a data set to your Amazon S3 bucket
+Publish a support data set to your Amazon S3 bucket
+Return the bucket configuration associated with an Amazon S3 bucket
+Return the logging status of an Amazon S3 bucket and the permissions users have to view or modify that status
+Return the policy of the specified bucket
+Return the Region that an Amazon S3 bucket resides in
+Return the tag set associated with an Amazon S3 bucket
+Return the versioning state of an Amazon S3 bucket
+Return the website configuration for an Amazon S3 bucket
+Set ABAC configuration for a general purpose bucket
+Set the access control list (ACL) permissions for an object that already exists in a bucket
+Set the permissions on an existing bucket using access control lists (ACLs)
+Store an AMI as a single object in an S3 bucket
+Upload files to your Amazon S3 bucket

@@ -1,0 +1,52 @@
+Grants permission to view the details of all EC2 instances in the AWS account
+Grants permission to retrieve information about the EC2 instances in a specific region
+Grants permission to view the descriptions of all EC2 security groups in the AWS account
+Grants permission to retrieve the details of a specific EC2 security group
+Grants permission to view the details of all EC2 key pairs in the AWS account
+Grants permission to retrieve the details of a specific EC2 key pair
+Grants permission to view the details of all EC2 instances in a specific VPC
+Grants permission to retrieve the details of a specific EC2 instance in a specific VPC
+Grants permission to view the details of all EC2 instances in a specific subnet
+Grants permission to retrieve the details of a specific EC2 instance in a specific subnet
+Grants permission to view the details of all EC2 instances in a specific availability zone
+Grants permission to retrieve the details of a specific EC2 instance in a specific availability zone
+Grants permission to view the details of all EC2 instances with a specific tag
+Grants permission to retrieve the details of a specific EC2 instance with a specific tag
+Grants permission to view the details of all EC2 instances with a specific attribute
+Grants permission to retrieve the details of a specific EC2 instance with a specific attribute
+Grants permission to view the details of all EC2 instances with a specific instance type
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance type
+Grants permission to view the details of all EC2 instances with a specific operating system
+Grants permission to retrieve the details of a specific EC2 instance with a specific operating system
+Grants permission to view the details of all EC2 instances with a specific architecture
+Grants permission to retrieve the details of a specific EC2 instance with a specific architecture
+Grants permission to view the details of all EC2 instances with a specific virtualization type
+Grants permission to retrieve the details of a specific EC2 instance with a specific virtualization type
+Grants permission to view the details of all EC2 instances with a specific storage type
+Grants permission to retrieve the details of a specific EC2 instance with a specific storage type
+Grants permission to view the details of all EC2 instances with a specific network interface
+Grants permission to retrieve the details of a specific EC2 instance with a specific network interface
+Grants permission to view the details of all EC2 instances with a specific instance lifecycle
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance lifecycle
+Grants permission to view the details of all EC2 instances with a specific instance status
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance status
+Grants permission to view the details of all EC2 instances with a specific instance action
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance action
+Grants permission to view the details of all EC2 instances with a specific instance event
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance event
+Grants permission to view the details of all EC2 instances with a specific instance metric
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance metric
+Grants permission to view the details of all EC2 instances with a specific instance tag
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance tag
+Grants permission to view the details of all EC2 instances with a specific instance attribute
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance attribute
+Grants permission to view the details of all EC2 instances with a specific instance operating system
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance operating system
+Grants permission to view the details of all EC2 instances with a specific instance architecture
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance architecture
+Grants permission to view the details of all EC2 instances with a specific instance virtualization type
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance virtualization type
+Grants permission to view the details of all EC2 instances with a specific instance storage type
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance storage type
+Grants permission to view the details of all EC2 instances with a specific instance network interface
+Grants permission to retrieve the details of a specific EC2 instance with a specific instance network interface

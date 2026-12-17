@@ -1,0 +1,60 @@
+Grants permission to describe the current DynamoDB tables for your AWS account
+Grants permission to describe the current DynamoDB global tables for your account
+Grants permission to describe the current DynamoDB tables in a specific region
+Grants permission to describe the current DynamoDB global tables in a specific region
+Grants permission to describe the current DynamoDB table settings for your account
+Grants permission to describe the current DynamoDB global table settings for your account
+Grants permission to describe the current DynamoDB table settings in a specific region
+Grants permission to describe the current DynamoDB global table settings in a specific region
+Grants permission to describe the current DynamoDB table attributes for your account
+Grants permission to describe the current DynamoDB global table attributes for your account
+Grants permission to describe the current DynamoDB table attributes in a specific region
+Grants permission to describe the current DynamoDB global table attributes in a specific region
+Grants permission to describe the current DynamoDB table indexes for your account
+Grants permission to describe the current DynamoDB global table indexes for your account
+Grants permission to describe the current DynamoDB table indexes in a specific region
+Grants permission to describe the current DynamoDB global table indexes in a specific region
+Grants permission to describe the current DynamoDB table streams for your account
+Grants permission to describe the current DynamoDB global table streams for your account
+Grants permission to describe the current DynamoDB table streams in a specific region
+Grants permission to describe the current DynamoDB global table streams in a specific region
+Grants permission to describe the current DynamoDB table replicas for your account
+Grants permission to describe the current DynamoDB global table replicas for your account
+Grants permission to describe the current DynamoDB table replicas in a specific region
+Grants permission to describe the current DynamoDB global table replicas in a specific region
+Grants permission to describe the current DynamoDB table settings for a specific table
+Grants permission to describe the current DynamoDB global table settings for a specific table
+Grants permission to describe the current DynamoDB table attributes for a specific table
+Grants permission to describe the current DynamoDB global table attributes for a specific table
+Grants permission to describe the current DynamoDB table indexes for a specific table
+Grants permission to describe the current DynamoDB global table indexes for a specific table
+Grants permission to describe the current DynamoDB table streams for a specific table
+Grants permission to describe the current DynamoDB global table streams for a specific table
+Grants permission to describe the current DynamoDB table replicas for a specific table
+Grants permission to list all DynamoDB tables for your AWS account
+Grants permission to list all DynamoDB global tables for your account
+Grants permission to list all DynamoDB tables in a specific region
+Grants permission to list all DynamoDB global tables in a specific region
+Grants permission to list all DynamoDB table settings for your account
+Grants permission to list all DynamoDB global table settings for your account
+Grants permission to list all DynamoDB table settings in a specific region
+Grants permission to list all DynamoDB global table settings in a specific region
+Grants permission to list all DynamoDB table attributes for your account
+Grants permission to list all DynamoDB global table attributes for your account
+Grants permission to list all DynamoDB table attributes in a specific region
+Grants permission to list all DynamoDB global table attributes in a specific region
+Grants permission to list all DynamoDB table indexes for your account
+Grants permission to list all DynamoDB global table indexes for your account
+Grants permission to list all DynamoDB table indexes in a specific region
+Grants permission to list all DynamoDB global table indexes in a specific region
+Grants permission to list all DynamoDB table streams for your account
+Grants permission to list all DynamoDB global table streams for your account
+Grants permission to list all DynamoDB table streams in a specific region
+Grants permission to list all DynamoDB global table streams in a specific region
+Grants permission to list all DynamoDB table replicas for your account
+Grants permission to list all DynamoDB global table replicas for your account
+Grants permission to list all DynamoDB table replicas in a specific region
+Grants permission to list all DynamoDB global table replicas in a specific region
+Grants permission to return information about a DynamoDB table, including its current status and settings
+Grants permission to return information about a DynamoDB global table, including its current status and settings
+Grants permission to return information about a DynamoDB table in a specific region, including its current status and settings

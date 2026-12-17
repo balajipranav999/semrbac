@@ -1,0 +1,10 @@
+Manage Intune devices and their settings.
+Configure and manage Intune policies.
+Assign and manage user licenses for Intune.
+Monitor and view Intune device compliance.
+Create and manage Intune device groups.
+Configure and manage Intune enrollment settings.
+View and manage Intune user and device reports.
+Configure and manage Intune conditional access policies.
+Assign and manage Intune apps and their settings.
+Monitor and view Intune security and threat analytics.

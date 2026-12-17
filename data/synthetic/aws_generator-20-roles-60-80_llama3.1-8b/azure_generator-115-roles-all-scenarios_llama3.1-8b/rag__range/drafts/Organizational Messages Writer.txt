@@ -1,0 +1,12 @@
+Write and publish organizational messages for end-users.
+Review new organizational messages for delivery.
+Manage authoring aspects of organizational messages.
+Read all aspects of organizational messages.
+Manage organizational data in Microsoft 365.
+Read all aspects of organizational data in Microsoft 365.
+Manage all aspects of Microsoft Viva Goals.
+Create access reviews for membership in Security and Microsoft 365 groups.
+Manage all aspects of Exchange Online.
+Read security messages in Message Center in the Microsoft 365 admin center.
+Manage application provisioning synchronization jobs and schema.
+Read basic organization profile information.

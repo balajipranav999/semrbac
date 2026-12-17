@@ -1,0 +1,50 @@
+Grants permission to list all CloudWatch metrics in your account
+Grants permission to get the details of a CloudWatch metric
+Grants permission to list all CloudWatch metric streams in your account
+Grants permission to get the details of a CloudWatch metric stream
+Grants permission to list all CloudWatch dashboards in your account
+Grants permission to get the details of a CloudWatch dashboard
+Grants permission to list all CloudWatch alarms in your account
+Grants permission to get the details of a CloudWatch alarm
+Grants permission to list all CloudWatch logs in your account
+Grants permission to get the details of a CloudWatch log
+Grants permission to list all CloudWatch metrics in a namespace
+Grants permission to get the details of a CloudWatch metric in a namespace
+Grants permission to list all CloudWatch metric streams in a namespace
+Grants permission to get the details of a CloudWatch metric stream in a namespace
+Grants permission to list all CloudWatch dashboards in a namespace
+Grants permission to get the details of a CloudWatch dashboard in a namespace
+Grants permission to list all CloudWatch alarms in a namespace
+Grants permission to get the details of a CloudWatch alarm in a namespace
+Grants permission to list all CloudWatch logs in a namespace
+Grants permission to get the details of a CloudWatch log in a namespace
+Grants permission to list all CloudWatch metrics in a dimension
+Grants permission to get the details of a CloudWatch metric in a dimension
+Grants permission to list all CloudWatch metric streams in a dimension
+Grants permission to get the details of a CloudWatch metric stream in a dimension
+Grants permission to list all CloudWatch dashboards in a dimension
+Grants permission to get the details of a CloudWatch dashboard in a dimension
+Grants permission to list all CloudWatch alarms in a dimension
+Grants permission to get the details of a CloudWatch alarm in a dimension
+Grants permission to list all CloudWatch logs in a dimension
+Grants permission to get the details of a CloudWatch log in a dimension
+Grants permission to list all CloudWatch metrics in a namespace and dimension
+Grants permission to get the details of a CloudWatch metric in a namespace and dimension
+Grants permission to list all CloudWatch metric streams in a namespace and dimension
+Grants permission to get the details of a CloudWatch metric stream in a namespace and dimension
+Grants permission to list all CloudWatch dashboards in a namespace and dimension
+Grants permission to get the details of a CloudWatch dashboard in a namespace and dimension
+Grants permission to list all CloudWatch alarms in a namespace and dimension
+Grants permission to get the details of a CloudWatch alarm in a namespace and dimension
+Grants permission to list all CloudWatch logs in a namespace and dimension
+Grants permission to get the details of a CloudWatch log in a namespace and dimension
+Grants permission to list all CloudWatch metrics in a dimension and namespace
+Grants permission to get the details of a CloudWatch metric in a dimension and namespace
+Grants permission to list all CloudWatch metric streams in a dimension and namespace
+Grants permission to get the details of a CloudWatch metric stream in a dimension and namespace
+Grants permission to list all CloudWatch dashboards in a dimension and namespace
+Grants permission to get the details of a CloudWatch dashboard in a dimension and namespace
+Grants permission to list all CloudWatch alarms in a dimension and namespace
+Grants permission to get the details of a CloudWatch alarm in a dimension and namespace
+Grants permission to list all CloudWatch logs in a dimension and namespace
+Grants permission to get the details of a CloudWatch log in a dimension and namespace

@@ -1,0 +1,7 @@
+Create and manage Microsoft Graph Data Connect connectors.
+View and manage Microsoft Graph Data Connect data sources.
+Configure data mapping and transformation for Microsoft Graph Data Connect.
+Monitor and troubleshoot Microsoft Graph Data Connect service in a tenant.
+Manage Microsoft Graph Data Connect service settings and configuration.
+View and manage Microsoft Graph Data Connect data usage and analytics.
+Delete Microsoft Graph Data Connect connectors and data sources.

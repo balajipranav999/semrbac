@@ -1,0 +1,13 @@
+Create and manage security events in the Security Event Log
+View and configure security event retention policies
+Read and analyze security event data
+Create custom security event alerts and notifications
+Manage security event filtering and aggregation
+View and manage security event subscriptions
+Create and manage security event dashboards
+Read and configure security event data export
+View and manage security event audit logs
+Create and manage security event rules and conditions
+Read and analyze security event threat intelligence
+View and manage security event incident response plans
+Create and manage security event training and awareness programs

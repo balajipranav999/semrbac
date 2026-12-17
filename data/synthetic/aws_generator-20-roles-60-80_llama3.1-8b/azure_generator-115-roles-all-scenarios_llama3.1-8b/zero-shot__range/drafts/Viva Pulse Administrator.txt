@@ -1,0 +1,18 @@
+Manage Viva Pulse app settings.
+Configure Viva Pulse app visibility.
+Set up Viva Pulse app permissions.
+Create and manage Viva Pulse app roles.
+Assign users to Viva Pulse app roles.
+Manage Viva Pulse app user permissions.
+Configure Viva Pulse app data retention.
+Set up Viva Pulse app data export.
+Manage Viva Pulse app integrations.
+Configure Viva Pulse app notification settings.
+Set up Viva Pulse app custom branding.
+Manage Viva Pulse app analytics.
+Configure Viva Pulse app security settings.
+Set up Viva Pulse app single sign-on (SSO).
+Manage Viva Pulse app user experience.
+Configure Viva Pulse app feedback settings.
+Set up Viva Pulse app survey settings.
+Manage Viva Pulse app reporting.

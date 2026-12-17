@@ -1,0 +1,10 @@
+Create custom security attribute keys for supported Microsoft Entra objects
+Update custom security attribute keys for supported Microsoft Entra objects
+Delete custom security attribute keys for supported Microsoft Entra objects
+Read all properties of custom security attribute definitions
+Read all properties of attribute sets
+Update custom security attribute values for supported Microsoft Entra objects
+Delete custom security attribute values for supported Microsoft Entra objects
+Create custom security attribute mappings in the synchronization schema
+Update custom security attribute mappings in the synchronization schema
+Delete custom security attribute mappings in the synchronization schema

@@ -1,0 +1,10 @@
+Create new IoT device instances.
+Delete existing IoT device instances.
+Update IoT device instance configurations.
+Configure and manage IoT device certificates.
+View and manage IoT device templates.
+Create new IoT device templates.
+Delete existing IoT device templates.
+Update IoT device template configurations.
+Assign IoT device templates to new instances.
+View IoT device instance lifecycle status.

@@ -1,0 +1,15 @@
+Manage Yammer groups and their settings
+Configure Yammer messaging policies
+Create and manage Yammer user roles
+Read and configure Yammer analytics
+Create and manage Yammer integrations
+Configure Yammer security settings
+Manage Yammer user permissions
+Create and manage Yammer content types
+Configure Yammer notification settings
+Read and configure Yammer search settings
+Create and manage Yammer custom apps
+Configure Yammer user authentication
+Manage Yammer user access and permissions
+Create and manage Yammer content moderation policies
+Configure Yammer data retention policies

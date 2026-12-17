@@ -1,0 +1,41 @@
+View the IAM entity usage and quotas in the AWS account
+Describe the IAM role that enables Amazon Inspector to access the AWS account
+View all IAM users, groups, roles, and policies in the AWS account, including their relationships
+View whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+View account settings
+Retrieve a credential report for the AWS account
+List information about the IAM OpenID Connect (OIDC) provider resource objects
+Retrieve the password policy for the AWS account
+View the IAM instance profile associations
+Retrieve information about an IAM user, including the user's creation date, path, unique ID, and ARN
+Retrieve information about the specified instance profile, including the instance profile's path, GUID, ARN, and role
+View information about an AWS Lambda MicroVM
+View the account-level setting for an AWS service
+View the health of operations in the AWS account
+Retrieve account-level properties for IAM features
+Retrieve details about the directory connected to AWS IAM Identity Center
+Retrieve information about the Amazon Inspector configuration settings for an AWS organization
+Retrieve information about the Amazon Inspector configuration settings for an AWS account
+Retrieve the access status of the account to the EC2 serial console of all instances
+View the IAM role assignments for managed instances
+View the ID format settings for resources for an IAM user, IAM role, or root user
+Retrieve a list of IAM users in the specified IAM group
+View the regions where the organization has enabled AWS IAM Identity Center
+Retrieve the list of the AWS services for which integration with the organization is enabled
+Retrieve the account alias that is associated with the AWS account
+View the payment methods
+View the billing pages in the console
+View the AWS usage reports
+Retrieve the list of the IAM policies that enable cross-account sharing
+Retrieve the access report for an AWS Organizations entity
+Retrieve the authorization details for a specific access denied request
+Retrieve the human readable summary for a delegation request
+Retrieve the list of the IAM instance profiles that are associated with running or stopped instances
+Retrieve the list of the IAM policies that enable cross-account sharing from resources
+Retrieve the details about the directory connected to AWS IAM Identity Center
+Retrieve the information about the delegated Amazon Inspector administrator account for an AWS organization
+Retrieve the information about the Amazon Inspector configuration settings for an AWS organization
+Retrieve the information about the Amazon Inspector configuration settings for an AWS account
+Retrieve the information about the specified IAM user, including the user's creation date, path, unique ID, and ARN
+Retrieve the information about the specified instance profile, including the instance profile's path, GUID, ARN, and role
+Retrieve the list of the IAM users in the specified IAM group

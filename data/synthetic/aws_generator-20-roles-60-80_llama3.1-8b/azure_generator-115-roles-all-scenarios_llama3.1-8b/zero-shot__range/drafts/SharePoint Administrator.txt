@@ -1,0 +1,16 @@
+Manage SharePoint site collections
+Create and delete SharePoint sites
+Assign permissions to SharePoint users and groups
+Configure SharePoint site settings
+Manage SharePoint lists and libraries
+Create and manage SharePoint workflows
+Configure SharePoint search settings
+Manage SharePoint content types
+Assign SharePoint permissions to users and groups
+Create and manage SharePoint site collections
+Configure SharePoint security settings
+Manage SharePoint user profiles
+Create and manage SharePoint groups
+Configure SharePoint permissions inheritance
+Manage SharePoint site templates
+Configure SharePoint auditing settings

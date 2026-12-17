@@ -1,0 +1,26 @@
+Grants permission to list all buckets owned by the authenticated sender of the request
+Grants permission to list some or all of the objects in an Amazon S3 bucket (up to 1000)
+Grants permission to retrieve information about the types and amount of sensitive data that Amazon Macie found in an S3 bucket
+Grants permission to retrieve ownership controls on a bucket
+Grants permission to retrieve the PublicAccessBlock configuration for an Amazon S3 bucket
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to return the bucket configuration associated with an Amazon S3 bucket
+Grants permission to retrieve the policy status for a specific Amazon S3 bucket, which indicates whether the bucket is public
+Grants permission to get the Object Lock configuration of an Amazon S3 bucket
+Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Grants permission to view metadata, such as bucket name, about an Amazon S3 bucket sync location
+Grants permission to retrieve ABAC configuration for a general purpose bucket
+Grants permission to retrieve objects from Amazon S3
+Grants permission to return the tag set associated with an Amazon S3 bucket
+Grants permission to return the versioning state of an Amazon S3 bucket
+Grants permission to get a metrics configuration from an Amazon S3 bucket
+Grants permission to retrieve information about objects that Amazon Macie selected from an S3 bucket for automated sensitive data discovery
+Grants permission to retrieve a table bucket
+Grants permission to add, replace or delete ownership controls on a bucket
+Grants permission to retrieve s3 buckets
+Grants permission to get an or list all Amazon S3 Intelligent Tiering configuration in a S3 Bucket
+Grants permission to return the logging status of an Amazon S3 bucket and the permissions users have to view or modify that status
+Grants permission to get the notification configuration of an Amazon S3 bucket
+Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+Grants permission to get information about one or more Amazon Lightsail buckets

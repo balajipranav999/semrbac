@@ -1,0 +1,60 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to delete an Amazon EC2 instance
+Grants permission to describe an Amazon EC2 instance
+Grants permission to get details about an Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to start an Amazon EC2 instance
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an Amazon EC2 key pair
+Grants permission to describe an Amazon EC2 key pair
+Grants permission to get details about an Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an Amazon EC2 security group
+Grants permission to describe an Amazon EC2 security group
+Grants permission to get details about an Amazon EC2 security group
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to delete an Amazon EC2 subnet
+Grants permission to describe an Amazon EC2 subnet
+Grants permission to get details about an Amazon EC2 subnet
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to delete an Amazon EC2 VPC
+Grants permission to describe an Amazon EC2 VPC
+Grants permission to get details about an Amazon EC2 VPC
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to delete an Amazon EC2 network interface
+Grants permission to describe an Amazon EC2 network interface
+Grants permission to get details about an Amazon EC2 network interface
+Grants permission to create a new Amazon EC2 instance in a VPC
+Grants permission to delete an Amazon EC2 instance in a VPC
+Grants permission to describe an Amazon EC2 instance in a VPC
+Grants permission to get details about an Amazon EC2 instance in a VPC
+Grants permission to create a new Amazon EC2 Elastic Block Store (EBS) volume
+Grants permission to delete an Amazon EC2 EBS volume
+Grants permission to describe an Amazon EC2 EBS volume
+Grants permission to get details about an Amazon EC2 EBS volume
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to delete an Amazon EC2 snapshot
+Grants permission to describe an Amazon EC2 snapshot
+Grants permission to get details about an Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 AMI
+Grants permission to delete an Amazon EC2 AMI
+Grants permission to describe an Amazon EC2 AMI
+Grants permission to get details about an Amazon EC2 AMI
+Grants permission to create a new Amazon EC2 instance in an EC2-Classic platform
+Grants permission to delete an Amazon EC2 instance in an EC2-Classic platform
+Grants permission to describe an Amazon EC2 instance in an EC2-Classic platform
+Grants permission to get details about an Amazon EC2 instance in an EC2-Classic platform
+Grants permission to create a new Amazon EC2 Elastic IP address (EIP)
+Grants permission to delete an Amazon EC2 EIP
+Grants permission to describe an Amazon EC2 EIP
+Grants permission to get details about an Amazon EC2 EIP
+Grants permission to associate an Amazon EC2 EIP with an instance
+Grants permission to disassociate an Amazon EC2 EIP from an instance
+Grants permission to allocate an Amazon EC2 Elastic IP address (EIP) to an instance
+Grants permission to release an Amazon EC2 Elastic IP address (EIP) from an instance
+Grants permission to describe the status of an Amazon EC2 instance
+Grants permission to get the console output for an Amazon EC2 instance
+Grants permission to get usage information about an Amazon EC2 Capacity Reservation
+Grants permission to enable detailed monitoring for an Amazon EC2 instance

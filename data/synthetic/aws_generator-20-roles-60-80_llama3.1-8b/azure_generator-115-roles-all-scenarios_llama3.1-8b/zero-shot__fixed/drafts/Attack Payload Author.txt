@@ -1,0 +1,10 @@
+Create new attack payload
+Edit existing attack payload
+Delete attack payload
+View all attack payloads
+Assign administrator to initiate attack payload
+Unassign administrator from attack payload
+View attack payload details
+View list of administrators assigned to attack payloads
+View list of attack payloads assigned to administrators
+Initiate attack payload (this one is not allowed, only administrators can initiate)

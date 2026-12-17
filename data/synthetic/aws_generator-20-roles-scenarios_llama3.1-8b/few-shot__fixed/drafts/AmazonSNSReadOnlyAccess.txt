@@ -1,0 +1,50 @@
+Grants permission to view the list of Amazon SNS topics
+Grants permission to view the details of an Amazon SNS topic
+Grants permission to view the list of Amazon SNS subscriptions
+Grants permission to view the details of an Amazon SNS subscription
+Grants permission to view the list of Amazon SNS platforms
+Grants permission to view the details of an Amazon SNS platform
+Grants permission to view the list of Amazon SNS platforms and their associated topics
+Grants permission to view the details of an Amazon SNS platform and its associated topics
+Grants permission to view the list of Amazon SNS topics and their associated subscriptions
+Grants permission to view the details of an Amazon SNS topic and its associated subscriptions
+Grants permission to view the list of Amazon SNS topics and their associated platforms
+Grants permission to view the details of an Amazon SNS topic and its associated platform
+Grants permission to view the list of Amazon SNS subscriptions and their associated topics
+Grants permission to view the details of an Amazon SNS subscription and its associated topic
+Grants permission to view the list of Amazon SNS subscriptions and their associated platforms
+Grants permission to view the details of an Amazon SNS subscription and its associated platform
+Grants permission to view the list of Amazon SNS platforms and their associated subscriptions
+Grants permission to view the details of an Amazon SNS platform and its associated subscriptions
+Grants permission to view the list of Amazon SNS topics and their associated subscriptions and platforms
+Grants permission to view the details of an Amazon SNS topic and its associated subscriptions and platforms
+Grants permission to view the list of Amazon SNS subscriptions and their associated topics and platforms
+Grants permission to view the details of an Amazon SNS subscription and its associated topics and platforms
+Grants permission to view the list of Amazon SNS platforms and their associated topics and subscriptions
+Grants permission to view the details of an Amazon SNS platform and its associated topics and subscriptions
+Grants permission to view the list of Amazon SNS topics, subscriptions, and platforms
+Grants permission to view the details of an Amazon SNS topic, subscription, or platform
+Grants permission to view the list of Amazon SNS topics and their associated metrics
+Grants permission to view the details of an Amazon SNS topic and its associated metrics
+Grants permission to view the list of Amazon SNS subscriptions and their associated metrics
+Grants permission to view the details of an Amazon SNS subscription and its associated metrics
+Grants permission to view the list of Amazon SNS platforms and their associated metrics
+Grants permission to view the details of an Amazon SNS platform and its associated metrics
+Grants permission to view the list of Amazon SNS topics, subscriptions, and platforms, and their associated metrics
+Grants permission to view the details of an Amazon SNS topic, subscription, or platform, and its associated metrics
+Grants permission to view the list of Amazon SNS topics and their associated tags
+Grants permission to view the details of an Amazon SNS topic and its associated tags
+Grants permission to view the list of Amazon SNS subscriptions and their associated tags
+Grants permission to view the details of an Amazon SNS subscription and its associated tags
+Grants permission to view the list of Amazon SNS platforms and their associated tags
+Grants permission to view the details of an Amazon SNS platform and its associated tags
+Grants permission to view the list of Amazon SNS topics, subscriptions, and platforms, and their associated tags
+Grants permission to view the details of an Amazon SNS topic, subscription, or platform, and its associated tags
+Grants permission to view the list of Amazon SNS topics and their associated policies
+Grants permission to view the details of an Amazon SNS topic and its associated policies
+Grants permission to view the list of Amazon SNS subscriptions and their associated policies
+Grants permission to view the details of an Amazon SNS subscription and its associated policies
+Grants permission to view the list of Amazon SNS platforms and their associated policies
+Grants permission to view the details of an Amazon SNS platform and its associated policies
+Grants permission to view the list of Amazon SNS topics, subscriptions, and platforms, and their associated policies
+Grants permission to view the details of an Amazon SNS topic, subscription, or platform, and its associated policies

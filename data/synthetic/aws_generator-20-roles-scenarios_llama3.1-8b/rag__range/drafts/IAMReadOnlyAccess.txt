@@ -1,0 +1,50 @@
+View IAM entity usage and quotas in the AWS account
+Describe IAM roles that enable Amazon Inspector access
+Retrieve information about all IAM users, groups, roles, and policies
+View IAM actions controlling authorization to Billing, Cost Management, and Account consoles
+Create IAM roles for AWS services to perform actions on behalf
+Change IAM actions controlling authorization to Billing, Cost Management, and Account consoles
+View account settings
+Retrieve credential reports for the AWS account
+Enable account access manager instances and create AWS account access applications
+Retrieve password policies for the AWS account
+List IAM OpenID Connect (OIDC) provider resource objects
+Update IAM roles of Amazon S3 integrations
+Retrieve AWS Organizations access reports
+Modify ARN and resource ID formats for IAM users
+Disassociate IAM service roles from resources
+Modify account settings
+Disassociate IAM roles from DB instances and Aurora clusters
+Generate credential reports for the AWS account
+Associate IAM roles with DB instances
+Create aliases for AWS accounts
+View AWS usage reports
+Retrieve information about instance profiles
+View billing pages in the console
+List account aliases associated with AWS accounts
+View payment methods
+Set visibility of clusters to IAM users
+Authenticate to the AWS Management Console
+Replace IAM instance profiles for instances
+Remove IAM roles from instance profiles
+Register IAM roles for Amazon Inspector
+Add IAM roles to instance profiles
+Update password policies for the AWS account
+Delete IAM roles linked to AWS services
+Disable AWS Management Console access for identities in AWS Directories
+Get information about AWS Payments Manager integrations
+Retrieve information about IAM users
+Retrieve authorization details for access denied requests
+Remove permissions boundaries from IAM users
+Retrieve human-readable summaries for delegation requests
+Delete account access manager instances and applications
+Retrieve lists of IAM users in groups
+View information about AWS Lambda MicroVMs
+View related resource details about OpsItems across multiple AWS accounts
+Disable accounts as delegated Amazon Inspector administrators
+Modify ARN and resource ID formats for IAM users, roles, and root users
+Update names and paths of IAM groups
+Generate access reports for AWS Organizations entities
+Update statuses of assessments in AWS Audit Manager
+Associate IAM instance profiles with running or stopped instances
+Retrieve lists of AWS services integrated with organizations

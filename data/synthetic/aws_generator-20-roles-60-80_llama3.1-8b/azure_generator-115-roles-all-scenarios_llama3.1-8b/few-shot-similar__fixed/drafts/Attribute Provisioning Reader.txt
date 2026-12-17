@@ -1,0 +1,10 @@
+Read provisioning configuration for all active custom security attributes
+View attribute sets used in provisioning configuration
+Read attribute set properties for provisioning configuration
+View custom security attribute definitions used in provisioning
+Read custom security attribute definition properties
+View attribute mappings in provisioning configuration
+Read attribute mapping properties for provisioning configuration
+View synchronization schema for provisioning configuration
+Read synchronization schema properties for provisioning configuration
+View application-level provisioning configuration settings

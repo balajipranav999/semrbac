@@ -1,0 +1,110 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonRDSReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to Amazon RDS via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AmazonEC2ReadOnlyAccess
+Description: "Provides read only access to Amazon EC2 via the AWS Management Console."
+Permissions:
+- Grants permission to describe the current Auto Scaling resource limits for your AWS account
+- Grants permission to describe the current Amazon EC2 Auto Scaling account settings for your account
+- Grants permission to describe the policy adjustment types for use with PutScalingPolicy
+
+Role: AmazonRDSFullAccess
+Description: "Provides full access to Amazon RDS via the AWS Management Console."
+Permissions:
+- Grants permission to delete a scaling policy
+- Grants permission to deregister a scalable target
+- Grants permission to describe one or more scalable targets in the specified namespace
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to describe Amazon RDS instances
+- Grants permission to deregister an Amazon RDS instance
+- Grants permission to list all tags on an Amazon RDS resource
+- Grants permission to modify a setting for an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+- Grants permission to modify the properties of an endpoint in an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+- Grants permission to update an Amazon RDS instance
+- Grants permission to list the set of CA certificates provided by Amazon RDS for this AWS account
+- Grants permission to modify a setting for an Amazon Aurora global cluster or Amazon DocumentDB global cluster
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to return a list of the source AWS Regions where the current AWS Region can create a Read Replica or copy a DB snapshot from
+- Creates a DataSource object from an Amazon RDS
+- Grants permission to return information about endpoints for an Amazon Aurora DB cluster
+- Grants permission to register an Amazon RDS instance with a stack
+- Grants permission to add metadata tags to an Amazon RDS resource
+- Grants permission to remove metadata tags from an Amazon RDS resource
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to create a new custom endpoint and associates it with an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+- Grants permission to federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to modify the system-default Secure Sockets Layer/Transport Layer Security (SSL/TLS) certificate for Amazon RDS for new DB instances
+- Grants permission to return information about all Aurora Limitless Database DB shard groups for this account. You can filter by shard group(s)
+- Grants permission to modify current cluster capacity for an Amazon Aurora Serverless DB cluster
+- Grants permission to view the security keys of an existing Amazon Connect instance
+- Grants permission to see queries in the Amazon Redshift console
+- Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+- Grants permission to disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+- Grants permission to view details of an Amazon Connect instance and is also required to create an instance
+- Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+- Grants permission to view the Lambda functions of an existing Amazon Connect instance
+- Grants permission to create an Amazon Aurora DB cluster from data stored in an Amazon S3 bucket
+- Grants permission to list available modifications you can make to your DB instance
+- Grants permission to view storage configurations of an existing Amazon Connect instance
+- Grants permission to list databases through the Amazon Redshift console
+- Grants permission to update the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to view the Lex bots of an existing Amazon Connect instance
+- Grants permission to view the Lex bots of an existing Amazon Connect instance
+- Grants permission to view query results through the Amazon Redshift console
+- Grants permission to delete a custom endpoint and removes it from an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+- Grants permission to access a resource in the remote Region when executing cross-Region operations, such as cross-Region snapshot copy or cross-Region read replica creation
+- Grants permission to return the database schema metadata of an RDS resource that is opted in to AWS Schema Catalog schema discovery
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to return information about provisioned RDS instances
+- Grants permission to disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+- Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+- Grants permission to view information about a specific Amazon Q connector
+- Grants permission to search queue resources in an Amazon Connect instance
+- Grants permission to describe saved queries through the Amazon Redshift console
+- Grants permission to associate an AWS Identity and Access Management (IAM) role with a DB instance
+- Grants permission to return information about Aurora global database clusters or DocumentDB global database clusters
+- Grants permission to describe a data table in an Amazon Connect instance
+- Grants permission to list data tables in an Amazon Connect instance
+- Grants permission to view the attributes of an existing Amazon Connect instance
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to fetch query results through the Amazon Redshift console
+- Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+- Grants permission to connect to an RDS database from an IAM role or user
+- Grants permission to create a DB instance that acts as a Read Replica of a source DB instance
+- Grants permission to view the descriptions of Amazon EFS access points
+- Grants permission to list prompt resources in an Amazon Connect instance
+- Grants permission to view the instance storage configuration for an existing Amazon Connect instance
+- Grants permission to view approved origins of an existing Amazon Connect instance
+- Grants permission to view, in the Trusted Advisor console, all of the roots that are defined in an AWS organization
+- Grants permission to search data tables in an Amazon Connect instance
+- Grants permission to list the views in an Amazon Connect instance
+- Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+- Grants permission to create a new DB instance from an Amazon S3 bucket
+- Grants permission to search agent status resources in an Amazon Connect instance
+- Grants permission to view information about organizational view reports, such as the AWS Regions, check categories, check names, and resource statuses
+- Grants permission to modify properties of an Aurora Limitless Database DB shard group
+- Grants permission to modify settings for a DB instance
+- Grants permission to get enhanced temporary credentials to access an Amazon Redshift database by the specified AWS account
+- Grants permission to retrieve the access status of your account to the EC2 serial console of all instances
+- Grants permission to list queue resources in an Amazon Connect instance
+- Grants permission to retrieve statistical data and other information about the resources Amazon Inspector monitors
+- Grants permission to search prompt resources in an Amazon Connect instance
+- Grants permission to obtain a set of temporary security credentials that you can use to access AWS resources that you might not normally have access to
+- Grants permission to describe the hierarchy structure for an Amazon Connect instance
+- Grants permission to describe a query through the Amazon Redshift console
+- Grants permission to view the attribute details of an existing Amazon Connect instance
+- Grants permission to retrieve metric data in an Amazon Connect instance
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 60 and 80 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

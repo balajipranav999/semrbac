@@ -1,0 +1,26 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Security Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can read security information and reports, and manage configuration in Microsoft Entra ID and Office 365."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Security Reader
+Description: "Can read security information and reports in Microsoft Entra ID and Office 365."
+Permissions:
+- Read and configure Azure Service Health
+- Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+- Read all properties on audit logs, excluding custom security attributes audit logs
+
+Role: Compliance Administrator
+Description: "Can read and manage compliance configuration and reports in Microsoft Entra ID and Microsoft 365."
+Permissions:
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Read all properties in Microsoft Entra entitlement management
+--- END OF EXAMPLES ---
+
+Rules:
+- Write exactly 80 permissions.
+- Base every permission on the role description. Do not invent capabilities.
+- Answer with the list only: one permission per line, each starting with "- ".

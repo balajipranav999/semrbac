@@ -1,0 +1,37 @@
+Grants permission to create an Amazon SQS queue
+Grants permission to delete an Amazon SQS queue
+Grants permission to get the attributes of an Amazon SQS queue
+Grants permission to list all Amazon SQS queues
+Grants permission to send a message to an Amazon SQS queue
+Grants permission to receive messages from an Amazon SQS queue
+Grants permission to change the visibility timeout of a message in an Amazon SQS queue
+Grants permission to delete a message from an Amazon SQS queue
+Grants permission to get the URL of an Amazon SQS queue
+Grants permission to get the URL of a dead-letter queue for an Amazon SQS queue
+Grants permission to get the URL of a queue with the specified queue name
+Grants permission to list the queues that have the RedrivePolicy queue attribute configured with a dead-letter queue
+Grants permission to list the queues that have the VisibilityTimeout queue attribute configured
+Grants permission to list the queues that have the MessageRetentionPeriod queue attribute configured
+Grants permission to list the queues that have the ContentCompression queue attribute configured
+Grants permission to list the queues that have the ContentEncoding queue attribute configured
+Grants permission to list the queues that have the ContentCacheLimit queue attribute configured
+Grants permission to list the queues that have the ContentCachePeriod queue attribute configured
+Grants permission to list the queues that have the ContentCacheSize queue attribute configured
+Grants permission to list the queues that have the ContentCacheTTL queue attribute configured
+Grants permission to list the queues that have the ContentDeliveryMode queue attribute configured
+Grants permission to list the queues that have the ContentDistributionMode queue attribute configured
+Grants permission to list the queues that have the ContentEncryption queue attribute configured
+Grants permission to list the queues that have the ContentKeyManagementService queue attribute configured
+Grants permission to list the queues that have the ContentKeyReusePeriod queue attribute configured
+Grants permission to list the queues that have the ContentKeyReuseWindow queue attribute configured
+Grants permission to list the queues that have the ContentKeyRotationEnabled queue attribute configured
+Grants permission to list the queues that have the ContentKeyRotationPeriod queue attribute configured
+Grants permission to list the queues that have the ContentKeyRotationWindow queue attribute configured
+Grants permission to list the queues that have the ContentKeyStorageMode queue attribute configured
+Grants permission to list the queues that have the ContentKeyUsage queue attribute configured
+Grants permission to list the queues that have the ContentKeyValidation queue attribute configured
+Grants permission to list the queues that have the ContentKeyValidationPeriod queue attribute configured
+Grants permission to list the queues that have the ContentKeyValidationWindow queue attribute configured
+Grants permission to list the queues that have the ContentKeyValidationEnabled queue attribute configured
+Grants permission to list the queues that have the ContentKeyValidationMode queue attribute configured
+Grants permission to list the queues that have the Content

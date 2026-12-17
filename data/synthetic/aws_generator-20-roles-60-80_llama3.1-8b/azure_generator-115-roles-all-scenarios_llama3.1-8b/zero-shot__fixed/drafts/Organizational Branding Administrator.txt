@@ -1,0 +1,10 @@
+Manage organizational logo and icon.
+Update tenant-wide color scheme and typography.
+Configure and manage tenant-wide font styles.
+Create and manage custom themes for the tenant.
+Update and manage tenant-wide imagery and graphics.
+Configure and manage tenant-wide layout and design.
+Update and manage tenant-wide branding guidelines.
+Create and manage custom branding templates.
+Configure and manage tenant-wide accessibility settings.
+Update and manage tenant-wide language and locale settings.

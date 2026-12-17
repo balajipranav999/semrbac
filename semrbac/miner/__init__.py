@@ -34,7 +34,7 @@ METRICS = {
     "modified_no_delta": "semrbac.miner.modified_no_delta",
     "unmodified": "semrbac.miner.unmodified",
 }
-STRATEGIES = ("standard", "global")
+STRATEGIES = ("standard", "global", "noclust")
 
 
 def metric_module(name: str):

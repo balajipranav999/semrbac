@@ -1,0 +1,9 @@
+Manage all aspects of attribute sets
+Manage all aspects of custom security attribute definitions
+Create and manage attribute schema available to all user flows
+Read all custom security attributes in the synchronization schema
+Update custom security attribute mappings in the synchronization schema
+Read all properties for an organization
+Read all properties of users
+Read all properties of attribute sets
+Create and delete users, and read and update all properties

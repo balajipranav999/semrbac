@@ -1,0 +1,28 @@
+Grants permission to describe the current status of a DynamoDB table
+Grants permission to list all tags on a DynamoDB table
+Grants permission to return information about a DynamoDB table
+Grants permission to read a set of attributes for items from a table
+Grants permission to list information about the DynamoDB tables owned by your AWS account
+Grants permission to describe the storage configuration for the AWS account
+Grants permission to read data from a DynamoDB table
+Grants permission to list information about the DynamoDB streams owned by your AWS account
+Grants permission to describe the current provisioned-capacity limits for your AWS account in a region
+Grants permission to list information about the DynamoDB global tables owned by your AWS account
+Grants permission to return the regional endpoint information
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+Grants permission to view a resource-based policy for a DynamoDB table
+Grants permission to describe the account-level settings for Amazon DynamoDB
+Grants permission to return one or more items and item attributes by accessing every item in a table
+Grants permission to retrieve details of a DynamoDB table's memory usage
+Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Grants permission to update settings of the specified DynamoDB table
+Grants permission to get KMS-based encryption status for the AWS account
+Grants permission to enable or disable TTL for the specified DynamoDB table
+Grants permission to retrieve the current status and future status of all offerings purchased by an AWS account
+Grants permission to enable or disable KMS-based encryption for the AWS account
+Grants permission to initiate an Export of a DynamoDB table to S3
+Grants permission to configure storage settings for the AWS account
+Grants permission to cancel an in-progress bulk operation
+Grants permission to get the contents of an AWS RAM permission
+Grants permission to update data replication configurations for the specified DynamoDB table
+Grants permission to describe an existing Export of a DynamoDB table

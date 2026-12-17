@@ -1,0 +1,16 @@
+Read directory information
+Read directory objects
+Read directory attributes
+Read directory permissions
+Read directory group membership
+Read directory user information
+Read directory group information
+Read directory organizational unit information
+Read directory site information
+Read directory quota information
+Read directory password settings
+Read directory fine-grained password policies
+Read directory group policy links
+Read directory group policy objects
+Read directory system log
+Read directory security log

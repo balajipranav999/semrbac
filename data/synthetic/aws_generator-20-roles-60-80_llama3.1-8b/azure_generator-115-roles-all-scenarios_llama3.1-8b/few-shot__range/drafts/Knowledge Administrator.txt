@@ -1,0 +1,16 @@
+Configure knowledge base settings
+Create new knowledge articles
+Update existing knowledge articles
+Delete knowledge articles
+Assign knowledge articles to categories
+Assign knowledge articles to tags
+Configure learning paths
+Create new learning paths
+Update existing learning paths
+Delete learning paths
+Assign learning paths to categories
+Assign learning paths to tags
+Configure intelligent features settings
+Create new intelligent features
+Update existing intelligent features
+Delete intelligent features

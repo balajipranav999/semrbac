@@ -1,0 +1,51 @@
+Grants permission to view the IAM dashboard in the AWS Management Console.
+Grants permission to list all IAM users in the AWS account.
+Grants permission to view the details of an IAM user.
+Grants permission to list all IAM groups in the AWS account.
+Grants permission to view the details of an IAM group.
+Grants permission to list all IAM roles in the AWS account.
+Grants permission to view the details of an IAM role.
+Grants permission to list all IAM policies in the AWS account.
+Grants permission to view the details of an IAM policy.
+Grants permission to list all IAM users in a specific IAM group.
+Grants permission to list all IAM roles in a specific IAM group.
+Grants permission to list all IAM policies in a specific IAM group.
+Grants permission to list all IAM users in a specific IAM role.
+Grants permission to list all IAM roles in a specific IAM role.
+Grants permission to list all IAM policies in a specific IAM role.
+Grants permission to view the password policy for the AWS account.
+Grants permission to view the IAM service quotas for the AWS account.
+Grants permission to view the IAM service limits for the AWS account.
+Grants permission to list all IAM users with the specified IAM user name prefix.
+Grants permission to list all IAM roles with the specified IAM role name prefix.
+Grants permission to list all IAM policies with the specified IAM policy name prefix.
+Grants permission to list all IAM groups with the specified IAM group name prefix.
+Grants permission to view the details of an IAM user with the specified IAM user name.
+Grants permission to view the details of an IAM group with the specified IAM group name.
+Grants permission to view the details of an IAM role with the specified IAM role name.
+Grants permission to view the details of an IAM policy with the specified IAM policy name.
+Grants permission to list all IAM users with the specified IAM user name suffix.
+Grants permission to list all IAM roles with the specified IAM role name suffix.
+Grants permission to list all IAM policies with the specified IAM policy name suffix.
+Grants permission to list all IAM groups with the specified IAM group name suffix.
+Grants permission to list all IAM users with the specified IAM user name.
+Grants permission to list all IAM roles with the specified IAM role name.
+Grants permission to list all IAM policies with the specified IAM policy name.
+Grants permission to list all IAM groups with the specified IAM group name.
+Grants permission to view the IAM access keys for the specified IAM user.
+Grants permission to view the IAM user tags for the specified IAM user.
+Grants permission to view the IAM role tags for the specified IAM role.
+Grants permission to view the IAM policy tags for the specified IAM policy.
+Grants permission to view the IAM group tags for the specified IAM group.
+Grants permission to list all IAM users with the specified IAM user ARN.
+Grants permission to list all IAM roles with the specified IAM role ARN.
+Grants permission to list all IAM policies with the specified IAM policy ARN.
+Grants permission to list all IAM groups with the specified IAM group ARN.
+Grants permission to view the IAM user login profile for the specified IAM user.
+Grants permission to view the IAM user MFA device for the specified IAM user.
+Grants permission to view the IAM user MFA configuration for the specified IAM user.
+Grants permission to view the IAM user password policy for the specified IAM user.
+Grants permission to view the IAM user service-specific credentials for the specified IAM user.
+Grants permission to view the IAM user service-specific credentials for the specified IAM role.
+Grants permission to view the IAM user service-specific credentials for the specified IAM policy.
+Grants permission to view the IAM user service-specific credentials for the specified IAM group.

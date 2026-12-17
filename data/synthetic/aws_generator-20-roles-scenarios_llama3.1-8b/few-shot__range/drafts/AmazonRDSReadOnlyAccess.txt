@@ -1,0 +1,11 @@
+Grants permission to view the list of RDS instances
+Grants permission to view the details of an RDS instance
+Grants permission to view the RDS instance's database parameters
+Grants permission to view the RDS instance's database security group
+Grants permission to view the RDS instance's database parameter group
+Grants permission to view the RDS instance's option group membership
+Grants permission to view the RDS instance's DB instance class
+Grants permission to view the RDS instance's DB instance identifier
+Grants permission to view the RDS instance's DB instance status
+Grants permission to view the RDS instance's DB instance type
+Grants permission to view the RDS instance's

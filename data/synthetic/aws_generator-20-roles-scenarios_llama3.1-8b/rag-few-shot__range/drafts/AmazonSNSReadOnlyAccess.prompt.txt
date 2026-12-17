@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonSNSReadOnlyAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides read only access to Amazon SNS via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: AmazonS3ReadOnlyAccess
+Description: "Provides read only access to all buckets via the AWS Management Console."
+Permissions:
+- Grants permission to retrieve objects from Amazon S3
+- Grants permission to return the access control list (ACL) of an object
+- Grants permission to get an object's current Legal Hold status
+
+Role: AWSLambda_ReadOnlyAccess
+Description: "Grants read-only access to AWS Lambda service, AWS Lambda console features, and other related AWS services."
+Permissions:
+- Grants permission to return the description for the specified stack, and to all stacks when used in combination with the ListStacks action
+- Grants permission to return descriptions of all resources of the specified stack
+- Grants permission to return the summary information for stacks whose status matches the specified StackStatusFilter. In combination with the DescribeStacks action, grants permission to list descriptions for stacks
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve information about the Amazon Simple Notification Service (SNS) topic that is used to record AWS Firewall Manager SNS logs
+- Grants permission to enable the process of sending Amazon Simple Notification Service (SNS) notifications about a specified event to a specified SNS topic
+- Grants permission to disable the process of sending Amazon Simple Notification Service (SNS) notifications about a specified event to a specified SNS topic
+- Grants permission to delete the endpoint for a device and mobile app from Amazon SNS
+- Grants permission to view details of an AWS Supply Chain instance
+- Grants permission to view details of an AWS Supply Chain instance
+- Grants permission to add tags to the specified Amazon SNS topic
+- Grants permission to remove tags from the specified Amazon SNS topic
+- Grants permission to list all tags added to the specified Amazon SNS topic
+- Grants permission to view the AWS Supply Chain instances associated with an AWS account
+- Controls permission to view the key ID and Amazon Resource Name (ARN) of all AWS KMS keys in the account
+- Grants permission to designate the IAM role and Amazon Simple Notification Service (SNS) topic that AWS Firewall Manager (FM) could use to notify the FM administrator about major FM events and errors across the organization
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to set an Amazon Simple Notification Service (Amazon SNS) topic to use when delivering notifications for a verified identity
+- Grants permission to configure WorkDocs to use Amazon SNS notifications
+- Update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline
+- Grants permission to set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity (an email address or a domain)
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+- Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+- Grants permission to list gateways owned by an AWS account in a region specified in the request. The returned list is ordered by gateway Amazon Resource Name (ARN)
+- Grants permission to delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic that is used to notify the FM administrator about major FM events and errors across the organization
+- Grants permission to add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions
+- Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+- Grants permission to list all Amazon EKS access entries
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to retrieve the Amazon resource name (ARN) of the view that is the default for the AWS Region in which you call this operation
+- Grants permission to retrieve descriptive information about an Amazon EKS add-on
+- Grants permission to add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+- Grants permission to get information about AWS tags for a specified Amazon Resource Name (ARN) in AWS Shield
+- Grants permission to update the IAM role of an Amazon S3 integration
+- Grants permission to retrieve descriptive information about an Amazon EKS cluster
+- Grants permission to return detailed information about an Amazon Managed Blockchain network
+- Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+- Controls permission to view detailed information about an AWS KMS key
+- Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+- Grants permission to return the CORS configuration information set for an Amazon S3 bucket
+- Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+- Grants permission to view the Lambda functions of an existing Amazon Connect instance
+- Grants permission to create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic
+- Grants permission to update an AWS Supply Chain instance
+- Grants permission to return information about a stream, including the current status of the stream, its Amazon Resource Name (ARN), the composition of its shards, and its corresponding DynamoDB table
+- Grants permission to view the security keys of an existing Amazon Connect instance
+- Grants permission to view storage configurations of an existing Amazon Connect instance
+- Grants permission to list AWS Supply Chain administrators of an instance
+- Grants permission to list the Amazon Managed Blockchain networks in which the current AWS account participates
+- Grants permission to retrieve objects from Amazon S3
+- Grants permission to retrieve the Amazon EMR system tables configuration for the AWS account in the Region
+- Grants permission to view notifications sent by AWS related to your accounts billing information
+- Grants permission to describe one or more Amazon ECS capacity providers
+- Grants permission to view approved origins of an existing Amazon Connect instance
+- Grants permission to return all of the properties of a subscription
+- Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+- Grants permission to create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC
+- Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+- Grants permission to retrieve descriptive version information about the add-ons that Amazon EKS Add-ons supports
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 40 and 60 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

@@ -1,0 +1,20 @@
+Create a new Amazon SQS queue.
+Delete an Amazon SQS queue.
+Update an Amazon SQS queue's attributes.
+Get an Amazon SQS queue's attributes.
+List all Amazon SQS queues in an account.
+Get the number of messages in an Amazon SQS queue.
+Get the approximate number of messages in an Amazon SQS queue.
+Get the approximate number of messages in an Amazon SQS queue's approximation.
+Send a message to an Amazon SQS queue.
+Delete a message from an Amazon SQS queue.
+Get a message from an Amazon SQS queue.
+Change the visibility timeout of a message in an Amazon SQS queue.
+Change the message retention period of an Amazon SQS queue.
+Create a new Amazon SQS queue's policy.
+Delete an Amazon SQS queue's policy.
+Update an Amazon SQS queue's policy.
+Get an Amazon SQS queue's policy.
+List all Amazon SQS queues' policies.
+Get the number of policies in an Amazon SQS queue.
+Get the approximate number of policies in an Amazon SQS queue.

@@ -1,0 +1,15 @@
+Create and manage tenant governance relationships
+Update basic properties of a multi-tenant organization
+Read all properties for your organization's branded sign-in page
+Update the status of tenant governance requests
+Manage all aspects of organizational branding in a tenant
+Read organization details of a tenant participating in a multi-tenant organization
+Update basic properties of a tenant participating in a multi-tenant organization
+Read basic properties of a tenant participating in a multi-tenant organization
+Delete a tenant participating in a multi-tenant organization
+Create and manage tenant governance policy templates
+Update tenant governance policy templates
+Reset cross tenant sync policy template for multi-tenant organization to default settings
+Reset cross tenant access policy template for multi-tenant organization to default settings
+Update cross tenant sync policy templates for multi-tenant organization
+Update cross tenant access policy templates for multi-tenant organization

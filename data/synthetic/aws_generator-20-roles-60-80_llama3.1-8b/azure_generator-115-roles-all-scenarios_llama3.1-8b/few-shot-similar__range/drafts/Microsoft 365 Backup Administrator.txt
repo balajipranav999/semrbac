@@ -1,0 +1,18 @@
+Configure backup policies for SharePoint
+Configure backup policies for OneDrive
+Configure backup policies for Exchange Online
+Start and manage backups for SharePoint
+Start and manage backups for OneDrive
+Start and manage backups for Exchange Online
+View and manage backup history for SharePoint
+View and manage backup history for OneDrive
+View and manage backup history for Exchange Online
+Restore content from SharePoint backups
+Restore content from OneDrive backups
+Restore content from Exchange Online backups
+Configure backup storage for SharePoint
+Configure backup storage for OneDrive
+Configure backup storage for Exchange Online
+Monitor backup status for SharePoint
+Monitor backup status for OneDrive
+Monitor backup status for Exchange Online

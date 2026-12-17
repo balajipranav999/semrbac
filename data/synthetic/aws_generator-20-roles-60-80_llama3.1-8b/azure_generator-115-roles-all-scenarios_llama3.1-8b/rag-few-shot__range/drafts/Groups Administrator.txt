@@ -1,0 +1,10 @@
+Create Security groups of assigned membership type, excluding role-assignable groups. Creator is added as the first owner.
+Create Security groups, excluding role-assignable groups. Creator is added as the first owner.
+Create Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner.
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+Read members of Security groups and Microsoft 365 groups, including role-assignable groups
+Read standard properties of Security groups and Microsoft 365 groups, including role-assignable groups
+Read settings of groups
+View groups activity and audit reports
+Read all properties in Microsoft Entra entitlement management
+Create and manage groups settings like naming and expiration policies

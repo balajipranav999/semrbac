@@ -1,0 +1,45 @@
+Create a table in DynamoDB
+Delete a table in DynamoDB
+Describe a table in DynamoDB
+List tables in DynamoDB
+Update a table in DynamoDB
+Delete an attribute in DynamoDB
+Describe an attribute in DynamoDB
+List attributes in DynamoDB
+Update an attribute in DynamoDB
+Delete a table's item in DynamoDB
+Describe a table's item in DynamoDB
+List a table's items in DynamoDB
+Update a table's item in DynamoDB
+Create a backup of a table in DynamoDB
+Restore a table from a backup in DynamoDB
+Create a stream for a table in DynamoDB
+Describe a stream for a table in DynamoDB
+List streams for a table in DynamoDB
+Update a stream for a table in DynamoDB
+Delete a stream for a table in DynamoDB
+Create a table's global secondary index in DynamoDB
+Delete a table's global secondary index in DynamoDB
+Describe a table's global secondary index in DynamoDB
+List a table's global secondary indexes in DynamoDB
+Update a table's global secondary index in DynamoDB
+Create a table's secondary index in DynamoDB
+Delete a table's secondary index in DynamoDB
+Describe a table's secondary index in DynamoDB
+List a table's secondary indexes in DynamoDB
+Update a table's secondary index in DynamoDB
+Create a table's stream in DynamoDB
+Delete a table's stream in DynamoDB
+Describe a table's stream in DynamoDB
+List a table's streams in DynamoDB
+Update a table's stream in DynamoDB
+Create a table's table attribute in DynamoDB
+Delete a table's table attribute in DynamoDB
+Describe a table's table attribute in DynamoDB
+List a table's table attributes in DynamoDB
+Update a table's table attribute in DynamoDB
+Create a table's table in DynamoDB
+Delete a table's table in DynamoDB
+Describe a table's table in DynamoDB
+List a table's tables in DynamoDB
+Update a table's table in DynamoDB

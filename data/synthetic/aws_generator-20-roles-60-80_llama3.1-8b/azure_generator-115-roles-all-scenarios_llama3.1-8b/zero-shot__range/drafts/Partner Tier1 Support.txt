@@ -1,0 +1,17 @@
+View customer information
+Access customer support tickets
+Manage customer support requests
+Escalate support tickets to Tier 2
+View support ticket history
+Update support ticket status
+Assign support tickets to team members
+View team member assignments
+Manage support ticket queues
+View customer communication logs
+Send customer notifications
+View customer account information
+Update customer account information
+View support ticket metrics
+Run support ticket reports
+View customer feedback
+Manage customer feedback responses

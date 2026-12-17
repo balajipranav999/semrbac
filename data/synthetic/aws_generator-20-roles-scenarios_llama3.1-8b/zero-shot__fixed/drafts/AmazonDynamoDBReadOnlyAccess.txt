@@ -1,0 +1,50 @@
+List DynamoDB tables
+Describe DynamoDB tables
+Read DynamoDB table attributes
+Describe DynamoDB table attributes
+List DynamoDB table keys
+Read DynamoDB table keys
+Describe DynamoDB table keys
+List DynamoDB table items
+Read DynamoDB table items
+Describe DynamoDB table items
+List DynamoDB table streams
+Read DynamoDB table streams
+Describe DynamoDB table streams
+List DynamoDB table streams ARNs
+Read DynamoDB table streams ARNs
+Describe DynamoDB table streams ARNs
+List DynamoDB table streams keys
+Read DynamoDB table streams keys
+Describe DynamoDB table streams keys
+List DynamoDB table streams items
+Read DynamoDB table streams items
+Describe DynamoDB table streams items
+List DynamoDB table streams records
+Read DynamoDB table streams records
+Describe DynamoDB table streams records
+List DynamoDB table streams shards
+Read DynamoDB table streams shards
+Describe DynamoDB table streams shards
+List DynamoDB table streams shards ARNs
+Read DynamoDB table streams shards ARNs
+Describe DynamoDB table streams shards ARNs
+List DynamoDB table streams shards keys
+Read DynamoDB table streams shards keys
+Describe DynamoDB table streams shards keys
+List DynamoDB table streams shards items
+Read DynamoDB table streams shards items
+Describe DynamoDB table streams shards items
+List DynamoDB table streams shards records
+Read DynamoDB table streams shards records
+Describe DynamoDB table streams shards records
+List DynamoDB table streams shards shards
+Read DynamoDB table streams shards shards
+Describe DynamoDB table streams shards shards
+List DynamoDB tables ARNs
+Read DynamoDB tables ARNs
+Describe DynamoDB tables ARNs
+List DynamoDB tables keys
+Read DynamoDB tables keys
+Describe DynamoDB tables keys
+List DynamoDB tables items

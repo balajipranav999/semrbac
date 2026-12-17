@@ -1,0 +1,10 @@
+Read and write basic directory information
+Create and manage directory objects
+Update directory attributes
+Read directory permissions
+Write directory permissions
+Read and manage directory groups
+Create and manage directory users
+Update directory user information
+Read and write directory settings
+Manage directory access for applications

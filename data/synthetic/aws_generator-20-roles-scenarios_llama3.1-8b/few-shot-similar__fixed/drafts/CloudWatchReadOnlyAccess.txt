@@ -1,0 +1,10 @@
+Grants permission to describe a set of metrics or all metrics in the specified namespace
+Grants permission to describe a set of alarms or all alarms in the specified namespace
+Grants permission to describe a set of dashboards or all dashboards in the specified namespace
+Grants permission to describe a set of contribution charts or all contribution charts in the specified namespace
+Grants permission to describe a set of metric math expressions or all metric math expressions in the specified namespace
+Grants permission to describe a set of composite alarms or all composite alarms in the specified namespace
+Grants permission to describe a set of insights or all insights in the specified namespace
+Grants permission to describe a set of log groups or all log groups in the specified namespace
+Grants permission to describe a set of log streams or all log streams in the specified namespace
+Grants permission to describe a set of log events or all log events in the specified namespace

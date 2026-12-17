@@ -154,7 +154,8 @@ def run_experiment():
                         **summary,
                         "status": "new"
                     })
-                    print(f"  -> Done. Align: {summary.get('avg_alignment_score', 0):.4f}")
+                    print(f"  -> Done. Precision {summary.get('avg_precision', 0):.4f}, "
+                          f"recall {summary.get('avg_recall', 0):.4f}, F1 {summary.get('avg_f1', 0):.4f}")
 
             except Exception as e:
                 print(f"!! RUN FAILED: {e}")
@@ -177,7 +178,7 @@ def run_experiment():
 
         # Calculate Averages per Model
         # Select only numeric columns for grouping to avoid errors
-        numeric_cols = ['avg_alignment_score', 'avg_precision', 'avg_recall']
+        numeric_cols = ['avg_precision', 'avg_recall', 'avg_f1']
         summary_df = df.groupby('Model')[numeric_cols].agg(['mean', 'std'])
 
         summary_path = os.path.join(BASE_RESULTS_DIR, "final_model_comparison.csv")

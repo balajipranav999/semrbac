@@ -1,0 +1,60 @@
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, including the password
+Read the eligible members of Microsoft Entra roles
+Read and configure all properties of Microsoft Entra cloud provisioning service
+Read all properties of the backed up local administrator account credentials for Microsoft Entra joined devices, except the password
+Update Microsoft Entra groups to be written back to on-premises with Microsoft Entra Connect
+Manage all aspects of Entra Network Access
+Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Read basic properties of Microsoft Entra roles
+Read all members of Microsoft Entra roles
+Create devices (enroll in Microsoft Entra ID)
+Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+Enable devices in Microsoft Entra ID
+Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners
+Perform all actions in Microsoft Entra Connect
+Update Microsoft Entra B2B direct connect settings of the default cross-tenant access policy
+Manage all aspects of Entra Permissions Management
+Read all aspects of Entra Network Access
+Read all aspects of Entra Permissions Management
+Manage admin consent request policies in Microsoft Entra ID
+Disable devices in Microsoft Entra ID
+Read and configure Azure Active Directory federation settings
+Read and configure Microsoft Entra Connect settings
+Read and configure Microsoft Entra Connect Health settings (no access to manage)
+Read and configure Microsoft Entra ID settings
+Read and configure Microsoft Entra role settings
+Read and configure Microsoft Entra role membership settings
+Read and configure Microsoft Entra role membership settings for administrative units
+Read and configure Microsoft Entra role membership settings for partners
+Read and configure Microsoft Entra role membership settings for users
+Read and configure Microsoft Entra role settings for administrative units
+Read and configure Microsoft Entra role settings for partners
+Read and configure Microsoft Entra role settings for users
+Read and configure Microsoft Entra role settings for users in administrative units
+Read and configure Microsoft Entra role settings for users in partners
+Read and configure Microsoft Entra role settings for users in the organization
+Read and configure Microsoft Entra role settings for users in the organization and administrative units
+Read and configure Microsoft Entra role settings for users in the organization and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, and users
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, and the organization
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, and administrative units
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, and users
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, and the organization
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, and administrative units
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, and users
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, and the organization
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, and administrative units
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, and users
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, and the organization
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, and administrative units
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, and partners
+Read and configure Microsoft Entra role settings for users in the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, users, the organization, administrative units, partners, and users

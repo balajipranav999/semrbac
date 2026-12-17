@@ -1,0 +1,56 @@
+View the details of a CloudWatch metric stream
+Get an integration
+Share CloudWatch resources with a monitoring account
+Retrieve a CloudWatch metric data query definition
+Retrieve a CloudWatch topology map
+View the details of a CloudWatch topology discovery status
+Get an access grant
+Get an experiment
+Enable a CloudWatch topology discovery
+Invoke an integration
+Start all CloudWatch metric streams that you specify
+Get a dataset
+View a list of all CloudWatch metric streams in your account
+Retrieve service data
+Get a view
+Get a run of an experiment
+Retrieve information about a service
+List observations
+Get preferences
+View the details of the CloudWatch dashboard you specify
+Publish metric data points to Amazon CloudWatch using CloudWatch and OTLP formats
+Get an alert
+Ingest CloudWatch application profiling data
+List the runs of an experiment
+Get the status, progress, scope and retention of a monitoring assessment
+Create an integration
+List the monitoring assessments in an account
+Create an access grant
+Query traces
+List CloudWatch metric data query definitions
+Complete a run of an experiment
+Assume an access profile
+Fetch logs and traces
+Query and retrieve CloudWatch application profiling data
+Update an experiment
+Retrieve the resource metrics configuration and detailed monitoring status for a resource
+Retrieve statistics for the specified metric
+List integrations
+Update an integration
+Delete a CloudWatch metric data query definition
+Create an experiment
+Create or update an alarm and associates it with the specified Amazon CloudWatch metric
+List access to a space
+Enable CloudWatch discovery
+Get an intelligence configuration
+Get a lookup
+Create a CloudWatch metric stream, or update an existing metric stream if it already exists
+Create or update an anomaly detection model for a CloudWatch metric
+Retrieve a CloudWatch metric stream
+Start a run of an experiment
+Stop a run of an experiment
+List services
+Get space credentials
+Get a space
+Create a view
+Update preferences

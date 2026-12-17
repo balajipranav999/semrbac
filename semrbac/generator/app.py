@@ -106,13 +106,9 @@ VALIDATION_STEPS = """
 METRICS_HELP = """
 | Number | Meaning |
 |---|---|
-| **Alignment** | Closeness in meaning of the paired permissions, from 0 to 1. The main quality number. |
-| **Match F1** | F1 of the pairs whose similarity is at least the match threshold (0.7 by default). Penalises both missing and extra permissions. |
-| **Precision** | Share of the generated permissions that found a real partner. |
-| **Recall** | Share of the real permissions that were generated. |
-| **Generated / real per role** | Average list lengths. Precision and recall mostly follow these. |
-| **Keyword Jaccard** | Overlap of the vocabulary of generated and real permissions. Higher = closer. |
-| **JS divergence** | Difference in word use. Lower = closer. |
+| **Precision** | Mean similarity of the paired permissions (the alignment score), from 0 to 1. |
+| **Recall** | Summed similarity of the pairs divided by the number of real permissions. Missing permissions lower it. |
+| **F1** | Harmonic mean of precision and recall. |
 """
 
 ASSIGNMENT_STEPS = """
@@ -125,14 +121,15 @@ The result is compared with the Azure user-role assignment data. The files use t
 """
 
 COMPARISON_HELP = """
-Only the roles found in both files are used. The UA matrices (users × roles, 1 = the user has the role) of the
-first *N* users of both files are compared cell by cell, as in the original prototype, so the numbers depend on the
-order of the users.
+Only the roles found in both files are used. Synthetic and real users are not paired (User_1 is not real user 1),
+so the two assignments are compared by their distributions, not user by user.
 
 | Number | Meaning |
 |---|---|
-| **Jaccard** | Cells that are 1 in both, divided by cells that are 1 in either. Higher = closer. |
-| **Cosine** | Cosine of the two matrices read as vectors. Higher = closer. |
+| **Roles per user** | Mean roles per synthetic user vs. real user. |
+| **Roles-per-user distance** | Jensen-Shannon distance of the two roles-per-user histograms. 0 = the same. |
+| **Role popularity (Spearman)** | Rank correlation of users per role. 1 = the same roles are common. |
+| **Co-assigned pairs (Jaccard)** | Overlap of the role pairs that some user holds together. Higher = closer. |
 """
 
 
@@ -754,9 +751,9 @@ def validation_pipeline(cfg, sample):
                 s = r["summary_metrics"]
                 col.markdown(f"**{method_name(label)}** · {s['roles_compared']} roles")
                 m = col.columns(3)
-                m[0].metric("Alignment", f"{s['avg_alignment_score']:.3f}")
-                m[1].metric("Precision", f"{s['avg_precision']:.0%}")
-                m[2].metric("Recall", f"{s['avg_recall']:.0%}")
+                m[0].metric("Precision", f"{s['avg_precision']:.3f}")
+                m[1].metric("Recall", f"{s['avg_recall']:.3f}")
+                m[2].metric("F1", f"{s.get('avg_f1', 0):.3f}")
 
 
 def run_validation_step(cfg, gt_file, uploaded_map, with_report):
@@ -835,10 +832,13 @@ def assignment_pipeline(cfg, llm, sample):
             cfg.UA_COVER_ALL_ROLES = st.checkbox("Every role to at least one user", DEFAULTS.UA_COVER_ALL_ROLES,
                                                  key="ua_cover")
         with run_col:
-            compare = st.checkbox("Compare with user-role assignments", sample, key=f"ua_compare_{sample}",
-                                  help="For Azure: the Azure user-role assignment data.")
+            has_reference = os.path.exists(DEFAULTS.UA_REFERENCE_FILE)
+            compare = st.checkbox("Compare with user-role assignments", sample and has_reference,
+                                  key=f"ua_compare_{sample}",
+                                  help="For Azure: the Azure user-role assignment data (not public; available "
+                                       "on request, see data/azure/Azure_User_Assignment.README.md).")
             ref_file = input_file("User-role assignments (CSV)", "ua_ref", DEFAULTS.UA_REFERENCE_FILE, ("csv",),
-                                  FILE_FORMATS["ua_ref"]["help"], sample) if compare else None
+                                  FILE_FORMATS["ua_ref"]["help"], sample and has_reference) if compare else None
             problems = []
             if not (uploaded_map or source == "session"):
                 problems.append("a role map (run the generation pipeline or upload one)")
@@ -962,13 +962,10 @@ def tab_validated():
 
     rows = []
     for label in labels:
-        s, a = results[label]["summary_metrics"], results[label]["advanced_metrics"]
+        s = results[label]["summary_metrics"]
         rows.append({"Method": method_name(label), "Roles": s["roles_compared"],
-                     "Alignment": round(s["avg_alignment_score"], 4), "Match F1": round(s["avg_match_f1"], 4),
-                     "Precision": f"{s['avg_precision']:.1%}",
-                     "Recall": f"{s['avg_recall']:.1%}", "Generated / role": round(s["avg_predicted_count"], 1),
-                     "Real / role": round(s["avg_ground_truth_count"], 1),
-                     "Keyword Jaccard": round(a["keyword_jaccard"], 4), "JS divergence": round(a["js_divergence"], 4)})
+                     "Precision": round(s["avg_precision"], 4), "Recall": round(s["avg_recall"], 4),
+                     "F1": round(s.get("avg_f1", float("nan")), 4)})
     left, right = st.columns([3, 2], gap="large")
     with left:
         st.markdown("**Summary**")
@@ -982,17 +979,17 @@ def tab_validated():
     with nav:
         label = st.selectbox("Method", labels, format_func=method_name)
         detailed = results[label]["detailed_results_by_role"]
-        per_role = pd.DataFrame([{"Role": role, "Alignment": round(d["alignment_score"], 3)}
-                                 for role, d in detailed.items()]).sort_values("Alignment", ascending=False)
+        per_role = pd.DataFrame([{"Role": role, "Precision": round(d["precision"], 3)}
+                                 for role, d in detailed.items()]).sort_values("Precision", ascending=False)
         role = st.selectbox("Role", list(per_role["Role"]))
         st.dataframe(per_role, hide_index=True, width="stretch", height=300)
     with body:
         d = detailed[role]
         st.markdown(f"#### {role}")
         m = st.columns(4)
-        m[0].metric("Alignment", f"{d['alignment_score']:.3f}")
-        m[1].metric("Precision", f"{d['precision']:.0%}")
-        m[2].metric("Recall", f"{d['recall']:.0%}")
+        m[0].metric("Precision", f"{d['precision']:.3f}")
+        m[1].metric("Recall", f"{d['recall']:.3f}")
+        m[2].metric("F1", f"{d.get('f1', 0):.3f}")
         m[3].metric("Generated / real", f"{d['Predicted Count']} / {d['Ground Truth Count']}")
         pairs = pd.DataFrame(d["Matched Pairs"])
         if not pairs.empty:
@@ -1099,12 +1096,15 @@ def tab_assigned():
             st.warning(comparison.get("note", "No role in common."))
         else:
             fmt = lambda v: "n/a" if v is None else f"{v:.3f}"     # noqa: E731
-            m = st.columns(2)
-            m[0].metric("Jaccard", fmt(comparison["jaccard"]))
-            m[1].metric("Cosine", fmt(comparison["cosine"]))
+            m = st.columns(4)
+            m[0].metric("Roles per user", f"{fmt(comparison['roles_per_user'])} vs {fmt(comparison['reference_roles_per_user'])}")
+            m[1].metric("Roles-per-user distance", fmt(comparison["roles_per_user_distance"]))
+            m[2].metric("Role popularity (Spearman)", fmt(comparison["role_popularity_spearman"]))
+            m[3].metric("Co-assigned pairs (Jaccard)", fmt(comparison["co_assigned_pairs_jaccard"]))
             st.caption(f"{comparison['shared_roles']} of {comparison['generated_roles']} roles appear in the real "
-                       f"file. The UA matrices of the first {comparison['users_compared']} users are compared "
-                       "cell by cell, as in the original prototype, so the numbers depend on the order of the users.")
+                       "file. Synthetic and real users are not paired, so the distributions are compared: roles "
+                       "per user (Jensen-Shannon distance, 0 = same), users per role (Spearman) and the role "
+                       "pairs that users hold together (Jaccard).")
 
     st.divider()
     c = st.columns(3)

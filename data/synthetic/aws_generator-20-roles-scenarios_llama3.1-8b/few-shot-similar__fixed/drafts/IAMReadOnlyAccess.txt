@@ -1,0 +1,34 @@
+Grants permission to view the IAM dashboard
+Grants permission to view the IAM users list
+Grants permission to view the IAM groups list
+Grants permission to view the IAM roles list
+Grants permission to view the IAM policies list
+Grants permission to view the IAM users details
+Grants permission to view the IAM groups details
+Grants permission to view the IAM roles details
+Grants permission to view the IAM policies details
+Grants permission to view the IAM access keys list
+Grants permission to view the IAM access keys details
+Grants permission to view the IAM service-specific credentials list
+Grants permission to view the IAM service-specific credentials details
+Grants permission to view the IAM roles trust relationships
+Grants permission to view the IAM roles trust entities
+Grants permission to view the IAM policies attached to a role
+Grants permission to view the IAM policies attached to a user
+Grants permission to view the IAM policies attached to a group
+Grants permission to view the IAM policies attached to an instance profile
+Grants permission to view the IAM policies attached to an OIDC provider
+Grants permission to view the IAM policies attached to a client ID
+Grants permission to view the IAM policies attached to a resource-based policy
+Grants permission to view the IAM policies attached to a resource-based policy version
+Grants permission to view the IAM policies attached to a resource-based policy revision
+Grants permission to view the IAM policies attached to a resource-based policy statement
+Grants permission to view the IAM policies attached to a resource-based policy condition
+Grants permission to view the IAM policies attached to a resource-based policy action
+Grants permission to view the IAM policies attached to a resource-based policy effect
+Grants permission to view the IAM policies attached to a resource-based policy resource
+Grants permission to view the IAM policies attached to a resource-based policy condition context
+Grants permission to view the IAM policies attached to a resource-based policy condition key
+Grants permission to view the IAM policies attached to a resource-based policy condition value
+Grants permission to view the IAM policies attached to a resource-based policy condition operator
+Grants permission to view the IAM policies attached to a resource-based policy condition negation

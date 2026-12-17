@@ -1,0 +1,16 @@
+Manage all aspects of Microsoft Entra ID
+Read all properties of Microsoft Entra ID
+Create and delete Microsoft Entra identities
+Update all properties of Microsoft Entra identities
+Manage all aspects of Microsoft services that use Microsoft Entra identities
+Read all properties of Microsoft services that use Microsoft Entra identities
+Create and delete Microsoft services that use Microsoft Entra identities
+Update all properties of Microsoft services that use Microsoft Entra identities
+Manage role assignments in Microsoft Entra ID
+Read all properties of role assignments in Microsoft Entra ID
+Create and delete role assignments in Microsoft Entra ID
+Update all properties of role assignments in Microsoft Entra ID
+Manage access reviews for Microsoft Entra role assignments
+Read all properties of access reviews for Microsoft Entra role assignments
+Create and delete access reviews for Microsoft Entra role assignments
+Update all properties of access reviews for Microsoft Entra role assignments

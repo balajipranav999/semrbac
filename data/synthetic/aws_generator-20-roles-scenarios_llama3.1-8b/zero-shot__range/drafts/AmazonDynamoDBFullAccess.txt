@@ -1,0 +1,60 @@
+Create a new DynamoDB table
+Delete a DynamoDB table
+Update a DynamoDB table's attributes
+Describe a DynamoDB table
+List all DynamoDB tables
+Create a new DynamoDB backup
+Delete a DynamoDB backup
+Describe a DynamoDB backup
+List all DynamoDB backups
+Create a new DynamoDB global table
+Update a DynamoDB global table's attributes
+Describe a DynamoDB global table
+List all DynamoDB global tables
+Create a new DynamoDB stream
+Update a DynamoDB stream's attributes
+Describe a DynamoDB stream
+List all DynamoDB streams
+Create a new DynamoDB table's attribute
+Update a DynamoDB table's attribute
+Delete a DynamoDB table's attribute
+Describe a DynamoDB table's attribute
+List all DynamoDB table's attributes
+Create a new DynamoDB table's secondary index
+Update a DynamoDB table's secondary index
+Delete a DynamoDB table's secondary index
+Describe a DynamoDB table's secondary index
+List all DynamoDB table's secondary indexes
+Create a new DynamoDB table's global secondary index
+Update a DynamoDB table's global secondary index
+Delete a DynamoDB table's global secondary index
+Describe a DynamoDB table's global secondary index
+List all DynamoDB table's global secondary indexes
+Create a new DynamoDB table's stream
+Update a DynamoDB table's stream
+Delete a DynamoDB table's stream
+Describe a DynamoDB table's stream
+List all DynamoDB table's streams
+Create a new DynamoDB table's read capacity
+Update a DynamoDB table's read capacity
+Delete a DynamoDB table's read capacity
+Describe a DynamoDB table's read capacity
+List all DynamoDB table's read capacities
+Create a new DynamoDB table's write capacity
+Update a DynamoDB table's write capacity
+Delete a DynamoDB table's write capacity
+Describe a DynamoDB table's write capacity
+List all DynamoDB table's write capacities
+Create a new DynamoDB table's provisioned throughput
+Update a DynamoDB table's provisioned throughput
+Delete a DynamoDB table's provisioned throughput
+Describe a DynamoDB table's provisioned throughput
+List all DynamoDB table's provisioned throughputs
+Create a new DynamoDB table's billing mode
+Update a DynamoDB table's billing mode
+Delete a DynamoDB table's billing mode
+Describe a DynamoDB table's billing mode
+List all DynamoDB table's billing modes
+Create a new DynamoDB table's auto scaling
+Update a DynamoDB table's auto scaling
+Delete a DynamoDB table's auto scaling

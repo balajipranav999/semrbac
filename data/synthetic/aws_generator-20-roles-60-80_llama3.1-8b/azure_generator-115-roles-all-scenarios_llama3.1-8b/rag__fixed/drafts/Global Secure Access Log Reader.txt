@@ -1,0 +1,10 @@
+Read all aspects of Entra Network Access
+Read the eligible members of Microsoft Entra roles
+Read all members of Microsoft Entra roles
+Read basic properties of Microsoft Entra roles
+Read all aspects of Entra Permissions Management
+Read all resources in Microsoft Entra ID Protection
+Read user's membership of a Microsoft Entra role, that is scoped to an administrative unit
+Read all properties of access reviews of application role assignments in Microsoft Entra ID
+Read all properties of access reviews for Microsoft Entra role assignments
+List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.

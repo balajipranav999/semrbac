@@ -1,0 +1,33 @@
+Grants permission to view IAM entity usage and IAM quotas in the AWS account
+Allows IAM users to view account settings
+Grants permission to retrieve a credential report for the AWS account
+Grants permission to list information about the IAM OpenID Connect (OIDC) provider resource objects
+Grants permission to retrieve the password policy for the AWS account
+Grants permission to list the account alias that is associated with the AWS account
+Grants permission to view whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Grants permission to retrieve information about all IAM users, groups, roles, and policies in your AWS account
+Grants permission to view billing pages in the console
+Grants permission to view payment methods
+Grants permission to view AWS usage reports
+Grants permission to retrieve information about the specified instance profile
+Grants permission to retrieve information about the specified IAM user
+Grants permission to retrieve information about the specified IAM role
+Grants permission to list the account access manager instance and its AWS account access application
+Grants permission to retrieve a list of IAM users in the specified IAM group
+Grants permission to view information about an AWS Lambda MicroVM
+Grants permission to view related resource details about OpsItems across multiple AWS accounts
+Grants permission to view information about an AWS Organizations entity
+Grants permission to retrieve the list of the AWS services for which you enabled integration with your organization
+Grants permission to retrieve authorization details for a specific access denied request
+Grants permission to retrieve a human readable summary for a given entity
+Grants permission to retrieve information about the IAM role that enables Amazon Inspector to access your AWS account
+Grants permission to retrieve information about the IAM instance profile associations
+Grants permission to retrieve information about the IAM Identity Center Trusted Token Issuer based DataAccessor
+Grants permission to retrieve information about the IAM service role
+Grants permission to retrieve information about the IAM role that Amazon Inspector uses to list your EC2 instances
+Grants permission to retrieve information about the IAM role that is linked to a specific AWS service
+Grants permission to retrieve information about the IAM role that is associated with a DB instance
+Grants permission to retrieve information about the IAM role that is associated with an Amazon Aurora DB cluster
+Grants permission to retrieve information about the IAM role that is associated with a specified resource
+Grants permission to retrieve information about the IAM role that is associated with a running or stopped instance
+Grants permission to retrieve information about the IAM role that is associated with a specified instance profile

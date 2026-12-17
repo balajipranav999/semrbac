@@ -1,0 +1,10 @@
+View and manage all Insights dashboards
+Create and manage custom dashboards in Insights
+Configure data sources for Insights
+View and manage user access to Insights
+Create and manage user roles in Insights
+Configure data retention policies for Insights
+View and manage data quality settings for Insights
+Configure data refresh schedules for Insights
+View and manage Insights app settings
+Create and manage custom alerts in Insights

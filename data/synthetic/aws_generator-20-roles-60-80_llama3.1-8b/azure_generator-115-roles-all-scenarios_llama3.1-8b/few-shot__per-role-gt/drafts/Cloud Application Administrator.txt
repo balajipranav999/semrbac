@@ -1,0 +1,60 @@
+Create and manage app registrations
+Read and configure app registration properties
+Update app registration properties
+Delete app registrations
+Create and manage enterprise apps
+Read and configure enterprise app properties
+Update enterprise app properties
+Delete enterprise apps
+Read standard properties of app registration
+Read standard properties of enterprise app
+Read standard properties of app registration policy
+Read standard properties of enterprise app policy
+Read and configure app registration permissions
+Update app registration permissions
+Delete app registration permissions
+Read and configure enterprise app permissions
+Update enterprise app permissions
+Delete enterprise app permissions
+Read and configure app registration API connections
+Update app registration API connections
+Delete app registration API connections
+Read and configure enterprise app API connections
+Update enterprise app API connections
+Delete enterprise app API connections
+Read and configure app registration authentication flows
+Update app registration authentication flows
+Delete app registration authentication flows
+Read and configure enterprise app authentication flows
+Update enterprise app authentication flows
+Delete enterprise app authentication flows
+Read and configure app registration token configuration
+Update app registration token configuration
+Delete app registration token configuration
+Read and configure enterprise app token configuration
+Update enterprise app token configuration
+Delete enterprise app token configuration
+Read and configure app registration client secrets
+Update app registration client secrets
+Delete app registration client secrets
+Read and configure enterprise app client secrets
+Update enterprise app client secrets
+Delete enterprise app client secrets
+Read and configure app registration API keys
+Update app registration API keys
+Delete app registration API keys
+Read and configure enterprise app API keys
+Update enterprise app API keys
+Delete enterprise app API keys
+Read and configure app registration certificates
+Update app registration certificates
+Delete app registration certificates
+Read and configure enterprise app certificates
+Update enterprise app certificates
+Delete enterprise app certificates
+Read and configure app registration key credentials
+Update app registration key credentials
+Delete app registration key credentials
+Read and configure enterprise app key credentials
+Update enterprise app key credentials
+Delete enterprise app key credentials

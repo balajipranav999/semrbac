@@ -1,0 +1,28 @@
+Create new Cloud PCs
+Delete existing Cloud PCs
+Update Cloud PC settings
+View Cloud PC details
+Assign users to Cloud PCs
+Remove users from Cloud PCs
+Manage Cloud PC images
+Create new Cloud PC images
+Delete existing Cloud PC images
+Update Cloud PC image settings
+View Cloud PC image details
+Manage Cloud PC applications
+Install new applications on Cloud PCs
+Uninstall applications from Cloud PCs
+Update application settings on Cloud PCs
+View application details on Cloud PCs
+Manage Cloud PC updates
+Schedule updates for Cloud PCs
+View update history for Cloud PCs
+Manage Cloud PC backups
+Configure backup settings for Cloud PCs
+View backup history for Cloud PCs
+Manage Cloud PC monitoring
+Configure monitoring settings for Cloud PCs
+View monitoring data for Cloud PCs
+Manage Cloud PC security
+Configure security settings for Cloud PCs
+View security logs for Cloud PCs

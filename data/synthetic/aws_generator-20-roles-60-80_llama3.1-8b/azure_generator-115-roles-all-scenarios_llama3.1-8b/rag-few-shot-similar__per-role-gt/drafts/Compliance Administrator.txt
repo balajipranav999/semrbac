@@ -1,0 +1,7 @@
+Read and manage compliance configuration in Microsoft Entra ID
+Read and manage compliance reports in Microsoft Entra ID
+Manage all aspects of Office 365 Compliance Manager
+Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+Read all properties of admin consent request policies in Microsoft Entra ID
+Read all resources in Microsoft Entra ID Protection
+Read all properties in the Security and Compliance centers

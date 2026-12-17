@@ -1,0 +1,15 @@
+Manage all aspects of Power BI
+Manage all aspects of Power Apps
+Manage all aspects of Microsoft Power Automate
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Microsoft Intune
+Manage all aspects of Dynamics 365
+Manage all aspects of the Security and Compliance centers
+Manage all aspects of lifecycle workflows and tasks in Microsoft Entra ID
+Manage all aspects of Entra Permissions Management
+Manage all aspects of attribute sets
+Manage all aspects of Exchange Online
+Manage all aspects of Yammer
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of strong authentication properties of an organization
+Manage all resources in Teams

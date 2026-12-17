@@ -1,0 +1,10 @@
+Create and manage Windows Update deployment packages
+Configure Windows Update deployment settings
+Assign Windows Update deployments to devices
+View and monitor Windows Update deployment status
+Cancel or pause ongoing Windows Update deployments
+Configure Windows Update deployment schedules
+Assign Windows Update deployment administrators
+View and manage Windows Update deployment history
+Configure Windows Update deployment notifications
+Export and import Windows Update deployment settings

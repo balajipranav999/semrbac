@@ -1,0 +1,2 @@
+Create and manage attack payloads in Attack Simulator
+Create attack payloads that can be initiated by an administrator

@@ -1,0 +1,48 @@
+Grants permission to create a new DynamoDB table
+Grants permission to delete a DynamoDB table
+Grants permission to describe a DynamoDB table
+Grants permission to list all DynamoDB tables
+Grants permission to update a DynamoDB table
+Grants permission to return information about a DynamoDB table
+Grants permission to return the current provisioned-capacity limits for DynamoDB
+Grants permission to list all tags on a DynamoDB table
+Grants permission to associate a set of tags with a DynamoDB table
+Grants permission to remove the association of tags from a DynamoDB table
+Grants permission to modify the provisioned throughput settings for a DynamoDB table
+Grants permission to modify the global secondary indexes for a DynamoDB table
+Grants permission to modify the DynamoDB Streams settings for a DynamoDB table
+Grants permission to return settings information about a global DynamoDB table
+Grants permission to list all global DynamoDB tables
+Grants permission to update the settings of a global DynamoDB table
+Grants permission to start a bulk operation that writes items from an Amazon S3 source into a DynamoDB table
+Grants permission to describe an existing bulk operation
+Grants permission to cancel an in-progress bulk operation
+Grants permission to list all bulk operations associated with an account and endpoint
+Grants permission to initiate an Export of a DynamoDB table to S3
+Grants permission to initiate an import from S3 to a DynamoDB table
+Grants permission to read data from a multi-account global table replica
+Grants permission to read a set of attributes for items from a table or index
+Grants permission to return one or more items and item attributes by accessing every item in a table or a secondary index
+Grants permission to perform a vector similarity search on a vector index associated with a DynamoDB table
+Grants permission to describe the storage configuration for an AWS account
+Grants permission to get details about the Amazon EC2 instances in a cluster
+Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to enable or disable continuous backups
+Grants permission to list backups associated with an account and endpoint
+Grants permission to restore a table to a point in time
+Grants permission to list dashboard data for Amazon EKS
+Grants permission to list information about the Exascale DB storage vaults owned by an AWS account
+Grants permission to list information about the Exadb VM clusters owned by an AWS account or in a specified Exascale DB storage vault
+Grants permission to add a Witness to a Global Table
+Grants permission to use the primary key of a table or a secondary index to directly access items from that table or index
+Grants permission to list the ContributorInsightsSummary for all tables and global secondary indexes associated with an account and endpoint
+Grants permission to return information about a DynamoDB stream, including its status and shards
+Grants permission to grant permission to describe the status of Kinesis streaming and related details for a given table
+Grants permission to start table data replication to the specified Kinesis data stream at a timestamp chosen during the enable workflow
+Grants permission to stop replication from the DynamoDB table to the Kinesis data stream
+Grants permission to update the account-level settings for Amazon Kinesis Data Streams
+Grants permission to update the data replication configurations for the specified Kinesis data stream
+Grants permission to retrieve the stream records from a given shard
+Grants permission to request a data set to be published to an Amazon S3 bucket
+Grants permission to request a support data set to be published to an Amazon S3 bucket

@@ -1,0 +1,17 @@
+Grants permission to list all DynamoDB tables in your AWS account
+Grants permission to describe a DynamoDB table
+Grants permission to describe a DynamoDB table attribute
+Grants permission to describe a DynamoDB table global secondary index
+Grants permission to describe a DynamoDB table local secondary index
+Grants permission to describe a DynamoDB table provisioned throughput
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read and write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read capacity unit and a specific write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read and write capacity unit and a specific read capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read and write capacity unit and a specific write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read capacity unit and a specific read and write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific write capacity unit and a specific read and write capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific write capacity unit and a specific read capacity unit
+Grants permission to describe a DynamoDB table provisioned throughput for a specific read capacity unit and a specific write and read capacity unit
+Grants permission to describe a Dynamo

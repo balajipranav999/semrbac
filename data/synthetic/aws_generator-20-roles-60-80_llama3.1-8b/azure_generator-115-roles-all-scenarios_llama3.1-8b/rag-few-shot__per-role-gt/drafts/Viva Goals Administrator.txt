@@ -1,0 +1,3 @@
+Manage all aspects of Microsoft Viva Goals
+Read all aspects of Microsoft Viva Goals
+Manage and configure all Microsoft Viva Goals settings in the Microsoft 365 admin center

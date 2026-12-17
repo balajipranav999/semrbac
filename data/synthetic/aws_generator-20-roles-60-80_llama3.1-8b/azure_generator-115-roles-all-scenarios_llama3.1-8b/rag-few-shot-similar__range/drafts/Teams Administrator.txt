@@ -1,0 +1,13 @@
+Read all properties of Microsoft Teams
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all resources in Teams
+Create and manage Microsoft 365 service requests
+Create Microsoft 365 groups, excluding role-assignable groups. Creator is added as the first owner.
+Update owners of Microsoft 365 groups, excluding role-assignable groups
+Delete Microsoft 365 groups, excluding role-assignable groups
+Create access reviews for membership in Security and Microsoft 365 groups.
+Read owners of Security groups and Microsoft 365 groups, including role-assignable groups
+Update members of Microsoft 365 groups, excluding role-assignable groups
+Add members to Microsoft 365 groups, excluding role-assignable groups
+Create and manage Azure support tickets
+Read and configure Azure Service Health

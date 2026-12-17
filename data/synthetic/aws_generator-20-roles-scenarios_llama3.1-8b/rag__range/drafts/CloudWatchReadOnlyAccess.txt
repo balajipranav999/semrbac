@@ -1,0 +1,40 @@
+View the details of a CloudWatch metric stream
+Get an integration
+View the details of a CloudWatch topology map
+Retrieve a CloudWatch metric data query definition
+Retrieve a CloudWatch topology discovery status
+Get an access grant
+Get an experiment
+Enable a CloudWatch topology discovery
+Invoke an integration
+Start all CloudWatch metric streams that you specify
+Get a dataset
+View a list of all CloudWatch metric streams in your account
+Retrieve service data
+Get a view
+Get a run of an experiment
+Retrieve information about a service
+List observations
+Get preferences
+View the details of the CloudWatch dashboard you specify
+Publish metric data points to Amazon CloudWatch using CloudWatch and OTLP formats
+Get an alert
+Ingest CloudWatch application profiling data
+List the runs of an experiment
+Get the status, progress, scope and retention of a monitoring assessment
+List the monitoring assessments in an account
+List CloudWatch metric data query definitions
+Query traces
+Fetch logs and traces
+Query and retrieve CloudWatch application profiling data
+Update an experiment
+Retrieve the resource metrics configuration and detailed monitoring status for a resource
+Retrieve statistics for the specified metric
+List integrations
+Create a CloudWatch metric stream, or update an existing metric stream if it already exists
+Create or update an anomaly detection model for a CloudWatch metric
+Share CloudWatch resources with a monitoring account
+Get an intelligence configuration
+Get a lookup
+Create a view
+Update preferences

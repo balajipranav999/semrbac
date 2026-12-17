@@ -1,0 +1,17 @@
+Create and manage Exchange mailboxes
+Configure Exchange server settings
+Manage Exchange database storage
+Set up and manage Exchange mail flow rules
+Configure Exchange transport settings
+Manage Exchange recipient policies
+Create and manage Exchange distribution groups
+Configure Exchange calendar settings
+Manage Exchange mobile device access
+Set up and manage Exchange archiving
+Configure Exchange compliance settings
+Manage Exchange retention policies
+Create and manage Exchange mail-enabled public folders
+Configure Exchange unified messaging settings
+Manage Exchange external access settings
+Set up and manage Exchange hybrid deployment
+Configure Exchange authentication settings

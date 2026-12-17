@@ -1,0 +1,53 @@
+Create a new Amazon SNS topic.
+Delete an existing Amazon SNS topic.
+Create a new Amazon SNS subscription.
+Delete an existing Amazon SNS subscription.
+Create a new Amazon SNS endpoint.
+Delete an existing Amazon SNS endpoint.
+Create a new Amazon SNS platform application.
+Delete an existing Amazon SNS platform application.
+Create a new Amazon SNS SMS sender.
+Delete an existing Amazon SNS SMS sender.
+Create a new Amazon SNS email sender.
+Delete an existing Amazon SNS email sender.
+Create a new Amazon SNS platform application platform.
+Delete an existing Amazon SNS platform application platform.
+Create a new Amazon SNS SMS sender SMS sender.
+Delete an existing Amazon SNS SMS sender SMS sender.
+Create a new Amazon SNS email sender email sender.
+Delete an existing Amazon SNS email sender email sender.
+Create a new Amazon SNS platform application platform platform.
+Delete an existing Amazon SNS platform application platform platform.
+Create a new Amazon SNS topic policy.
+Delete an existing Amazon SNS topic policy.
+Create a new Amazon SNS subscription filter policy.
+Delete an existing Amazon SNS subscription filter policy.
+Create a new Amazon SNS endpoint policy.
+Delete an existing Amazon SNS endpoint policy.
+Create a new Amazon SNS platform application policy.
+Delete an existing Amazon SNS platform application policy.
+Create a new Amazon SNS SMS sender policy.
+Delete an existing Amazon SNS SMS sender policy.
+Create a new Amazon SNS email sender policy.
+Delete an existing Amazon SNS email sender policy.
+Create a new Amazon SNS topic attribute.
+Delete an existing Amazon SNS topic attribute.
+Create a new Amazon SNS subscription attribute.
+Delete an existing Amazon SNS subscription attribute.
+Create a new Amazon SNS endpoint attribute.
+Delete an existing Amazon SNS endpoint attribute.
+Create a new Amazon SNS platform application attribute.
+Delete an existing Amazon SNS platform application attribute.
+Create a new Amazon SNS SMS sender attribute.
+Delete an existing Amazon SNS SMS sender attribute.
+Create a new Amazon SNS email sender attribute.
+Delete an existing Amazon SNS email sender attribute.
+Publish a message to an Amazon SNS topic.
+Subscribe to an Amazon SNS topic.
+Unsubscribe from an Amazon SNS topic.
+Get the number of unconfirmed subscriptions for an Amazon SNS topic.
+Get the number of subscriptions for an Amazon SNS topic.
+Get the number of pending verification subscriptions for an Amazon SNS topic.
+Get the number of pending confirmations for an Amazon SNS topic.
+Get the number of unconfirmed subscriptions for an Amazon SNS endpoint.
+Get the number of subscriptions for an Amazon SNS endpoint.

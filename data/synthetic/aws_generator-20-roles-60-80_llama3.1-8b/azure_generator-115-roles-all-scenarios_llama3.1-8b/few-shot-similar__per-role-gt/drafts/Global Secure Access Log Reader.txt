@@ -1,0 +1,1 @@
+Read network traffic logs in Microsoft Entra Internet Access

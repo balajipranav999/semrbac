@@ -1,0 +1,3 @@
+Review new organizational messages for delivery in the Microsoft 365 admin center.
+Approve new organizational messages for delivery in the Microsoft 365 admin center.
+Reject new organizational messages for delivery in the Microsoft 365 admin center.

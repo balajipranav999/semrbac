@@ -1,0 +1,51 @@
+Grants permission to create a CloudFormation stack
+Grants permission to delete a CloudFormation stack
+Grants permission to describe a CloudFormation stack
+Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants permission to list all CloudFormation stacks in the account
+Grants permission to list AWS CloudFormation stacks that DevOps Guru is configured to use
+Grants permission to list resource requests in your account
+Grants permission to list resources in your account
+Grants permission to list the related resources for a list of resources from a resource scan
+Grants permission to list versions of a particular CloudFormation type
+Grants permission to publish the specified extension to the CloudFormation registry as a public extension in this region
+Grants permission to register a new CloudFormation type
+Grants permission to register account as a publisher of public extensions in the CloudFormation registry
+Grants permission to request a data set to be published to your Amazon S3 bucket
+Grants permission to request a support data set to be published to your Amazon S3 bucket
+Grants permission to return a description of the specified resource in the specified stack
+Grants permission to return AWS resource descriptions for running and deleted stacks
+Grants permission to return configuration data for the specified CloudFormation extensions
+Grants permission to return descriptions of all resources of the specified stack
+Grants permission to return information about a CloudFormation extension publisher
+Grants permission to return information about the CloudFormation type requested
+Grants permission to return the description of the specified stack set
+Grants permission to return the ID and status of each active change set for a stack
+Grants permission to return the policy that shares a private CloudFormation resource type with accounts in the caller's organization
+Grants permission to return the stack instance that's associated with the specified stack set, AWS account, and region
+Grants permission to set an alias for the specified stack
+Grants permission to set which version of a CloudFormation type applies to CloudFormation operations
+Grants permission to start a scan of the resources in this account in this Region
+Grants permission to start the recording of AWS API calls and log file delivery for a trail
+Grants permission to stop an in-progress operation on a stack set and its associated stack instances
+Grants permission to stop the recording of AWS API calls and log file delivery for a trail
+Grants permission to tag cloudformation resources
+Grants permission to test a registered extension to make sure it meets all necessary requirements for being published in the CloudFormation registry
+Grants permission to update the list of AWS CloudFormation stacks that are used to specify which AWS resources in your account are analyzed by DevOps Guru
+Grants permission to update resources in your account
+Grants permission to view the health of operations for each AWS CloudFormation stack or AWS Services or accounts specified in DevOps Guru in your organization
+Grants permission to view the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+Grants permission to view the summary information about operations performed on a stack set
+Grants permission to create an AWS CloudFormation template
+Grants permission to create an AWS CloudFormation ChangeSet for the given application
+Grants permission to create a CloudFormation web ACL template in an S3 bucket for the purposes of migrating the web ACL from AWS WAF Classic to AWS WAF v2
+Grants permission to create CloudFormation deployment to cooperate ochestration for a CloudFormation stack update
+Grants permission to create resources in your account
+Grants permission to deregister an existing CloudFormation type or type version
+Grants permission to describe a generated template
+Grants permission to describe details of a resource scan
+Grants permission to get resources in your account
+Grants permission to get resource requests in your account
+Grants permission to get the specified AWS CloudFormation template
+Grants permission to list available CloudFormation types
+Grants permission to list CloudFormation type registration attempts

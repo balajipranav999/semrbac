@@ -1,0 +1,7 @@
+Invite guest users
+Create cross-tenant access policy for partners
+Read the user that invited an external user to a tenant
+Read basic guest profile properties of a specific user, but cannot enumerate users
+Enable agent users
+Create agent users
+Create Microsoft 365 groups of assigned membership type, excluding role-assignable groups. Creator is added as the first owner.

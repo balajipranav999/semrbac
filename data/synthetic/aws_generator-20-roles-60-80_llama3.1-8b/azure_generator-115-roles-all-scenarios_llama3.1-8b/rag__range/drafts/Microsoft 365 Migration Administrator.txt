@@ -1,0 +1,10 @@
+Manage all aspects of Microsoft 365 migrations
+Manage all tasks related to migration of recipients in Exchange Online
+Manage all aspects of organizational data in Microsoft 365
+Create and manage Microsoft 365 service requests
+Read all aspects of Microsoft 365 Backup
+Update all resources in Microsoft 365 Security and Compliance Center
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Create and manage Exchange Online protection policy in Microsoft 365 Backup
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.

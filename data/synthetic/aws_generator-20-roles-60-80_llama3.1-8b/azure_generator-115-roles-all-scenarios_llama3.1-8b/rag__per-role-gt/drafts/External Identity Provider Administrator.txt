@@ -1,0 +1,2 @@
+Configure identity providers for use in direct federation
+Read and configure identity providers in Azure Active Directory B2C

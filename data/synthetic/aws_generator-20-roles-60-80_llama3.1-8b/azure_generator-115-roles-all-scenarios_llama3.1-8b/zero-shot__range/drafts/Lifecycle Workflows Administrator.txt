@@ -1,0 +1,19 @@
+Create new lifecycle workflows.
+Edit existing lifecycle workflows.
+Delete lifecycle workflows.
+View all lifecycle workflows.
+Assign tasks to users within lifecycle workflows.
+Unassign tasks from users within lifecycle workflows.
+View task assignments within lifecycle workflows.
+Edit task assignments within lifecycle workflows.
+Delete task assignments within lifecycle workflows.
+View task history within lifecycle workflows.
+Edit task history within lifecycle workflows.
+Delete task history within lifecycle workflows.
+Create new lifecycle tasks.
+Edit existing lifecycle tasks.
+Delete lifecycle tasks.
+View all lifecycle tasks.
+Assign users to lifecycle workflows.
+Unassign users from lifecycle workflows.
+View user assignments within lifecycle workflows.

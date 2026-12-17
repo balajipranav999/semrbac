@@ -1,0 +1,26 @@
+Create bucket
+Delete bucket
+List buckets
+Update bucket policy
+Get bucket policy
+Put bucket policy
+Delete bucket policy
+Get bucket ACL
+Put bucket ACL
+Delete bucket ACL
+Get bucket versioning configuration
+Put bucket versioning configuration
+Delete bucket versioning configuration
+Get bucket logging configuration
+Put bucket logging configuration
+Delete bucket logging configuration
+Get bucket notification configuration
+Put bucket notification configuration
+Delete bucket notification configuration
+Get bucket ownership controls
+Update bucket ownership controls
+Get bucket replication configuration
+Put bucket replication configuration
+Delete bucket replication configuration
+Get bucket tags
+Update bucket tags

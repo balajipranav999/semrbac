@@ -1,0 +1,10 @@
+Create new Microsoft Entra tenants
+Create new Azure AD B2C tenants
+Read and update tenant properties
+Delete existing Microsoft Entra tenants
+Delete existing Azure AD B2C tenants
+View and manage tenant creation history
+Configure and manage tenant creation settings
+Read and update tenant subscription information
+Create and manage tenant resource groups
+View and manage tenant billing and pricing information

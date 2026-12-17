@@ -1,0 +1,1 @@
+Configure Directory Synchronization accounts for Microsoft Entra Connect service.

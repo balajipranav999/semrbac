@@ -1,0 +1,9 @@
+Manage all aspects of Microsoft 365 migrations
+Manage all tasks related to migration of recipients in Exchange Online
+Create and manage Microsoft 365 service requests
+Read and update all properties of content understanding in Microsoft 365 admin center
+Create and manage all settings for Microsoft 365 Copilot
+Read all settings for Microsoft 365 Copilot
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.

@@ -1,0 +1,50 @@
+Create a new IAM user
+Create a new IAM group
+Create a new IAM role
+Create a new IAM policy
+Create a new IAM user group assignment
+Create a new IAM role permission boundary
+Create a new IAM policy attachment
+Create a new IAM user password policy
+Create a new IAM password policy
+Create a new IAM account alias
+Create a new IAM service-specific credential
+Create a new IAM signing certificate
+Create a new IAM server certificate
+Create a new IAM client certificate
+Create a new IAM OpenID Connect provider
+Create a new IAM SAML provider
+Create a new IAM federation
+Create a new IAM identity provider
+Create a new IAM identity provider configuration
+Create a new IAM identity provider details
+Create a new IAM identity provider metadata
+Create a new IAM identity provider SAML metadata
+Create a new IAM identity provider OpenID Connect metadata
+Create a new IAM identity provider SAML assertion
+Create a new IAM identity provider OpenID Connect token
+Create a new IAM identity provider SAML response
+Create a new IAM identity provider OpenID Connect ID token
+Create a new IAM identity provider SAML assertion consumer service URL
+Create a new IAM identity provider OpenID Connect authorization endpoint URL
+Create a new IAM identity provider SAML single sign-on URL
+Create a new IAM identity provider OpenID Connect token endpoint URL
+Create a new IAM identity provider SAML logout URL
+Create a new IAM identity provider OpenID Connect logout endpoint URL
+Create a new IAM identity provider SAML issuer URL
+Create a new IAM identity provider OpenID Connect issuer URL
+Create a new IAM identity provider SAML audience URL
+Create a new IAM identity provider OpenID Connect audience URL
+Create a new IAM identity provider SAML issuer certificate
+Create a new IAM identity provider OpenID Connect issuer certificate
+Create a new IAM identity provider SAML signing certificate
+Create a new IAM identity provider OpenID Connect signing certificate
+Create a new IAM identity provider SAML encryption certificate
+Create a new IAM identity provider OpenID Connect encryption certificate
+Create a new IAM identity provider SAML encryption key
+Create a new IAM identity provider OpenID Connect encryption key
+Create a new IAM identity provider SAML signing key
+Create a new IAM identity provider OpenID Connect signing key
+Create a new IAM identity provider SAML assertion key
+Create a new IAM identity provider OpenID Connect assertion key
+Create a new IAM identity provider SAML response key

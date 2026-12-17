@@ -1,0 +1,8 @@
+Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+Read all properties on audit logs, excluding custom security attributes audit logs
+Read and configure Azure Service Health
+Read security information and reports in Microsoft Entra ID and Office 365
+Manage configuration in Microsoft Entra ID
+Manage configuration in Office 365
+Create and manage Azure support tickets
+Read all properties in Microsoft Entra entitlement management

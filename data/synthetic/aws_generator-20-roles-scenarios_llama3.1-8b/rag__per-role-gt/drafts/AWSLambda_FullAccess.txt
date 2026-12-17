@@ -1,0 +1,59 @@
+Add tags to an AWS Lambda function
+Retrieve a list of tags for an AWS Lambda function
+View details about an AWS Lambda capacity provider
+Remove tags from an AWS Lambda function
+Pass an AWS Lambda capacity provider to a service
+Give an AWS service or another account permission to use an AWS Lambda function
+Retrieve a list of AWS Lambda capacity providers
+Create an AWS Lambda capacity provider
+View details of an AWS Lambda durable execution
+View details about an AWS Lambda customer-managed runtime
+Enable integration of an AWS service with AWS Organizations
+View information about an AWS Lambda MicroVM
+View the runtime management configuration of an AWS Lambda function
+Allow secondary services to attach attributes to AWS Support cases
+View details about an AWS Lambda function
+Retrieve a list of AWS Lambda customer-managed runtimes
+View the Lambda functions of an existing Amazon Connect instance
+Retrieve the list of AWS services for which you enabled integration with your organization
+Retrieve a list of AWS Lambda durable executions of an AWS Lambda function
+View details about an AWS Lambda layer
+Attach a policy to an AWS Lambda resource
+Update an AWS Lambda capacity provider
+Allow secondary services to read AWS Support case attributes
+Retrieve a list of AWS Lambda MicroVMs
+View details about an account's limits and usage in an AWS Region
+Invoke an AWS Lambda function
+Retrieve a list of AWS Lambda function versions by the capacity provider assigned
+View the resource-based policy for a version of an AWS Lambda layer
+View the resource-based policy for an AWS Lambda function, version, or alias
+View details about an AWS Lambda customer-managed runtime version
+Create an AWS Lambda function
+View current state of an AWS Lambda durable execution
+Disable integration of an AWS service with AWS Organizations
+Stop an AWS Lambda durable execution
+View execution history of an AWS Lambda durable execution
+Add permissions to the resource-based policy of a version of an AWS Lambda layer
+List AWS services and categories that applies to each service
+View details about an AWS Lambda network connector
+Restore an AWS Lambda customer-managed runtime
+Associate a Lambda function for an existing Amazon Connect instance
+Create an AWS Lambda function version
+Pass an AWS Lambda network connector to a service
+Create an AWS Lambda customer-managed runtime
+View a policy for an AWS Lambda resource
+Update the runtime management configuration of an AWS Lambda function
+Retrieve a list of AWS Lambda customer-managed runtime versions
+View details about the version-specific settings of an AWS Lambda function or version
+Delete an AWS Lambda capacity provider
+View the scaling configuration of an AWS Lambda function running on a capacity provider
+Describe the available options for a single AWS Support case
+Create an AWS Lambda layer
+Save the progress of an AWS Lambda durable execution
+Register the specified member account to administer the Organizations features of an AWS service
+Retrieve a list of AWS Lambda functions with version-specific configuration
+List the AWS services available in Service Quotas
+Update an AWS Lambda customer-managed runtime
+Detach a policy from an AWS Lambda resource
+Retrieve a list of AWS Lambda network connectors
+Register AWS provided data collectors to the Application Discovery Service

@@ -1,0 +1,50 @@
+Grants permission to create a CloudWatch dashboard
+Grants permission to delete a CloudWatch dashboard
+Grants permission to describe a CloudWatch dashboard
+Grants permission to list CloudWatch dashboards
+Grants permission to update a CloudWatch dashboard
+Grants permission to create a CloudWatch composite alarm
+Grants permission to delete a CloudWatch composite alarm
+Grants permission to describe a CloudWatch composite alarm
+Grants permission to list CloudWatch composite alarms
+Grants permission to update a CloudWatch composite alarm
+Grants permission to create a CloudWatch metric alarm
+Grants permission to delete a CloudWatch metric alarm
+Grants permission to describe a CloudWatch metric alarm
+Grants permission to list CloudWatch metric alarms
+Grants permission to update a CloudWatch metric alarm
+Grants permission to create a CloudWatch event pattern
+Grants permission to delete a CloudWatch event pattern
+Grants permission to describe a CloudWatch event pattern
+Grants permission to list CloudWatch event patterns
+Grants permission to update a CloudWatch event pattern
+Grants permission to create a CloudWatch insight
+Grants permission to delete a CloudWatch insight
+Grants permission to describe a CloudWatch insight
+Grants permission to list CloudWatch insights
+Grants permission to update a CloudWatch insight
+Grants permission to create a CloudWatch log group
+Grants permission to delete a CloudWatch log group
+Grants permission to describe a CloudWatch log group
+Grants permission to list CloudWatch log groups
+Grants permission to update a CloudWatch log group
+Grants permission to create a CloudWatch log stream
+Grants permission to delete a CloudWatch log stream
+Grants permission to describe a CloudWatch log stream
+Grants permission to list CloudWatch log streams
+Grants permission to update a CloudWatch log stream
+Grants permission to create a CloudWatch metric
+Grants permission to delete a CloudWatch metric
+Grants permission to describe a CloudWatch metric
+Grants permission to list CloudWatch metrics
+Grants permission to update a CloudWatch metric
+Grants permission to create a CloudWatch namespace
+Grants permission to delete a CloudWatch namespace
+Grants permission to describe a CloudWatch namespace
+Grants permission to list CloudWatch namespaces
+Grants permission to update a CloudWatch namespace
+Grants permission to create a CloudWatch resource
+Grants permission to delete a CloudWatch resource
+Grants permission to describe a CloudWatch resource
+Grants permission to list CloudWatch resources
+Grants permission to update a CloudWatch resource

@@ -1,0 +1,10 @@
+Create and manage Azure DevOps policies
+Read and configure Azure DevOps settings
+Manage all aspects of Azure DevOps
+Create and manage Azure support tickets
+Read and configure Azure Service Health
+Create resource policy definitions
+Update all resources in Azure DevOps
+Manage all aspects of Azure DevOps reporting
+Read and configure Azure DevOps security settings
+Manage all aspects of Azure DevOps organization settings

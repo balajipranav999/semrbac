@@ -1,0 +1,2 @@
+Read audit logs related to custom security attributes
+Configure diagnostic settings for events related to custom security attributes

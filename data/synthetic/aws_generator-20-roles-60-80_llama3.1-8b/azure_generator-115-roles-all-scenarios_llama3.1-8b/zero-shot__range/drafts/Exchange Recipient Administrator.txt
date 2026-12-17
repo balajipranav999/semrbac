@@ -1,0 +1,20 @@
+Create new Exchange Online mailboxes
+Update existing Exchange Online mailboxes
+Delete Exchange Online mailboxes
+Create new Exchange Online contacts
+Update existing Exchange Online contacts
+Delete existing Exchange Online contacts
+Create new Exchange Online distribution groups
+Update existing Exchange Online distribution groups
+Delete existing Exchange Online distribution groups
+Create new Exchange Online mail-enabled security groups
+Update existing Exchange Online mail-enabled security groups
+Delete existing Exchange Online mail-enabled security groups
+Create new Exchange Online mail-enabled universal security groups
+Update existing Exchange Online mail-enabled universal security groups
+Delete existing Exchange Online mail-enabled universal security groups
+Create new Exchange Online mail-enabled groups
+Update existing Exchange Online mail-enabled groups
+Delete existing Exchange Online mail-enabled groups
+Create new Exchange Online dynamic distribution groups
+Update existing Exchange Online dynamic distribution groups

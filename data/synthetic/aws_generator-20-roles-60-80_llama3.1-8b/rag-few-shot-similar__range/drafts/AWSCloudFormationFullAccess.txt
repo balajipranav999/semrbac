@@ -1,0 +1,66 @@
+Grants permission to create a CloudFormation stack
+Grants permission to update a CloudFormation stack
+Grants permission to delete a CloudFormation stack
+Grants permission to get information about a CloudFormation stack
+Grants permission to return the description for the specified CloudFormation stack
+Grants permission to list all CloudFormation stacks
+Grants permission to return the ID and status of each active change set for a stack
+Grants permission to create a CloudFormation change set
+Grants permission to describe a CloudFormation change set
+Grants permission to delete a CloudFormation change set
+Grants permission to get information about a CloudFormation change set
+Grants permission to return the description for the specified CloudFormation change set
+Grants permission to list all CloudFormation change sets
+Grants permission to create a CloudFormation template
+Grants permission to get the specified CloudFormation template
+Grants permission to return the description for the specified CloudFormation template
+Grants permission to list all CloudFormation templates
+Grants permission to create a CloudFormation stack set
+Grants permission to update a CloudFormation stack set
+Grants permission to delete a CloudFormation stack set
+Grants permission to get information about a CloudFormation stack set
+Grants permission to return the description for the specified CloudFormation stack set
+Grants permission to list all CloudFormation stack sets
+Grants permission to create a CloudFormation extension
+Grants permission to publish a CloudFormation extension
+Grants permission to get information about a CloudFormation extension
+Grants permission to return the description for the specified CloudFormation extension
+Grants permission to list all CloudFormation extensions
+Grants permission to create a CloudFormation resource
+Grants permission to update a CloudFormation resource
+Grants permission to delete a CloudFormation resource
+Grants permission to get information about a CloudFormation resource
+Grants permission to return the description for the specified CloudFormation resource
+Grants permission to list all CloudFormation resources
+Grants permission to create a CloudFormation resource type
+Grants permission to update a CloudFormation resource type
+Grants permission to delete a CloudFormation resource type
+Grants permission to get information about a CloudFormation resource type
+Grants permission to return the description for the specified CloudFormation resource type
+Grants permission to list all CloudFormation resource types
+Grants permission to create a CloudFormation type
+Grants permission to update a CloudFormation type
+Grants permission to delete a CloudFormation type
+Grants permission to get information about a CloudFormation type
+Grants permission to return the description for the specified CloudFormation type
+Grants permission to list all CloudFormation types
+Grants permission to create a CloudFormation resource scan
+Grants permission to get information about a CloudFormation resource scan
+Grants permission to return the description for the specified CloudFormation resource scan
+Grants permission to list all CloudFormation resource scans
+Grants permission to create a CloudFormation resource request
+Grants permission to get information about a CloudFormation resource request
+Grants permission to return the description for the specified CloudFormation resource request
+Grants permission to list all CloudFormation resource requests
+Grants permission to create a CloudFormation resource tag
+Grants permission to get information about a CloudFormation resource tag
+Grants permission to return the description for the specified CloudFormation resource tag
+Grants permission to list all CloudFormation resource tags
+Grants permission to create a CloudFormation resource drift
+Grants permission to get information about a CloudFormation resource drift
+Grants permission to return the description for the specified CloudFormation resource drift
+Grants permission to list all CloudFormation resource drifts
+Grants permission to create a CloudFormation resource termination protection
+Grants permission to get information about a CloudFormation resource termination protection
+Grants permission to return the description for the specified CloudFormation resource termination protection
+Grants permission to list all CloudFormation resource termination protections

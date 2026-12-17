@@ -1,0 +1,7 @@
+Read basic properties of administrative units
+Read standard properties of application policies
+Read members of administrative units
+Read basic properties of application policies
+Read standard properties of administrative units
+Read members of application policies
+Read basic

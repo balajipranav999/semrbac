@@ -1,0 +1,6 @@
+View and troubleshoot Teams network connectivity issues
+Use advanced tools to diagnose and resolve Teams communication problems
+Access and read Teams service health and status information
+Create and manage Microsoft 365 service requests related to Teams
+Read and update Teams user and group properties
+Use advanced logging and monitoring tools for Teams troubleshooting

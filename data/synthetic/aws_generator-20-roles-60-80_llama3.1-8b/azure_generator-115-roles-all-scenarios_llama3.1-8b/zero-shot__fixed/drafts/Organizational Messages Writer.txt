@@ -1,0 +1,10 @@
+Create new organizational messages.
+Edit existing organizational messages.
+Publish organizational messages to end-users.
+Delete published organizational messages.
+Review and approve organizational messages for publication.
+Reject and unpublish organizational messages.
+Manage organizational message templates.
+Assign organizational messages to specific user groups.
+View organizational message analytics and metrics.
+Configure organizational message delivery settings.

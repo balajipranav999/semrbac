@@ -1,0 +1,9 @@
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Update the appRoles property on all types of applications
+Read standard properties of applications
+Read resource policy definitions standard properties
+Read standard properties of authentication methods that do not include personally identifiable information for users
+Read standard on-premises directory synchronization information
+Create resource policy definitions
+Read resource policy assignments standard properties

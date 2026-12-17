@@ -1,0 +1,48 @@
+Grants permission to list all CloudWatch metrics
+Grants permission to get the metrics for the specified namespace
+Grants permission to get the metrics for the specified namespace and metric name
+Grants permission to get the metrics for the specified namespace, metric name, and dimensions
+Grants permission to list all CloudWatch logs
+Grants permission to get the log events for the specified log group
+Grants permission to get the log events for the specified log group and log stream
+Grants permission to get the log events for the specified log group, log stream, and start time
+Grants permission to get the log events for the specified log group, log stream, and end time
+Grants permission to get the log events for the specified log group, log stream, and start and end times
+Grants permission to list all CloudWatch dashboards
+Grants permission to get the dashboard for the specified dashboard name
+Grants permission to get the dashboard for the specified dashboard name and dashboard ID
+Grants permission to list all CloudWatch alarms
+Grants permission to get the alarm for the specified alarm name
+Grants permission to get the alarm for the specified alarm name and alarm ID
+Grants permission to list all CloudWatch metrics streams
+Grants permission to get the metrics stream for the specified metrics stream name
+Grants permission to get the metrics stream for the specified metrics stream name and metrics stream ID
+Grants permission to list all CloudWatch insights
+Grants permission to get the insight for the specified insight name
+Grants permission to get the insight for the specified insight name and insight ID
+Grants permission to list all CloudWatch logs insights
+Grants permission to get the log insight for the specified log insight name
+Grants permission to get the log insight for the specified log insight name and log insight ID
+Grants permission to list all CloudWatch metrics and dimensions
+Grants permission to get the metric for the specified metric name
+Grants permission to get the metric for the specified metric name and namespace
+Grants permission to get the metric for the specified metric name, namespace, and dimensions
+Grants permission to list all CloudWatch logs and log groups
+Grants permission to get the log group for the specified log group name
+Grants permission to get the log group for the specified log group name and log group ID
+Grants permission to list all CloudWatch metrics and namespaces
+Grants permission to get the namespace for the specified namespace name
+Grants permission to get the namespace for the specified namespace name and namespace ID
+Grants permission to list all CloudWatch logs and log streams
+Grants permission to get the log stream for the specified log stream name
+Grants permission to get the log stream for the specified log stream name and log stream ID
+Grants permission to list all CloudWatch metrics and metric names
+Grants permission to get the metric name for the specified metric name
+Grants permission to get the metric name for the specified metric name and namespace
+Grants permission to get the metric name for the specified metric name, namespace, and dimensions
+Grants permission to list all CloudWatch logs and log events
+Grants permission to get the log event for the specified log event name
+Grants permission to get the log event for the specified log event name and log event ID
+Grants permission to get the dimension for the specified dimension name
+Grants permission to get the dimension for the specified dimension name and namespace
+Grants permission to get the dimension for the specified dimension name, namespace, and dimensions

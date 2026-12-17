@@ -1,0 +1,15 @@
+Read Microsoft Entra Connect service configuration.
+View Microsoft Entra Connect service logs.
+Manage Microsoft Entra Connect service connections.
+Configure Microsoft Entra Connect service authentication.
+Read Microsoft Entra Connect service user data.
+Update Microsoft Entra Connect service user data.
+Delete Microsoft Entra Connect service user data.
+Read Microsoft Entra Connect service group data.
+Update Microsoft Entra Connect service group data.
+Delete Microsoft Entra Connect service group data.
+Read Microsoft Entra Connect service application data.
+Update Microsoft Entra Connect service application data.
+Delete Microsoft Entra Connect service application data.
+View Microsoft Entra Connect service synchronization status.
+Trigger Microsoft Entra Connect service synchronization.

@@ -1,0 +1,47 @@
+Grants permission to list all Amazon SNS topics
+Grants permission to view details of an Amazon SNS topic
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to list all tags added to the specified Amazon SNS topic
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to list gateways owned by an AWS account in a region specified in the request
+Grants permission to list all Amazon EKS access entries
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to retrieve descriptive information about an Amazon EKS nodegroup
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to retrieve the Amazon resource name (ARN) of the view that is the default for the AWS Region in which you call this operation
+Grants permission to retrieve descriptive information about an Amazon EKS add-on
+Grants permission to retrieve descriptive information about an Amazon EKS cluster
+Grants permission to return detailed information about an Amazon Managed Blockchain network
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to view detailed information about an AWS KMS key
+Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+Grants permission to return the CORS configuration information set for an Amazon S3 bucket
+Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to view the security keys of an existing Amazon Connect instance
+Grants permission to view storage configurations of an existing Amazon Connect instance
+Grants permission to list AWS Supply Chain administrators of an instance
+Grants permission to list the Amazon Managed Blockchain networks in which the current AWS account participates
+Grants permission to retrieve objects from Amazon S3
+Grants permission to retrieve the Amazon EMR system tables configuration for the AWS account in the Region
+Grants permission to view notifications sent by AWS related to your accounts billing information
+Grants permission to describe one or more Amazon ECS capacity providers
+Grants permission to view approved origins of an existing Amazon Connect instance
+Grants permission to return all of the properties of a subscription
+Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+Grants permission to get a list of the file shares for a specific file gateway, or the list of file shares owned by your AWS account
+Grants permission to retrieve descriptive version information about the add-ons that Amazon EKS Add-ons supports
+Grants permission to list all Amazon SNS endpoints
+Grants permission to view details of an Amazon SNS endpoint
+Grants permission to list all Amazon SNS platforms
+Grants permission to view details of an Amazon SNS platform
+Grants permission to list all Amazon SNS protocols
+Grants permission to view details of an Amazon SNS protocol
+Grants permission to list all Amazon SNS subscriptions
+Grants permission to view details of an Amazon SNS subscription
+Grants permission to list all Amazon SNS filters
+Grants permission to view details of an Amazon SNS filter
+Grants permission to list all Amazon SNS actions
+Grants permission to view details of an Amazon SNS action

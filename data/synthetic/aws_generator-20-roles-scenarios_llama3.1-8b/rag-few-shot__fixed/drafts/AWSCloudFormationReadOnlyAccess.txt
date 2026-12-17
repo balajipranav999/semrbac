@@ -1,0 +1,30 @@
+Grants permission to retrieve your account's AWS CloudFormation limits
+Grants permission to view the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+Grants permission to list AWS CloudFormation stacks that DevOps Guru is configured to use
+Grants permission to list available CloudFormation types
+Grants permission to register a new CloudFormation type
+Grants permission to deregister an existing CloudFormation type or type version
+Grants permission to list versions of a particular CloudFormation type
+Grants permission to list resource requests in your account
+Grants permission to list resources in your account
+Grants permission to list the resources from a resource scan
+Grants permission to list the related resources for a list of resources from a resource scan
+Grants permission to return the description of the specified stack set
+Grants permission to return the description of the specified stack set operation
+Grants permission to return the description for the specified change set
+Grants permission to return the description for the specified stack
+Grants permission to return descriptions of all resources of the specified stack
+Grants permission to return information about the registration process for a CloudFormation type
+Grants permission to return information about a CloudFormation extension publisher
+Grants permission to return information about the CloudFormation type requested
+Grants permission to return the ID and status of each active change set for a stack
+Grants permission to return the stack instance that's associated with the specified stack set, AWS account, and region
+Grants permission to return the description of the specified resource in the specified stack
+Grants permission to return the description of the specified stack
+Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants permission to get the specified AWS CloudFormation template
+Grants permission to get resources in your account
+Grants permission to get resource requests in your account
+Grants permission to list CloudFormation type registration attempts
+Grants permission to list the resources from a resource scan. The results can be filtered by resource identifier, resource type prefix, tag key, and tag value
+Grants permission to list the resources from a resource scan. The response indicates whether each returned resource is already managed by CloudFormation

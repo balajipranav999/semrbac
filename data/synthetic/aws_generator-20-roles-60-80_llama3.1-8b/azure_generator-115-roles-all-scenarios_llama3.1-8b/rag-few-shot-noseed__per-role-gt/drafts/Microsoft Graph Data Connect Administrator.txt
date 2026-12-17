@@ -1,0 +1,7 @@
+Manage aspects of Microsoft Graph Data Connect
+Read aspects of Microsoft Graph Data Connect
+Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph
+Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.
+Manage all aspects of Microsoft Graph Data Connect service in a tenant.
+Create and manage application provisioning synchronization jobs and schema.

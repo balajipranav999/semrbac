@@ -1,0 +1,43 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to list all Amazon SNS topics
+Grants permission to add a tag to an Amazon SNS topic
+Grants permission to remove a tag from an Amazon SNS topic
+Grants permission to list all tags added to an Amazon SNS topic
+Grants permission to set an Amazon SNS topic to use when delivering notifications for a verified identity
+Grants permission to disable sending Amazon SNS notifications about a specified event to a specified SNS topic
+Grants permission to enable sending Amazon SNS notifications about a specified event to a specified SNS topic
+Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Grants permission to add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+Grants permission to configure WorkDocs to use Amazon SNS notifications
+Grants permission to create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC
+Grants permission to request a data set to be published to your Amazon S3 bucket
+Grants permission to request a support data set to be published to your Amazon S3 bucket
+Grants permission to view information about one or more of your Amazon Lightsail content delivery network (CDN) distributions
+Grants permission to view details of an AWS Supply Chain instance
+Grants permission to view the AWS Supply Chain instances associated with an AWS account
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to check whether a domain name can be transferred to Amazon Route 53
+Grants permission to describe phone number resources in an Amazon Connect instance or traffic distribution group
+Grants permission to list gateways owned by an AWS account in a region specified in the request
+Grants permission to return the Region that an Amazon S3 bucket resides in
+Grants permission to describe the ClassicLink DNS support status of one or more VPCs
+Grants permission to delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic
+Grants permission to get details of a Call Detail Record S3 bucket associated with your Amazon Chime account
+Grants permission to view the Amazon Connect instances associated with an AWS account
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to describe one or more Amazon ECS capacity providers
+Grants permission to create an association between a notification rule and an Amazon SNS topic
+Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to get information about a specified association between a Resolver query logging configuration and an Amazon VPC
+Grants permission to get information about a specified Resolver query logging policy
+Grants permission to list all the domain names registered with Amazon Route 53 for the current AWS account
+Grants permission to search phone number resources in an Amazon Connect instance or traffic distribution group
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to list all origination numbers, and their metadata
+Grants permission to list all Amazon Honeycode domains and their verification status for your AWS Account
+Grants permission to request verification of the Amazon Honeycode domains for your AWS Account
+Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+Grants permission to get information about a specified Resolver rule policy
+Grants permission to get details about Amazon Honeycode teams for your AWS Account

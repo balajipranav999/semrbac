@@ -1,0 +1,3 @@
+Create and publish organizational messages for end-users
+Manage the content and lifecycle of organizational messages
+Review and approve organizational messages for publication

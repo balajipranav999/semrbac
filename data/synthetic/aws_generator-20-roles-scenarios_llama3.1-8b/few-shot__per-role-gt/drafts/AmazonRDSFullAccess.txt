@@ -1,0 +1,50 @@
+Grants permission to create a DB instance
+Grants permission to create a DB parameter group
+Grants permission to create a DB security group
+Grants permission to create a DB snapshot
+Grants permission to create a DB subnet group
+Grants permission to create a DB user
+Grants permission to create a DB user group
+Grants permission to create a DB user group membership
+Grants permission to create a DB user password
+Grants permission to create a DB user password policy
+Grants permission to create a DB user profile
+Grants permission to create a DB user profile attribute
+Grants permission to create a DB user profile attribute value
+Grants permission to create a DB user profile attribute value type
+Grants permission to create a DB user profile attribute value type value
+Grants permission to create a DB user profile attribute value type value type
+Grants permission to create a DB user profile attribute value type value type value
+Grants permission to create a DB user profile attribute value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value
+Grants permission to create a DB user profile attribute value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type value type

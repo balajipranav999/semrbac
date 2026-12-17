@@ -1,0 +1,39 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Power Platform Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can create and manage all aspects of Microsoft Dynamics 365, Power Apps and Power Automate."
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Manage all aspects of Dynamics 365
+- Manage all aspects of Microsoft Power Automate
+- Manage all aspects of Dynamics 365 Business Central
+- Manage all aspects of Power Apps
+- Manage all aspects of Windows 365
+- Manage all aspects of Microsoft 365 Backup
+- Manage all aspects of organizational data in Microsoft 365
+- Create and manage all settings for Microsoft 365 Copilot
+- Manage all aspects of Microsoft 365 migrations
+- Manage all aspects of Office 365 billing
+- Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+- Read all aspects of Windows 365
+- Read and configure Service Health in the Microsoft 365 admin center
+- Manage all aspects of Power BI
+- Manage all aspects of Microsoft Edge
+- Create and manage Microsoft 365 service requests
+- Read all aspects of Microsoft 365 Backup
+- Manage all aspects of Microsoft Viva Goals
+- Manage all aspects of Microsoft Viva Pulse
+- Deploy and manage programs in Insights app
+- Manage all aspects of Microsoft Intune
+- Update all resources in Microsoft 365 Security and Compliance Center
+- Read all aspects of organizational data in Microsoft 365
+- Manage all aspects of Office 365 Compliance Manager
+- Read all aspects of Microsoft 365 Organizational Messages
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 8 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

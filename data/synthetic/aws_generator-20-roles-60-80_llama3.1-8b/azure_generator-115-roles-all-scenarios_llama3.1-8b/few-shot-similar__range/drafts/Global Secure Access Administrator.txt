@@ -1,0 +1,16 @@
+Create and manage Global Secure Internet Access policies
+Create and manage Global Secure Private Access policies
+Manage access to public endpoints
+Manage access to private endpoints
+View and edit Global Secure Internet Access settings
+View and edit Global Secure Private Access settings
+Configure network traffic logging for Global Secure Internet Access
+Configure network traffic logging for Global Secure Private Access
+View and manage user access to Global Secure Internet Access
+View and manage user access to Global Secure Private Access
+Assign and manage access permissions for users and groups
+View and manage access to public and private endpoints
+Configure and manage authentication methods for Global Secure Internet Access
+Configure and manage authentication methods for Global Secure Private Access
+View and manage network traffic logs for Global Secure Internet Access
+View and manage network traffic logs for Global Secure Private Access

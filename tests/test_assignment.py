@@ -212,8 +212,10 @@ def test_user_assignment_loader(tmp_path):
     pairs = tmp_path / "pairs.csv"
     pairs.write_text("user,role\nu1,A\nu1,B\nu2,B\n")
     assert load_user_assignments(str(pairs)) == {"u1": ["A", "B"], "u2": ["B"]}
-    released = load_user_assignments(os.path.join(DATA, "Azure_User_Assignment.csv"))
-    assert len(released) > 600 and all(isinstance(r, list) for r in released.values())
+    released_file = os.path.join(DATA, "Azure_User_Assignment.csv")
+    if os.path.exists(released_file):      # not public; available on request
+        released = load_user_assignments(released_file)
+        assert len(released) > 600 and all(isinstance(r, list) for r in released.values())
 
 
 # --- comparison with real user assignments ------------------------------------------
@@ -221,8 +223,11 @@ def test_user_assignment_loader(tmp_path):
 def test_comparison_with_itself_and_with_unrelated_roles():
     real = {"1": ["Reader A", "Reader B"], "2": ["Billing A"], "3": ["Reader A"], "4": ["Billing B", "Billing A"]}
     same = pa.compare_with_reference(real, real, list(ROLE_MAP))
-    assert same["shared_roles"] == 4 and same["users_compared"] == 4
-    assert same["hamming_similarity"] == 1 and same["jaccard"] == 1 and same["cosine"] == pytest.approx(1.0)
+    assert same["shared_roles"] == 4 and same["roles_per_user"] == same["reference_roles_per_user"] == 1.5
+    assert same["roles_per_user_distance"] == 0 and same["role_distribution_distance"] == 0
+    assert same["role_popularity_spearman"] == pytest.approx(1.0) and same["co_assigned_pairs_jaccard"] == 1
+    shuffled = {str(i): rs for i, rs in enumerate(reversed(list(real.values())))}     # users in another order
+    assert pa.compare_with_reference(shuffled, real, list(ROLE_MAP)) == {**same, "generated_users": 4}
     other = pa.compare_with_reference(real, {"x": ["Global Administrator"]}, list(ROLE_MAP))
     assert other["shared_roles"] == 0 and "note" in other
 

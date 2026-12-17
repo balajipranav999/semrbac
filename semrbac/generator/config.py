@@ -99,6 +99,9 @@ class Config:
         self.PERMISSION_COUNT_MAX = 20                     # "range", and the cap for "auto"
         self.PERMISSION_COUNT_SOURCE = "roles-file"        # "per-role": one of COUNT_SOURCES
         self.PERMISSION_COUNTS = None                      # "per-role": {role: count}; if set, used as is
+        # "per-role" from a file: counts above this are lowered to it (None = no cap). For catalogues whose
+        # roles hold hundreds of permissions (AWS: up to 1,145), more than a model can list in one answer.
+        self.PERMISSION_COUNT_CAP = None
         # "ground-truth" source: role, count. Only the number of real permissions of each role, taken from
         # the ground truth; the permissions themselves are not in this file.
         self.COUNTS_FILE = os.path.join(DATA_DIR, "Azure_Role_Permission_Counts.csv")
@@ -120,7 +123,12 @@ class Config:
         self.KB_CHUNK_OVERLAP = 2                          # "text" mode: sentences shared by neighbouring chunks
         self.KNOWLEDGE_BASE_CHUNKS = os.path.join(KB_DIR, "entra_actions_chunks.json")
         self.KNOWLEDGE_BASE_EMBEDDINGS = os.path.join(KB_DIR, "entra_actions_embeddings.npy")
+        # CSV catalogue: a column put before each entry when it is embedded ("dynamodb: Grants ..."); None = text only
+        self.KB_CONTEXT_COLUMN = None
         self.RAG_TOP_K = 25                                # knowledge-base entries per prompt
+        # What the knowledge base is searched with: "description" (the role description) or
+        # "name+description" ("AmazonDynamoDBFullAccess: Provides full access to ...").
+        self.RAG_QUERY = "description"
 
         # --- Namespace (de-duplication and standardisation) ---
         self.SBERT_MODEL_NAME = "all-MiniLM-L6-v2"
@@ -280,12 +288,18 @@ class Config:
                 "PERMISSION_COUNT", "PERMISSION_COUNT_MIN", "PERMISSION_COUNT_MAX", "SBERT_MODEL_NAME", "DEDUPLICATION_THRESHOLD"]
         if self.PERMISSION_COUNT_MODE == "per-role":
             keys += ["PERMISSION_COUNT_SOURCE", "PERMISSION_COUNTS"]
+            if self.PERMISSION_COUNT_CAP:
+                keys.append("PERMISSION_COUNT_CAP")
             if self.uses_ground_truth_counts:
                 keys.append("COUNTS_FILE")
         if self.uses_examples:
             keys += ["EXAMPLES_FILE", "FEW_SHOT_ROLES", "FEW_SHOT_PERMISSIONS", "FEW_SHOT_SELECTION"]
         if self.uses_knowledge_base:
             keys += ["KNOWLEDGE_BASE_CHUNKS", "RAG_TOP_K"]
+            if self.KB_CONTEXT_COLUMN:
+                keys.append("KB_CONTEXT_COLUMN")
+            if self.RAG_QUERY != "description":
+                keys.append("RAG_QUERY")
         settings = {k: getattr(self, k) for k in keys}
         settings["USES_GROUND_TRUTH_COUNTS"] = self.uses_ground_truth_counts
         return settings

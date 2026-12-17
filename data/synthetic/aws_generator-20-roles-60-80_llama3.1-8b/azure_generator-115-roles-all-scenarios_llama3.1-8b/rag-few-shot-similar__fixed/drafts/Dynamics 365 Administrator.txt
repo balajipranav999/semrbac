@@ -1,0 +1,10 @@
+Manage all aspects of Dynamics 365
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of Office 365 billing
+Manage all aspects of Microsoft 365 Backup
+Manage all aspects of Exchange Online
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Microsoft 365 migrations
+Manage all authoring aspects of Microsoft 365 Organizational Messages
+Manage all aspects of Power Apps

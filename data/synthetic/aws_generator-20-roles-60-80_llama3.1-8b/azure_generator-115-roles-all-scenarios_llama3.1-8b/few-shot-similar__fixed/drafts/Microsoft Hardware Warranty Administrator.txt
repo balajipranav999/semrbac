@@ -1,0 +1,10 @@
+Create new warranty claims for Microsoft manufactured hardware
+Read existing warranty claims for Microsoft manufactured hardware
+Update shipping addresses for Microsoft hardware warranty claims
+View shipping status for open Microsoft hardware warranty claims
+Cancel or close Microsoft hardware warranty claims
+View entitlements for Microsoft manufactured hardware
+Create new entitlements for Microsoft manufactured hardware
+Update existing entitlements for Microsoft manufactured hardware
+Read warranty claim history for Microsoft manufactured hardware
+View warranty claim details for Microsoft manufactured hardware

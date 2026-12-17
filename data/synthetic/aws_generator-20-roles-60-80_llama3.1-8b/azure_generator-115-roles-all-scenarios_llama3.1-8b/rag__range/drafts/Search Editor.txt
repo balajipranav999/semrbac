@@ -1,0 +1,12 @@
+Create bookmarks in Microsoft Search
+Create Q and As in Microsoft Search
+Create locations in Microsoft Search
+Create floorplans in Microsoft Search
+Read and update all properties of bookmarks in Microsoft Search
+Read and update all properties of Q and As in Microsoft Search
+Read and update all properties of locations in Microsoft Search
+Read and update all properties of floorplans in Microsoft Search
+Delete bookmarks in Microsoft Search
+Delete Q and As in Microsoft Search
+Delete locations in Microsoft Search
+Delete floorplans in Microsoft Search

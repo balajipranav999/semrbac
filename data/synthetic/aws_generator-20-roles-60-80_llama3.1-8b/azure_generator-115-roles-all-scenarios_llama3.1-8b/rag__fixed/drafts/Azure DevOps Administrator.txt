@@ -1,0 +1,10 @@
+Manage Azure DevOps policies.
+Configure Azure DevOps settings.
+Read and configure custom policies in Azure Active Directory B2C.
+Read and configure all properties of Microsoft Entra cloud provisioning service.
+Manage application provisioning secrets and credentials.
+Create and delete all resources in Microsoft 365 Security and Compliance Center.
+Update all resources in Microsoft 365 Security and Compliance Center.
+Manage authorization policy.
+Manage all aspects of Azure Advanced Threat Protection.
+Manage all aspects of Windows 365.

@@ -1,0 +1,10 @@
+Create and manage all settings for Microsoft 365 Copilot
+Manage all aspects of Microsoft 365 migrations
+Manage all aspects of organizational data in Microsoft 365
+Create and manage Microsoft 365 service requests
+Manage all aspects of Windows 365
+Manage all aspects of Dynamics 365
+Manage all aspects of Microsoft 365 Backup
+Manage and configure all Microsoft Viva Glint settings in the Microsoft 365 admin center
+Manage all authoring aspects of Microsoft 365 Organizational Messages
+Read all settings for Microsoft 365 Copilot

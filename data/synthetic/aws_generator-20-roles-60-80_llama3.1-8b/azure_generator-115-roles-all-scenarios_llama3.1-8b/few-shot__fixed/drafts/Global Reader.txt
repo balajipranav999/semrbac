@@ -1,0 +1,10 @@
+Read all user information
+Read all group information
+Read all role information
+Read all service information
+Read all configuration settings
+Read all audit logs
+Read all security attributes
+Read all custom security attributes
+Read all permissions and access control settings
+Read all system and application logs

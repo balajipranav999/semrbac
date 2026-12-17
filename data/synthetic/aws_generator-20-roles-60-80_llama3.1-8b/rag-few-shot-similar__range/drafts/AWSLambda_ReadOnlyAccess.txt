@@ -1,0 +1,40 @@
+Grants permission to view details of an AWS Lambda function
+Grants permission to view details about an AWS Lambda layer
+Grants permission to view details about an AWS Lambda customer-managed runtime
+Grants permission to view the runtime management configuration of an AWS Lambda function
+Grants permission to retrieve a list of tags for an AWS Lambda function
+Grants permission to view current state of an AWS Lambda durable execution
+Grants permission to view details about an AWS Lambda durable execution
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to retrieve a list of AWS Lambda customer-managed runtimes
+Grants permission to view details about an AWS Lambda customer-managed runtime version
+Grants permission to view execution history of an AWS Lambda durable execution
+Grants permission to view details about an AWS Lambda network connector
+Grants permission to view the resource-based policy for an AWS Lambda function
+Grants permission to retrieve a list of AWS Lambda capacity providers
+Grants permission to attach a policy to an AWS Lambda resource
+Grants permission to create an AWS Lambda function
+Grants permission to view a policy for an AWS Lambda resource
+Grants permission to view details about an AWS Lambda code signing config
+Grants permission to retrieve a list of AWS Lambda function versions by the capacity provider assigned
+Grants permission to view the scaling configuration of an AWS Lambda function running on a capacity provider
+Grants permission to view details about an account's limits and usage in an AWS Region
+Grants permission to configure reserved concurrency for an AWS Lambda function
+Grants permission to update the code of an AWS Lambda function
+Grants permission to retrieve a list of AWS Lambda functions, with the version-specific configuration of each function
+Grants permission to create an AWS Lambda layer
+Grants permission to create an AWS Lambda function version
+Grants permission to retrieve the list of the AWS services for which you enabled integration with your organization
+Grants permission to associate a Lambda function for an existing Amazon Connect instance
+Grants permission to retrieve a list of AWS Lambda functions by the code signing config assigned
+Grants permission to retrieve details of a memory store, its memories, or its memory versions
+Grants permission to create an AWS Lambda customer-managed runtime
+Grants permission to retrieve a list of AWS Lambda network connectors
+Grants permission to delete an AWS Lambda durable execution
+Grants permission to view information about an AWS Lambda MicroVM image
+Grants permission to view details about an AWS Lambda event source mapping
+Grants permission to view details about an AWS Lambda function alias
+Grants permission to view details about an AWS Lambda customer-managed runtime alias
+Grants permission to invoke an AWS Lambda function through url
+Grants permission to view the recursion configuration of an AWS Lambda function
+Grants permission to delete the configuration for asynchronous invocation for an AWS Lambda function, version, or alias

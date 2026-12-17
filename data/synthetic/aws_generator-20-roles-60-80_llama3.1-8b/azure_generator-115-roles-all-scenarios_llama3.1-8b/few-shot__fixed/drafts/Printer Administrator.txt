@@ -1,0 +1,10 @@
+Configure printer settings
+Manage printer queues
+Assign printer permissions to users
+Monitor printer performance
+Update printer firmware
+Manage printer connectors
+Assign printer roles to users
+Configure printer security settings
+Monitor printer usage
+Reset printer connections

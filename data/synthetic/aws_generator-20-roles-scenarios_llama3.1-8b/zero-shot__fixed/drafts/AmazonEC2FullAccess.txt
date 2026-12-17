@@ -1,0 +1,39 @@
+Create a new Amazon EC2 instance
+Start an existing Amazon EC2 instance
+Stop an existing Amazon EC2 instance
+Reboot an existing Amazon EC2 instance
+Terminate an existing Amazon EC2 instance
+Create a new Amazon EC2 key pair
+Import an existing Amazon EC2 key pair
+Create a new Amazon EC2 security group
+Delete an existing Amazon EC2 security group
+Create a new Amazon EC2 instance profile
+Delete an existing Amazon EC2 instance profile
+Create a new Amazon EC2 placement group
+Delete an existing Amazon EC2 placement group
+Create a new Amazon EC2 subnet
+Delete an existing Amazon EC2 subnet
+Create a new Amazon EC2 network interface
+Delete an existing Amazon EC2 network interface
+Create a new Amazon EC2 elastic IP address
+Release an existing Amazon EC2 elastic IP address
+Associate an existing Amazon EC2 elastic IP address with an instance
+Dissociate an existing Amazon EC2 elastic IP address from an instance
+Create a new Amazon EC2 volume
+Delete an existing Amazon EC2 volume
+Create a new Amazon EC2 snapshot
+Delete an existing Amazon EC2 snapshot
+Create a new Amazon EC2 AMI
+Delete an existing Amazon EC2 AMI
+Create a new Amazon EC2 launch template
+Delete an existing Amazon EC2 launch template
+Create a new Amazon EC2 instance type
+Delete an existing Amazon EC2 instance type
+Create a new Amazon EC2 instance type offering
+Delete an existing Amazon EC2 instance type offering
+Create a new Amazon EC2 instance type configuration
+Delete an existing Amazon EC2 instance type configuration
+Create a new Amazon EC2 instance type attribute
+Delete an existing Amazon EC2 instance type attribute
+Create a new Amazon EC2 instance type attribute value
+Delete an existing Amazon EC2 instance type attribute value

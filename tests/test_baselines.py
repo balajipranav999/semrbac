@@ -65,11 +65,17 @@ def test_baseline_runs_match_baselines(name):
 
 @pytest.mark.parametrize("name", BASELINES)
 def test_released_llm_answers_give_released_roles(name, tmp_path):
+    # The roles come from the saved answers alone; the user file (not public, available on request)
+    # only adds the UPA to the rebuilt llm_with_upa prompts, so it is used when present.
+    import os
     from semrbac.evaluate.report import user_permissions
     from semrbac.miner.common import load_data
     cfg = Config.for_run(RUNS, name)
-    _, PD_real, UPA_real = load_data(cfg.PERMISSIONS_FILE, cfg.USERS_FILE)
-    users = user_permissions(UPA_real) if name == "llm_with_upa" else None
+    perm = pd.read_csv(cfg.PERMISSIONS_FILE).rename(columns={"permission(action)": "Permission"})
+    PD_real = perm[["Permission", "description"]].drop_duplicates(subset=["Permission"])
+    users = None
+    if name == "llm_with_upa" and os.path.exists(cfg.USERS_FILE):
+        users = user_permissions(load_data(cfg.PERMISSIONS_FILE, cfg.USERS_FILE)[2])
     roles, _, _ = mine_llm(PD_real, cfg, str(tmp_path), users, saved_answers=str(RELEASED / name))
     assert [sorted(r) for r in roles] == json.loads((RELEASED / name / "roles.json").read_text(encoding="utf-8"))
 

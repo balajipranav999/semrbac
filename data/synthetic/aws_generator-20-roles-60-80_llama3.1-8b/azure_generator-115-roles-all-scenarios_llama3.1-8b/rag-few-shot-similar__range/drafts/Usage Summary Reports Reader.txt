@@ -1,0 +1,5 @@
+Read Office 365 usage reports
+Read Adoption Score
+Read Usage reports
+Read basic organization profile information
+Read basic properties on users

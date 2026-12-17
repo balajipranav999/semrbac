@@ -1,0 +1,6 @@
+Manage all settings for Microsoft Viva Pulse
+Read all settings for Microsoft Viva Pulse
+Create and manage all settings for Microsoft Viva Pulse
+Update all settings for Microsoft Viva Pulse
+View all usage and analytics for Microsoft Viva Pulse
+Export all data for Microsoft Viva Pulse

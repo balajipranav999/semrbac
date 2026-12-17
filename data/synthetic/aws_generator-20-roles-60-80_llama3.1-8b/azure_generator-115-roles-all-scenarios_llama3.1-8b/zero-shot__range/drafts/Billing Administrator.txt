@@ -1,0 +1,18 @@
+Update payment method for a customer
+View customer payment history
+Add new payment method for a customer
+Remove existing payment method for a customer
+Update billing address for a customer
+View billing account details
+Update billing account information
+View payment due dates for all customers
+Send payment reminders to customers
+Update payment terms for a customer
+View customer billing history
+Add new billing account
+Remove existing billing account
+Update billing account status
+View billing account balance
+Update billing account currency
+View customer payment schedules
+Update payment schedule for a customer

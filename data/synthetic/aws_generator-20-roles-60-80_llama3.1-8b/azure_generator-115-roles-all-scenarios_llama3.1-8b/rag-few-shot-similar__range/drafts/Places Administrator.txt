@@ -1,0 +1,12 @@
+Manage all aspects of the Microsoft Places service
+Read and configure Service Health in the Microsoft 365 admin center
+Create and manage all settings for Microsoft 365 Copilot
+Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app
+Manage all aspects of network locations
+Manage all aspects of Microsoft 365 migrations
+Manage all aspects of Microsoft 365 Backup
+Manage all aspects of Office 365 billing
+Manage all aspects of Exchange Online
+Manage all aspects of SharePoint Advanced Management
+Update preferred data location of users
+Read all aspects of organizational data in Microsoft 365

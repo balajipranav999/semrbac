@@ -1,0 +1,3 @@
+Access the analytical capabilities in Microsoft Viva Insights
+Run custom queries in Microsoft Viva Insights
+View results of custom queries in Microsoft Viva Insights

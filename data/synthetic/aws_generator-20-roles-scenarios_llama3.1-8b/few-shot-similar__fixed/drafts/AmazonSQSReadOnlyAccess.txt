@@ -1,0 +1,16 @@
+Grants permission to list all queues in your AWS account
+Grants permission to describe the specified queue
+Grants permission to get the queue's attributes
+Grants permission to get the queue's policy
+Grants permission to get the queue's tags
+Grants permission to get the queue's visibility timeout
+Grants permission to get the queue's message retention period
+Grants permission to get the queue's delay seconds
+Grants permission to get the queue's maximum message size
+Grants permission to get the queue's message defer period
+Grants permission to get the queue's content-based deduplication
+Grants permission to get the queue's KMS key ID
+Grants permission to get the queue's dead-letter queue
+Grants permission to get the queue's redrive policy
+Grants permission to get the queue's Fifo queue
+Grants

@@ -1,0 +1,60 @@
+Create and manage EC2 instances
+Start and stop EC2 instances
+Reboot EC2 instances
+Terminate EC2 instances
+Create and manage EC2 snapshots
+Create and manage EC2 AMIs
+Create and manage EC2 key pairs
+Import and export EC2 key pairs
+Create and manage EC2 security groups
+Create and manage EC2 network ACLs
+Create and manage EC2 routes
+Create and manage EC2 subnets
+Create and manage EC2 VPCs
+Create and manage EC2 VPC peering connections
+Create and manage EC2 VPC endpoints
+Create and manage EC2 VPC route tables
+Create and manage EC2 VPC security groups
+Create and manage EC2 VPC network ACLs
+Create and manage EC2 VPC flow logs
+Create and manage EC2 VPC DNS resolution
+Create and manage EC2 VPC DNS hostnames
+Create and manage EC2 VPC DNS support
+Create and manage EC2 VPC endpoint policies
+Create and manage EC2 VPC endpoint services
+Create and manage EC2 VPC endpoint types
+Create and manage EC2 VPC endpoint interfaces
+Create and manage EC2 VPC endpoint gateway
+Create and manage EC2 VPC endpoint network load balancer
+Create and manage EC2 VPC endpoint API Gateway
+Create and manage EC2 VPC endpoint AWS Service Catalog
+Create and manage EC2 VPC endpoint AWS Marketplace
+Create and manage EC2 VPC endpoint AWS CodeCommit
+Create and manage EC2 VPC endpoint AWS CodeBuild
+Create and manage EC2 VPC endpoint AWS CodePipeline
+Create and manage EC2 VPC endpoint AWS CodeDeploy
+Create and manage EC2 VPC endpoint AWS CodeArtifact
+Create and manage EC2 VPC endpoint AWS CodeStar
+Create and manage EC2 VPC endpoint AWS Cloud9
+Create and manage EC2 VPC endpoint AWS CloudFormation
+Create and manage EC2 VPC endpoint AWS CloudWatch
+Create and manage EC2 VPC endpoint AWS CloudWatch Events
+Create and manage EC2 VPC endpoint AWS CloudWatch Logs
+Create and manage EC2 VPC endpoint AWS CloudWatch Metrics
+Create and manage EC2 VPC endpoint AWS CloudWatch X-Ray
+Create and manage EC2 VPC endpoint AWS CloudTrail
+Create and manage EC2 VPC endpoint AWS CloudDirectory
+Create and manage EC2 VPC endpoint AWS CloudSearch
+Create and manage EC2 VPC endpoint AWS CloudSearch Domain
+Create and manage EC2 VPC endpoint AWS CloudHSM
+Create and manage EC2 VPC endpoint AWS CloudHSM V2
+Create and manage EC2 VPC endpoint AWS Lake Formation
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy Policy Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy Policy Policy Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy Policy Policy Policy Policy
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions Policy Policy Policy Policy Policy Policy Policy

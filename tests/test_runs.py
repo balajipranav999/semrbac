@@ -9,7 +9,7 @@ import pytest
 from semrbac import annotate
 from semrbac.miner import config as miner_config
 from semrbac.baselines import config as baselines_config
-from semrbac.shared import CONFIG_DIR
+from semrbac.shared import CONFIG_DIR, is_private_users_file
 
 COMPONENTS = {"miner": miner_config, "baselines": baselines_config, "annotate": annotate}
 ALL_RUNS = [(c, name) for c, module in COMPONENTS.items() for name in module.RUNS]
@@ -26,7 +26,7 @@ def test_one_config_file_per_component():
 
 
 def test_paper_runs_are_listed():
-    assert len(miner_config.RUNS) == 10
+    assert len(miner_config.RUNS) == 15
     assert list(baselines_config.RUNS) == ["llm", "llm_with_upa"]
     assert list(annotate.RUNS) == ["azure", "aws", "azure_eval", "aws_eval", "quickstart_aws_tfidf"]
     for module in COMPONENTS.values():
@@ -44,7 +44,8 @@ def test_run_builds_and_validates(component, name):
         if key != "about":
             assert getattr(cfg, key) == value
             if key.endswith("_FILE") and value is not None:
-                assert os.path.isabs(value) and os.path.exists(value)
+                # the Azure user file is not public (available on request), so it may be absent
+                assert os.path.isabs(value) and (os.path.exists(value) or is_private_users_file(value))
 
 
 def test_runs_change_only_what_they_name():

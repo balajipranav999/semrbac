@@ -1,0 +1,60 @@
+Create an IAM role that allows an AWS service to perform actions on your behalf
+Retrieve information about IAM entity usage and IAM quotas in the AWS account
+Retrieve information about all IAM users, groups, roles, and policies in your AWS account
+View whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Describe the IAM role that enables Amazon Inspector to access your AWS account
+Change whether existing or fine-grained IAM actions will be used to control authorization to Billing, Cost Management, and Account consoles
+Create an alias for your AWS account
+Enable an account access manager instance and create an AWS account access application in the associated IAM Identity Center instance
+Update the IAM role of an Amazon S3 integration
+List the account alias that is associated with the AWS account
+Retrieve the password policy for the AWS account
+Retrieve a credential report for the AWS account
+List information about the IAM OpenID Connect (OIDC) provider resource objects that are defined in the AWS account
+Generate a credential report for the AWS account
+View account settings
+Disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+Authenticate to the AWS Management Console
+Retrieve an AWS Organizations access report
+Associate an AWS Identity and Access Management (IAM) role with a DB instance
+Retrieve information about the specified instance profile
+Disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+Replace an IAM instance profile for an instance
+Retrieve information about the specified IAM user
+Obtain the regions where your organization has enabled AWS IAM Identity Center
+Associate an AWS Identity and Access Management (IAM) service role with a specified resource to enable AWS service integration
+View AWS usage reports
+Modify Account Settings
+Describe an IAM policy that enables cross-account sharing
+Describe the IAM instance profile associations
+Delete the specified AWS account alias
+Delete an IAM role that is linked to a specific AWS service, if the service is no longer using it
+Get information about an AWS Payments Manager integration
+Modify the ARN and resource ID format of a resource type for all IAM users on an account
+Delete an account access manager instance and its AWS account access application in the associated IAM Identity Center instance
+Repair the studio's AWS IAM Identity Center configuration
+Add an IAM role to the specified instance profile
+Retrieve details about the directory connected to AWS IAM Identity Center
+Disassociate an AWS Identity and Access Management (IAM) service role from a specified resource to disable AWS service integration
+Attach an IAM policy that enables cross-account sharing to a resource
+Remove an IAM role from the specified EC2 instance profile
+Register the IAM role that Amazon Inspector uses to list your EC2 instances
+Restrict cluster access using an IAM policy
+Share a profile with other AWS accounts and IAM users
+Create AWS IAM Identity center Trusted Token Issuer based DataAccessor to the application
+Retrieve the list of the AWS services for which you enabled integration with your organization
+Associate an IAM instance profile with a running or stopped instance
+Remove the permissions boundary from the specified IAM user
+Remove an IAM policy that enables cross-account sharing from a resource
+Update the password policy settings for the AWS account
+Generate an access report for an AWS Organizations entity
+Accept a delegation request resource, granting the requested temporary access
+Disassociate an IAM instance profile from a running or stopped instance
+Delete the password policy for the AWS account
+View the health of operations in your AWS account
+Update the name or the path of the specified IAM user
+Retrieve a list of IAM users in the specified IAM group
+Create an IAM delegation request resource for temporary access delegation
+View payment methods
+View billing pages in the console
+Enable AWS Management Console access for identity in your AWS Directory

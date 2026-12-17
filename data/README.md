@@ -18,7 +18,7 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 | `Azure_Example_Roles.csv` | one permission in one example role | Same rows as `Azure_Permission_Assignment.csv`; the generator's few-shot examples, a separate file so they can be replaced without touching the ground truth |
 | `Azure_Role_Permission_Counts.csv` | one role | `role`, `count`: the number of rows of each role in `Azure_Permission_Assignment.csv`, without the permissions. The generator's per-role counts |
 | `Azure_Roles_Description.csv` | one role | `Role`, `Description` (the empty trailing columns are in the source) |
-| `Azure_User_Assignment.csv` | one user | `UserPrincipalName` (an anonymous number), `DirectoryRoles` (comma-separated roles) |
+| `Azure_User_Assignment.csv` | one user | Not in the public repository; available on request (see [Azure_User_Assignment.README.md](azure/Azure_User_Assignment.README.md)). Columns `UserPrincipalName` (an anonymous number), `DirectoryRoles` (comma-separated roles) |
 | `knowledge_base/entra_resource_actions.csv` | one Entra action | `action`, `description`, `namespace`, `privileged`; read from the Graph API, no role column. Source of the generator's default knowledge base |
 | `knowledge_base/entra_actions_chunks.json` | one action | `name` (e.g. `microsoft.directory/users/password/update`), `text` (description) |
 | `knowledge_base/entra_actions_embeddings.npy` | | One Sentence-BERT vector per entry, same order |
@@ -33,8 +33,10 @@ Used by: annotator (run `azure`), miner, evaluate, generator.
 |---|---|---|
 | `AWS_Permission_Assignment.csv` | one action in one policy | `role`, `permission(action)`, `description` |
 | `AWS_Role_Descriptions.csv` | one policy | `role`, `role_description` |
+| `AWS_Role_Permission_Counts.csv` | one policy | `role`, `count` (number of actions; the generator's `per-role-gt` reads only this) |
+| `knowledge_base/aws_service_actions.csv` | one IAM action of any AWS service (23,884) | `action`, `description`, `service`, `access_level` |
 
-Used by: the annotator (run `aws`). The miner needs user data, so it runs on Azure only. The generator reads Azure files by default; to run it on AWS, point its roles CSV (and, for validation, its ground-truth CSV) in `semrbac/generator/config.py` at these files and set `PLATFORM_NAME`.
+Used by: the annotator (run `aws`) and the generator (`python semrbac/generator/run_scenarios.py --platform aws`, which sets every file, the knowledge base and counts sized for AWS policies). The miner needs user data, so it runs on Azure only.
 
 ### synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/
 
@@ -53,7 +55,7 @@ You can inspect these runs without installing anything or calling an LLM.
 
 ### synthetic/azure_baselines_llama3.1-8b/
 
-The two LLM baselines: the LLM is given all Azure permissions and asked to group them into roles, either from the descriptions alone (`llm/`) or also with the permission sets users hold (`llm_with_upa/`). These are the "Baseline: LLM / LLM-with-UPA" row of the role-mining results. Every prompt and answer is saved, so `python -m semrbac.baselines --run llm --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm` rebuilds and scores the roles without a model, and the tests check that this gives exactly the published roles. The run card has the settings; the numbers are in [docs/results.md](../docs/results.md).
+The two LLM baselines: the LLM is given all Azure permissions and asked to group them into roles, either from the descriptions alone (`llm/`) or also with the permission sets users hold (`llm_with_upa/`). These are the "Baseline: LLM / LLM-with-UPA" row of the role-mining results. Every answer is saved, and every prompt of `llm/` (the `llm_with_upa/` prompts list the users' permission sets and are not public), so `python -m semrbac.baselines --run llm --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm` rebuilds and scores the roles without a model, and the tests check that this gives exactly the published roles. The run card has the settings; the numbers are in [docs/results.md](../docs/results.md).
 
 ## Checksums in plain words
 

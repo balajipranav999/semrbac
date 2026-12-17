@@ -1,0 +1,55 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Security Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Can read security information and reports, and manage configuration in Microsoft Entra ID and Office 365."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Application Developer
+Description: "Can create application registrations independent of the 'Users can register applications' setting."
+Permissions:
+- Create all types of applications, and creator is added as the first owner
+- Create OAuth 2.0 permission grants, with creator as the first owner
+- Create service principals, with creator as the first owner
+
+Role: Dynamics 365 Administrator
+Description: "Can manage all aspects of the Dynamics 365 product."
+Permissions:
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Manage all aspects of Dynamics 365
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Read all resources in Microsoft Entra ID Protection
+- Read all properties of consent requests for applications registered with Microsoft Entra ID
+- Read the eligible members of Microsoft Entra roles
+- Read basic properties of Microsoft Entra roles
+- Read all members of Microsoft Entra roles
+- Read all properties of access reviews of application role assignments in Microsoft Entra ID
+- Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+- Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+- Read all properties of admin consent request policies in Microsoft Entra ID
+- Read all aspects of Windows 365
+- List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
+- Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+- Read Office 365 usage reports
+- Read purchase services in Microsoft 365 admin center.
+- Read standard properties in Microsoft 365 Security and Compliance Center
+- Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+- Read custom security attribute values for Microsoft Entra managed identities
+- Read all aspects of Entra Network Access
+- Read all aspects of organizational data in Microsoft 365
+- Manage access reviews of application role assignments in Microsoft Entra ID
+- Manage access reviews of all reviewable resources in Microsoft Entra ID
+- Manage hybrid authentication policy in Microsoft Entra ID
+- Manage all aspects of pass-through authentication for Microsoft Entra Connect
+- Read all properties of Agent Registry in Microsoft Entra ID
+- Read all aspects of Entra Permissions Management
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 80 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

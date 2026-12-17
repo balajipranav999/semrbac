@@ -1,0 +1,32 @@
+Grants permission to view the details of all EC2 instances in the AWS account
+Grants permission to retrieve information about the EC2 instances in a specific region
+Grants permission to view the security groups associated with an EC2 instance
+Grants permission to view the network interfaces associated with an EC2 instance
+Grants permission to view the block device mappings for an EC2 instance
+Grants permission to view the monitoring and logging settings for an EC2 instance
+Grants permission to view the tags associated with an EC2 instance
+Grants permission to view the instance types and their characteristics
+Grants permission to view the available instance types and their pricing
+Grants permission to view the instance store volumes associated with an EC2 instance
+Grants permission to view the EBS volumes associated with an EC2 instance
+Grants permission to view the snapshots associated with an EC2 instance
+Grants permission to view the AMIs associated with an EC2 instance
+Grants permission to view the kernel and RAM disk information for an EC2 instance
+Grants permission to view the instance's Amazon EBS volumes
+Grants permission to view the instance's network information
+Grants permission to view the instance's security information
+Grants permission to view the instance's monitoring information
+Grants permission to view the instance's logging information
+Grants permission to view the instance's tags
+Grants permission to view the instance's metadata
+Grants permission to view the instance's system information
+Grants permission to view the instance's hardware information
+Grants permission to view the instance's software information
+Grants permission to view the instance's operating system information
+Grants permission to view the instance's network configuration
+Grants permission to view the instance's security group configuration
+Grants permission to view the instance's EBS volume configuration
+Grants permission to view the instance's snapshot configuration
+Grants permission to view the instance's AMI configuration
+Grants permission to view the instance's kernel and RAM disk configuration
+Grants permission to view the instance's instance store volume configuration

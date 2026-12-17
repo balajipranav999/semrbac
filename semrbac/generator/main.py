@@ -47,6 +47,15 @@ def permission_counts(cfg, log=print):
         return None
     if cfg.PERMISSION_COUNTS is not None:              # given directly (the web UI); the source is only recorded
         return dict(cfg.PERMISSION_COUNTS)
+    counts = _file_counts(cfg, log)
+    cap = getattr(cfg, "PERMISSION_COUNT_CAP", None)
+    if cap:
+        log(f"Counts above {cap} are lowered to {cap} (PERMISSION_COUNT_CAP).")
+        counts = {role: min(n, int(cap)) for role, n in counts.items()}
+    return counts
+
+
+def _file_counts(cfg, log=print):
     if cfg.PERMISSION_COUNT_SOURCE == "ground-truth":
         log(f"Counts per role: the number of real permissions of each role, from {cfg.COUNTS_FILE}.")
         counts = load_role_counts(cfg.COUNTS_FILE)
@@ -172,8 +181,9 @@ def main():
     if args.step in ("all", "validate"):
         for label, results in run_validation(config, sbert_model, args.generated).items():
             s = results["summary_metrics"]
-            print(f"{label:>20}: alignment {s['avg_alignment_score']:.4f}  precision {s['avg_precision']:.2%}  "
-                  f"recall {s['avg_recall']:.2%}  match F1 {s['avg_match_f1']:.4f}  ({s['roles_compared']} roles)")
+            print(f"{label:>20}: precision {s['avg_precision']:.4f}  "
+                  f"recall {s['avg_recall']:.4f}  F1 {s['avg_f1']:.4f}  "
+                  f"({s['roles_compared']} roles)")
     if args.step in ("all", "assign"):
         print_assignment(run_assignment(config, sbert_model, role_map_file=args.generated, reference_file=reference))
 

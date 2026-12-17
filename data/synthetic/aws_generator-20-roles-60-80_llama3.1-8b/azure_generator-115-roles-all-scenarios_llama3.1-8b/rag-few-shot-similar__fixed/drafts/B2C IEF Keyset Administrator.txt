@@ -1,0 +1,10 @@
+Manage secrets for federation in the Identity Experience Framework (IEF)
+Manage secrets for encryption in the Identity Experience Framework (IEF)
+Read and configure federation settings in Azure Active Directory B2C
+Update federation settings in Azure Active Directory B2C
+Read and configure encryption settings in Azure Active Directory B2C
+Update encryption settings in Azure Active Directory B2C
+Create and manage keysets for federation in the Identity Experience Framework (IEF)
+Delete keysets for federation in the Identity Experience Framework (IEF)
+Read and configure keyset settings in Azure Active Directory B2C
+Update keyset settings in Azure Active Directory B2C

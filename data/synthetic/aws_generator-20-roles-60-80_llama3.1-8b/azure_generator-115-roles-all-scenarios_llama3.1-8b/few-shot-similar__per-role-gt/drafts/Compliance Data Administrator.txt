@@ -1,0 +1,9 @@
+Create and manage compliance content in Microsoft Entra ID
+Read and configure compliance settings in Microsoft 365
+Create and publish compliance reports
+Manage compliance data storage and retention policies
+Read and analyze compliance audit logs
+Create and assign compliance tags to resources
+Manage compliance data export and import
+Configure and manage compliance data retention periods
+Read and report on compliance data metrics

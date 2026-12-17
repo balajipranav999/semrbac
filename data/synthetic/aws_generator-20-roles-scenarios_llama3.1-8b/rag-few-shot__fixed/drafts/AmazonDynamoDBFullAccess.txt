@@ -1,0 +1,26 @@
+Grants permission to create a new DynamoDB table
+Grants permission to delete a DynamoDB table
+Grants permission to describe the status of a DynamoDB table
+Grants permission to return information about a DynamoDB table
+Grants permission to modify the provisioned throughput settings for a DynamoDB table
+Grants permission to modify the global secondary indexes for a DynamoDB table
+Grants permission to modify the DynamoDB Streams settings for a DynamoDB table
+Grants permission to update the settings of a DynamoDB table
+Grants permission to list all DynamoDB tables
+Grants permission to describe the account-level settings for DynamoDB
+Grants permission to update the account-level settings for DynamoDB
+Grants permission to describe the storage configuration for DynamoDB
+Grants permission to describe the auto scaling settings for a DynamoDB table
+Grants permission to restore a DynamoDB table to a point in time
+Grants permission to list backups associated with a DynamoDB table
+Grants permission to enable or disable continuous backups for a DynamoDB table
+Grants permission to list information about the backups of a DynamoDB table
+Grants permission to describe a backup of a DynamoDB table
+Grants permission to restore a backup of a DynamoDB table
+Grants permission to list information about the DynamoDB streams associated with a table
+Grants permission to describe a DynamoDB stream
+Grants permission to list all DynamoDB streams
+Grants permission to describe the settings for a DynamoDB stream
+Grants permission to update the settings for a DynamoDB stream
+Grants permission to initiate an Export of a DynamoDB table to S3
+Grants permission to initiate an import from S3 to a DynamoDB table

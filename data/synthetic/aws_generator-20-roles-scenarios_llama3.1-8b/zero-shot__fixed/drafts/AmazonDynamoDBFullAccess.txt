@@ -1,0 +1,50 @@
+Create a table in DynamoDB
+Delete a table in DynamoDB
+Describe a table in DynamoDB
+Update a table in DynamoDB
+List all tables in DynamoDB
+Create a backup of a table in DynamoDB
+Restore a table from a backup in DynamoDB
+Describe a table attribute in DynamoDB
+Update a table attribute in DynamoDB
+Delete a table attribute in DynamoDB
+Create a global secondary index in DynamoDB
+Delete a global secondary index in DynamoDB
+Describe a global secondary index in DynamoDB
+Update a global secondary index in DynamoDB
+List all global secondary indexes in DynamoDB
+Create a stream for a table in DynamoDB
+Describe a stream for a table in DynamoDB
+Update a stream for a table in DynamoDB
+Delete a stream for a table in DynamoDB
+List all streams for a table in DynamoDB
+Create a table with a specific provisioned throughput in DynamoDB
+Update a table's provisioned throughput in DynamoDB
+Delete a table's provisioned throughput in DynamoDB
+Describe a table's provisioned throughput in DynamoDB
+List all tables with a specific provisioned throughput in DynamoDB
+Create a table with a specific billing mode in DynamoDB
+Update a table's billing mode in DynamoDB
+Delete a table's billing mode in DynamoDB
+Describe a table's billing mode in DynamoDB
+List all tables with a specific billing mode in DynamoDB
+Create a table with a specific read capacity units in DynamoDB
+Update a table's read capacity units in DynamoDB
+Delete a table's read capacity units in DynamoDB
+Describe a table's read capacity units in DynamoDB
+List all tables with a specific read capacity units in DynamoDB
+Create a table with a specific write capacity units in DynamoDB
+Update a table's write capacity units in DynamoDB
+Delete a table's write capacity units in DynamoDB
+Describe a table's write capacity units in DynamoDB
+List all tables with a specific write capacity units in DynamoDB
+Create a table with a specific read throughput in DynamoDB
+Update a table's read throughput in DynamoDB
+Delete a table's read throughput in DynamoDB
+Describe a table's read throughput in DynamoDB
+List all tables with a specific read throughput in DynamoDB
+Create a table with a specific write throughput in DynamoDB
+Update a table's write throughput in DynamoDB
+Delete a table's write throughput in DynamoDB
+Describe a table's write throughput in DynamoDB
+List all tables with a specific write throughput in DynamoDB

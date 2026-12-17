@@ -1,0 +1,10 @@
+Create and delete printers and connectors in Microsoft Print
+Read and update all properties of printers and connectors in Microsoft Print
+Register and unregister printers in Microsoft Print
+Update basic properties of printers in Microsoft Print
+Read all properties of printers in Microsoft Print
+Create and manage all settings for Microsoft 365 Copilot
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Microsoft Intune
+Manage all aspects of network locations

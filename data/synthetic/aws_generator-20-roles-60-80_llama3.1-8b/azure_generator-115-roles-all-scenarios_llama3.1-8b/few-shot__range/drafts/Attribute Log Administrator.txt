@@ -1,0 +1,10 @@
+Read audit logs in the Microsoft 365 admin center
+Configure diagnostic settings for events in the Microsoft 365 admin center
+Read custom security attributes in the Microsoft 365 admin center
+Configure diagnostic settings for custom security attribute events in the Microsoft 365 admin center
+View event details for custom security attribute events in the Microsoft 365 admin center
+Filter audit logs by custom security attributes in the Microsoft 365 admin center
+Export audit logs related to custom security attributes in the Microsoft 365 admin center
+Configure retention policies for custom security attribute audit logs in the Microsoft 365 admin center
+View diagnostic settings for custom security attribute events in the Microsoft 365 admin center
+Read diagnostic logs for custom security attribute events in the Microsoft 365 admin center

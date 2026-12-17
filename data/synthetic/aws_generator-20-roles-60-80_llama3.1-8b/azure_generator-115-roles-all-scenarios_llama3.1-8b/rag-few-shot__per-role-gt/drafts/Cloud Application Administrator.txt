@@ -1,0 +1,29 @@
+Create and manage all types of applications
+Create application policies
+Create and manage application provisioning synchronization jobs and schema
+Manage application provisioning secrets and credentials
+Create application proxy connector groups
+Update basic properties on mobile device management and mobile app management policies
+Read standard properties on mobile device management and mobile app management policies
+Read policies of applications
+Update policies of applications
+Manage all aspects of Power Apps
+Manage all aspects of authorization policy
+Create and manage policies that govern external access
+Manage and share Virtual Visits information and metrics from admin centers or the Virtual Visits app
+Update authentication on all types of applications
+Start, restart, and pause application provisioning synchronization jobs
+Create application role assignments
+Read and configure Azure Service Health
+Create and manage Azure support tickets
+Manage all aspects of Insights app
+Deploy and manage programs in Insights app
+Manage all aspects of Teams-certified devices including configuration policies
+Update URL settings for application proxy
+Manage all aspects of enterprise apps
+Create and manage app registrations
+Read standard properties of authorization policy
+Update all application proxy properties
+Manage all aspects of enterprise apps except App Proxy
+Create and manage application provisioning secrets and credentials
+Create application proxy connectors

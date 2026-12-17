@@ -1,0 +1,4 @@
+Configure Kaizala settings
+Manage Kaizala user roles
+View and edit Kaizala organization settings
+Reset Kaizala administrator passwords

@@ -1,0 +1,10 @@
+Create and manage knowledge topics
+Organize knowledge topics into categories
+Assign permissions to knowledge topics
+Promote knowledge topics to featured status
+Create and manage knowledge content
+Edit and update existing knowledge content
+Delete knowledge content
+Assign owners to knowledge topics
+View and manage knowledge topic analytics
+Configure knowledge topic settings

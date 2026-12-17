@@ -1,0 +1,14 @@
+View and manage Microsoft support requests
+Approve or reject requests for customer organizational data access
+View customer organizational data access history
+Update customer organizational data access policies
+View and manage customer organizational data access requests
+Grant or deny access to customer organizational data
+View and manage customer organizational data access approvals
+Revoke access to customer organizational data
+View customer organizational data access request details
+Approve or reject requests for Microsoft support access to customer data
+View customer organizational data access request status
+Update customer organizational data access request status
+View customer organizational data access request history
+Manage customer organizational data access request workflows

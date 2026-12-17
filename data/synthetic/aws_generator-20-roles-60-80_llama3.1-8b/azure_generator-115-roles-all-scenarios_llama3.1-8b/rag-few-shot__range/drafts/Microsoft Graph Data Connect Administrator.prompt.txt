@@ -1,0 +1,55 @@
+You are a cloud architect who designs role-based access control (RBAC).
+
+Task: list the permissions that the role "Microsoft Graph Data Connect Administrator" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Manage aspects of Microsoft Graph Data Connect service in a tenant."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: Teams Telephony Administrator
+Description: "Manage voice and telephony features and troubleshoot communication issues within the Microsoft Teams service."
+Permissions:
+- Read and configure Azure Service Health
+- Create and manage Azure support tickets
+- Read standard properties of authorization policy
+
+Role: IoT Device Administrator
+Description: "Provision new IoT devices, manage their lifecycle, configure certificates, and manage device templates."
+Permissions:
+- Create Certificate Authorities configurations for IoT Device trust and authentication
+- Update crendential related properties on certificate authority configurations for Internet of Things (IoT) device trust and authentication
+- Delete certificate authority configurations for Internet of Things (IoT) device
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Manage aspects of Microsoft Graph Data Connect
+- Read aspects of Microsoft Graph Data Connect
+- Grant consent for application permissions and delegated permissions on behalf of any user or all users, except for application permissions for Microsoft Graph and Azure AD Graph
+- Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+- Manage all aspects of Microsoft Edge
+- Update Microsoft Entra B2B direct connect settings of cross-tenant access policy for partners
+- Create cross-tenant sync policy for partners
+- Update Microsoft Entra B2B collaboration settings of cross-tenant access policy for partners
+- Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.
+- Manage all aspects of organizational data in Microsoft 365
+- Update Microsoft Entra B2B direct connect settings of the default cross-tenant access policy
+- Create tenant governance relationships
+- Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+- Read all aspects of Microsoft Edge
+- Join a multi-tenant organization
+- Update Microsoft Entra B2B collaboration settings of the default cross-tenant access policy
+- Create a multi-tenant organization
+- Update cross-cloud Teams meeting settings of cross-tenant access policy for partners
+- Manage all aspects of the Microsoft Places service
+- Read organization details of a tenant participating in a multi-tenant organization
+- Manage all aspects of granular delegated admin privileges (GDAP) relationships in a customer tenant.
+- Manage all aspects of Desktop Analytics
+- Create cross-tenant access policy for partners
+- Create and manage application provisioning synchronization jobs and schema.
+- Manage all aspects of Dynamics 365 Business Central
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 5 and 20 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

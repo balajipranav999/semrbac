@@ -1,0 +1,7 @@
+Grants permission to describe Amazon RDS instances
+Grants permission to describe DB clusters
+Grants permission to describe DB parameter groups
+Grants permission to describe DB security groups
+Grants permission to describe DB snapshots
+Grants permission to describe DB instances
+Grants permission to describe

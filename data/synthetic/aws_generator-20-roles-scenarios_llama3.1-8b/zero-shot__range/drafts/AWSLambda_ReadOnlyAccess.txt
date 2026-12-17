@@ -1,0 +1,60 @@
+List Lambda functions and their configurations.
+View Lambda function code.
+View Lambda function logs.
+View Lambda function execution history.
+View Lambda function environment variables.
+View Lambda function VPC settings.
+View Lambda function subnets.
+View Lambda function security groups.
+View Lambda function tags.
+View Lambda function version history.
+View Lambda function aliases.
+View Lambda function event source mappings.
+View Lambda function layers.
+View Lambda function code signing configurations.
+View Lambda function concurrency settings.
+View Lambda function memory settings.
+View Lambda function timeout settings.
+View Lambda function reserved concurrency settings.
+View Lambda function reserved concurrency quotas.
+View Lambda function reserved concurrency quotas history.
+View Lambda function reserved concurrency quotas limits.
+View Lambda function reserved concurrency quotas limits history.
+View Lambda function reserved concurrency quotas limits quotas.
+View Lambda function reserved concurrency quotas limits quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas.
+View Lambda function reserved concurrency quotas limits quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas quotas history.

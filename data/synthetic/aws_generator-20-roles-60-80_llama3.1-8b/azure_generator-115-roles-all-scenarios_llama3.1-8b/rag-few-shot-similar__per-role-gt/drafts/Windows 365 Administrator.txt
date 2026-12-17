@@ -1,0 +1,28 @@
+Manage all aspects of Windows 365
+Create and manage cloud tenant to cloud tenant application provisioning synchronization jobs and schema.
+Read and configure all properties of Microsoft Entra cloud provisioning service.
+Manage all aspects of Microsoft Edge
+Start, restart, and pause cloud tenant to cloud tenant application provisioning synchronization jobs.
+Manage all aspects of Office 365 billing
+Manage all aspects of organizational data in Microsoft 365
+Manage all aspects of Teams-certified devices including configuration policies
+Manage all aspects of Skype for Business Online
+Manage all aspects of Dynamics 365 Business Central
+Manage all aspects of Microsoft 365 Backup
+Manage all aspects of Microsoft Intune
+Create and manage application provisioning synchronization jobs and schema
+Manage all aspects of Dynamics 365
+Manage all aspects of Azure Information Protection
+Manage application provisioning secrets and credentials.
+Manage all aspects of Microsoft Power Automate
+Start, restart, and pause application provisioning synchronization jobs.
+Manage all aspects of Microsoft Dragon admin center
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of Volume Licensing Service Center
+Read and configure Azure DevOps
+Manage cloud tenant to cloud tenant application provisioning secrets and credentials.
+View and manage all Windows 365 Cloud PCs
+Create and manage Windows 365 Cloud PC images
+Assign and manage Windows 365 Cloud PC licenses
+View and manage Windows 365 Cloud PC usage reports

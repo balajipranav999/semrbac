@@ -141,7 +141,10 @@ with tab_mine:
     c1, c2 = st.columns(2)
     k = c1.slider("Clusters (CHOSEN_K)", 2, 10, 5)
     delta = c2.slider("delta (allowed uncovered share)", 0.0, 0.5, 0.1, 0.05)
-    if st.button("Mine roles"):
+    if not os.path.exists(os.path.join(DATA_DIR, "azure", "Azure_User_Assignment.csv")):
+        st.info("Needs data/azure/Azure_User_Assignment.csv, which is not in the public repository "
+                "(available on request; see data/azure/Azure_User_Assignment.README.md).")
+    elif st.button("Mine roles"):
         with st.spinner("Mining (this can take a few minutes)..."):
             st.dataframe(compare_methods(k, delta), width="stretch", hide_index=True)
 

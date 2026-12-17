@@ -1,0 +1,2 @@
+Manage all aspects of Teams-certified devices including configuration policies
+Read standard properties on mobile device management and mobile app management policies

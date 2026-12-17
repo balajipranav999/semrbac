@@ -1,0 +1,60 @@
+Create a new Lambda function
+Delete a Lambda function
+Update a Lambda function
+Get a Lambda function's configuration
+List all Lambda functions
+Create a new Lambda function version
+Delete a Lambda function version
+Update a Lambda function version
+Get a Lambda function version's configuration
+List all Lambda function versions
+Publish a new Lambda function version
+Create a new Lambda function alias
+Delete a Lambda function alias
+Update a Lambda function alias
+Get a Lambda function alias's configuration
+List all Lambda function aliases
+Create a new Lambda execution role
+Delete a Lambda execution role
+Update a Lambda execution role
+Get a Lambda execution role's configuration
+List all Lambda execution roles
+Create a new Lambda function event source mapping
+Delete a Lambda function event source mapping
+Update a Lambda function event source mapping
+Get a Lambda function event source mapping's configuration
+List all Lambda function event source mappings
+Create a new Lambda function layer
+Delete a Lambda function layer
+Update a Lambda function layer
+Get a Lambda function layer's configuration
+List all Lambda function layers
+Create a new Lambda function permission
+Delete a Lambda function permission
+Update a Lambda function permission
+Get a Lambda function permission's configuration
+List all Lambda function permissions
+Create a new Lambda function policy
+Delete a Lambda function policy
+Update a Lambda function policy
+Get a Lambda function policy's configuration
+List all Lambda function policies
+Create a new Lambda function provisioned concurrency configuration
+Delete a Lambda function provisioned concurrency configuration
+Update a Lambda function provisioned concurrency configuration
+Get a Lambda function provisioned concurrency configuration's configuration
+List all Lambda function provisioned concurrency configurations
+Create a new Lambda function revision
+Delete a Lambda function revision
+Update a Lambda function revision
+Get a Lambda function revision's configuration
+List all Lambda function revisions
+Create a new Lambda function snapshot
+Delete a Lambda function snapshot
+Update a Lambda function snapshot
+Get a Lambda function snapshot's configuration
+List all Lambda function snapshots
+Create a new Lambda function tag
+Delete a Lambda function tag
+Update a Lambda function tag
+Get a Lambda function tag's configuration

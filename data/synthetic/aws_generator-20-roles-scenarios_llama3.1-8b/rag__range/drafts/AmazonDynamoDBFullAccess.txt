@@ -1,0 +1,27 @@
+Create, modify, and delete DynamoDB tables
+View and manage table settings, including provisioned throughput and global secondary indexes
+Start and stop DynamoDB Streams
+View and manage table data, including reading and writing items
+Create, modify, and delete DynamoDB streams
+View and manage stream settings, including shard composition and stream ARN
+Start and stop replication from DynamoDB to Kinesis
+View and manage replication settings
+Create, modify, and delete tags on DynamoDB resources
+View and manage attribute-based access control settings
+Perform vector similarity searches on vector indexes
+View and manage reserved capacity settings
+Purchase and manage reserved capacity
+View and manage global tables, including starting and stopping experiments
+Create, modify, and delete global tables
+View and manage global table settings, including settings information and data replication configurations
+Update data replication configurations for Kinesis data streams
+Read data from multi-account global table replicas
+Create and manage Amazon Aurora DB clusters from S3 data
+Initiate exports of DynamoDB tables to S3
+Initiate imports from S3 to DynamoDB tables
+View and manage backup settings, including enabling and disabling continuous backups
+Restore tables to a point in time
+View and manage dashboard data, including aggregated information about cluster resources
+Add and manage witnesses for global tables
+Use primary keys to directly access items from tables or indexes
+View and manage contributor insights summaries for tables and global secondary indexes

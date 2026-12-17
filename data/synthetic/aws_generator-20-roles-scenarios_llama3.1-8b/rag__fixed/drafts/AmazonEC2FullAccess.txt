@@ -1,0 +1,50 @@
+Create a public IPv4 address pool for public IPv4 CIDRs that you own and bring to Amazon to manage with Amazon VPC IP Address Manager (IPAM)
+Get details about the Amazon EC2 instances in a cluster
+Describe the resources associated with an Amazon ECS gateway
+Enable access to the EC2 serial console of all instances for your account
+Describe the running instances for an EC2 Fleet
+Get information about the resources in an Amazon VPC IP Address Manager (IPAM) scope
+Enable EC2 Capacity Manager for your account
+Retrieve the current configuration and status of EC2 Capacity Manager
+Describe your EC2 Mac Dedicated hosts
+Allocate a Dedicated Host to your account
+Describe an Amazon ECS gateway
+Release one or more On-Demand Dedicated Hosts
+Describe the progress of the AMI store tasks
+View the current configuration related to the Amazon Detective integration with AWS Organizations
+View the Amazon Connect instances associated with an AWS account
+List information about the Exadata infrastructures owned by your Amazon Web Services account
+Disable access to the EC2 serial console of all instances for your account
+View details of an Amazon Connect instance and is also required to create an instance
+Get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Enable detailed monitoring for a running instance
+List information about the ODB networks owned by your Amazon Web Services account
+Get the console output for an instance
+Get usage information about a Capacity Reservation
+Allocate an Elastic IP address (EIP) to your account
+Describe the status of one or more instances
+Get effective hours of operation resources in an Amazon Connect instance
+Create a customer gateway, which provides information to AWS about your customer gateway device
+Federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+Describe the IAM role that enables Amazon Inspector to access your AWS account
+Describe an Elastic IP address transfer
+Release an Elastic IP address
+Describe an Amazon VPC IP Address Manager (IPAM)
+List information about the Autonomous Databases owned by your Amazon Web Services account
+Describe one or more Dedicated Hosts
+Describe the running instances for a Spot Fleet
+Describe one or more Spot Instance requests
+Describe EC2 Instance Connect Endpoints
+Describe the configuration and status of an AMI usage report
+Create an IP address pool for Amazon VPC IP Address Manager (IPAM), which is a collection of contiguous IP address CIDRs
+Describe one or more of the Availability Zones that are available to you
+Retrieve information about the Amazon Macie configuration settings for an AWS organization
+Obtain a set of temporary security credentials that you can use to access AWS resources that you might not normally have access to
+Get details about the connection to the EC2 development environment, including host, user, and port
+Disable EC2 Capacity Manager for your account
+Describe resource discovery associations with an Amazon VPC IPAM
+Describe one or more linked EC2-Classic instances
+Update the current configuration related to the Amazon Detective integration with AWS Organizations
+Describe the hierarchy structure for an Amazon Connect instance
+Describe the status of forecasting, planning, and scheduling integration on an Amazon Connect instance
+Describe requests and associated products in the Private Marketplace

@@ -1,0 +1,10 @@
+Create new topics in the knowledge network.
+Manage the visibility of existing topics in the knowledge network.
+Promote topics to make them visible to more users.
+Organize topics into a structured hierarchy.
+Create new knowledge in the knowledge network.
+Manage the properties of existing knowledge in the knowledge network.
+Delete or remove topics and knowledge from the network.
+Move topics and knowledge to different locations in the hierarchy.
+Assign permissions to users to manage specific topics or knowledge.
+View and manage the knowledge network's overall structure and content.

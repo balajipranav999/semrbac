@@ -1,0 +1,2 @@
+Read all properties of Microsoft Teams
+Read basic properties on all resources in the Microsoft 365 admin center

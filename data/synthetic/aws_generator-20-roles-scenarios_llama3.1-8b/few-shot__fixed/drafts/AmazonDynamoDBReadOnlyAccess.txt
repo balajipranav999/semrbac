@@ -1,0 +1,30 @@
+Grants permission to list tables in a DynamoDB database
+Grants permission to describe a DynamoDB table
+Grants permission to get item attributes for a DynamoDB table
+Grants permission to get item for a DynamoDB table
+Grants permission to list items for a DynamoDB table
+Grants permission to describe a DynamoDB global table
+Grants permission to list global tables in a DynamoDB database
+Grants permission to describe a DynamoDB table attribute
+Grants permission to list table attributes for a DynamoDB database
+Grants permission to describe a DynamoDB table action
+Grants permission to list table actions for a DynamoDB database
+Grants permission to describe a DynamoDB table stream
+Grants permission to list table streams for a DynamoDB database
+Grants permission to describe a DynamoDB table stream record
+Grants permission to list table stream records for a DynamoDB database
+Grants permission to describe a DynamoDB table key schema
+Grants permission to list table key schemas for a DynamoDB database
+Grants permission to describe a DynamoDB table attribute definition
+Grants permission to list table attribute definitions for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput
+Grants permission to list table provisioned throughput for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput read capacity units
+Grants permission to list table provisioned throughput read capacity units for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput write capacity units
+Grants permission to list table provisioned throughput write capacity units for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput read and write capacity units
+Grants permission to list table provisioned throughput read and write capacity units for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput read and write capacity units for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput read capacity units for a DynamoDB database
+Grants permission to describe a DynamoDB table provisioned throughput write capacity units for a DynamoDB database

@@ -1,0 +1,60 @@
+Grants permission to create a new stack
+Grants permission to delete a stack
+Grants permission to describe a stack
+Grants permission to describe a stack's drift detection configuration
+Grants permission to describe a stack's events
+Grants permission to describe a stack's import job
+Grants permission to describe a stack's notification configuration
+Grants permission to describe a stack's stack policy
+Grants permission to describe a stack's stack policy to import
+Grants permission to describe a stack's stack set
+Grants permission to describe a stack's stack set's import job
+Grants permission to describe a stack's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack policy
+Grants permission to describe a stack's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's import job
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's notification configuration
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack policy to import
+Grants permission to describe a stack's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set's stack set

@@ -1,0 +1,39 @@
+Grants permission to retrieve your account's AWS CloudFormation limits
+Grants permission to list AWS CloudFormation stacks that DevOps Guru is configured to use
+Grants permission to view the health of operations for each AWS CloudFormation stack specified in DevOps Guru
+Grants permission to list available CloudFormation types
+Grants permission to list versions of a particular CloudFormation type
+Grants permission to return descriptions of all resources of the specified stack
+Grants permission to return a description of the specified resource in the specified stack
+Grants permission to return the description of the specified stack set
+Grants permission to return the description of the specified stack set operation
+Grants permission to return the description for the specified change set
+Grants permission to return the description for the specified stack
+Grants permission to list resource requests in your account
+Grants permission to list resources in your account
+Grants permission to list the resources from a resource scan
+Grants permission to list the related resources for a list of resources from a resource scan
+Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants permission to get resource requests in your account
+Grants permission to get resources in your account
+Grants permission to get the specified AWS CloudFormation template
+Grants permission to return information about the CloudFormation type requested
+Grants permission to return information about the registration process for a CloudFormation type
+Grants permission to return information about a CloudFormation extension publisher
+Grants permission to return the ID and status of each active change set for a stack
+Grants permission to create a CloudFormation web ACL template in an S3 bucket for the purposes of migrating the web ACL from AWS WAF Classic to AWS WAF v2
+Grants permission to create an AWS CloudFormation template
+Grants permission to create an AWS CloudFormation ChangeSet for the given application
+Grants permission to create CloudFormation deployment to cooperate orchestration for a CloudFormation stack update
+Grants permission to create a list of changes for a stack
+Grants permission to describe a generated template
+Grants permission to describe details of a resource scan
+Grants permission to describe one or more stacks
+Grants permission to deregister an existing CloudFormation type or type version
+Grants permission to deregister a scalable target
+Grants permission to delete the specified server with its corresponding CloudFormation stack and possibly the S3 bucket
+Grants permission to delete a scaling policy
+Grants permission to describe one or more scalable targets in the specified namespace
+Grants permission to register a new CloudFormation type
+Grants permission to return the stack instance that's associated with the specified stack set, AWS account, and region
+Grants permission to return the ID and status of each active

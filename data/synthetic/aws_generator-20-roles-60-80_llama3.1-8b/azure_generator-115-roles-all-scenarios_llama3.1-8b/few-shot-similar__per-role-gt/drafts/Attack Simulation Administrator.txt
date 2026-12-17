@@ -1,0 +1,3 @@
+Create and manage attack simulation campaigns in Attack Simulator
+Read and configure campaign settings, including simulation targets and schedules
+Initiate and manage attack simulation campaigns, including starting and stopping simulations

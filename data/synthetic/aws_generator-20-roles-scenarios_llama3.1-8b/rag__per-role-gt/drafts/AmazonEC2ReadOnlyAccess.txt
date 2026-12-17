@@ -1,0 +1,55 @@
+View the access status of the EC2 serial console for all instances.
+Enable access to the EC2 serial console for all instances.
+Disable access to the EC2 serial console for all instances.
+View the descriptions of Amazon EFS access points.
+Describe the resources associated with an Amazon ECS gateway.
+Get details about the Amazon EC2 instances in a cluster.
+Describe the details about Capacity Blocks in the AWS Region.
+Describe the Amazon Inspector vulnerability findings for an Amazon Machine Image (AMI).
+View the details of an Amazon Connect instance.
+Get the console output for an instance.
+View the Lambda functions of an existing Amazon Connect instance.
+List information about the Exadata infrastructures owned by your Amazon Web Services account.
+Retrieve information about the Amazon Inspector configuration settings for an AWS account.
+Disable an AMI.
+View the security keys of an existing Amazon Connect instance.
+View the instance storage configuration for an existing Amazon Connect instance.
+Describe a System Integrity Protection (SIP) modification task or volume ownership delegation task for an Amazon EC2 Mac instance.
+Get an attached file from an Amazon Connect instance.
+Retrieve the current configuration and status of EC2 Capacity Manager.
+View storage configurations of an existing Amazon Connect instance.
+Describe an Amazon ECS gateway.
+Retrieve information about the Amazon Inspector configuration settings for an AWS organization.
+Retrieve statistical data and other information about the resources Amazon Inspector monitors.
+Retrieve information about the delegated Amazon Inspector administrator account for an AWS organization.
+Describe Amazon ECS task sets.
+List information about the ODB networks owned by your Amazon Web Services account.
+Obtain a set of temporary security credentials to access AWS resources.
+Disassociate a resource discovery from an Amazon VPC IPAM.
+View the current configuration related to the Amazon Detective integration with AWS Organizations.
+View the resource-level policy for an Amazon EFS file system.
+Describe one or more Amazon ECS capacity providers.
+Update information about the Amazon Inspector configuration settings for an AWS account.
+View the attributes of an existing Amazon Connect instance.
+Disable EC2 Capacity Manager for your account.
+View the description of an Amazon EFS file system.
+Describe the progress of the AMI store tasks.
+List all Amazon EKS access entries.
+Enable EC2 Capacity Manager for your account.
+Retrieve descriptive information about an Amazon EKS nodegroup.
+Enable detailed monitoring for a running instance.
+Disable detailed monitoring for a running instance.
+Import single or multi-volume disk images or EBS snapshots into an Amazon Machine Image (AMI).
+Stop an Amazon EBS-backed instance.
+Describe an extraction definition in an Amazon Connect instance.
+Describe one or more linked EC2-Classic instances.
+Disable an account as the delegated Amazon Inspector administrator account for an AWS organization.
+List information about the Autonomous Databases owned by your Amazon Web Services account.
+List prompt resources in an Amazon Connect instance.
+Disassociate instance storage for an existing Amazon Connect instance.
+List extraction definitions associated with an Amazon Connect instance.
+List the account settings for an Amazon ECS resource for a specified principal.
+Retrieve information about the Amazon Macie configuration settings for an AWS organization.
+View the attribute details of an existing Amazon Connect instance.
+Describe the running instances for an EC2 Fleet.
+Describe an Amazon EKS access entry.

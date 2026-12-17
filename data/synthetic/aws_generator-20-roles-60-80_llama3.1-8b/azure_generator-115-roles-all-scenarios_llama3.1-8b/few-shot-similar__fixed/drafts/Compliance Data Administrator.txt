@@ -1,0 +1,10 @@
+Create and manage compliance content in Microsoft Entra ID
+Read and configure compliance settings in Microsoft 365
+Create new compliance content types
+Update existing compliance content types
+Delete compliance content types
+Assign compliance content to specific policies
+View compliance content usage and analytics
+Export compliance content for reporting purposes
+Configure compliance content notifications and alerts
+Manage compliance content approval workflows

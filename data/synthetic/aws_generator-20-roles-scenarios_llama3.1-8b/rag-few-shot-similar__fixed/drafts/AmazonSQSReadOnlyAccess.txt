@@ -1,0 +1,22 @@
+Grants permission to list all queues in an AWS account
+Grants permission to view information about a specific Amazon SQS queue
+Grants permission to get the configuration settings for an Amazon SQS queue
+Grants permission to retrieve the dead-letter queue for an Amazon SQS queue
+Grants permission to list all Amazon SQS queues in an AWS account
+Grants permission to view the attributes of an Amazon SQS queue
+Grants permission to get the policy of an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are in a specific state
+Grants permission to view the configuration settings for an Amazon SQS queue
+Grants permission to get the tags for an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are in a specific region
+Grants permission to view the dead-letter queue for an Amazon SQS queue
+Grants permission to get the visibility timeout for an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are owned by a specific AWS account
+Grants permission to view the policy of an Amazon SQS queue
+Grants permission to get the attributes of an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are in a specific virtual private cloud (VPC)
+Grants permission to view the tags for an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are in a specific AWS account
+Grants permission to view the visibility timeout for an Amazon SQS queue
+Grants permission to get the dead-letter queue for an Amazon SQS queue
+Grants permission to list all Amazon SQS queues that are in a specific VPC

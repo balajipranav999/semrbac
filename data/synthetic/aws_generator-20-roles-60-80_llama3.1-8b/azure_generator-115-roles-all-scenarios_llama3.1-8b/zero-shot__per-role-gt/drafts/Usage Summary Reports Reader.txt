@@ -1,0 +1,3 @@
+View Usage reports.
+View Adoption Score.
+View Usage reports for specific time periods.

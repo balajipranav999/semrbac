@@ -32,6 +32,9 @@ import pandas as pd
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DATA_DIR = os.path.join(REPO_ROOT, "data")
 AZURE_DIR = os.path.join(DATA_DIR, "azure")
+# The Azure user-role file is not public (available on request); see the README next to it.
+AZURE_USERS_FILE = os.path.join(AZURE_DIR, "Azure_User_Assignment.csv")
+AZURE_USERS_README = "data/azure/Azure_User_Assignment.README.md"
 CONFIG_DIR = os.path.join(REPO_ROOT, "configs")
 # Fresh runs write here (git-ignored).
 OUTPUT_ROOT = os.environ.get("SEMRBAC_OUTPUT_DIR", os.path.join(REPO_ROOT, "outputs"))
@@ -117,10 +120,29 @@ def list_runs(runs):
         print(f"  {name:<{width}}  {run['about']}")
 
 
+def missing_file_error(path) -> FileNotFoundError:
+    """FileNotFoundError; for the Azure user file, says how to request it."""
+    if is_private_users_file(path):
+        return FileNotFoundError(f"{path} is not in the public repository (available on request); "
+                                 f"see {AZURE_USERS_README}")
+    return FileNotFoundError(path)
+
+
+def is_private_users_file(path) -> bool:
+    return path is not None and os.path.basename(str(path)) == os.path.basename(AZURE_USERS_FILE)
+
+
+def require_file(path):
+    if path is not None and not os.path.exists(path):
+        raise missing_file_error(path)
+
+
 def check_files_exist(*paths):
+    """Checks the input files of a config. A missing Azure user file (not public) is reported only
+    when it is loaded, so the settings can still be read and checked without it."""
     for path in paths:
-        if path is not None and not os.path.exists(path):
-            raise FileNotFoundError(path)
+        if path is not None and not os.path.exists(path) and not is_private_users_file(path):
+            raise missing_file_error(path)
 
 
 def check_backend(backend):
@@ -172,6 +194,9 @@ def load_role_descriptions(path) -> Dict[str, str]:
 def count_holders(users_file) -> Optional[Dict[str, int]]:
     """Role -> number of users holding it (None when there is no user file)."""
     if users_file is None:
+        return None
+    if is_private_users_file(users_file) and not os.path.exists(users_file):
+        print(f"Note: {missing_file_error(users_file)}. Holder counts are left out.")
         return None
     return load_users(users_file).groupby("Role")["User"].nunique().to_dict()
 

@@ -1,0 +1,17 @@
+Manage Dynamics 365 environment settings.
+Configure Dynamics 365 security roles.
+Assign users to Dynamics 365 security roles.
+Manage Dynamics 365 user accounts.
+Create and manage Dynamics 365 teams.
+Configure Dynamics 365 data encryption.
+Manage Dynamics 365 data retention policies.
+Configure Dynamics 365 data backup and restore.
+Monitor and troubleshoot Dynamics 365 performance.
+Manage Dynamics 365 application settings.
+Configure Dynamics 365 integration with other services.
+Manage Dynamics 365 customizations.
+Deploy and manage Dynamics 365 solutions.
+Configure Dynamics 365 data import and export.
+Manage Dynamics 365 data synchronization.
+Configure Dynamics 365 data validation rules.
+Manage Dynamics 365 data access control.

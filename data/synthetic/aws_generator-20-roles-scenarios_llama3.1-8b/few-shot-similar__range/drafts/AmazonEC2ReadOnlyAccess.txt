@@ -1,0 +1,53 @@
+Grants permission to view EC2 instances in the AWS Management Console
+Grants permission to view EC2 volumes in the AWS Management Console
+Grants permission to view EC2 snapshots in the AWS Management Console
+Grants permission to view EC2 key pairs in the AWS Management Console
+Grants permission to view EC2 security groups in the AWS Management Console
+Grants permission to view EC2 network ACLs in the AWS Management Console
+Grants permission to view EC2 subnets in the AWS Management Console
+Grants permission to view EC2 VPCs in the AWS Management Console
+Grants permission to view EC2 VPC peering connections in the AWS Management Console
+Grants permission to view EC2 VPC route tables in the AWS Management Console
+Grants permission to view EC2 VPC flow logs in the AWS Management Console
+Grants permission to view EC2 instance types in the AWS Management Console
+Grants permission to view EC2 AMIs in the AWS Management Console
+Grants permission to view EC2 launch templates in the AWS Management Console
+Grants permission to view EC2 placement groups in the AWS Management Console
+Grants permission to view EC2 Dedicated Hosts in the AWS Management Console
+Grants permission to view EC2 Dedicated Instances in the AWS Management Console
+Grants permission to view EC2 Spot Instances in the AWS Management Console
+Grants permission to view EC2 Spot Fleet requests in the AWS Management Console
+Grants permission to view EC2 Auto Scaling groups in the AWS Management Console
+Grants permission to view EC2 Auto Scaling instances in the AWS Management Console
+Grants permission to view EC2 Elastic Block Store (EBS) volumes in the AWS Management Console
+Grants permission to view EC2 Elastic File System (EFS) file systems in the AWS Management Console
+Grants permission to view EC2 Elastic IP addresses in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) load balancers in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) listeners in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) target groups in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) targets in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) security groups in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) network ACLs in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) subnets in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) VPCs in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) VPC peering connections in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) VPC route tables in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) VPC flow logs in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) instance types in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) AMIs in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) launch templates in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) placement groups in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Dedicated Hosts in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Dedicated Instances in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Spot Instances in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Spot Fleet requests in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Auto Scaling groups in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Auto Scaling instances in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) EBS volumes in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) EFS file systems in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) Elastic IP addresses in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) tags in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) events in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) metrics in the AWS Management Console
+Grants permission to view EC2 Elastic Load Balancer (ELB) alarms in the AWS Management Console
+Grants permission to view EC2 Elastic

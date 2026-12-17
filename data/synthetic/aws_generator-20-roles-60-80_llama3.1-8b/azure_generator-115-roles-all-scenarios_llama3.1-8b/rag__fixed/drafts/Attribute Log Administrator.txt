@@ -1,0 +1,10 @@
+Configure diagnostic settings for custom security attribute events
+Read audit logs related to custom security attributes
+Read all custom security attributes in the synchronization schema
+Read custom security attribute values for users
+Read custom security attribute values for devices
+Read custom security attribute values for Microsoft Entra managed identities
+Update custom security attribute values for users
+Update custom security attribute values for devices
+Update custom security attribute values for Microsoft Entra managed identities
+Read audit logs for custom security attribute events

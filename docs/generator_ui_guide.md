@@ -265,8 +265,9 @@ You need the real permissions of (some of) the same roles.
 When it finishes, the main scores of the language model appear in the box:
 
 - **Alignment**: the closeness in meaning of the generated permissions to the real ones, from 0 to 1. The main number.
-- **Precision**: the share of generated permissions that matched a real one.
-- **Recall**: the share of real permissions that were generated.
+- **Precision**: the alignment score, the mean similarity of the matched generated / real pairs.
+- **Recall**: the total similarity of the matched pairs divided by the number of real permissions; missed permissions count 0.
+- **F1**: the balance of precision and recall.
 
 ---
 
@@ -281,12 +282,12 @@ Open the **Validation results** tab.
 3. **Meaning of the numbers**: explains every column.
 4. **Method**: the language model, or the name of the uploaded role map.
 5. **Role**: choose a role. The list below is sorted by alignment, best first.
-6. **Scores of the role**: alignment, precision, recall, and generated / real counts.
+6. **Scores of the role**: precision, recall, F1, and generated / real counts.
 7. **Matched pairs**: each generated permission next to the real permission it was paired with, and their similarity.
 8. **Missed permissions**: real permissions that were not generated. To the left: generated permissions with no real partner.
 9. **Downloads**: the full results (JSON) and the PDF report.
 
-Reading tip: a high alignment with a low recall usually means the model wrote fewer permissions than the real role has. Compare *Generated / real* before you judge precision and recall.
+Reading tip: a high precision with a low recall usually means the model wrote fewer permissions than the real role has. Compare *Generated / real* for that role.
 
 ---
 
@@ -329,10 +330,12 @@ The results appear below the box.
 7. **Role groups**: the roles in each group, by similarity in meaning.
 8. **Role similarity**: the mean similarity of the permissions of every two roles.
 9. **Compared with the real user assignments** (if switched on in Step 12):
-   - **Jaccard**: cells that are 1 in both, divided by cells that are 1 in either.
-   - **Cosine**: the cosine of the two matrices read as vectors.
+   - **Roles per user**: the mean for the synthetic and the real users.
+   - **Roles-per-user distance**: Jensen-Shannon distance of the two roles-per-user histograms (0 = the same).
+   - **Role popularity (Spearman)**: rank correlation of the number of users per role.
+   - **Co-assigned pairs (Jaccard)**: overlap of the role pairs that some user holds together.
 
-   The first *N* users of both files are compared cell by cell, over the roles found in both, as in the original prototype.
+   Synthetic and real users are not paired, so only distributions over the roles found in both files are compared.
 10. **Downloads**:
     - *User assignments (CSV)*: one row per user with its roles.
     - *UA matrix (CSV)* and *UPA matrix (CSV)*: users × roles and users × permissions, 0/1.

@@ -1,0 +1,42 @@
+Grants permission to create a new DynamoDB table
+Grants permission to delete a DynamoDB table
+Grants permission to describe a DynamoDB table
+Grants permission to list all DynamoDB tables
+Grants permission to update a DynamoDB table
+Grants permission to return information about a DynamoDB table
+Grants permission to return the current provisioned-capacity limits for your AWS account in a region
+Grants permission to list all tags on a DynamoDB table
+Grants permission to associate a set of tags with a DynamoDB table
+Grants permission to remove the association of tags from a DynamoDB table
+Grants permission to modify the provisioned throughput settings for a DynamoDB table
+Grants permission to modify the global secondary indexes for a DynamoDB table
+Grants permission to modify the DynamoDB Streams settings for a DynamoDB table
+Grants permission to start a bulk operation that writes items from an Amazon S3 source into a DynamoDB table
+Grants permission to describe an existing bulk operation
+Grants permission to cancel an in-progress bulk operation
+Grants permission to list all bulk operations associated with the account and endpoint
+Grants permission to initiate an Export of a DynamoDB table to S3
+Grants permission to initiate an import from S3 to a DynamoDB table
+Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+Grants permission to list backups associated with the account and endpoint
+Grants permission to restore a table to a point in time
+Grants permission to enable or disable continuous backups
+Grants permission to describe the auto scaling settings across all replicas of the global table
+Grants permission to update the account-level settings for Amazon Kinesis Data Streams
+Grants permission to update the status of Attribute Based Access Control for the account
+Grants permission to view the status of Attribute Based Access Control for the account
+Grants permission to view a resource-based policy for a resource
+Grants permission to attach a resource-based policy to the resource
+Grants permission to detach a resource-based policy from the resource
+Grants permission to list information about the Exascale DB storage vaults owned by your Amazon Web Services account
+Grants permission to list information about the Exadb VM clusters owned by your Amazon Web Services account or only the ones in the specified Exascale DB storage vault
+Grants permission to list information about the VM clusters owned by your Amazon Web Services account or only the ones on the specified Exadata infrastructure
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+Grants permission to list information about the WirelessDevices based on the AWS account
+Grants permission to list information about the CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+Grants permission to list information about the S3 buckets that Amazon Macie monitors and analyzes
+Grants permission to list information about the Amazon EC2 instances in a cluster
+Grants permission to list dashboard data for the Amazon EKS Dashboard
+Grants permission to list the ContributorInsightsSummary for all tables and global secondary indexes associated with the current account and endpoint

@@ -1,0 +1,7 @@
+Update payment information for a subscription
+View billing details for all Office 365 services
+Manage billing for all aspects of Office 365
+View purchase services in Microsoft 365 admin center
+Update billing notes for a service principal
+View and manage billing for a multi-tenant organization
+Buy and manage subscriptions for Office 365 services

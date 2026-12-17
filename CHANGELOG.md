@@ -6,6 +6,77 @@ first experiments to the current release.
 
 ## [Unreleased]
 
+- **UA comparison by distributions**: `compare_with_reference()` no longer compares
+  synthetic `User_i` with real user *i* cell by cell (the users are not paired, so those
+  numbers had no meaning). It now reports roles per user, the Jensen-Shannon distance of
+  the roles-per-user histograms, the Spearman correlation of users per role, the
+  Jensen-Shannon distance of role popularity and the Jaccard of co-assigned role pairs.
+  The web interface, `main.py assign` and `run_ua_scenarios.py` show the new numbers.
+- **Miner saves UA**: `python -m semrbac.miner` now writes `ua_<strategy>.json` (each
+  user's mined roles under the fully-held rule) and `roles_per_user` in `metrics.json`.
+  The mined roles and all other numbers are unchanged. With Sentence-BERT a user gets
+  10.88 (Standard) and 16.79 (Global) mined roles on average, against 1.89 Azure roles.
+- **Generator on AWS with a larger count**: `run_scenarios.py --platform aws-large` runs
+  rag-few-shot-similar with `range` 60-80 (cap 80, 80 RAG entries, 4,096 tokens).
+  Released as `data/synthetic/aws_generator-20-roles-60-80_llama3.1-8b`: precision
+  0.721, recall 0.314, F1 0.438 (40-60: 0.750, 0.283, 0.411); see `docs/results.md`.
+- **Docs**: `data/synthetic/DATASHEET.md` lists all 18 sub-folders of the AWS run.
+- **Generator on AWS, sized for AWS policies and with RAG**: AWS policies hold 188.5
+  permissions on average (Azure roles 13.9), so with the Azure counts recall could not
+  pass 0.17 (`fixed` 10) or 0.29 (`range` 5-20). `run_scenarios.py --platform aws` now
+  uses `fixed` 50, `range` 40-60 and `per-role-gt` (real counts from the new
+  `data/aws/AWS_Role_Permission_Counts.csv`, capped at 60 by the new
+  `PERMISSION_COUNT_CAP`), a namespace threshold of 0.95 (at 0.85 the real policies
+  themselves would lose a third of their actions) and RAG with 60 entries. The earlier
+  run with the Azure counts was removed.
+- **AWS knowledge base**: `semrbac/generator/fetch_aws_actions.py` downloads the AWS
+  Service Authorization Reference into `data/aws/knowledge_base/aws_service_actions.csv`
+  (23,884 actions of 476 services; no policy data). New settings `KB_CONTEXT_COLUMN`
+  (embed each catalogue entry with its service prefix) and `RAG_QUERY =
+  "name+description"` (search with the role name too); both off by default, on for AWS.
+- **Data**: `data/synthetic/aws_generator-20-roles-scenarios_llama3.1-8b` holds the
+  run with AWS-sized counts (rag-few-shot-similar and zero-shot under `range`,
+  `per-role-gt` and `fixed`).
+- **Docs**: the generator tables of `docs/results.md` (Azure and AWS) report
+  precision, recall and F1.
+- **Generator on AWS**: `run_scenarios.py --platform aws` runs zero-shot, few-shot and
+  few-shot-similar with the `range` and `fixed` count rules on the 20 AWS managed
+  policies of `data/aws/`. **Data**: the run is released as
+  `data/synthetic/aws_generator-20-roles-scenarios_llama3.1-8b` (run card, 6 scenarios);
+  results in `docs/results.md` (AWS section).
+- **Data**: the PDF reports of both generator releases were rebuilt from the
+  rescored results (they still showed the old count-based precision and recall), and
+  absolute paths in their JSON files were made relative to the repository root.
+  `SHA256SUMS` now lists every file of both releases.
+- **Docs**: `docs/results.md` starts with *What the measures mean*, which defines every
+  generator and miner measure (precision, recall, F1, coverage, Jaccard, cohesion,
+  cohesion of all roles vs of roles with 2+ permissions, single-permission roles,
+  the four embeddings). The miner results keep the format of `main`: the main table
+  (ground truth, modified and unmodified metric, LLM baselines) with the No
+  clustering variant added; a short explanation of the steps (K-Means partition,
+  FastMiner candidates, scored selection) and where Standard, Global and No
+  clustering use the clusters; and the table of embedding models and the coverage
+  target (grouped by embedding, modified and unmodified metric, No clustering rows),
+  now from the current code; then a cohesion section that explains cohesion and
+  cohesion of roles with 2+ permissions, with one table each, every method scored by
+  all four embeddings. `MM_fasttext` matches the unmodified FastText run.
+- **Evaluation**: `python -m semrbac.evaluate.cohesion` also scores the released LLM
+  baseline roles (`data/synthetic/*_baselines_*/*/roles.json`) by default.
+- **Generator precision and recall**: precision is the alignment score (total
+  similarity of the matched pairs / number of pairs) and recall is the same total
+  / number of real permissions; F1 is reported. They used to count pairs regardless
+  of similarity, so `per-role-gt` scored 100% precision by construction. `pipeline_validation.py
+  <folder>` rescores saved results from their matched pairs. **Data**: the
+  validation results and summaries of
+  `data/synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b` were rescored
+  this way (the matched pairs, alignment and match F1 are unchanged) and their
+  `SHA256SUMS` lines updated; `docs/results.md` shows the new numbers.
+- **Miner**: `noclust` strategy (`semrbac/miner/noclust.py`; runs
+  `modified_sbert_noclust`, `modified_word2vec_noclust`, `modified_glove_noclust`,
+  `modified_fasttext_noclust`, `unmodified_sbert_noclust`) skips the K-Means step, so
+  roles can cross the permission clusters.
+- **Evaluation**: `python -m semrbac.evaluate.cohesion --embeddings word2vec glove sbert`
+  scores the cohesion of saved miner roles and the ground truth with other embeddings.
 - **Generator**: per-role counts "from the ground truth" are read from a
   separate counts file (`COUNTS_FILE`, `role,count`;
   `data/azure/Azure_Role_Permission_Counts.csv`), so generation never opens

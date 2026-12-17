@@ -1,0 +1,10 @@
+Read and configure all aspects of Windows Update Service
+Create and manage Windows Update deployments
+Update policies of Windows Update deployments
+Start, restart, and pause Windows Update deployments
+Read all aspects of Windows Update Service
+Create and manage application provisioning synchronization jobs and schema
+Update notes of Windows Update deployments
+Deploy and manage Windows Update deployments
+Manage all aspects of Windows 365
+Update manager for users

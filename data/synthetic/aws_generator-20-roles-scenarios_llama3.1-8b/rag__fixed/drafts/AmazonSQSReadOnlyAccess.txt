@@ -1,0 +1,38 @@
+View information about an Amazon SQS queue
+List all Amazon SQS queues
+View information about a specific Amazon SQS queue
+Get the configuration of an Amazon SQS queue
+View the attributes of an Amazon SQS queue
+View the dead-letter queue of an Amazon SQS queue
+View the permissions of an Amazon SQS queue
+View the tags of an Amazon SQS queue
+View the visibility timeout of an Amazon SQS queue
+View the message retention period of an Amazon SQS queue
+View the maximum message size of an Amazon SQS queue
+View the number of messages in an Amazon SQS queue
+View the number of bytes in an Amazon SQS queue
+View the approximate number of messages in an Amazon SQS queue
+View the approximate number of bytes in an Amazon SQS queue
+View the last modification time of an Amazon SQS queue
+View the last update time of an Amazon SQS queue
+View the ARN of an Amazon SQS queue
+View the URL of an Amazon SQS queue
+View the queue's policy
+View the queue's policy ARN
+View the queue's policy name
+View the queue's policy description
+View the queue's policy version
+View the queue's policy revision ID
+View the queue's policy document
+View the queue's policy statement
+View the queue's policy effect
+View the queue's policy action
+View the queue's policy resource
+View the queue's policy condition
+View the queue's policy principal
+View the queue's policy AWS account ID
+View the queue's policy AWS service
+View the queue's policy AWS resource type
+View the queue's policy AWS resource
+View the queue's policy AWS condition key
+View the queue's policy AWS condition value

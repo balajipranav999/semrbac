@@ -1,0 +1,60 @@
+Create a user
+Create a group
+Create a role
+Create a policy
+Create a user group
+Create a role policy
+Create a policy attachment
+Create a user policy
+Create a group policy
+Create a role alias
+Create a service-specific credential
+Create a signing certificate
+Create a virtual MFA device
+Create a user alias
+Create a group alias
+Create a role policy attachment
+Create a policy version
+Create a policy revision
+Create a user policy attachment
+Create a group policy attachment
+Create a policy document
+Create a policy statement
+Create a policy action
+Create a policy resource
+Create a policy effect
+Create a policy condition
+Create a policy prefix
+Create a policy suffix
+Create a policy key
+Create a policy value
+Create a policy operator
+Create a policy boolean
+Create a policy number
+Create a policy string
+Create a policy binary
+Create a policy timestamp
+Create a policy date
+Create a policy time
+Create a policy duration
+Create a policy date range
+Create a policy time range
+Create a policy duration range
+Create a policy date time range
+Create a policy time zone
+Create a policy UTC offset
+Create a policy date format
+Create a policy time format
+Create a policy duration format
+Create a policy date time format
+Create a policy time zone format
+Create a policy UTC offset format
+Create a policy date range format
+Create a policy time range format
+Create a policy duration range format
+Create a policy date time range format
+Create a policy time zone range
+Create a policy UTC offset range
+Create a policy date format range
+Create a policy time format range
+Create a policy duration format range

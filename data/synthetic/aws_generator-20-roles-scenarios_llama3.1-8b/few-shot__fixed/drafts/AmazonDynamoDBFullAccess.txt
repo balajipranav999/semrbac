@@ -1,0 +1,50 @@
+Grants permission to create a new DynamoDB table
+Grants permission to delete a DynamoDB table
+Grants permission to describe a DynamoDB table
+Grants permission to list all DynamoDB tables
+Grants permission to update a DynamoDB table
+Grants permission to create a new DynamoDB index
+Grants permission to delete a DynamoDB index
+Grants permission to describe a DynamoDB index
+Grants permission to list all DynamoDB indexes
+Grants permission to update a DynamoDB index
+Grants permission to create a new DynamoDB stream
+Grants permission to delete a DynamoDB stream
+Grants permission to describe a DynamoDB stream
+Grants permission to list all DynamoDB streams
+Grants permission to update a DynamoDB stream
+Grants permission to create a new DynamoDB backup
+Grants permission to delete a DynamoDB backup
+Grants permission to describe a DynamoDB backup
+Grants permission to list all DynamoDB backups
+Grants permission to update a DynamoDB backup
+Grants permission to create a new DynamoDB global table
+Grants permission to delete a DynamoDB global table
+Grants permission to describe a DynamoDB global table
+Grants permission to list all DynamoDB global tables
+Grants permission to update a DynamoDB global table
+Grants permission to create a new DynamoDB table attribute
+Grants permission to delete a DynamoDB table attribute
+Grants permission to describe a DynamoDB table attribute
+Grants permission to list all DynamoDB table attributes
+Grants permission to update a DynamoDB table attribute
+Grants permission to create a new DynamoDB table action
+Grants permission to delete a DynamoDB table action
+Grants permission to describe a DynamoDB table action
+Grants permission to list all DynamoDB table actions
+Grants permission to update a DynamoDB table action
+Grants permission to create a new DynamoDB table provisioned throughput
+Grants permission to delete a DynamoDB table provisioned throughput
+Grants permission to describe a DynamoDB table provisioned throughput
+Grants permission to list all DynamoDB table provisioned throughputs
+Grants permission to update a DynamoDB table provisioned throughput
+Grants permission to create a new DynamoDB table replica
+Grants permission to delete a DynamoDB table replica
+Grants permission to describe a DynamoDB table replica
+Grants permission to list all DynamoDB table replicas
+Grants permission to update a DynamoDB table replica
+Grants permission to create a new DynamoDB table settings
+Grants permission to delete a DynamoDB table settings
+Grants permission to describe a DynamoDB table settings
+Grants permission to list all DynamoDB table settings
+Grants permission to update a DynamoDB table settings

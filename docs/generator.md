@@ -22,7 +22,7 @@ Inputs and a knowledge base feed the prompt; the language model drafts permissio
 | 3 Generate drafts | For each role: **search** (the description is embedded and compared with every entry), **build the prompt** (role name and description, the `RAG_TOP_K` = 25 closest entries as plain descriptions, example roles, the count rule), **call the model** (the reply is cleaned to one permission per line and saved as `drafts/<role>.txt`). | `llm_generator.py`, `pipeline_generation.py` |
 | 4 De-duplicate | Drafts of all roles are pooled and exact repeats removed. Sentence-BERT embeds each draft; drafts with cosine ≥ 0.85 (`DEDUPLICATION_THRESHOLD`) form a group and the shortest wording is kept; drafts in no group are kept as they are. Saved as the **namespace** CSV. | `pipeline_generation.py` |
 | 5 Standardise | Each draft is replaced by its nearest namespace entry (largest cosine, no minimum), so roles that mean the same thing share one wording. Repeats within a role are removed; the role-to-permissions map is saved as JSON. | `pipeline_generation.py` |
-| 6 Validate | For each role, the generated list and the real (held-out) list are embedded and every pair compared by cosine similarity. The Hungarian method (linear sum assignment) picks the one-to-one pairing with the highest total similarity. **Alignment score** = mean similarity of the pairs; **precision** = pairs / generated; **recall** = pairs / real; **match F1** = the same counting only pairs with similarity ≥ 0.7; plus permission reuse and a PDF report. | `pipeline_validation.py`, `report_generator.py` |
+| 6 Validate | For each role, the generated list and the real (held-out) list are embedded and every pair compared by cosine similarity. The Hungarian method (linear sum assignment) picks the one-to-one pairing with the highest total similarity. **Precision** = alignment score = sum of the pair similarities / matched pairs; **recall** = the same sum / real permissions; **F1** = their harmonic mean; plus a PDF report. | `pipeline_validation.py`, `report_generator.py` |
 
 **Prompting strategies** (`GENERATION_STRATEGY`): `zero-shot`, `few-shot` (example roles only), `rag` (the closest knowledge-base entries), `rag-few-shot` (both, the default). One model serves all, so only the prompt changes.
 
@@ -40,7 +40,7 @@ EXAMPLE ROLES  <other role A>: <permission>, <permission>
 TASK           Write N permissions for this role, one per line.
 ```
 
-**Reading the scores.** Alignment and the count-based precision and recall use no threshold: the shorter list always finds partners, and longer lists find closer ones. Read the alignment score together with match F1, which counts only close pairs.
+**Reading the scores.** The matching uses no threshold: the shorter list always finds partners, and longer lists find closer ones, which raises precision. Recall divides the same similarity by the number of real permissions, so missing permissions count 0.
 
 ## Architecture
 
@@ -99,7 +99,7 @@ semrbac/generator/
 
 ## Metrics
 
-Alignment score, precision, recall, match precision / recall / F1 (pairs with similarity ≥ 0.7), Jaccard index, Jensen-Shannon divergence (JSD) and permission reuse rate.
+Precision (= alignment score), recall and F1.
 
 ## Input file formats
 

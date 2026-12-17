@@ -1,0 +1,25 @@
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of SharePoint Embedded containers
+Manage all aspects of SharePoint service settings
+Manage all aspects of SharePoint site collections
+Manage all aspects of SharePoint site templates
+Manage all aspects of SharePoint tenant settings
+Manage all aspects of SharePoint user profiles
+Manage all aspects of SharePoint web applications
+Manage all aspects of SharePoint search settings
+Manage all aspects of SharePoint content types
+Manage all aspects of SharePoint lists and libraries
+Manage all aspects of SharePoint workflows
+Manage all aspects of SharePoint permissions
+Manage all aspects of SharePoint site permissions
+Manage all aspects of SharePoint user permissions
+Manage all aspects of SharePoint group permissions
+Manage all aspects of SharePoint content permissions
+Manage all aspects of SharePoint site collection permissions
+Manage all aspects of SharePoint tenant permissions
+Manage all aspects of SharePoint service permissions
+Manage all aspects of SharePoint audit logs
+Manage all aspects of SharePoint compliance settings
+Manage all aspects of SharePoint data loss prevention
+Manage all aspects of SharePoint data retention policies
+Manage all aspects of SharePoint data classification policies

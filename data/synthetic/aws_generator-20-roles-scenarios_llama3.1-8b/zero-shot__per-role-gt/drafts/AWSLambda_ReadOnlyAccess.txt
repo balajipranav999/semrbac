@@ -1,0 +1,60 @@
+List Lambda functions and their configurations.
+View Lambda function code.
+View Lambda function logs.
+View Lambda function execution history.
+View Lambda function environment variables.
+View Lambda function VPC settings.
+View Lambda function subnets.
+View Lambda function security groups.
+View Lambda function tags.
+View Lambda function version history.
+View Lambda function aliases.
+View Lambda function event source mappings.
+View Lambda function layers.
+View Lambda function code signing configurations.
+View Lambda function concurrency limits.
+View Lambda function invocation quotas.
+View Lambda function invocation metrics.
+View Lambda function execution metrics.
+View Lambda function error metrics.
+View Lambda function throttling metrics.
+View Lambda function invocation logs.
+View Lambda function execution logs.
+View Lambda function error logs.
+View Lambda function throttling logs.
+View Lambda function metrics.
+View Lambda function logs in CloudWatch.
+View Lambda function execution history in CloudWatch.
+View Lambda function invocation metrics in CloudWatch.
+View Lambda function execution metrics in CloudWatch.
+View Lambda function error metrics in CloudWatch.
+View Lambda function throttling metrics in CloudWatch.
+View Lambda function invocation logs in CloudWatch.
+View Lambda function execution logs in CloudWatch.
+View Lambda function error logs in CloudWatch.
+View Lambda function throttling logs in CloudWatch.
+View Lambda function metrics in CloudWatch.
+View Lambda function execution history in CloudWatch Logs.
+View Lambda function invocation metrics in CloudWatch Logs.
+View Lambda function execution metrics in CloudWatch Logs.
+View Lambda function error metrics in CloudWatch Logs.
+View Lambda function throttling metrics in CloudWatch Logs.
+View Lambda function invocation logs in CloudWatch Logs.
+View Lambda function execution logs in CloudWatch Logs.
+View Lambda function error logs in CloudWatch Logs.
+View Lambda function throttling logs in CloudWatch Logs.
+View Lambda function metrics in CloudWatch Logs.
+View Lambda function execution history in AWS X-Ray.
+View Lambda function invocation metrics in AWS X-Ray.
+View Lambda function execution metrics in AWS X-Ray.
+View Lambda function error metrics in AWS X-Ray.
+View Lambda function throttling metrics in AWS X-Ray.
+View Lambda function invocation logs in AWS X-Ray.
+View Lambda function execution logs in AWS X-Ray.
+View Lambda function error logs in AWS X-Ray.
+View Lambda function throttling logs in AWS X-Ray.
+View Lambda function metrics in AWS X-Ray.
+View Lambda function execution history in AWS CloudTrail.
+View Lambda function invocation metrics in AWS CloudTrail.
+View Lambda function execution metrics in AWS CloudTrail.
+View Lambda function error metrics in AWS CloudTrail.

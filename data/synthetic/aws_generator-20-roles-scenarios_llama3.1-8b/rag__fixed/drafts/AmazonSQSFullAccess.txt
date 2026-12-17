@@ -1,0 +1,50 @@
+Create an Amazon SQS queue
+Delete an Amazon SQS queue
+Get queue URLs
+Get queue attributes
+Get queue policies
+Get queue tags
+Set queue tags
+Set queue policies
+Set queue attributes
+Create an Amazon SQS queue with a specified policy
+Delete an Amazon SQS queue with a specified policy
+Get the URL of an Amazon SQS queue with a specified policy
+Get the attributes of an Amazon SQS queue with a specified policy
+Get the policies of an Amazon SQS queue with a specified policy
+Get the tags of an Amazon SQS queue with a specified policy
+Set the tags of an Amazon SQS queue with a specified policy
+Set the policies of an Amazon SQS queue with a specified policy
+Set the attributes of an Amazon SQS queue with a specified policy
+Send a message to an Amazon SQS queue
+Receive a message from an Amazon SQS queue
+Delete a message from an Amazon SQS queue
+Get the messages in an Amazon SQS queue
+Get the messages in an Amazon SQS queue with a specified visibility timeout
+Get the messages in an Amazon SQS queue with a specified message attribute
+Get the messages in an Amazon SQS queue with a specified message system attribute
+Get the messages in an Amazon SQS queue with a specified message body
+Get the messages in an Amazon SQS queue with a specified message body and message attribute
+Get the messages in an Amazon SQS queue with a specified message body and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, and visibility timeout
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, and message ID
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, and receipt handle
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, and message ID
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, and message attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, and message body
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, and message system attribute
+Get the messages in an Amazon SQS queue with a specified message body, message attribute, message system attribute, visibility timeout, message ID, receipt handle, message system attribute, message ID, message body, message attribute, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, message body, message system attribute, and message body

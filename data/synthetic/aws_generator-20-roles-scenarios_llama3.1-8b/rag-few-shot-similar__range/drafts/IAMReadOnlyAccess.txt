@@ -1,0 +1,47 @@
+View the IAM entity usage and quotas in the AWS account
+Describe the IAM role that enables Amazon Inspector to access your AWS account
+Retrieve information about all IAM users, groups, roles, and policies in your AWS account
+View whether existing or fine-grained IAM actions are being used to control authorization to Billing, Cost Management, and Account consoles
+Retrieve a credential report for the AWS account
+List information about the IAM OpenID Connect (OIDC) provider resource objects
+Retrieve the password policy for the AWS account
+Retrieve information about the specified instance profile
+View the account alias that is associated with the AWS account
+View billing pages in the console
+View payment methods
+View the list of the AWS services for which you enabled integration with your organization
+Retrieve information about the specified IAM user
+Retrieve authorization details for a specific access denied request
+Retrieve a human readable summary for a given entity
+View information about an AWS Lambda MicroVM
+View related resource details about OpsItems across multiple AWS accounts in the AWS Management Console
+View the list of IAM users in the specified IAM group
+Generate a credential report for the AWS account
+Generate an access report for an AWS Organizations entity
+Update the password policy settings for the AWS account
+Update the name or the path of the specified IAM user
+Update the name or path of the specified IAM group
+Describe the IAM instance profile associations
+Retrieve the list of the AWS services for which you enabled integration with your organization
+Retrieve information about an AWS Payments Manager integration
+Disable AWS Management Console access for identity in your AWS Directory
+Disable an account as the delegated Amazon Inspector administrator account for an AWS organization
+Modify the ARN and resource ID format of a resource for a specified IAM user, IAM role, or the root user for an account
+Modify the ARN and resource ID format of a resource type for all IAM users on an account for which no individual account setting has been set
+Remove the permissions boundary from the specified IAM user
+Remove an IAM role from the specified EC2 instance profile
+Register the IAM role that Amazon Inspector uses to list your EC2 instances
+Add an IAM role to the specified instance profile
+Associate an IAM instance profile with a running or stopped instance
+Associate an IAM role with a DB instance
+Associate an IAM service role with a specified resource to enable AWS service integration
+Disassociate an IAM service role from a specified resource to disable AWS service integration
+Disassociate an IAM role from a DB instance
+Disassociate an IAM role from an Amazon Aurora DB cluster
+Create an IAM role that allows an AWS service to perform actions on your behalf
+Create an alias for your AWS account
+Delete an IAM role that is linked to a specific AWS service, if the service is no longer using it
+Delete an account access manager instance and its AWS account access application in the associated IAM Identity Center instance
+Get information about an AWS Payments Manager integration
+Retrieve information about the specified IAM user, including the user's creation date, path, unique ID, and ARN
+Retrieve a list of IAM users in the specified IAM group

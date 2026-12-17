@@ -1,0 +1,2 @@
+Configure Defender for Cloud Apps settings.
+View Defender for Cloud Apps security alerts and incidents.

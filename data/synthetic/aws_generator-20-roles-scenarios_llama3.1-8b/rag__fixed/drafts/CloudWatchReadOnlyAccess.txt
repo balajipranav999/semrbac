@@ -1,0 +1,12 @@
+View CloudWatch metrics
+Get a list of all CloudWatch metric streams in your account
+View the details of a CloudWatch metric stream
+Get the details of a CloudWatch metric data query definition
+View a CloudWatch topology map
+Get the status of a CloudWatch topology discovery
+View the details of a CloudWatch dashboard
+Get the details of a CloudWatch metric
+View the statistics for a specified metric
+Get the resource metrics configuration and detailed monitoring status for a resource
+Get the details of a CloudWatch metric stream
+Get the statistics for a specified metric

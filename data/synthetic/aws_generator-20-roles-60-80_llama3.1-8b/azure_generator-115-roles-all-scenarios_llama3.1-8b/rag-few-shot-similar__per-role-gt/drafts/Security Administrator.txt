@@ -1,0 +1,28 @@
+Read all resources in Microsoft Entra ID Protection
+Read all properties of consent requests for applications registered with Microsoft Entra ID
+Read the eligible members of Microsoft Entra roles
+Read basic properties of Microsoft Entra roles
+Read all members of Microsoft Entra roles
+Read all properties of access reviews of application role assignments in Microsoft Entra ID
+Read all properties of access reviews of all reviewable resources in Microsoft Entra ID
+Manage all aspects of single sign-on (SSO) in Microsoft Entra ID
+Read all properties of admin consent request policies in Microsoft Entra ID
+Read all aspects of Windows 365
+List Microsoft Entra backups (for example, backup IDs and timestamps), view difference reports, and list recovery jobs and their associated properties.
+Manage all aspects of Password Hash Synchronization (PHS) in Microsoft Entra ID
+Read Office 365 usage reports
+Read purchase services in Microsoft 365 admin center.
+Read standard properties in Microsoft 365 Security and Compliance Center
+Create and delete all resources, and read and update standard properties in the Microsoft 365 Security and Compliance Center
+Read custom security attribute values for Microsoft Entra managed identities
+Read all aspects of Entra Network Access
+Read all aspects of organizational data in Microsoft 365
+Manage access reviews of application role assignments in Microsoft Entra ID
+Manage access reviews of all reviewable resources in Microsoft Entra ID
+Manage hybrid authentication policy in Microsoft Entra ID
+Manage all aspects of pass-through authentication for Microsoft Entra Connect
+Read all properties of Agent Registry in Microsoft Entra ID
+Read all aspects of Entra Permissions Management
+Read all properties of Microsoft Entra entitlement management
+Read all properties on audit logs, excluding custom security attributes audit logs
+Read all resources in Microsoft

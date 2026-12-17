@@ -1,0 +1,39 @@
+List SNS topics
+View SNS topic attributes
+View SNS topic policies
+List SNS subscriptions
+View SNS subscription attributes
+View SNS subscription policies
+List SNS platforms
+View SNS platform attributes
+View SNS platform policies
+List SNS SMS configurations
+View SNS SMS configuration attributes
+View SNS SMS configuration policies
+List SNS email configurations
+View SNS email configuration attributes
+View SNS email configuration policies
+List SNS platform applications
+View SNS platform application attributes
+View SNS platform application policies
+List SNS application platform applications
+View SNS application platform application attributes
+View SNS application platform application policies
+List SNS application platform configurations
+View SNS application platform configuration attributes
+View SNS application platform configuration policies
+List SNS application platform endpoints
+View SNS application platform endpoint attributes
+View SNS application platform endpoint policies
+List SNS application platform platforms
+View SNS application platform platform attributes
+View SNS application platform platform policies
+List SNS application platform queues
+View SNS application platform queue attributes
+View SNS application platform queue policies
+List SNS application platform topics
+View SNS application platform topic attributes
+View SNS application platform topic policies
+List SNS application platform workflows
+View SNS application platform workflow attributes
+View SNS application platform workflow policies

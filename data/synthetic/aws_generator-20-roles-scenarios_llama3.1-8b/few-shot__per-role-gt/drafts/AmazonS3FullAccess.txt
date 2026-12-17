@@ -1,0 +1,37 @@
+Grants permission to create a new bucket
+Grants permission to delete a bucket
+Grants permission to list all buckets
+Grants permission to create a new bucket policy
+Grants permission to delete a bucket policy
+Grants permission to list all bucket policies
+Grants permission to create a new bucket ACL
+Grants permission to delete a bucket ACL
+Grants permission to list all bucket ACLs
+Grants permission to get bucket ACL
+Grants permission to set bucket ACL
+Grants permission to get bucket policy
+Grants permission to set bucket policy
+Grants permission to get bucket versioning configuration
+Grants permission to set bucket versioning configuration
+Grants permission to get bucket lifecycle configuration
+Grants permission to set bucket lifecycle configuration
+Grants permission to get bucket replication configuration
+Grants permission to set bucket replication configuration
+Grants permission to get bucket tags
+Grants permission to set bucket tags
+Grants permission to get bucket notification configuration
+Grants permission to set bucket notification configuration
+Grants permission to get bucket analytics configuration
+Grants permission to set bucket analytics configuration
+Grants permission to get bucket access logs configuration
+Grants permission to set bucket access logs configuration
+Grants permission to get bucket inventory configuration
+Grants permission to set bucket inventory configuration
+Grants permission to get bucket object lambda configuration
+Grants permission to set bucket object lambda configuration
+Grants permission to get bucket request payment configuration
+Grants permission to set bucket request payment configuration
+Grants permission to get bucket website configuration
+Grants permission to set bucket website configuration
+Grants permission to get bucket routing configuration
+Grants permission to set bucket routing configuration

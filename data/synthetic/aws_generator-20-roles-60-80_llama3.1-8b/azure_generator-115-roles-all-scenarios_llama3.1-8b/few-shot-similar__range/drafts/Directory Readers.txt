@@ -1,0 +1,15 @@
+Read basic directory information
+Read all properties on groups
+Read all properties on applications
+Read all properties on contacts
+Read all properties on users
+Read all properties on service principals
+Read all properties on groups of assigned membership type
+Read all properties on role-assignable groups
+Read all properties on service providers
+Read all properties on domains
+Read all properties on subdomains
+Read all properties on tenant details
+Read all properties on Azure AD B2C tenant details
+Read all properties on Azure AD B2B collaboration tenant details
+Read all properties on Azure AD external collaboration tenant details

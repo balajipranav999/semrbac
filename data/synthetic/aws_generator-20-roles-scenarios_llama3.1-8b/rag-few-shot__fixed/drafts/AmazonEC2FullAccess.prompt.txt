@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonEC2FullAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to Amazon EC2 via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: CloudWatchFullAccessV2
+Description: "Provides full access to CloudWatch."
+Permissions:
+- Grants permission to describe a set of scaling policies or all scaling policies in the specified namespace
+- Grants permission to batch delete instrumentation configurations
+- Grants permission to batch retrieve a service level objective budget report
+
+Role: AmazonRDSReadOnlyAccess
+Description: "Provides read only access to Amazon RDS via the AWS Management Console."
+Permissions:
+- Grants permission to retrieve batch amounts of CloudWatch classic metric data and perform metric math on retrieved data; and grants permission to retrieve OTLP metric data using PromQL
+- Grants permission to retrieve statistics for the specified metric
+- Grants permission to retrieve a list of valid metrics stored for the AWS account owner
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve the access status of your account to the EC2 serial console of all instances
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to get details about the Amazon EC2 instances in a cluster
+- Grants permission to describe details about Capacity Blocks in the AWS Region that you're currently using
+- Grants permission to create a public IPv4 address pool for public IPv4 CIDRs that you own and bring to Amazon to manage with Amazon VPC IP Address Manager (IPAM)
+- Grants permission to describe one or more Amazon ECS capacity providers
+- Grants permission to enable access to the EC2 serial console of all instances for your account
+- Grants permission to describe the running instances for an EC2 Fleet
+- Grants permission to disassociate a resource discovery from an Amazon VPC IPAM
+- Grants permission to retrieve the current configuration and status of EC2 Capacity Manager
+- Grants permission to get information about the resources in an Amazon VPC IP Address Manager (IPAM) scope
+- Grants permission to an agent to connect with the Amazon ECS service to report status and get commands
+- Grants permission to enable EC2 Capacity Manager for your account
+- Grants permission to retrieve capacity usage metrics for your EC2 resources
+- Grants permission to describe your EC2 Mac Dedicated hosts
+- Grants permission to allocate a Dedicated Host to your account
+- Grants permission to describe an Amazon ECS gateway
+- Grants permission to release one or more On-Demand Dedicated Hosts
+- Grants permission to describe the progress of the AMI store tasks
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+- Grants permission to disable access to the EC2 serial console of all instances for your account
+- Grants permission to view details of an Amazon Connect instance and is also required to create an instance
+- Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+- Grants permission to enable detailed monitoring for a running instance
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to get the console output for an instance
+- Grants permission to get usage information about a Capacity Reservation
+- Grants permission to allocate an Elastic IP address (EIP) to your account
+- Grants permission to describe the status of one or more instances
+- Grants permission to get effective hours of operation resources in an Amazon Connect instance
+- Grants permission to create a customer gateway, which provides information to AWS about your customer gateway device
+- Grants permission to federate into an Amazon Connect instance (Log in for emergency access functionality in the Amazon Connect console)
+- Grants permission to describe the IAM role that enables Amazon Inspector to access your AWS account
+- Grants permission to describe an Elastic IP address transfer
+- Grants permission to release an Elastic IP address
+- Grants permission to describe an Amazon VPC IP Address Manager (IPAM)
+- Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+- Grants permission to describe one or more Dedicated Hosts
+- Grants permission to describe the running instances for a Spot Fleet
+- Grants permission to describe one or more Spot Instance requests
+- Grants permission to describe EC2 Instance Connect Endpoints
+- Grants permission to describe the configuration and status of an AMI usage report
+- Grants permission to create an IP address pool for Amazon VPC IP Address Manager (IPAM), which is a collection of contiguous IP address CIDRs
+- Grants permission to describe one or more of the Availability Zones that are available to you
+- Grants permission to retrieve information about the Amazon Macie configuration settings for an AWS organization
+- Grants permission to obtain a set of temporary security credentials that you can use to access AWS resources that you might not normally have access to
+- Grants permission to get details about the connection to the EC2 development environment, including host, user, and port
+- Grants permission to disable EC2 Capacity Manager for your account
+- Grants permission to describe resource discovery associations with an Amazon VPC IPAM
+- Grants permission to describe one or more linked EC2-Classic instances
+- Grants permission to update the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to describe the hierarchy structure for an Amazon Connect instance
+- Grants permission to describe the status of forecasting, planning, and scheduling integration on an Amazon Connect instance
+- Grants permission to describe requests and associated products in the Private Marketplace. This action can be performed by any account in an AWS Organization, provided the user has permissions to do so, and the Organization's Service Control Policies allow it
+- Grants permission to describe Amazon ECS task sets
+- Grants permission to create an EC2 Instance Connect Endpoint that allows you to connect to an instance without a public IPv4 address
+- Grants permission to move an Elastic IP address from the EC2-Classic platform to the EC2-VPC platform
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 50 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

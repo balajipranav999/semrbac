@@ -1,0 +1,19 @@
+Create and manage printer connections in Microsoft Print
+Read all properties of printers in Microsoft Print
+Update basic properties of printers in Microsoft Print
+Update advanced properties of printers in Microsoft Print
+Read all properties of printer connectors in Microsoft Print
+Update basic properties of printer connectors in Microsoft Print
+Update advanced properties of printer connectors in Microsoft Print
+Register and unregister printers in Microsoft Print
+Update printer status in Microsoft Print
+Read standard properties of printer firmware
+Update printer firmware
+Read standard properties of printer drivers
+Update printer drivers
+Read standard properties of printer queues
+Update printer queues
+Read standard properties of printer settings
+Update printer settings
+Read standard properties of printer usage reports
+Generate printer usage reports

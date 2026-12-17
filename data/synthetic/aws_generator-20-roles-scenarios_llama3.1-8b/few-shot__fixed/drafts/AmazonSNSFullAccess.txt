@@ -1,0 +1,43 @@
+Grants permission to create an Amazon SNS topic
+Grants permission to delete an Amazon SNS topic
+Grants permission to publish messages to an Amazon SNS topic
+Grants permission to subscribe to an Amazon SNS topic
+Grants permission to unsubscribe from an Amazon SNS topic
+Grants permission to create an Amazon SNS subscription filter
+Grants permission to delete an Amazon SNS subscription filter
+Grants permission to list all Amazon SNS topics
+Grants permission to list all Amazon SNS subscriptions
+Grants permission to list all Amazon SNS subscription filters
+Grants permission to list all Amazon SNS topics by name
+Grants permission to list all Amazon SNS subscriptions by ARN
+Grants permission to list all Amazon SNS subscription filters by ARN
+Grants permission to get the configuration set for an Amazon SNS topic
+Grants permission to get the configuration set for an Amazon SNS subscription
+Grants permission to get the configuration set for an Amazon SNS subscription filter
+Grants permission to set the configuration set for an Amazon SNS topic
+Grants permission to set the configuration set for an Amazon SNS subscription
+Grants permission to set the configuration set for an Amazon SNS subscription filter
+Grants permission to create an Amazon SNS platform application
+Grants permission to delete an Amazon SNS platform application
+Grants permission to list all Amazon SNS platform applications
+Grants permission to list all Amazon SNS platform applications by name
+Grants permission to get the platform application settings for an Amazon SNS platform application
+Grants permission to set the platform application settings for an Amazon SNS platform application
+Grants permission to create an Amazon SNS platform endpoint
+Grants permission to delete an Amazon SNS platform endpoint
+Grants permission to list all Amazon SNS platform endpoints
+Grants permission to list all Amazon SNS platform endpoints by ARN
+Grants permission to get the platform endpoint settings for an Amazon SNS platform endpoint
+Grants permission to set the platform endpoint settings for an Amazon SNS platform endpoint
+Grants permission to create an Amazon SNS platform claim
+Grants permission to delete an Amazon SNS platform claim
+Grants permission to list all Amazon SNS platform claims
+Grants permission to list all Amazon SNS platform claims by name
+Grants permission to get the platform claim settings for an Amazon SNS platform claim
+Grants permission to set the platform claim settings for an Amazon SNS platform claim
+Grants permission to create an Amazon SNS platform grant
+Grants permission to delete an Amazon SNS platform grant
+Grants permission to list all Amazon SNS platform grants
+Grants permission to list all Amazon SNS platform grants by name
+Grants permission to get the platform grant settings for an Amazon SNS platform grant
+Grants permission to set the platform grant settings for an Amazon SNS platform grant

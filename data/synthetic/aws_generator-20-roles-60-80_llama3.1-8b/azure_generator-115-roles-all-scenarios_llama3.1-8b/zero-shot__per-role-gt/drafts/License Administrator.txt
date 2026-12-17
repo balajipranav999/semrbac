@@ -1,0 +1,9 @@
+Manage product licenses on users.
+View product license details for users.
+Assign product licenses to users.
+Revoke product licenses from users.
+Manage product licenses on groups.
+View product license details for groups.
+Assign product licenses to groups.
+Revoke product licenses from groups.
+View product license assignments for users and groups.

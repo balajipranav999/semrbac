@@ -1,0 +1,10 @@
+Configure and manage Microsoft 365 Copilot settings
+View and edit AI model training data sources
+Manage AI model deployment and scaling
+Monitor and troubleshoot AI-related service performance
+Configure and manage AI-related service integrations
+View and edit AI-related service settings
+Manage AI model updates and patches
+Configure and manage AI-related service security settings
+View and edit AI-related service logs and analytics
+Manage AI-related service user access and permissions

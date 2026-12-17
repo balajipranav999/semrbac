@@ -1,0 +1,6 @@
+Manage all aspects of Microsoft Viva Pulse
+Read all aspects of Microsoft Viva Pulse
+Create and manage all settings for Microsoft Viva Pulse
+Update all settings for Microsoft Viva Pulse
+View all activity and audit reports for Microsoft Viva Pulse
+Configure all settings for Microsoft Viva Pulse

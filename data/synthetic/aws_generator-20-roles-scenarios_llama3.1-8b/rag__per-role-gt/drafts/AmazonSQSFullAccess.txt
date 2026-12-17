@@ -1,0 +1,19 @@
+Create an Amazon SQS queue
+Delete an Amazon SQS queue
+Get queue URLs
+Get queue attributes
+Get queue messages
+Send messages to an Amazon SQS queue
+Receive messages from an Amazon SQS queue
+Delete messages from an Amazon SQS queue
+Change message visibility in an Amazon SQS queue
+Get queue statistics
+Get queue performance metrics
+Create an Amazon SQS dead-letter queue
+Create an Amazon SQS FIFO queue
+Get queue configuration
+Get queue tags
+Delete queue tags
+Get queue permissions
+Create an Amazon SQS queue with a specified policy
+Delete an Amazon SQS queue and its contents

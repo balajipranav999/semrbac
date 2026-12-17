@@ -1,0 +1,10 @@
+Create and manage Exchange mailboxes
+Configure and manage Exchange servers
+Manage Exchange online services
+Create and manage Exchange distribution groups
+Configure and manage Exchange transport rules
+Manage Exchange mail flow and routing
+Create and manage Exchange public folders
+Configure and manage Exchange security settings
+Manage Exchange user permissions and access
+Configure and manage Exchange hybrid deployments

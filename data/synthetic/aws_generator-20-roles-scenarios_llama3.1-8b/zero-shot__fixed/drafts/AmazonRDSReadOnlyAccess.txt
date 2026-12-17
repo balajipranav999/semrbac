@@ -1,0 +1,50 @@
+View RDS instances
+Describe RDS instances
+List RDS instances
+Create RDS snapshots
+Delete RDS snapshots
+Describe RDS snapshots
+List RDS snapshots
+View RDS instances in a specific region
+Describe RDS instances in a specific region
+List RDS instances in a specific region
+View RDS instances in a specific account
+Describe RDS instances in a specific account
+List RDS instances in a specific account
+View RDS instances in a specific VPC
+Describe RDS instances in a specific VPC
+List RDS instances in a specific VPC
+View RDS instances in a specific subnet
+Describe RDS instances in a specific subnet
+List RDS instances in a specific subnet
+View RDS instance attributes
+Describe RDS instance attributes
+List RDS instance attributes
+View RDS instance parameter groups
+Describe RDS instance parameter groups
+List RDS instance parameter groups
+View RDS instance options
+Describe RDS instance options
+List RDS instance options
+View RDS instance performance metrics
+Describe RDS instance performance metrics
+List RDS instance performance metrics
+View RDS instance events
+Describe RDS instance events
+List RDS instance events
+View RDS instance logs
+Describe RDS instance logs
+List RDS instance logs
+View RDS instance backups
+Describe RDS instance backups
+List RDS instance backups
+View RDS instance maintenance windows
+Describe RDS instance maintenance windows
+List RDS instance maintenance windows
+View RDS instance automated backups
+Describe RDS instance automated backups
+List RDS instance automated backups
+View RDS instance read replicas
+Describe RDS instance read replicas
+List RDS instance read replicas
+View RDS instance DB instances

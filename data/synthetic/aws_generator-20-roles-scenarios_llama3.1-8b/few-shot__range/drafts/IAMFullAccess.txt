@@ -1,0 +1,60 @@
+Grants permission to create a new IAM user
+Grants permission to create a new IAM group
+Grants permission to create a new IAM role
+Grants permission to create a new IAM policy
+Grants permission to attach a policy to an IAM user or role
+Grants permission to detach a policy from an IAM user or role
+Grants permission to update an IAM user
+Grants permission to update an IAM group
+Grants permission to update an IAM role
+Grants permission to update an IAM policy
+Grants permission to delete an IAM user
+Grants permission to delete an IAM group
+Grants permission to delete an IAM role
+Grants permission to delete an IAM policy
+Grants permission to get the IAM user details
+Grants permission to get the IAM group details
+Grants permission to get the IAM role details
+Grants permission to get the IAM policy details
+Grants permission to list all IAM users
+Grants permission to list all IAM groups
+Grants permission to list all IAM roles
+Grants permission to list all IAM policies
+Grants permission to list all IAM users in a specific group
+Grants permission to list all IAM roles in a specific group
+Grants permission to list all IAM policies in a specific group
+Grants permission to list all IAM users in a specific role
+Grants permission to list all IAM roles in a specific role
+Grants permission to list all IAM policies in a specific role
+Grants permission to list all IAM users in a specific policy
+Grants permission to list all IAM roles in a specific policy
+Grants permission to list all IAM policies in a specific policy
+Grants permission to list all IAM users in a specific AWS account
+Grants permission to list all IAM roles in a specific AWS account
+Grants permission to list all IAM policies in a specific AWS account
+Grants permission to list all IAM users in a specific AWS region
+Grants permission to list all IAM roles in a specific AWS region
+Grants permission to list all IAM policies in a specific AWS region
+Grants permission to list all IAM users in a specific AWS organization
+Grants permission to list all IAM roles in a specific AWS organization
+Grants permission to list all IAM policies in a specific AWS organization
+Grants permission to list all IAM users in a specific AWS organization unit
+Grants permission to list all IAM roles in a specific AWS organization unit
+Grants permission to list all IAM policies in a specific AWS organization unit
+Grants permission to list all IAM users in a specific AWS account alias
+Grants permission to list all IAM roles in a specific AWS account alias
+Grants permission to list all IAM policies in a specific AWS account alias
+Grants permission to list all IAM users in a specific AWS service
+Grants permission to list all IAM roles in a specific AWS service
+Grants permission to list all IAM policies in a specific AWS service
+Grants permission to list all IAM users in a specific AWS resource
+Grants permission to list all IAM roles in a specific AWS resource
+Grants permission to list all IAM policies in a specific AWS resource
+Grants permission to list all IAM users in a specific AWS resource ARN
+Grants permission to list all IAM roles in a specific AWS resource ARN
+Grants permission to list all IAM policies in a specific AWS resource ARN
+Grants permission to list all IAM users in a specific AWS resource type
+Grants permission to list all IAM roles in a specific AWS resource type
+Grants permission to list all IAM policies in a specific AWS resource type
+Grants permission to list all IAM users in a specific AWS resource ID
+Grants permission to list all IAM roles in a specific AWS resource ID

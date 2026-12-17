@@ -1,0 +1,2 @@
+Manage Teams certified device inventory
+Configure device settings for Teams certified devices

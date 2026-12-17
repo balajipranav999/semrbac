@@ -1,0 +1,3 @@
+Grants permission to create a new bucket
+Grants permission to delete the bucket named in the URI
+Grants permission

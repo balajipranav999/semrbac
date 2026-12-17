@@ -13,6 +13,9 @@ Follows *Datasheets for Datasets* (Gebru et al., 2021).
 |---|---|---|---|
 | `AWS_Permission_Assignment.csv` | 3,769 | `role`, `permission(action)`, `description` | Role-to-permission assignments for 20 AWS managed policies, covering 2,506 distinct IAM actions |
 | `AWS_Role_Descriptions.csv` | 20 | `role`, `role_description` | The official description of each managed policy |
+| `AWS_Role_Permission_Counts.csv` | 20 | `role`, `count` | Number of actions of each policy (sums to 3,769). The generator's `per-role-gt` count rule reads only this file, never the assignments |
+| `knowledge_base/aws_service_actions.csv` | 23,884 | `action`, `description`, `service`, `access_level` | The whole IAM action catalogue (476 services) of the AWS Service Authorization Reference, for the generator's RAG strategies. It says what each action does, not which policy grants it |
+| `knowledge_base/aws_actions_chunks.json`, `knowledge_base/aws_actions_embeddings.npy` | 23,884 | - | The same catalogue as entries (`name`, `text`, `context` = service prefix) and the Sentence-BERT vector (`all-MiniLM-L6-v2`) of each "service: description" text, built from the CSV on first use (not in the repository: the vectors take 37 MB) |
 
 Here, "role" means an **AWS managed policy** (for example `AmazonS3ReadOnlyAccess`); AWS attaches policies to IAM users, groups and roles. Each `permission(action)` is an IAM action in `service:Action` form (for example `s3:GetObject`), and `description` is its "Grants permission to ..." text.
 
@@ -31,6 +34,7 @@ Summary statistics (computed from the released files):
 - **Policy contents:** the actions granted by each AWS managed policy, from the AWS Managed Policy Reference. Wildcards (for example `s3:*`) are expanded into individual actions.
 - **Action descriptions:** from the AWS Service Authorization Reference ("Actions, resources, and condition keys for ...").
 - AWS updates managed policies over time, so later versions of a policy may grant different actions.
+- **Knowledge base:** `semrbac/generator/fetch_aws_actions.py` reads every service page of the Service Authorization Reference. It is the AWS counterpart of the Azure knowledge base (the whole platform catalogue). 2,501 of the 2,506 actions of the policies are in it (the other 5, the `cloudwatch:*IngestionEndpoint*` actions, are not listed in the current reference), so, as on Azure, RAG gives the model the real wording of actions but no information on which actions a policy holds.
 
 ## Preprocessing
 
@@ -39,7 +43,7 @@ Summary statistics (computed from the released files):
 
 ## Uses
 
-- **Intended:** cross-provider comparison of role cohesion and purpose alignment (`semrbac/annotate/`), and LLM role generation and validation on a second catalogue (the generator reads Azure files by default; point `ROLES_FILE`, `EXAMPLES_FILE` and `GROUND_TRUTH_FILE` in `semrbac/generator/config.py` at these files, set `PLATFORM_NAME` to `AWS IAM`, and use `zero-shot` or `few-shot`, since the bundled knowledge base is Microsoft Graph documentation).
+- **Intended:** cross-provider comparison of role cohesion and purpose alignment (`semrbac/annotate/`), and LLM role generation and validation on a second catalogue (`python semrbac/generator/run_scenarios.py --platform aws` sets every file, the AWS knowledge base and counts sized for AWS policies; see `docs/results.md`).
 - **Not suitable for:** role mining, since there is no user-assignment file.
 
 ## Distribution

@@ -1,0 +1,45 @@
+Grants permission to create a new IAM user
+Grants permission to delete an existing IAM user
+Grants permission to update an existing IAM user
+Grants permission to create a new IAM group
+Grants permission to delete an existing IAM group
+Grants permission to update an existing IAM group
+Grants permission to create a new IAM role
+Grants permission to delete an existing IAM role
+Grants permission to update an existing IAM role
+Grants permission to create a new IAM policy
+Grants permission to delete an existing IAM policy
+Grants permission to update an existing IAM policy
+Grants permission to attach an IAM policy to an IAM user
+Grants permission to detach an IAM policy from an IAM user
+Grants permission to attach an IAM policy to an IAM group
+Grants permission to detach an IAM policy from an IAM group
+Grants permission to attach an IAM policy to an IAM role
+Grants permission to detach an IAM policy from an IAM role
+Grants permission to create a new IAM user access key
+Grants permission to delete an existing IAM user access key
+Grants permission to update an existing IAM user access key
+Grants permission to create a new IAM group policy attachment
+Grants permission to delete an existing IAM group policy attachment
+Grants permission to update an existing IAM group policy attachment
+Grants permission to create a new IAM role policy attachment
+Grants permission to delete an existing IAM role policy attachment
+Grants permission to update an existing IAM role policy attachment
+Grants permission to create a new IAM user password policy
+Grants permission to delete an existing IAM user password policy
+Grants permission to update an existing IAM user password policy
+Grants permission to create a new IAM group password policy
+Grants permission to delete an existing IAM group password policy
+Grants permission to update an existing IAM group password policy
+Grants permission to create a new IAM role trust policy
+Grants permission to delete an existing IAM role trust policy
+Grants permission to update an existing IAM role trust policy
+Grants permission to create a new IAM user signing certificate
+Grants permission to delete an existing IAM user signing certificate
+Grants permission to update an existing IAM user signing certificate
+Grants permission to create a new IAM group signing certificate
+Grants permission to delete an existing IAM group signing certificate
+Grants permission to update an existing IAM group signing certificate
+Grants permission to create a new IAM role signing certificate
+Grants permission to delete an existing IAM role signing certificate
+Grants permission to update an existing IAM role signing certificate

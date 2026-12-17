@@ -1,0 +1,612 @@
+Permission Description
+View Lambda function reserved concurrency quotas limits.
+Create and manage IAM users' virtual MFA devices' status history events details history details
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog Permissions
+Get the approximate number of messages in an Amazon SQS queue's content.
+List SQS queue policy versions by version ID.
+View SNS topics in all AWS organization units
+Create and manage IAM users' virtual MFA devices' status history
+View SNS topics in all AWS accounts
+Create a new Amazon SNS event.
+Delete an existing Amazon SNS event.
+Read CloudFormation stack resource drift detection status.
+View RDS instance database instance instance class in the AWS Management Console
+View SNS topics in all AWS organization aliases
+View SNS topics in all AWS account IDs
+Create a new Amazon SNS endpoint.
+Create and manage IAM users' MFA devices
+Delete an existing Amazon SNS endpoint.
+Describe DynamoDB local secondary indexes.
+Get SQS queue policy.
+List all DynamoDB streams
+Read CloudFormation stack drift detection status.
+Read CloudFormation stack resources.
+Update a DynamoDB table's attribute
+View IAM policy resource-based permissions.
+View SNS topics in all regions
+View SNS topic policies ARNs in all regions
+View SNS topic tags ARNs in all regions
+View Lambda function reserved concurrency quotas history.
+View SNS topics in all AWS organization ARNs
+Get the number of messages in an Amazon SQS queue.
+View SNS topics in all AWS organizations
+View SNS topics in all AWS organization unit IDs
+View SNS topics in all AWS organization names
+Create a new Amazon SNS policy.
+Create a new Amazon SNS platform application.
+Create a new DynamoDB table's secondary index
+Create and manage EC2 VPC endpoint AWS CloudHSM
+Create and manage change sets in any region.
+Create and manage stacks in any region.
+Delete a DynamoDB table's secondary index
+Delete an existing Amazon SNS policy.
+Delete an existing Amazon SNS subscription.
+Delete an existing Amazon SNS topic.
+Delete an existing Amazon SNS filter.
+Delete an existing Amazon SNS platform application.
+Describe DynamoDB backups.
+Describe DynamoDB tables in a specific account.
+Describe DynamoDB tables in a specific region.
+Describe DynamoDB global tables.
+List DynamoDB local secondary indexes in a specific account.
+Describe DynamoDB streams in a specific region.
+Describe DynamoDB streams.
+Describe DynamoDB table streams.
+Describe DynamoDB tables.
+Describe a DynamoDB table's secondary index
+Execute change sets in any region.
+Get SQS queue policy default version.
+Get SQS queue policy last updated date.
+Get SQS queue policy version ID.
+List DynamoDB backups in a specific region.
+List DynamoDB tables in a specific account.
+List DynamoDB tables in a specific region.
+List DynamoDB global tables.
+List DynamoDB streams in a specific region.
+List SQS queue policy versions by last updated date.
+List all DynamoDB table's secondary indexes
+Read CloudFormation stack policies.
+Read CloudFormation stack resource properties.
+Read CloudFormation stack resource tags.
+Read CloudFormation stack resource types.
+Read stack drift detection history.
+Read stack drift detection status.
+Read stack resource drift detection history.
+Read stack resource drift detection status.
+Update a DynamoDB table's secondary index
+Validate stacks in any region.
+View DynamoDB backup details in a specific account.
+View DynamoDB backup details in a specific region.
+View DynamoDB table details in a specific account.
+View DynamoDB table details in a specific region.
+View DynamoDB stream records in a specific region.
+View DynamoDB stream records.
+View EC2 instance details in the AWS Management Console.
+View EC2 instance security groups in the AWS Management Console.
+View RDS instance database instance master password in the AWS Management Console
+View RDS instances in the AWS Management Console
+View S3 bucket access logs.
+View S3 bucket analytics configuration.
+View S3 bucket inventory configuration.
+View S3 bucket permissions.
+View S3 bucket replication status.
+View SNS topic attributes in all regions
+View SNS topic delivery policies in all regions
+View SNS topic policies
+View SNS topic subscription filters in all regions
+View SNS topic subscriptions in all regions
+View SNS topics in all AWS account aliases
+Create a CloudWatch alarm
+Create a CloudWatch dashboard
+Create a CloudWatch event
+Create a CloudWatch insight
+Create a CloudWatch log group
+Create a CloudWatch log stream
+Create a CloudWatch metric
+Create a CloudWatch metric stream
+Create a CloudWatch namespace
+Create a CloudWatch resource
+Create a CloudWatch subscription filter
+Create a CloudWatch user data
+Create a DB cluster
+Create a DB cluster parameter group
+Create a DB cluster snapshot
+Create a DB instance
+Create a DB instance read replica
+Create a DB instance snapshot
+Create a DB option group
+Create a DB parameter group
+Create a DB snapshot
+Create a new Amazon SNS SMS platform application.
+Create a new Amazon SNS email platform application.
+Create a new Amazon SNS endpoint action.
+Create a new Amazon SNS endpoint configuration.
+Create a new Amazon SNS endpoint filter.
+Create a new Amazon SNS endpoint health check.
+Create a new Amazon SNS endpoint metric.
+Create a new Amazon SNS endpoint topic.
+Create a new Amazon SNS filter policy.
+Create a new Amazon SNS filter.
+Create a new Amazon SNS mobile push platform application.
+Create a new Amazon SNS platform
+Create a new Amazon SNS topic.
+Create a new Amazon SQS queue.
+Create a new DynamoDB backup
+Create a new DynamoDB global table
+Create a new DynamoDB stream
+Create a new DynamoDB table
+Create a new DynamoDB table's attribute
+Create a new DynamoDB table's auto scaling
+Create a new DynamoDB table's billing mode
+Create a new DynamoDB table's provisioned throughput
+Create a new DynamoDB table's read capacity
+Create a new DynamoDB table's stream
+Create a new DynamoDB table's write capacity
+Create a new Lambda function
+Create a new Lambda function VPC ID
+Create a new Lambda function VPC endpoint
+Create a new Lambda function VPC endpoint ID
+Create a new Lambda function alias
+Create a new Lambda function event source mapping
+Create a new Lambda function execution role
+Create a new Lambda function execution role policy
+Create a new Lambda function network ACL ID
+Create a new Lambda function network configuration
+Create a new Lambda function resource-based IAM policy
+Create a new Lambda function route table ID
+Create a new Lambda function security group ID
+Create a new Lambda function security group rule
+Create a new Lambda function service role
+Create a new Lambda function subnet ID
+Create a new Lambda function subnet group
+Create a new Lambda function version
+Create and manage EC2 AMIs
+Create and manage EC2 VPC DNS hostnames
+Create and manage EC2 VPC DNS resolution
+Create and manage EC2 VPC DNS support
+Create and manage EC2 VPC endpoint API Gateway
+Create and manage EC2 VPC endpoint AWS Cloud9
+Create and manage EC2 VPC endpoint AWS CloudDirectory
+Create and manage EC2 VPC endpoint AWS CloudFormation
+Create and manage EC2 VPC endpoint AWS CloudSearch
+Create and manage EC2 VPC endpoint AWS CloudSearch Domain
+Create and manage EC2 VPC endpoint AWS CloudTrail
+Create and manage EC2 VPC endpoint AWS CloudWatch
+Create and manage EC2 VPC endpoint AWS CloudWatch Events
+Create and manage EC2 VPC endpoint AWS CloudWatch Logs
+Create and manage EC2 VPC endpoint AWS CloudWatch Metrics
+Create and manage EC2 VPC endpoint AWS CloudWatch X-Ray
+Create and manage EC2 VPC endpoint AWS CodeArtifact
+Create and manage EC2 VPC endpoint AWS CodeBuild
+Create and manage EC2 VPC endpoint AWS CodeCommit
+Create and manage EC2 VPC endpoint AWS CodeDeploy
+Create and manage EC2 VPC endpoint AWS CodePipeline
+Create and manage EC2 VPC endpoint AWS CodeStar
+Create and manage EC2 VPC endpoint AWS Lake Formation
+Create and manage EC2 VPC endpoint AWS Lake Formation Data Catalog
+Create and manage EC2 VPC endpoint AWS Marketplace
+Create and manage EC2 VPC endpoint AWS Service Catalog
+Create and manage EC2 VPC endpoint gateway
+Create and manage EC2 VPC endpoint interfaces
+Create and manage EC2 VPC endpoint network load balancer
+Create and manage EC2 VPC endpoint policies
+Create and manage EC2 VPC endpoint services
+Create and manage EC2 VPC endpoint types
+Create and manage EC2 VPC endpoints
+Create and manage EC2 VPC flow logs
+Create and manage EC2 VPC network ACLs
+Create and manage EC2 VPC peering connections
+Create and manage EC2 VPC route tables
+Create and manage EC2 VPC security groups
+Create and manage EC2 VPCs
+Create and manage EC2 instances
+Create and manage EC2 key pairs
+Create and manage EC2 network ACLs
+Create and manage EC2 routes
+Create and manage EC2 security groups
+Create and manage EC2 snapshots
+Create and manage EC2 subnets
+Create and manage IAM groups
+Create and manage IAM policies
+Create and manage IAM roles
+Create and manage IAM users
+Create and manage IAM users' access keys
+Create and manage IAM users' login profiles
+Create and manage IAM users' password policies
+Create and manage IAM users' security credentials
+Create and manage IAM users' tags
+Create and manage IAM users' user groups
+Create and manage IAM users' user names
+Create and manage IAM users' user policies
+Create and manage IAM users' virtual MFA devices' certificates
+Create and manage IAM users' virtual MFA devices' serial numbers
+Create and manage IAM users' virtual MFA devices' status history events details history details history history history history history history history history history history history history history history history history history history history history history history history
+Create bucket
+Delete a CloudWatch alarm
+Delete a CloudWatch dashboard
+Delete a CloudWatch event
+Delete a CloudWatch insight
+Delete a CloudWatch log group
+Delete a CloudWatch log stream
+Delete a CloudWatch metric
+Delete a CloudWatch metric stream
+Delete a CloudWatch namespace
+Delete a CloudWatch resource
+Delete a CloudWatch subscription filter
+Delete a CloudWatch user data
+Delete a DB cluster
+Delete a DB cluster parameter group
+Delete a DB cluster snapshot
+Delete a DB instance
+Delete a DB instance read replica
+Delete a DB instance snapshot
+Delete a DB option group
+Delete a DB parameter group
+Delete a DB snapshot
+Delete a DynamoDB backup
+Delete a DynamoDB table
+Delete a DynamoDB table's attribute
+Delete a DynamoDB table's auto scaling
+Delete a DynamoDB table's billing mode
+Delete a DynamoDB table's provisioned throughput
+Delete a DynamoDB table's read capacity
+Delete a DynamoDB table's stream
+Delete a DynamoDB table's write capacity
+Delete a Lambda function
+Delete a Lambda function VPC ID
+Delete a Lambda function VPC endpoint
+Delete a Lambda function alias
+Delete a Lambda function event source mapping
+Delete a Lambda function execution role
+Delete a Lambda function execution role policy
+Delete a Lambda function network ACL ID
+Delete a Lambda function network configuration
+Delete a Lambda function resource-based IAM policy
+Delete a Lambda function route table ID
+Delete a Lambda function security group ID
+Delete a Lambda function security group rule
+Delete a Lambda function service role
+Delete a Lambda function subnet ID
+Delete a Lambda function subnet group
+Delete a Lambda function version
+Delete an Amazon SQS queue.
+Delete an existing Amazon SNS SMS platform application.
+Delete an existing Amazon SNS email platform application.
+Delete an existing Amazon SNS endpoint filter.
+Delete an existing Amazon SNS endpoint health check.
+Delete an existing Amazon SNS endpoint metric.
+Delete an existing Amazon SNS mobile push platform application.
+Delete bucket
+Delete bucket ACL
+Delete bucket policy
+Delete stacks in a specific region.
+Delete stacks in any region.
+Describe DynamoDB backups in a specific account.
+Describe DynamoDB backups in a specific region.
+Describe DynamoDB continuous backups in a specific account.
+Describe DynamoDB continuous backups in a specific region.
+Describe DynamoDB continuous backups.
+Describe DynamoDB table streams in a specific account.
+Describe a CloudWatch alarm
+Describe a CloudWatch dashboard
+Describe a CloudWatch event
+Describe a CloudWatch insight
+Describe a CloudWatch log group
+Describe a CloudWatch log stream
+Describe a CloudWatch metric
+Describe a CloudWatch metric stream
+Describe a CloudWatch namespace
+Describe a CloudWatch resource
+Describe a CloudWatch subscription filter
+Describe a CloudWatch user data
+Describe a DynamoDB table's attribute
+Describe a DynamoDB table's billing mode
+Describe a DynamoDB table's provisioned throughput
+Describe a DynamoDB table's read capacity
+Describe a DynamoDB table's write capacity
+Describe stacks in a specific region.
+Describe stacks in any region.
+Export stacks to AWS CloudFormation templates.
+Get
+Get SQS
+Get SQS queue ARN.
+Get SQS queue URL.
+Get SQS queue attributes.
+Get SQS queue name.
+Get SQS queue policy document.
+Get SQS queue policy name.
+Get SQS queue policy revision ID.
+Get SQS queue policy version ARN.
+Get SQS queue policy version document.
+Get SQS queue policy version revision ID.
+Get SQS queue tags.
+Get an Amazon SQS queue's attributes.
+Get bucket ACL
+Get bucket lifecycle configuration
+Get bucket logging configuration
+Get bucket notification configuration
+Get bucket ownership controls
+Get bucket policy
+Get bucket replication configuration
+Get bucket tags
+Get bucket versioning configuration
+"Get the approximate number of messages in an Amazon SQS queue's content with a specific message attribute, a specific value, a specific comparison operator, a specific queue attribute, a specific queue attribute value, and"
+GetMetricData
+GetMetricStatistics
+Import and export EC2 key pairs
+Import stacks from AWS CloudFormation templates.
+List CloudFormation stacks.
+List CloudWatch alarms
+List CloudWatch dashboards
+List CloudWatch events
+List CloudWatch insights
+List CloudWatch log groups
+List CloudWatch log streams
+List CloudWatch metric streams
+List CloudWatch metrics
+List CloudWatch namespaces
+List CloudWatch resources
+List CloudWatch subscription filters
+List CloudWatch user data
+List DynamoDB backups in a specific account.
+List DynamoDB backups.
+List DynamoDB continuous backups in a specific account.
+List DynamoDB continuous backups.
+List DynamoDB local secondary indexes.
+List DynamoDB streams.
+List DynamoDB table streams in a specific account.
+List DynamoDB tables.
+List Lambda functions and their configurations.
+List S3 buckets and their contents.
+List SQS queue policies.
+List SQS queue policy revisions.
+List SQS queue policy versions by ARN.
+List SQS queue policy versions by default version.
+List SQS queue policy versions by document.
+List SQS queue policy versions by name.
+List SQS queue policy versions.
+List SQS queues and get queue URLs.
+List SQS queues by name.
+List SQS queues by policy.
+List SQS queues by prefix.
+List SQS queues by tag.
+List all Amazon SQS queues in an account.
+List all DynamoDB backups
+List all DynamoDB table's attributes
+List all DynamoDB table's billing modes
+List all DynamoDB table's provisioned throughputs
+List all DynamoDB table's read capacities
+List all DynamoDB table's write capacities
+List all DynamoDB tables
+List buckets
+List stacks in a specific region.
+List stacks in any region.
+Modify a DB cluster
+Modify a DB cluster parameter group
+Modify a DB instance
+Modify a DB instance read replica
+Modify a DB option group
+Modify a DB parameter group
+Put bucket ACL
+Put bucket policy
+Read CloudFormation stack instances.
+Read CloudFormation stack outputs.
+Read CloudFormation stack sets.
+Read CloudFormation stack tags.
+Read stack metadata.
+Read stack outputs.
+Read stack parameters.
+Read stack policies.
+Read stack resource metadata.
+Read stack resource outputs.
+Read stack resource parameters.
+Read stack resource properties.
+Read stack resource tags.
+Read stack resource types.
+Read stack resources.
+Read stack tags.
+Reboot EC2 instances
+Reboot a DB instance
+Roll back stacks in a specific region.
+Roll back stacks in any region.
+Set bucket lifecycle configuration
+Set bucket logging configuration
+Set bucket notification configuration
+Set bucket replication configuration
+Set bucket versioning configuration
+Start a DB instance
+Start and stop EC2 instances
+Stop a DB instance
+Terminate EC2 instances
+Update a CloudWatch alarm
+Update a CloudWatch dashboard
+Update a CloudWatch event
+Update a CloudWatch insight
+Update a CloudWatch log group
+Update a CloudWatch log stream
+Update a CloudWatch metric
+Update a CloudWatch metric stream
+Update a CloudWatch namespace
+Update a CloudWatch resource
+Update a CloudWatch subscription filter
+Update a CloudWatch user data
+Update a DynamoDB stream's attributes
+Update a DynamoDB table's auto scaling
+Update a DynamoDB table's billing mode
+Update a DynamoDB table's provisioned throughput
+Update a DynamoDB table's read capacity
+Update a DynamoDB table's stream
+Update a DynamoDB table's write capacity
+Update a Lambda function version's alias
+Update a Lambda function's VPC ID
+Update a Lambda function's VPC configuration
+Update a Lambda function's VPC endpoint
+Update a Lambda function's VPC endpoint ID
+Update a Lambda function's code
+Update a Lambda function's environment variables
+Update a Lambda function's event source mapping
+Update a Lambda function's execution role
+Update a Lambda function's execution role policy
+Update a Lambda function's handler
+Update a Lambda function's memory size
+Update a Lambda function's network ACL ID
+Update a Lambda function's network configuration
+Update a Lambda function's resource-based IAM policy
+Update a Lambda function's role
+Update a Lambda function's route table ID
+Update a Lambda function's security group
+Update a Lambda function's security group ID
+Update a Lambda function's security group rule
+Update a Lambda function's service role
+Update a Lambda function's subnet
+Update a Lambda function's subnet ID
+Update a Lambda function's subnet group
+Update a Lambda function's timeout
+Update an Amazon SQS queue's attributes.
+Update bucket ownership controls
+Update bucket policy
+Update bucket tags
+Update stacks in a specific region.
+Update stacks in any region.
+View
+View CloudFormation stack drift detection status.
+View CloudFormation stack instances.
+View CloudFormation stack outputs.
+View CloudFormation stack resources.
+View CloudFormation stack sets.
+View CloudFormation stack tags.
+View DynamoDB backup details.
+View DynamoDB continuous backup details.
+View DynamoDB global table details.
+View DynamoDB local secondary index details in a specific account.
+View DynamoDB local secondary index details in a specific region.
+View DynamoDB local secondary index details.
+View DynamoDB table attributes.
+View DynamoDB table stream records in a specific account.
+View EC2 instance AMIs in the AWS Management Console.
+View EC2 instance VPCs in the AWS Management Console.
+View EC2 instance events in the AWS Management Console.
+View EC2 instance flow logs in the AWS Management Console.
+View EC2 instance hardware in the AWS Management Console.
+View EC2 instance instance metadata in the AWS Management Console.
+View EC2 instance instance state in the AWS Management Console.
+View EC2 instance instance types in the AWS Management Console.
+View EC2 instance key pairs in the AWS Management Console.
+View EC2 instance lifecycle in the
+View EC2 instance lifecycle in the AWS Management Console.
+View EC2 instance monitoring data in the AWS Management Console.
+View EC2 instance network ACLs in the AWS Management Console.
+View EC2 instance network interfaces in the AWS Management Console.
+View EC2 instance operating system in the AWS Management Console.
+View EC2 instance route tables in the AWS Management Console.
+View EC2 instance security group rules in the AWS Management Console.
+View EC2 instance snapshots in the AWS Management Console.
+View EC2 instance software in the AWS Management Console.
+View EC2 instance storage in the AWS Management Console.
+View EC2 instance subnets in the AWS Management Console.
+View EC2 instance system logs in the AWS Management Console.
+View EC2 instance tags in the AWS Management Console.
+View EC2 instance user data in the AWS Management Console.
+View EC2 instance volumes in the AWS Management Console.
+View EC2 instances in the AWS Management Console.
+View IAM group tags and their details.
+View IAM groups and their details.
+View IAM policies and their details.
+View IAM policy
+View IAM policy attachments and their details.
+View IAM policy attachments for a resource.
+View IAM policy condition keys for a resource.
+View IAM policy condition keys.
+View IAM policy condition operators for a resource.
+View IAM policy condition operators.
+View IAM policy condition values for a resource.
+View IAM policy condition values.
+View IAM policy details for a resource.
+View IAM policy permissions boundary.
+View IAM policy tags and their details.
+View IAM policy versions and their details.
+View IAM policy versions for a resource.
+View IAM role tags and their details.
+View IAM roles and their details.
+View IAM user MFA activation status.
+View IAM user MFA devices and their details.
+View IAM user access keys and their details.
+View IAM user login profiles and their details.
+View IAM user password policies.
+View IAM user tags and their details.
+View IAM users and their details.
+View Lambda function VPC settings.
+View Lambda function aliases.
+View Lambda function code signing configurations.
+View Lambda function code.
+View Lambda function concurrency settings.
+View Lambda function environment variables.
+View Lambda function event source mappings.
+View Lambda function execution history.
+View Lambda function layers.
+View Lambda function logs.
+View Lambda function memory settings.
+View Lambda function reserved concurrency quotas.
+View Lambda function reserved concurrency settings.
+View Lambda function security groups.
+View Lambda function subnets.
+View Lambda function tags.
+View Lambda function timeout settings.
+View Lambda function version history.
+View RDS instance
+View RDS instance database instance IOPS in the AWS Management Console
+View RDS instance database instance database name in the AWS Management Console
+View RDS instance database instance database option group in the AWS Management Console
+View RDS instance database instance database parameter group in the AWS Management Console
+View RDS instance database instance database port in the AWS Management Console
+View RDS instance database instance database snapshot in the AWS Management Console
+View RDS instance database instance database user in the AWS Management Console
+View RDS instance database instance identifier in the AWS Management Console
+View RDS instance database instance master username in the AWS Management Console
+View RDS instance database instance status in the AWS Management Console
+View RDS instance database instance storage in the AWS Management Console
+View RDS instance database instance type in the AWS Management Console
+View RDS instance events in the AWS Management Console
+View RDS instance parameters in the AWS Management Console
+View RDS instance performance metrics in the AWS Management Console
+View S3 bucket ACLs.
+View S3 bucket lifecycle configuration.
+View S3 bucket object ACLs.
+View S3 bucket object legal hold.
+View S3 bucket object lifecycle configuration.
+View S3 bucket object metadata.
+View S3 bucket object policies.
+View S3 bucket object retention.
+View S3 bucket object storage class.
+View S3 bucket object tags.
+View S3 bucket object version history.
+View S3 bucket object versioning status.
+View S3 bucket policies.
+View S3 bucket tags.
+View S3 bucket versioning status.
+View SNS topic ARNs
+View SNS topic attributes
+View SNS topic delivery policies
+View SNS topic policies in all regions
+View SNS topic subscription filters
+View SNS topic subscriptions
+View SNS topic tags
+View SNS topic tags ARNs
+View SNS topic tags in all regions
+View SNS topics
+View SNS topics in a specific region
+View SNS topics in all AWS organization IDs
+View SQS queue attributes.
+View SQS queue tags.
+Write stack metadata.
+Write stack outputs.
+Write stack parameters.
+Write stack policies.
+Write stack resource metadata.
+Write stack resource outputs.
+Write stack resource parameters.
+Write stack resource properties.
+Write stack resource tags.
+Write stack resource types.
+Write stack resources.
+Write stack tags.

@@ -1,0 +1,7 @@
+Manage Office apps cloud services policies and settings
+Select, unselect, and publish 'what's new' feature content to end-user devices
+Update basic properties on mobile device management and mobile app management policies
+Manage all aspects of Windows 365
+Manage all aspects of Power Apps
+Manage all aspects of Microsoft Edge
+Manage Office 365 billing

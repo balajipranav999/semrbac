@@ -1,0 +1,18 @@
+Create new bookmarks
+Edit existing bookmarks
+Delete bookmarks
+Create new Q and As
+Edit existing Q and As
+Delete Q and As
+Create new locations
+Edit existing locations
+Delete locations
+Create new floorplan
+Edit existing floorplan
+Delete floorplan
+View all bookmarks
+View all Q and As
+View all locations
+View all floorplan
+Assign bookmarks to locations
+Assign Q and As to locations

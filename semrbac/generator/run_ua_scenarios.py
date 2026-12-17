@@ -25,7 +25,8 @@ Mining      the semantic role miner (modified metric, Sentence-BERT, K = 5,
             and its roles are scored against the planted roles, with the same
             code as the miner (semrbac.evaluate). --no-mine skips it.
 
-Every run is compared with UA_REFERENCE_FILE cell by cell (see pipeline_assignment.py).
+Every run is compared with UA_REFERENCE_FILE by distributions: roles per user, users
+per role and co-assigned role pairs (see compare_with_reference in pipeline_assignment.py).
 Each run gets a folder <out>/<role map>/<method>/seed_<n>/ with the files of the
 assignment pipeline and run.json; summary_runs.csv has one row per finished run
 in <out> (from every invocation), summary.csv / summary.md the means over the
@@ -104,8 +105,11 @@ def run_row(name, method, seed, result, mining):
     row = {"role_map": name, "method": method, "seed": seed, "users": s["users"], "roles": s["roles"],
            "role_groups": len(set(result["clusters"].values())), "roles_per_user": s["avg_roles_per_user"],
            "roles_without_users": len(s["roles_without_users"]), "shared_roles": c.get("shared_roles"),
-           "cell_hamming": c.get("hamming_similarity"), "cell_jaccard": c.get("jaccard"),
-           "cell_cosine": c.get("cosine"), "unknown_role_names": (result["repairs"] or {}).get("unknown_role_names")}
+           "roles_per_user_distance": c.get("roles_per_user_distance"),
+           "role_popularity_spearman": c.get("role_popularity_spearman"),
+           "role_distribution_distance": c.get("role_distribution_distance"),
+           "co_assigned_pairs_jaccard": c.get("co_assigned_pairs_jaccard"),
+           "unknown_role_names": (result["repairs"] or {}).get("unknown_role_names")}
     if mining:
         row.update({"mined_roles": mining["roles"], "mined_coverage_pct": mining["coverage_pct"],
                     "mined_jaccard": mining["jaccard_mean"], "mined_cohesion": mining["cohesion_mean"]})
@@ -142,16 +146,18 @@ def summarise(out_root, rows=None):
         return "n/a" if v is None or (isinstance(v, float) and np.isnan(v)) else f.format(v)
 
     mined = "mined_coverage_pct" in table
-    for col in ("cell_hamming", "cell_jaccard", "cell_cosine"):
+    measures = ("roles_per_user_distance", "role_popularity_spearman", "co_assigned_pairs_jaccard")
+    for col in measures:
         if col not in table:
             table[col] = np.nan
     with open(os.path.join(out_root, "summary.md"), "w", encoding="utf-8") as f:
-        f.write("| Role map | UA method | Seeds | Roles per user | Hamming similarity | Jaccard | Cosine"
+        f.write("| Role map | UA method | Seeds | Roles per user | Roles-per-user distance | Popularity Spearman"
+                " | Co-assigned pairs Jaccard"
                 + (" | Mined roles | Mined coverage | Mined Jaccard | Mined cohesion" if mined else "") + " |\n")
         f.write("|---" * (7 + 4 * mined) + "|\n")
         for _, r in table.iterrows():
             f.write(f"| {r['role_map']} | {r['method']} | {r['seeds']} | {fmt(r['roles_per_user'], '{:.2f}')} | "
-                    f"{fmt(r['cell_hamming'])} | {fmt(r['cell_jaccard'], '{:.4f}')} | {fmt(r['cell_cosine'], '{:.4f}')}")
+                    + " | ".join(fmt(r[col]) for col in measures))
             if mined:
                 f.write(f" | {fmt(r['mined_roles'], '{:.1f}')} | {fmt(r['mined_coverage_pct'], '{:.2f}%')} | "
                         f"{fmt(r['mined_jaccard'])} | {fmt(r['mined_cohesion'])}")

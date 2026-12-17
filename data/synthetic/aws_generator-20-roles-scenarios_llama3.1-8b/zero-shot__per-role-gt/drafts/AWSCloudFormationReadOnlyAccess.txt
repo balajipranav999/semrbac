@@ -1,0 +1,57 @@
+List CloudFormation stacks.
+View CloudFormation stack sets.
+List CloudFormation stack sets.
+List CloudFormation stacks in a stack set.
+View CloudFormation stacks in a stack set.
+List CloudFormation stack instances.
+View CloudFormation stack instances.
+List CloudFormation stack instances in a stack set.
+View CloudFormation stack instances in a stack set.
+List CloudFormation stacks in a region.
+View CloudFormation stacks in a region.
+List CloudFormation stack sets in a region.
+View CloudFormation stack sets in a region.
+List CloudFormation stack instances in a region.
+View CloudFormation stack instances in a region.
+List CloudFormation stack sets in an organization.
+View CloudFormation stack sets in an organization.
+List CloudFormation stacks in an organization.
+View CloudFormation stacks in an organization.
+List CloudFormation stack instances in an organization.
+View CloudFormation stack instances in an organization.
+List CloudFormation stack sets in a portfolio.
+View CloudFormation stack sets in a portfolio.
+List CloudFormation stacks in a portfolio.
+View CloudFormation stacks in a portfolio.
+List CloudFormation stack instances in a portfolio.
+View CloudFormation stack instances in a portfolio.
+List CloudFormation stacks in a product.
+View CloudFormation stacks in a product.
+List CloudFormation stack instances in a product.
+View CloudFormation stack instances in a product.
+List CloudFormation stack sets in a product.
+View CloudFormation stack sets in a product.
+List CloudFormation stacks in a service.
+View CloudFormation stacks in a service.
+List CloudFormation stack instances in a service.
+View CloudFormation stack instances in a service.
+List CloudFormation stack sets in a service.
+View CloudFormation stack sets in a service.
+List CloudFormation stacks in a tag.
+View CloudFormation stacks in a tag.
+List CloudFormation stack instances in a tag.
+View CloudFormation stack instances in a tag.
+List CloudFormation stack sets in a tag.
+View CloudFormation stack sets in a tag.
+List CloudFormation stacks in a resource group.
+View CloudFormation stacks in a resource group.
+List CloudFormation stack instances in a resource group.
+View CloudFormation stack instances in a resource group.
+List CloudFormation stack sets in a resource group.
+View CloudFormation stack sets in a resource group.
+List CloudFormation stacks in a folder.
+View CloudFormation stacks in a folder.
+List CloudFormation stack instances in a folder.
+View CloudFormation stack instances in a folder.
+List CloudFormation stack sets in a folder.
+View CloudFormation stack sets in a folder.

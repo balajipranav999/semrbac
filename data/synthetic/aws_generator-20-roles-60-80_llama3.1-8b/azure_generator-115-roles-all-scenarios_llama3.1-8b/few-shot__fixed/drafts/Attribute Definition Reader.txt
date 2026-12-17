@@ -1,0 +1,10 @@
+Read the definition of custom security attributes
+View the list of all custom security attributes
+Read the description of a specific custom security attribute
+View the properties of a custom security attribute
+Read the history of changes made to a custom security attribute
+View the relationships between custom security attributes
+Read the permissions assigned to a custom security attribute
+View the custom security attributes assigned to a specific resource
+Read the custom security attributes used in a specific policy
+View the custom security attributes that are being used across the organization

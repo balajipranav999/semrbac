@@ -1,0 +1,10 @@
+Manage user licenses
+Assign product licenses to groups for group-based licensing
+Assign product licenses for agent users
+Assign a license to role-assignable groups
+Reprocess license assignments for group-based licensing
+Reprocess license assignments for users
+Reprocess license assignments to role-assignable groups
+Read license details of users
+Manage all aspects of Volume Licensing Service Center
+Assign product licenses to users

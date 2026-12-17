@@ -1,0 +1,74 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "CloudWatchFullAccessV2" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to CloudWatch."
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to get the status, progress, scope and retention of a monitoring assessment
+- Grants permission to return the details of a CloudWatch metric stream
+- Grants permission to get an integration
+- Grants permission to retrieve a CloudWatch topology discovery status
+- Grants permission to share CloudWatch resources with a monitoring account
+- Grants permission to enable a CloudWatch topology discovery
+- Grants permission to invoke an integration
+- Grants permission to retrieve a CloudWatch metric data query definition
+- Grants permission to return a list of all CloudWatch metric streams in your account
+- Grants permission to get an alert
+- Grants permission to retrieve the resource metrics configuration and detailed monitoring status for a resource
+- Grants permission to retrieve information about a service
+- Grants permission to create an integration
+- Grants permission to get an access grant
+- Grants permission to retrieve a CloudWatch topology map
+- Grants permission to get an experiment
+- Grants permission to create a resource metrics configuration that enables detailed monitoring for a resource
+- Grants permission to list the monitoring assessments in an account
+- Grants permission to share CloudWatch resources with a monitoring account
+- Grants permission to get a view
+- Grants permission to display the details of the CloudWatch dashboard you specify
+- Grants permission to get an access profile
+- Grants permission to get a domain
+- Grants permission to get a cloudwatch alarm template
+- Grants permission to start a monitoring assessment that produces recommendations to improve observability
+- Grants permission to create or update an anomaly detection model for a CloudWatch metric
+- Grants permission to create or update a log-based alarm and associate it with a CloudWatch Logs Insights scheduled query
+- Grants permission to start all CloudWatch metric streams that you specify
+- Grants permission to get space credentials
+- Grants permission to create or update a CloudWatch metric data query definition
+- Grants permission to publish metric data points to Amazon CloudWatch using CloudWatch and OTLP formats
+- Grants permission to get an intelligence configuration
+- Grants permission to fetch logs and traces
+- Grants permission to retrieve service data
+- Grants permission to get telemetry query results
+- Grants permission to list the recommendations produced by a monitoring assessment
+- Grants permission to stop all CloudWatch metric streams that you specify
+- Grants permission to retrieve statistics for the specified metric
+- Grants permission to get a space
+- Grants permission to create an alert
+- Grants permission to return a list of all CloudWatch dashboards in your account
+- Grants permission to create or update an alarm and associates it with the specified Amazon CloudWatch metric
+- Grants permission to put logs and traces
+- Grants permission to enable CloudWatch discovery
+- Grants permission to get temporary credentials, limited to the requested actions, for working with data in a space
+- Grants permission to get a run of an experiment
+- Grants permission to make API calls to CloudWatch using bearer token authentication
+- Grants permission to stop a CloudWatch Logs Insights query that is in progress
+- Grants permission to get a lookup
+- Grants permission to start a telemetry query
+- Grants permission to start a telemetry query session
+- Grants permission to list CloudWatch metric data query definitions
+- Grants permission to create an access grant
+- Grants permission to get a dataset
+- Grants permission to create a cloudwatch alarm template
+- Grants permission to list telemetry query sessions
+- Grants permission to query traces
+- Grants permission to get a cloudwatch alarm template group
+- Grants permission to create a CloudWatch metric stream, or update an existing metric stream if it already exists
+- Grants permission to return a list of CloudWatch Logs Insights queries that are scheduled, executing, or have been executed recently in this account
+--- END OF REFERENCE ---
+
+Rules:
+- Write between 40 and 60 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

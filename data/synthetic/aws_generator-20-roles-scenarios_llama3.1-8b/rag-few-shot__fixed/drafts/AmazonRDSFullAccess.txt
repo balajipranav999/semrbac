@@ -1,0 +1,50 @@
+Grants permission to create a new DB instance from an Amazon S3 bucket
+Grants permission to update an Amazon RDS instance
+Grants permission to list all tags on an Amazon RDS resource
+Grants permission to describe the resources associated with an Amazon ECS gateway
+Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to create an Amazon Aurora DB cluster from data stored in an Amazon S3 bucket
+Grants permission to return information about provisioned RDS instances
+Grants permission to modify a setting for an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Grants permission to add metadata tags to an Amazon RDS resource
+Grants permission to list the set of CA certificates provided by Amazon RDS for this AWS account
+Grants permission to deregister an Amazon RDS instance
+Grants permission to view the Amazon Connect instances associated with an AWS account
+Grants permission to return information about endpoints for an Amazon Aurora DB cluster
+Grants permission to list the available DB engines
+Grants permission to return a list of the source AWS Regions where the current AWS Region can create a Read Replica or copy a DB snapshot from
+Grants permission to modify a setting for an Amazon Aurora global cluster or Amazon DocumentDB global cluster
+Grants permission to modify current cluster capacity for an Amazon Aurora Serverless DB cluster
+Grants permission to disassociate an AWS Identity and Access Management (IAM) role from an Amazon Aurora DB cluster
+Grants permission to return information about all Aurora Limitless Database DB shard groups for this account
+Grants permission to list information about the Autonomous Databases owned by your Amazon Web Services account
+Grants permission to federate into an Amazon Connect instance
+Grants permission to list information about the Exadata infrastructures owned by your Amazon Web Services account
+Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+Grants permission to remove metadata tags from an Amazon RDS resource
+Grants permission to view the Lex bots of an existing Amazon Connect instance
+Grants permission to view details of an Amazon Connect instance and is also required to create an instance
+Grants permission to get details about Amazon Honeycode teams for your AWS Account
+Grants permission to return information about Aurora global database clusters or DocumentDB global database clusters
+Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+Grants permission to delete a custom endpoint and removes it from an Amazon Aurora DB cluster or Amazon DocumentDB cluster
+Grants permission to update the current configuration related to the Amazon Detective integration with AWS Organizations
+Grants permission to create an Amazon Connect Call Transfer Connector in the AWS account
+Grants permission to associate an AWS Identity and Access Management (IAM) role with a DB instance
+Grants permission to return a list of the available DB engines
+Grants permission to list the sites for your AWS account
+Grants permission to return information about provisioned Aurora DB clusters or DocumentDB clusters
+Grants permission to retrieve details, events, or resources of a managed agent session
+Grants permission to search agent status resources in an Amazon Connect instance
+Grants permission to list the website authorization providers for an Amazon WorkLink fleet
+Grants permission to describe one or more Amazon ECS capacity providers
+Grants permission to describe the status of forecasting, planning, and scheduling integration on an Amazon Connect instance
+Grants permission to disassociate an AWS Identity and Access Management (IAM) role from a DB instance
+Grants permission to create an Amazon Connect Analytics Connector in the AWS account
+Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+Grants permission to view approved origins of an existing Amazon Connect instance
+Grants permission to view the Lambda functions of an existing Amazon Connect instance
+Grants permission to list agent statuses in an Amazon Connect instance
+Grants permission to get effective hours of operation resources in an Amazon Connect instance
+Grants permission to enable http endpoint for a DB cluster
+Grants permission to describe the hierarchy structure for an Amazon Connect instance

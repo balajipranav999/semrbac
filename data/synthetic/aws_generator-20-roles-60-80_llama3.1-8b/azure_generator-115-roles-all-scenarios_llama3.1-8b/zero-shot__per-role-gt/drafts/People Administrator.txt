@@ -1,0 +1,5 @@
+View and edit profile photos of all users in the organization.
+Manage people settings for all users in the organization.
+Update profile photo settings for all users in the organization.
+View and manage user profile photo upload history.
+Delete profile photos of all users in the organization.

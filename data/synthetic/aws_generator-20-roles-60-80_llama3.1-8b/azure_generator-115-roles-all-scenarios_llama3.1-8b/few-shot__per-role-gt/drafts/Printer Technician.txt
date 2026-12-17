@@ -1,0 +1,5 @@
+Register a new printer in the system
+Unregister a printer from the system
+Update the status of a printer
+View the status of all printers
+Update the details of a registered printer

@@ -1,0 +1,10 @@
+Manage all aspects of Microsoft Edge
+Read all aspects of Microsoft Edge
+Manage all aspects of Microsoft Intune
+Manage all aspects of Windows 365
+Manage all aspects of Microsoft Edge updates
+Configure and manage Microsoft Edge settings
+Read and manage Microsoft Edge user data
+Manage all aspects of Microsoft Edge deployment
+Read and manage Microsoft Edge performance metrics
+Configure and manage Microsoft Edge security settings

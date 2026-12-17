@@ -17,15 +17,9 @@ import pandas as pd
 RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "outputs", "generator",
                            "Experiment_Results")
 COLUMNS = {
-    ("summary_metrics", "avg_alignment_score"): "Alignment Score",
     ("summary_metrics", "avg_precision"): "Precision",
     ("summary_metrics", "avg_recall"): "Recall",
-    ("summary_metrics", "avg_predicted_count"): "Generated Permissions per Role",
-    ("advanced_metrics", "keyword_jaccard"): "Jaccard Index (Keywords)",
-    ("advanced_metrics", "js_divergence"): "JS Divergence (Lower is Better)",
-    ("advanced_metrics", "generated_total_assignments"): "Generated Total Assignments",
-    ("advanced_metrics", "generated_unique_permissions"): "Generated Unique Permissions",
-    ("advanced_metrics", "generated_reuse"): "Generated Reuse Rate",
+    ("summary_metrics", "avg_f1"): "F1",
 }
 
 

@@ -1,0 +1,10 @@
+Manage all aspects of Microsoft Defender for Cloud Apps
+Create and delete all resources in Microsoft Cloud App Security
+Read and update standard properties in Microsoft Cloud App Security
+Manage all aspects of authorization policy
+Update policies of applications
+Manage application provisioning secrets and credentials
+Start, restart, and pause application provisioning synchronization jobs
+Read policies of applications
+Update owners of applications
+Manage all aspects of Power Apps

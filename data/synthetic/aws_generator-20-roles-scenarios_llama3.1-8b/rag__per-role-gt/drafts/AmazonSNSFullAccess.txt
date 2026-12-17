@@ -1,0 +1,53 @@
+Create an Amazon SNS topic to record AWS Firewall Manager SNS logs.
+Enable sending SNS notifications about a specified event to a specified SNS topic.
+List all tags added to an Amazon SNS topic.
+Add tags to an Amazon SNS topic.
+Delete an endpoint for a device and mobile app from Amazon SNS.
+Set an Amazon SNS topic to use when delivering notifications for a verified identity.
+Disable sending SNS notifications about a specified event to a specified SNS topic.
+Get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance.
+Add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account.
+Set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity.
+Remove tags from an Amazon SNS topic.
+Update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline.
+List information about the ODB networks owned by your Amazon Web Services account.
+Designate the IAM role and Amazon Simple Notification Service (SNS) topic that AWS Firewall Manager (FM) could use to notify the FM administrator about major FM events and errors across the organization.
+Create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic.
+List all Amazon Honeycode domains and their verification status for your AWS Account.
+Configure WorkDocs to use Amazon SNS notifications.
+Create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC.
+Request a data set to be published to your Amazon S3 bucket.
+Update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance.
+View information about one or more of your Amazon Lightsail content delivery network (CDN) distributions.
+Request a support data set to be published to your Amazon S3 bucket.
+Return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system.
+Get information about a Resolver rule policy, which specifies the Resolver operations and resources that you want to allow another AWS account to use.
+Request verification of the Amazon Honeycode domains for your AWS Account.
+Query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications.
+Retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes.
+Verify a destination phone number with a one-time password (OTP) for an AWS account.
+Add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions.
+Get details about Amazon Honeycode teams for your AWS Account.
+List all origination numbers, and their metadata.
+Describe the resources associated with an Amazon ECS gateway.
+View details of an AWS Supply Chain instance.
+Describe one or more Amazon ECS capacity providers.
+Create an association between a notification rule and an Amazon SNS topic.
+Retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes.
+Get information about a specified association between a Resolver query logging configuration and an Amazon VPC.
+Get information about a specified Resolver query logging policy.
+List all the domain names registered with Amazon Route 53 for the current AWS account.
+Search phone number resources in an Amazon Connect instance or traffic distribution group.
+List the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation.
+View the AWS Supply Chain instances associated with an AWS account.
+View the current configuration related to the Amazon Detective integration with AWS Organizations.
+Check whether a domain name can be transferred to Amazon Route 53.
+Describe phone number resources in an Amazon Connect instance or traffic distribution group.
+List gateways owned by an AWS account in a region specified in the request.
+Return the Region that an Amazon S3 bucket resides in.
+Describe the ClassicLink DNS support status of one or more VPCs.
+Delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic.
+Get details of a Call Detail Record S3 bucket associated with your Amazon Chime account.
+View the Amazon Connect instances associated with an AWS account.
+DescribeImportTasks API.
+View the data points of a specific metric for an Amazon Lightsail content delivery network (CDN) distribution.

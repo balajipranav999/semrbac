@@ -1,0 +1,60 @@
+Create a CloudWatch dashboard
+Delete a CloudWatch dashboard
+Describe a CloudWatch dashboard
+List CloudWatch dashboards
+Update a CloudWatch dashboard
+Create a CloudWatch metric
+Delete a CloudWatch metric
+Describe a CloudWatch metric
+List CloudWatch metrics
+Update a CloudWatch metric
+Create a CloudWatch namespace
+Delete a CloudWatch namespace
+Describe a CloudWatch namespace
+List CloudWatch namespaces
+Update a CloudWatch namespace
+Create a CloudWatch alarm
+Delete a CloudWatch alarm
+Describe a CloudWatch alarm
+List CloudWatch alarms
+Update a CloudWatch alarm
+Create a CloudWatch event
+Delete a CloudWatch event
+Describe a CloudWatch event
+List CloudWatch events
+Update a CloudWatch event
+Create a CloudWatch insight
+Delete a CloudWatch insight
+Describe a CloudWatch insight
+List CloudWatch insights
+Update a CloudWatch insight
+Create a CloudWatch log group
+Delete a CloudWatch log group
+Describe a CloudWatch log group
+List CloudWatch log groups
+Update a CloudWatch log group
+Create a CloudWatch log stream
+Delete a CloudWatch log stream
+Describe a CloudWatch log stream
+List CloudWatch log streams
+Update a CloudWatch log stream
+Create a CloudWatch metric stream
+Delete a CloudWatch metric stream
+Describe a CloudWatch metric stream
+List CloudWatch metric streams
+Update a CloudWatch metric stream
+Create a CloudWatch resource
+Delete a CloudWatch resource
+Describe a CloudWatch resource
+List CloudWatch resources
+Update a CloudWatch resource
+Create a CloudWatch subscription filter
+Delete a CloudWatch subscription filter
+Describe a CloudWatch subscription filter
+List CloudWatch subscription filters
+Update a CloudWatch subscription filter
+Create a CloudWatch user data
+Delete a CloudWatch user data
+Describe a CloudWatch user data
+List CloudWatch user data
+Update a CloudWatch user data

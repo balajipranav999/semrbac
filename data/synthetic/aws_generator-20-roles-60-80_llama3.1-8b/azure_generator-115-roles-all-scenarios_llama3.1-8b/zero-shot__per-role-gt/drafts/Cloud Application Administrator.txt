@@ -1,0 +1,60 @@
+Create new app registrations.
+Delete existing app registrations.
+Update app registration details.
+View app registration details.
+Create new enterprise apps.
+Delete existing enterprise apps.
+Update enterprise app details.
+View enterprise app details.
+Create new API connections.
+Delete existing API connections.
+Update API connection details.
+View API connection details.
+Create new API permissions.
+Delete existing API permissions.
+Update API permission details.
+View API permission details.
+Create new API scopes.
+Delete existing API scopes.
+Update API scope details.
+View API scope details.
+Create new API keys.
+Delete existing API keys.
+Update API key details.
+View API key details.
+Create new API certificates.
+Delete existing API certificates.
+Update API certificate details.
+View API certificate details.
+Create new API credentials.
+Delete existing API credentials.
+Update API credential details.
+View API credential details.
+Create new API clients.
+Delete existing API clients.
+Update API client details.
+View API client details.
+Create new API secret keys.
+Delete existing API secret keys.
+Update API secret key details.
+View API secret key details.
+Create new API redirect URIs.
+Delete existing API redirect URIs.
+Update API redirect URI details.
+View API redirect URI details.
+Create new API permissions for enterprise apps.
+Delete existing API permissions for enterprise apps.
+Update API permission details for enterprise apps.
+View API permission details for enterprise apps.
+Create new API scopes for enterprise apps.
+Delete existing API scopes for enterprise apps.
+Update API scope details for enterprise apps.
+View API scope details for enterprise apps.
+Create new API keys for enterprise apps.
+Delete existing API keys for enterprise apps.
+Update API key details for enterprise apps.
+View API key details for enterprise apps.
+Create new API certificates for enterprise apps.
+Delete existing API certificates for enterprise apps.
+Update API certificate details for enterprise apps.
+View API certificate details for enterprise apps.

@@ -1,0 +1,10 @@
+Invite guest users to the organization.
+View guest user invitations.
+Cancel guest user invitations.
+View guest user invitation history.
+Send guest user invitations via email.
+Send guest user invitations via other notification channels.
+View guest user invitation status.
+Update guest user invitation settings.
+Delete guest user invitations.
+View guest user invitation details.

@@ -1,0 +1,11 @@
+Configure Active Directory to Microsoft Entra cloud provisioning
+Configure Microsoft Entra Connect
+Configure pass-through authentication (PTA)
+Configure password hash synchronization (PHS)
+Configure seamless single sign-on (seamless SSO)
+Configure federation settings
+Read and update all properties of Active Directory
+Read and update all properties of Microsoft Entra Connect (excluding Health)
+Create and manage Microsoft Entra Connect service requests
+Read basic properties on all resources in the Microsoft Entra admin center
+Read and update all properties of Microsoft Entra cloud provisioning

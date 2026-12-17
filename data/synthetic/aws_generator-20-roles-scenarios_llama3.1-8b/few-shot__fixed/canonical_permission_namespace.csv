@@ -1,0 +1,440 @@
+Permission Description
+Grants permission to view the details of an Amazon SNS topic
+Grants permission to describe a DynamoDB table provisioned throughput read capacity units
+"Grants permission to list all metrics in the specified namespace, metric name, and statistic, and dimensions"
+List the queues in the specified AWS region
+Grants permission to list all stack resource drifts
+Grants permission to view the list of Amazon SNS topics
+"Grants permission to list all metric alarms in the specified namespace, metric name, and statistic"
+"Grants permission to list all metric math expressions in the specified namespace, metric name, and statistic"
+"Grants permission to list all metric streams in the specified namespace, metric name, and statistic"
+List the queues in the specified AWS organization
+Grants permission to list all functions in a specific AWS Service in AWS Lambda
+Grants permission to view the list of RDS DB clusters
+Grants permission to delete an IAM policy
+Grants permission to describe a stack's stack policy during stack update
+Grants permission to list all stack resources
+Grants permission to list all DynamoDB table attributes
+Grants permission to view the IAM policies in the AWS Management Console.
+Grants permission to view the list of Amazon SNS platforms and their associated tags
+Grants permission to view the list of RDS parameter groups
+Grants permission to view the details of an Amazon SNS platform
+"Grants permission to list all statistic sets in the specified namespace, metric name, and statistic"
+Grants permission to delete a DynamoDB table
+Grants permission to delete an Amazon EC2 VPC
+Grants permission to describe a DynamoDB stream
+Grants permission to get the stack policy for a stack
+Grants permission to list all DynamoDB tables
+Grants permission to list all functions in AWS Lambda
+Grants permission to list all functions in a specific organization in AWS Lambda
+Grants permission to list all stack exports
+Grants permission to list all stack instances
+Grants permission to list all stack policies
+Grants permission to list all stack sets
+Grants permission to list all DynamoDB table actions
+Grants permission to list all DynamoDB table provisioned throughputs
+Grants permission to modify the Amazon EC2 instance's EBS volume
+Grants permission to update an IAM policy
+Grants permission to view the list of all EC2 instances with a specific placement group
+List the queues in the specified AWS account
+Grants permission to view the list of Amazon SNS platforms and their associated policies
+Grants permission to view the details of an Amazon SNS topic and its associated policies
+Grants permission to view the list of Amazon SNS platforms
+Grants permission to list all Amazon SNS subscriptions
+Grants permission to get the stack resource drift for a stack
+List the queues in the specified AWS region and organization
+Grants permission to view the details of an RDS DB cluster
+Grants permission to view the list of Amazon SNS platforms and their associated metrics
+Grants permission to list all Amazon SNS topics
+Grants permission to list all metric alarms in the specified namespace
+Grants permission to list all metric math expressions in the specified namespace
+Grants permission to list all metric streams in the specified namespace
+Grants permission to list table streams for a DynamoDB database
+Grants permission to view the list of Amazon SNS topics and their associated metrics
+Grants permission to view the list of Amazon SNS topics and their associated tags
+Grants permission
+Grants permission to create a CloudWatch composite alarm
+Grants permission to create a CloudWatch dashboard
+Grants permission to create a CloudWatch event pattern
+Grants permission to create a CloudWatch insight
+Grants permission to create a CloudWatch log group
+Grants permission to create a CloudWatch log stream
+Grants permission to create a CloudWatch metric
+Grants permission to create a CloudWatch metric alarm
+Grants permission to create a CloudWatch namespace
+Grants permission to create a CloudWatch resource
+Grants permission to create a new Amazon EC2 VPC endpoint
+Grants permission to create a new DynamoDB table
+Grants permission to create an AWS Lambda function URL
+Grants permission to create an AWS Lambda function code signing configuration
+Grants permission to get an alias in AWS Lambda
+Grants permission to delete an Amazon EC2 VPC route
+Grants permission to delete an existing AWS Lambda function URL
+Grants permission to delete an existing AWS Lambda function code signing configuration
+Grants permission to delete an existing AWS Lambda layer
+Grants permission to describe a DynamoDB table
+Grants permission to describe a DynamoDB table key schema
+Grants permission to describe a stack
+Grants permission to describe a stack's stack policy
+Grants permission to detect drift for a stack
+Grants permission to get the attributes of an Amazon SQS queue
+Grants permission to get the configuration set for an Amazon SNS subscription
+Grants permission to get the configuration set for an Amazon SNS subscription filter
+Grants permission to get the configuration set for an Amazon SNS topic
+Grants permission to get the drift information for a stack
+Grants permission to get the platform application settings for an Amazon SNS platform application
+Grants permission to get the platform claim settings for an Amazon SNS platform claim
+Grants permission to get the platform endpoint settings for an Amazon SNS platform endpoint
+Grants permission to get the platform grant settings for an Amazon SNS platform grant
+Grants permission to get the policy of an Amazon SQS queue
+Grants permission to get the stack export for a stack
+Grants permission to get the stack instance for a stack
+Grants permission to get the stack resource for a stack
+Grants permission to get the stack set for a stack
+Grants permission to list all Amazon SNS platform applications
+Grants permission to list all Amazon SNS platform claims
+Grants permission to list all Amazon SNS platform grants
+Grants permission to list all functions in a specific region in AWS Lambda
+Grants permission to list all metrics in the specified namespace
+Grants permission to send a message to an Amazon SQS queue
+Grants permission to update a DynamoDB table
+Grants permission to update an existing AWS Lambda function URL
+Grants permission to update an existing AWS Lambda function code signing configuration
+Grants permission to update an existing AWS Lambda layer
+Grants permission to view the IAM groups in the AWS Management Console.
+Grants permission to view the IAM policy versions in the AWS Management Console.
+Grants permission to view the IAM policy attachments in the AWS Management Console.
+Grants permission to view the IAM users in the AWS Management Console.
+Grants permission to view the list of Amazon SNS subscriptions and their associated tags
+Grants permission to view the list of RDS DB cluster snapshots
+Grants permission to view the details of an RDS instance
+Grants permission to view the list of RDS DB snapshots
+Grants permission to view the list of RDS option groups
+Grants permission to view the list of all EC2 instances in all VPCs
+Grants permission to view the list of all EC2 instances in all regions
+Grants permission to view the list of all EC2 instances in all subnets
+Grants permission to view the list of all EC2 instances with a specific attribute in all VPCs
+Grants permission to view the list of all EC2 instances with a specific attribute in all regions
+Grants permission to view the list of all EC2 instances with a specific attribute in all subnets
+Grants permission to view the list of all EC2 instances with a specific instance type in all regions
+Grants permission to view the list of all EC2 instances with a specific launch template in all VPCs
+Grants permission to view the list of all EC2 instances with a specific launch template in all regions
+Grants permission to view the list of all EC2 instances with a specific launch template in all subnets
+Grants permission to view the list of all EC2 instances with a specific placement group in all VPCs
+Grants permission to view the list of all EC2 instances with a specific placement group in all subnets
+Grants permission to view the list of all EC2 instances with a specific tag in all VPCs
+Grants permission to view the list of all EC2 instances with a specific tag in all regions
+Grants permission to view the list of all EC2 instances with a specific tag in all subnets
+Grants permission to attach an EBS volume to an Amazon EC2 instance
+Grants permission to attach an IAM policy to an IAM group
+Grants permission to attach an IAM policy to an IAM role
+Grants permission to attach an IAM policy to an IAM user
+Grants permission to change the message retention period of an Amazon SQS queue
+Grants permission to change the visibility timeout of a message in an Amazon SQS queue
+Grants permission to copy an object in a bucket
+Grants permission to create a DB instance
+Grants permission to create a DB parameter group
+Grants permission to create a DB snapshot
+Grants permission to create a DB subnet group
+Grants permission to create a new AWS Lambda function
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to create a new Amazon EC2 VPC peering connection
+Grants permission to create a new Amazon EC2 VPC route
+Grants permission to create a new Amazon EC2 VPC route table
+Grants permission to create a new Amazon EC2 VPC subnet
+Grants permission to create a new Amazon EC2 image
+Grants permission to create a new Amazon EC2 instance
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 network ACL
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to create a new Amazon EC2 route table
+Grants permission to create a new Amazon EC2 security group
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to create a new Amazon SQS queue
+Grants permission to create a new DynamoDB backup
+Grants permission to create a new DynamoDB index
+Grants permission to create a new DynamoDB stream
+Grants permission to create a new DynamoDB table action
+Grants permission to create a new DynamoDB table attribute
+Grants permission to create a new DynamoDB table provisioned throughput
+Grants permission to create a new DynamoDB table replica
+Grants permission to create a new DynamoDB table settings
+Grants permission to create a new EBS volume
+Grants permission to create a new IAM group
+Grants permission to create a new IAM group policy
+Grants permission to create a new IAM policy
+Grants permission to create a new IAM policy attachment
+Grants permission to create a new IAM policy version
+Grants permission to create a new IAM role
+Grants permission to create a new IAM role policy
+Grants permission to create a new IAM service-specific policy
+Grants permission to create a new IAM user
+Grants permission to create a new IAM user access key
+Grants permission to create a new IAM user login profile
+Grants permission to create a new bucket
+Grants permission to create a new bucket ACL
+Grants permission to create a new bucket access logging configuration
+Grants permission to create a new bucket analytics configuration
+Grants permission to create a new bucket inventory configuration
+Grants permission to create a new bucket lifecycle configuration
+Grants permission to create a new bucket notification configuration
+Grants permission to create a new bucket policy
+Grants permission to create a new bucket replication configuration
+Grants permission to create a new bucket requester pays configuration
+Grants permission to create a new bucket tagging configuration
+Grants permission to create a new bucket versioning configuration
+Grants permission to create a new object ACL
+Grants permission to create a new object in a bucket
+Grants permission to create a new stack
+Grants permission to create an AWS Lambda event source mapping
+Grants permission to create an AWS Lambda layer
+Grants permission to create an AWS Lambda layer version
+Grants permission to create an Amazon SNS platform application
+Grants permission to create an Amazon SNS platform claim
+Grants permission to create an Amazon SNS platform endpoint
+Grants permission to create an Amazon SNS platform grant
+Grants permission to create an Amazon SNS subscription filter
+Grants permission to create an Amazon SNS topic
+Grants permission to delete a CloudWatch composite alarm
+Grants permission to delete a CloudWatch dashboard
+Grants permission to delete a CloudWatch event pattern
+Grants permission to delete a CloudWatch insight
+Grants permission to delete a CloudWatch log group
+Grants permission to delete a CloudWatch log stream
+Grants permission to delete a CloudWatch metric
+Grants permission to delete a CloudWatch metric alarm
+Grants permission to delete a CloudWatch namespace
+Grants permission to delete a CloudWatch resource
+Grants permission to delete a DB instance
+Grants permission to delete a DB parameter group
+Grants permission to delete a DB snapshot
+Grants permission to delete a DB subnet group
+Grants permission to delete a DynamoDB backup
+Grants permission to delete a DynamoDB index
+Grants permission to delete a DynamoDB stream
+Grants permission to delete a DynamoDB table action
+Grants permission to delete a DynamoDB table provisioned throughput
+Grants permission to delete a DynamoDB table replica
+Grants permission to delete a DynamoDB table settings
+Grants permission to delete a bucket
+Grants permission to delete a bucket ACL
+Grants permission to delete a bucket access logging configuration
+Grants permission to delete a bucket analytics configuration
+Grants permission to delete a bucket inventory configuration
+Grants permission to delete a bucket lifecycle configuration
+Grants permission to delete a bucket notification configuration
+Grants permission to delete a bucket policy
+Grants permission to delete a bucket replication configuration
+Grants permission to delete a bucket requester pays configuration
+Grants permission to delete a bucket tagging configuration
+Grants permission to delete a bucket versioning configuration
+Grants permission to delete a message from an Amazon SQS queue
+Grants permission to delete a stack
+Grants permission to delete an Amazon EC2 VPC peering connection
+Grants permission to delete an Amazon EC2 VPC subnet
+Grants permission to delete an Amazon EC2 image
+Grants permission to delete an Amazon EC2 key pair
+Grants permission to delete an Amazon EC2 network ACL
+Grants permission to delete an Amazon EC2 network interface
+Grants permission to delete an Amazon EC2 placement group
+Grants permission to delete an Amazon EC2 route table
+Grants permission to delete an Amazon EC2 security group
+Grants permission to delete an Amazon EC2 snapshot
+Grants permission to delete an Amazon EC2 subnet
+Grants permission to delete an Amazon SNS platform application
+Grants permission to delete an Amazon SNS platform claim
+Grants permission to delete an Amazon SNS platform endpoint
+Grants permission to delete an Amazon SNS platform grant
+Grants permission to delete an Amazon SNS subscription filter
+Grants permission to delete an Amazon SNS topic
+Grants permission to delete an Amazon SQS queue
+Grants permission to delete an EBS volume
+Grants permission to delete an IAM group
+Grants permission to delete an IAM policy attachment
+Grants permission to delete an IAM role
+Grants permission to delete an IAM service-specific policy
+Grants permission to delete an IAM user
+Grants permission to delete an IAM user access key
+Grants permission to delete an IAM user login profile
+Grants permission to delete an existing AWS Lambda event source mapping
+Grants permission to delete an existing AWS Lambda function
+Grants permission to delete an existing AWS Lambda function alias
+Grants permission to delete an object ACL
+Grants permission to delete an object in a bucket
+Grants permission to describe
+Grants permission to describe a DB instance
+Grants permission to describe a DB parameter group
+Grants permission to describe a DB snapshot
+Grants permission to describe a DB subnet group
+Grants permission to describe a DynamoDB backup
+Grants permission to describe a DynamoDB index
+Grants permission to describe a DynamoDB table attribute definition
+Grants permission to describe a DynamoDB table replica
+Grants permission to describe a DynamoDB table settings
+Grants permission to describe a function in AWS Lambda
+Grants permission to describe a stack's drift detection status
+Grants permission to describe a stack's events
+Grants permission to describe a stack's import job
+Grants permission to describe a stack's notification configuration
+Grants permission to describe a stack's outputs
+Grants permission to describe a stack's parameters
+Grants permission to describe a stack's resources
+Grants permission to describe a stack's stack policy during stack export
+Grants permission to describe a stack's stack policy during stack import
+Grants permission to describe all stacks in the account
+Grants permission to detach an EBS volume from an Amazon EC2 instance
+Grants permission to detach an IAM policy from an IAM group
+Grants permission to detach an IAM policy from an IAM role
+Grants permission to detach an IAM policy from an IAM user
+Grants permission to get a function version in AWS Lambda
+Grants permission to get a layer in AWS Lambda
+Grants permission to get an event source in AWS Lambda
+Grants permission to get bucket
+Grants permission to get bucket policy for a specified bucket
+Grants permission to get bucket policy for a specified bucket version
+Grants permission to get bucket policy for a specified bucket version alias
+Grants permission to get function execution history in AWS Lambda
+Grants permission to get item attributes for a DynamoDB table
+Grants permission to get item for a DynamoDB table
+Grants permission to get the approximate number of messages in a dead-letter queue
+Grants permission to get the approximate number of messages in a queue
+Grants permission to get the approximate number of messages in a queue's content-based deduplication
+Grants permission to get the approximate number of messages in an Amazon SQS queue
+Grants permission to get the configuration for a stack
+Grants permission to get the configuration for all stacks
+Grants permission to get the queue URL of an Amazon SQS queue
+Grants permission to invoke an AWS Lambda function
+Grants permission to invoke an AWS Lambda function with a specific invocation type
+Grants permission to list CloudWatch composite alarms
+Grants permission to list CloudWatch dashboards
+Grants permission to list CloudWatch event patterns
+Grants permission to list CloudWatch insights
+Grants permission to list CloudWatch log groups
+Grants permission to list CloudWatch log streams
+Grants permission to list CloudWatch metric alarms
+Grants permission to list CloudWatch metrics
+Grants permission to list CloudWatch namespaces
+Grants permission to list CloudWatch resources
+Grants permission to list all Amazon SNS platform endpoints
+Grants permission to list all Amazon SNS platform endpoints by ARN
+Grants permission to list all Amazon SNS subscription filters
+Grants permission to list all Amazon SNS subscription filters by ARN
+Grants permission to list all Amazon SNS subscriptions by ARN
+Grants permission to list all Amazon SQS queues
+Grants permission to list all DynamoDB backups
+Grants permission to list all DynamoDB indexes
+Grants permission to list all DynamoDB streams
+Grants permission to list all DynamoDB table replicas
+Grants permission to list all DynamoDB table settings
+Grants permission to list all aliases for a function in AWS Lambda
+Grants permission to list all bucket ACLs
+Grants permission to list all bucket access logging configurations
+Grants permission to list all bucket analytics configurations
+Grants permission to list all bucket inventory configurations
+Grants permission to list all bucket lifecycle configurations
+Grants permission to list all bucket notification configurations
+Grants permission to list all bucket policies
+Grants permission to list all bucket replication configurations
+Grants permission to list all bucket requester pays configurations
+Grants permission to list all bucket tagging configurations
+Grants permission to list all bucket versioning configurations
+Grants permission to list all buckets
+Grants permission to list all buckets in the AWS account
+Grants permission to list all event sources for a function in AWS Lambda
+Grants permission to list all functions
+Grants permission to list all functions in a specific AWS Management Console in AWS Lambda
+Grants permission to list all functions in a specific AWS OU in AWS Lambda
+Grants permission to list all functions in a specific AWS Root in AWS Lambda
+Grants permission to list all layers in AWS Lambda
+Grants permission to list all metric alarms in the account
+Grants permission to list all metric math expressions in the account
+Grants permission to list all metric streams in the account
+Grants permission to list all metrics in the account
+"Grants permission to list all metrics in the specified namespace, metric name, and statistic"
+Grants permission to list all namespaces in the account
+Grants permission to list all object ACLs
+Grants permission to list all objects in a bucket
+Grants permission to list all stack resources for all stacks
+Grants permission to list all stacks in the account
+Grants permission to list all statistic sets in the account
+Grants permission to list all statistic sets in the specified namespace
+Grants permission to list all statistic sets in the specified namespace and metric name
+Grants permission to list all versions of a function in AWS Lambda
+Grants permission to list items for a DynamoDB table
+Grants permission to list tables in a DynamoDB database
+Grants permission to modify the Amazon EC2 instance type
+Grants permission to modify the Amazon EC2 instance's key pair
+Grants permission to modify the Amazon EC2 instance's monitoring
+Grants permission to modify the Amazon EC2 instance's security group
+Grants permission to move an object in a bucket
+Grants permission to publish an AWS Lambda function version
+Grants permission to publish messages to an Amazon SNS topic
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to restore an object in a bucket
+Grants permission to start a stopped Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to subscribe to an Amazon SNS topic
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to unsubscribe from an Amazon SNS topic
+Grants permission to update
+Grants permission to update a CloudWatch composite alarm
+Grants permission to update a CloudWatch dashboard
+Grants permission to update a CloudWatch event pattern
+Grants permission to update a CloudWatch insight
+Grants permission to update a CloudWatch log group
+Grants permission to update a CloudWatch log stream
+Grants permission to update a CloudWatch metric
+Grants permission to update a CloudWatch metric alarm
+Grants permission to update a CloudWatch namespace
+Grants permission to update a CloudWatch resource
+Grants permission to update a DynamoDB backup
+Grants permission to update a DynamoDB index
+Grants permission to update a DynamoDB stream
+Grants permission to update a DynamoDB table action
+Grants permission to update a DynamoDB table attribute
+Grants permission to update a DynamoDB table provisioned throughput
+Grants permission to update a DynamoDB table replica
+Grants permission to update a DynamoDB table settings
+Grants permission to update an IAM group
+Grants permission to update an IAM policy attachment
+Grants permission to update an IAM role
+Grants permission to update an IAM role policy
+Grants permission to update an IAM service-specific policy
+Grants permission to update an IAM user
+Grants permission to update an IAM user access key
+Grants permission to update an IAM user login profile
+Grants permission to update an existing AWS Lambda event source mapping
+Grants permission to update an existing AWS Lambda function
+Grants permission to update an existing AWS Lambda function alias
+Grants permission to update an existing stack
+Grants permission to view the IAM dashboard in the AWS Management Console.
+Grants permission to view the IAM policies
+Grants permission to view the IAM policy's JSON in the AWS Management Console.
+Grants permission to view the IAM roles in the AWS Management Console.
+Grants permission to view the IAM roles' trust relationships in the AWS Management Console.
+Grants permission to view the IAM users' MFA devices in the AWS Management Console.
+Grants permission to view the IAM users' access keys in the AWS Management Console.
+Grants permission to view the IAM users' login profiles in the AWS Management Console.
+Grants permission to view the details of a specific EC2 instance
+Grants permission to view the details of a specific EC2 key pair
+Grants permission to view the details of a specific EC2 network ACL
+Grants permission to view the details of a specific EC2 security group
+Grants permission to view the details of a specific EC2 snapshot
+Grants permission to view the details of a specific EC2 volume
+Grants permission to view the details of an Amazon SNS subscription and its associated metrics
+Grants permission to view the details of an RDS DB cluster parameter group
+Grants permission to view the details of an RDS parameter group
+Grants permission to view the list of RDS instances
+Grants permission to view the list of all EC2 instances
+Grants permission to view the list of all EC2 instances with a specific attribute
+Grants permission to view the list of all EC2 instances with a specific instance type
+Grants permission to view the list of all EC2 instances with a specific instance type in a specific VPC
+Grants permission to view the list of all EC2 instances with a specific launch template
+Grants permission to view the list of all EC2 instances with a specific tag
+Grants permission to view the list of all EC2 key pairs
+Grants permission to view the list of all EC2 network ACLs
+Grants permission to view the list of all EC2 security groups
+Grants permission to view the list of all EC2 snapshots
+Grants permission to view the list of all EC2 volumes

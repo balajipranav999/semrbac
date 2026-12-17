@@ -1,0 +1,11 @@
+Read basic properties on single-directory applications
+Read owners on single-directory applications
+Read basic properties on users
+Read manager of users
+Read basic profile of users
+Read license details of users
+Read owned devices of users
+Read owned objects of users
+Read device memberships
+Read standard properties of permission grant policies
+Read standard properties of application role assignments

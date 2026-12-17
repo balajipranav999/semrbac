@@ -1,0 +1,10 @@
+Create and manage search settings
+Read and configure search query rules
+Create and manage search result sources
+Configure search result ranking and scoring
+Manage search query suggestions
+Configure search query logging and analytics
+Create and manage search indexes
+Configure search query filters and scopes
+Read and configure search settings for specific applications
+Manage search query throttling and rate limits

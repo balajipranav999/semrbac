@@ -1,0 +1,5 @@
+Grants permission to list all buckets in the AWS account
+Grants permission to get bucket policy for a specified bucket
+Grants permission to get bucket policy for a specified bucket version
+Grants permission to get bucket policy for a specified bucket version alias
+Grants permission to get bucket

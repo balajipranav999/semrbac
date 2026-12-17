@@ -1,0 +1,21 @@
+{
+  "PLATFORM_NAME": "",
+  "ROLES_FILE": "data/azure/Azure_Roles_Description.csv",
+  "NUM_ROLES": 0,
+  "GENERATION_STRATEGY": "rag",
+  "LLM_PROVIDER": "auto",
+  "LLM_MODEL_NAME": "llama3.1:8b",
+  "LLM_TEMPERATURE": 0.1,
+  "LLM_MAX_TOKENS": 6144,
+  "LLM_CONTEXT": 8192,
+  "RANDOM_SEED": 42,
+  "PERMISSION_COUNT_MODE": "range",
+  "PERMISSION_COUNT": 10,
+  "PERMISSION_COUNT_MIN": 5,
+  "PERMISSION_COUNT_MAX": 20,
+  "SBERT_MODEL_NAME": "all-MiniLM-L6-v2",
+  "DEDUPLICATION_THRESHOLD": 0.85,
+  "KNOWLEDGE_BASE_CHUNKS": "data/azure/knowledge_base/entra_actions_chunks.json",
+  "RAG_TOP_K": 25,
+  "USES_GROUND_TRUTH_COUNTS": false
+}

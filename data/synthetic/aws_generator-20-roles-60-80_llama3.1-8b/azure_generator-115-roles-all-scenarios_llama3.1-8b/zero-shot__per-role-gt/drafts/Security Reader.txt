@@ -1,0 +1,32 @@
+Read security information in Microsoft Entra ID.
+View security reports in Microsoft Entra ID.
+Access Microsoft Entra ID security dashboards.
+View user security settings in Microsoft Entra ID.
+Read security alerts in Microsoft Entra ID.
+View security audit logs in Microsoft Entra ID.
+Access Microsoft Entra ID security policies.
+Read security group membership in Microsoft Entra ID.
+View security role assignments in Microsoft Entra ID.
+Access Microsoft Entra ID security settings.
+Read security user information in Microsoft Entra ID.
+View security device information in Microsoft Entra ID.
+Access Microsoft Entra ID security reports.
+Read security application information in Microsoft Entra ID.
+View security service information in Microsoft Entra ID.
+Access Microsoft Entra ID security user settings.
+Read security group information in Microsoft Entra ID.
+View security role information in Microsoft Entra ID.
+Access Microsoft Entra ID security device settings.
+Read security service settings in Microsoft Entra ID.
+View security application settings in Microsoft Entra ID.
+Access Microsoft Entra ID security group settings.
+Read security user settings in Microsoft Entra ID.
+View security device settings in Microsoft Entra ID.
+Access Microsoft Entra ID security role settings.
+Read security reports in Office 365.
+View security dashboards in Office 365.
+Access Office 365 security settings.
+Read security user information in Office 365.
+View security group membership in Office 365.
+Access Office 365 security policies.
+Read security alerts in Office 365.

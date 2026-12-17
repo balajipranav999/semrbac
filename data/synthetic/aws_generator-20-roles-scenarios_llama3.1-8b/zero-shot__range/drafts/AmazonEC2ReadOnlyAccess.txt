@@ -1,0 +1,30 @@
+View EC2 instances in the AWS Management Console.
+View EC2 instance details in the AWS Management Console.
+View EC2 instance tags in the AWS Management Console.
+View EC2 instance security groups in the AWS Management Console.
+View EC2 instance network interfaces in the AWS Management Console.
+View EC2 instance volumes in the AWS Management Console.
+View EC2 instance snapshots in the AWS Management Console.
+View EC2 instance AMIs in the AWS Management Console.
+View EC2 instance key pairs in the AWS Management Console.
+View EC2 instance monitoring data in the AWS Management Console.
+View EC2 instance events in the AWS Management Console.
+View EC2 instance system logs in the AWS Management Console.
+View EC2 instance flow logs in the AWS Management Console.
+View EC2 instance network ACLs in the AWS Management Console.
+View EC2 instance route tables in the AWS Management Console.
+View EC2 instance VPCs in the AWS Management Console.
+View EC2 instance subnets in the AWS Management Console.
+View EC2 instance security group rules in the AWS Management Console.
+View EC2 instance network security groups in the AWS Management Console.
+View EC2 instance instance types in the AWS Management Console.
+View EC2 instance storage in the AWS Management Console.
+View EC2 instance instance metadata in the AWS Management Console.
+View EC2 instance user data in the AWS Management Console.
+View EC2 instance system information in the AWS Management Console.
+View EC2 instance hardware in the AWS Management Console.
+View EC2 instance software in the AWS Management Console.
+View EC2 instance operating system in the AWS Management Console.
+View EC2 instance instance state in the AWS Management Console.
+View EC2 instance lifecycle in the AWS Management Console.
+View EC2 instance lifecycle in the

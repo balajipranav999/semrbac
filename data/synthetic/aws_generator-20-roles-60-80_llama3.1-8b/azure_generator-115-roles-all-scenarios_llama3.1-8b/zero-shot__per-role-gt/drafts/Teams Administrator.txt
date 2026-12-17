@@ -1,0 +1,33 @@
+Create new teams
+Delete existing teams
+Update team settings
+View team settings
+Create new channels
+Delete existing channels
+Update channel settings
+View channel settings
+Create new teams templates
+Delete existing teams templates
+Update teams templates settings
+View teams templates settings
+Create new apps
+Delete existing apps
+Update app settings
+View app settings
+Create new connectors
+Delete existing connectors
+Update connector settings
+View connector settings
+Create new policies
+Delete existing policies
+Update policy settings
+View policy settings
+Create new user assignments
+Delete existing user assignments
+Update user assignment settings
+View user assignment settings
+Create new team owners
+Delete existing team owners
+Update team owner settings
+View team owner settings
+Create new guest settings

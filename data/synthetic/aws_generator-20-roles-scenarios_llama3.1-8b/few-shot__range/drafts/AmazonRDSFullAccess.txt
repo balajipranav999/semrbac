@@ -1,0 +1,44 @@
+Grants permission to create a DB instance
+Grants permission to delete a DB instance
+Grants permission to describe a DB instance
+Grants permission to describe a DB parameter group
+Grants permission to describe a DB snapshot
+Grants permission to describe a DB subnet group
+Grants permission to describe a DB cluster
+Grants permission to describe a DB cluster parameter group
+Grants permission to describe a DB cluster snapshot
+Grants permission to describe a DB cluster subnet group
+Grants permission to create a DB parameter group
+Grants permission to create a DB snapshot
+Grants permission to create a DB subnet group
+Grants permission to create a DB cluster
+Grants permission to create a DB cluster parameter group
+Grants permission to create a DB cluster snapshot
+Grants permission to create a DB cluster subnet group
+Grants permission to modify a DB instance
+Grants permission to modify a DB parameter group
+Grants permission to modify a DB snapshot
+Grants permission to modify a DB subnet group
+Grants permission to modify a DB cluster
+Grants permission to modify a DB cluster parameter group
+Grants permission to modify a DB cluster snapshot
+Grants permission to modify a DB cluster subnet group
+Grants permission to reboot a DB instance
+Grants permission to restore a DB instance to a point-in-time
+Grants permission to restore a DB instance from a DB snapshot
+Grants permission to restore a DB instance from a DB cluster snapshot
+Grants permission to start a DB instance
+Grants permission to stop a DB instance
+Grants permission to delete a DB parameter group
+Grants permission to delete a DB snapshot
+Grants permission to delete a DB subnet group
+Grants permission to delete a DB cluster
+Grants permission to delete a DB cluster parameter group
+Grants permission to delete a DB cluster snapshot
+Grants permission to delete a DB cluster subnet group
+Grants permission to describe a DB cluster member
+Grants permission to create a DB cluster member
+Grants permission to modify a DB cluster member
+Grants permission to reboot a DB cluster member
+Grants permission to start a DB cluster member
+Grants permission to stop a DB cluster member

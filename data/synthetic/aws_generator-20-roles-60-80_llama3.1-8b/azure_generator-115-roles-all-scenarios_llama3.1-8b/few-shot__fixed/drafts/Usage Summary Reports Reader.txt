@@ -1,0 +1,10 @@
+Read Usage reports
+Read Adoption Score
+View report filters and time ranges
+Export Usage reports to CSV or PDF
+View report data for all users
+View report data for specific users (but not user details)
+View report data for specific groups
+View report data for specific services
+View report data for specific time periods
+View report data for specific locations

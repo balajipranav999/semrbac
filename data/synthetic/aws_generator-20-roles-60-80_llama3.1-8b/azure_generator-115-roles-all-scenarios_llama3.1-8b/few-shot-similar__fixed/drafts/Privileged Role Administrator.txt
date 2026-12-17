@@ -1,0 +1,10 @@
+Manage role assignments in Microsoft Entra ID
+Manage Privileged Identity Management
+View and edit role assignments for Privileged Identity Management
+Create and delete Privileged Identity Management roles
+Assign and unassign users to Privileged Identity Management roles
+View and edit Privileged Identity Management role settings
+Manage access reviews for Privileged Identity Management role assignments
+View and edit Privileged Identity Management access reviews
+Manage Privileged Identity Management access packages
+View and edit Privileged Identity Management access package assignments

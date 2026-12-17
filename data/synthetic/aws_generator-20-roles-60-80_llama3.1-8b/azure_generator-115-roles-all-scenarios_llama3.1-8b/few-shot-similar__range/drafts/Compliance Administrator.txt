@@ -1,0 +1,14 @@
+Read and manage compliance configuration in Microsoft Entra ID
+Read and manage compliance reports in Microsoft Entra ID
+Read and manage compliance configuration in Microsoft 365
+Read and manage compliance reports in Microsoft 365
+View and manage compliance settings for Microsoft Entra ID
+View and manage compliance settings for Microsoft 365
+Read and manage compliance-related audit logs in Microsoft Entra ID
+Read and manage compliance-related audit logs in Microsoft 365
+Configure and manage compliance policies in Microsoft Entra ID
+Configure and manage compliance policies in Microsoft 365
+View and manage compliance-related reports in Microsoft Entra ID
+View and manage compliance-related reports in Microsoft 365
+Read and manage compliance-related settings in Microsoft Entra ID
+Read and manage compliance-related settings in Microsoft 365

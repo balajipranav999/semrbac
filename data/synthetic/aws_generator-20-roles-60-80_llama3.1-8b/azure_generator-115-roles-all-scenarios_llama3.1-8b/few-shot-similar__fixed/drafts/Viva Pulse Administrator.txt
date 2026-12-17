@@ -1,0 +1,10 @@
+Create and manage all settings for Microsoft Viva Pulse app
+Read and configure all settings for Microsoft Viva Pulse app
+Manage all user settings for Microsoft Viva Pulse app
+Manage all team settings for Microsoft Viva Pulse app
+Configure all integrations for Microsoft Viva Pulse app
+Manage all analytics and reporting for Microsoft Viva Pulse app
+Configure all notifications for Microsoft Viva Pulse app
+Manage all user access and permissions for Microsoft Viva Pulse app
+Configure all settings for Microsoft Viva Pulse app integrations with other Microsoft apps
+Read and manage all audit logs for Microsoft Viva Pulse app

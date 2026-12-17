@@ -1,0 +1,10 @@
+Configure identity providers for direct federation
+View and manage identity provider connections
+Add and remove identity providers
+Edit identity provider settings
+Test identity provider connections
+View identity provider logs
+Configure identity provider authentication protocols
+Manage identity provider user mappings
+View and edit identity provider metadata
+Remove identity provider connections

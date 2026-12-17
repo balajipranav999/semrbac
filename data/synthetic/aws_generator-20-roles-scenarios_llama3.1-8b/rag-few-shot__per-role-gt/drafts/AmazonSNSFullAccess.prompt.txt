@@ -1,0 +1,90 @@
+You are a cloud architect who designs role-based access control (RBAC). The roles are for AWS IAM.
+
+Task: list the permissions that the role "AmazonSNSFullAccess" needs. Write each permission as a short, human-readable description of one thing the role holder can do.
+
+Role description: "Provides full access to Amazon SNS via the AWS Management Console."
+
+--- EXAMPLE ROLES (follow their style and level of detail; do not copy them) ---
+Role: IAMReadOnlyAccess
+Description: "Provides read only access to IAM via the AWS Management Console."
+Permissions:
+- Grants permission to generate a credential report for the AWS account
+- Grants permission to generate a service last accessed data report for an IAM resource
+- Grants permission to retrieve information about when the specified access key was last used
+
+Role: CloudWatchFullAccessV2
+Description: "Provides full access to CloudWatch."
+Permissions:
+- Grants permission to describe a set of scaling policies or all scaling policies in the specified namespace
+- Grants permission to batch delete instrumentation configurations
+- Grants permission to batch retrieve a service level objective budget report
+--- END OF EXAMPLES ---
+
+--- PERMISSION REFERENCE (from the documentation; use it to stay factual, and leave out entries the role does not need) ---
+- Grants permission to retrieve information about the Amazon Simple Notification Service (SNS) topic that is used to record AWS Firewall Manager SNS logs
+- Grants permission to enable the process of sending Amazon Simple Notification Service (SNS) notifications about a specified event to a specified SNS topic
+- Grants permission to list all tags added to the specified Amazon SNS topic
+- Grants permission to add tags to the specified Amazon SNS topic
+- Grants permission to delete the endpoint for a device and mobile app from Amazon SNS
+- Grants permission to set an Amazon Simple Notification Service (Amazon SNS) topic to use when delivering notifications for a verified identity
+- Grants permission to disable the process of sending Amazon Simple Notification Service (SNS) notifications about a specified event to a specified SNS topic
+- Grants permission to get details about a prompt's presigned Amazon S3 URL in an Amazon Connect instance
+- Grants permission to add a destination phone number and send a one-time password (OTP) to that phone number for an AWS account
+- Grants permission to set whether Amazon SES includes the original email headers in the Amazon Simple Notification Service (Amazon SNS) notifications of a specified type for a given identity (an email address or a domain)
+- Grants permission to remove tags from the specified Amazon SNS topic
+- Update only Amazon Simple Notification Service (Amazon SNS) notifications for a pipeline
+- Grants permission to list information about the ODB networks owned by your Amazon Web Services account
+- Grants permission to designate the IAM role and Amazon Simple Notification Service (SNS) topic that AWS Firewall Manager (FM) could use to notify the FM administrator about major FM events and errors across the organization
+- Grants permission to create a delivery channel object to deliver configuration information to an Amazon S3 bucket and Amazon SNS topic
+- Grants permission to list all Amazon Honeycode domains and their verification status for your AWS Account
+- Grants permission to configure WorkDocs to use Amazon SNS notifications
+- Grants permission to create a private namespace based on DNS, which will be visible only inside a specified Amazon VPC
+- Request a data set to be published to your Amazon S3 bucket.
+- Grants permission to update a prompt's name, description, and Amazon S3 URI in an Amazon Connect instance
+- Grants permission to view information about one or more of your Amazon Lightsail content delivery network (CDN) distributions
+- Request a support data set to be published to your Amazon S3 bucket.
+- Grants permission to return the description of all DNS aliases owned by your Amazon FSx for Windows File Server file system
+- Grants permission to get information about a Resolver rule policy, which specifies the Resolver operations and resources that you want to allow another AWS account to use
+- Grants permission to request verification of the Amazon Honeycode domains for your AWS Account
+- Grants permission to query the protocol and endpoint that were provided when subscribing to SNS topics for exception notifications
+- Grants permission to retrieve statistical data and other information about AWS resources that Amazon Macie monitors and analyzes
+- Grants permission to verify a destination phone number with a one-time password (OTP) for an AWS account
+- Grants permission to add a statement to a topic's access control policy, granting access for the specified AWS accounts to the specified actions
+- Grants permission to get details about Amazon Honeycode teams for your AWS Account
+- Grants permission to list all origination numbers, and their metadata
+- Grants permission to describe the resources associated with an Amazon ECS gateway
+- Grants permission to view details of an AWS Supply Chain instance
+- Grants permission to view details of an AWS Supply Chain instance
+- Grants permission to describe one or more Amazon ECS capacity providers
+- Grants permission to create an association between a notification rule and an Amazon SNS topic
+- Grants permission to retrieve statistical data and other information about S3 buckets that Amazon Macie monitors and analyzes
+- Grants permission to get information about a specified association between a Resolver query logging configuration and an Amazon VPC. When you associate a VPC with a query logging configuration, Resolver logs DNS queries that originate in that VPC
+- Grants permission to get information about a specified Resolver query logging policy, which specifies the Resolver query logging operations and resources that you want to allow another AWS account to use
+- Grants permission to list all the domain names registered with Amazon Route 53 for the current AWS account
+- Grants permission to search phone number resources in an Amazon Connect instance or traffic distribution group
+- Grants permission to list the Amazon resource names (ARNs) of all of the views available in the AWS Region in which you call this operation
+- Grants permission to view the AWS Supply Chain instances associated with an AWS account
+- Grants permission to view the current configuration related to the Amazon Detective integration with AWS Organizations
+- Grants permission to check whether a domain name can be transferred to Amazon Route 53
+- Grants permission to describe phone number resources in an Amazon Connect instance or traffic distribution group
+- Grants permission to list gateways owned by an AWS account in a region specified in the request. The returned list is ordered by gateway Amazon Resource Name (ARN)
+- Grants permission to return the Region that an Amazon S3 bucket resides in
+- Grants permission to describe the ClassicLink DNS support status of one or more VPCs
+- Grants permission to delete an AWS Firewall Manager association with the IAM role and the Amazon Simple Notification Service (SNS) topic that is used to notify the FM administrator about major FM events and errors across the organization
+- Grants permission to get details of a Call Detail Record S3 bucket associated with your Amazon Chime account
+- Grants permission to view the Amazon Connect instances associated with an AWS account
+- Grants permission to DescribeImportTasks API. DescribeImportTasks returns an array of import tasks for your user, including status information, times, IDs, the Amazon S3 Object URL for the import file, and more
+- Grants permission to view the data points of a specific metric for an Amazon Lightsail content delivery network (CDN) distribution
+- Grants permission to get information about all CloudFormation stacks used to create Amazon EC2 resources from exported Amazon Lightsail snapshots
+- Grants permission to describe the current role and list of Amazon S3 log buckets used by the DDoS Response team to access your AWS account while assisting with attack mitigation
+- Grants permission to update the IAM role of an Amazon S3 integration
+- Grants permission to list the configurations for DNS query logging that are associated with the current AWS account or the configuration that is associated with a specified hosted zone
+- Grants permission to specify an AWS account that you want to share rules with, the Resolver rules that you want to share, and the operations that you want the account to be able to perform on those rules
+- Grants permission to list the sites for your AWS account
+--- END OF REFERENCE ---
+
+Rules:
+- Write exactly 53 permissions.
+- Base every permission on the role description and the reference. Do not invent capabilities.
+- Write in plain words, like the reference. Do not copy API names or identifiers.
+- Answer with the list only: one permission per line, each starting with "- ".

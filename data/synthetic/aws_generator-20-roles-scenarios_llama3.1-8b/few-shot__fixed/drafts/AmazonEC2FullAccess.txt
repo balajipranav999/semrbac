@@ -1,0 +1,48 @@
+Grants permission to create a new Amazon EC2 instance
+Grants permission to start a stopped Amazon EC2 instance
+Grants permission to stop an Amazon EC2 instance
+Grants permission to terminate an Amazon EC2 instance
+Grants permission to reboot an Amazon EC2 instance
+Grants permission to modify the Amazon EC2 instance type
+Grants permission to modify the Amazon EC2 instance's security group
+Grants permission to modify the Amazon EC2 instance's key pair
+Grants permission to modify the Amazon EC2 instance's monitoring
+Grants permission to modify the Amazon EC2 instance's EBS volume
+Grants permission to modify the Amazon EC2 instance's EBS volume's size
+Grants permission to modify the Amazon EC2 instance's EBS volume's type
+Grants permission to attach an EBS volume to an Amazon EC2 instance
+Grants permission to detach an EBS volume from an Amazon EC2 instance
+Grants permission to create a new EBS volume
+Grants permission to delete an EBS volume
+Grants permission to create a new Amazon EC2 snapshot
+Grants permission to delete an Amazon EC2 snapshot
+Grants permission to create a new Amazon EC2 image
+Grants permission to delete an Amazon EC2 image
+Grants permission to create a new Amazon EC2 security group
+Grants permission to delete an Amazon EC2 security group
+Grants permission to create a new Amazon EC2 key pair
+Grants permission to delete an Amazon EC2 key pair
+Grants permission to create a new Amazon EC2 placement group
+Grants permission to delete an Amazon EC2 placement group
+Grants permission to create a new Amazon EC2 network interface
+Grants permission to delete an Amazon EC2 network interface
+Grants permission to create a new Amazon EC2 network ACL
+Grants permission to delete an Amazon EC2 network ACL
+Grants permission to create a new Amazon EC2 route table
+Grants permission to delete an Amazon EC2 route table
+Grants permission to create a new Amazon EC2 subnet
+Grants permission to delete an Amazon EC2 subnet
+Grants permission to create a new Amazon EC2 VPC
+Grants permission to delete an Amazon EC2 VPC
+Grants permission to create a new Amazon EC2 VPC endpoint
+Grants permission to delete an Amazon EC2 VPC endpoint
+Grants permission to create a new Amazon EC2 VPC peering connection
+Grants permission to delete an Amazon EC2 VPC peering connection
+Grants permission to create a new Amazon EC2 VPC route
+Grants permission to delete an Amazon EC2 VPC route
+Grants permission to create a new Amazon EC2 VPC route table
+Grants permission to delete an Amazon EC2 VPC route table
+Grants permission to create a new Amazon EC2 VPC subnet
+Grants permission to delete an Amazon EC2 VPC subnet
+Grants permission to create a new Amazon EC2 VPC endpoint connection
+Grants permission to delete an Amazon EC2 VPC endpoint connection

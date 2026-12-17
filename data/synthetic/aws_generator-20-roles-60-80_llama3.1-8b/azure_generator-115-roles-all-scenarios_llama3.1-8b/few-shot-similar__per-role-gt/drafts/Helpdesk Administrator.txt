@@ -1,0 +1,9 @@
+Reset passwords for non-administrators
+Reset passwords for Helpdesk Administrators
+Read user properties in the Microsoft 365 admin center
+Configure user settings in the Microsoft 365 admin center
+Reset passwords for users in a specific domain
+Reset passwords for users in a specific organization
+View password reset history for non-administrators
+View password reset history for Helpdesk Administrators
+Manage password reset policies for non-administrators

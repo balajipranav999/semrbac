@@ -1,0 +1,10 @@
+Create and manage the authentication methods policy
+Read and update all properties of the tenant-wide MFA settings
+Create and manage the password protection policy
+Read and update all properties of the verifiable credentials
+Create new authentication methods policy configurations
+Delete existing authentication methods policy configurations
+Update tenant-wide MFA settings to enforce stronger authentication
+Configure password protection policy settings for password expiration
+View and manage verifiable credentials issued to users
+Update the authentication methods policy to require MFA for all users

@@ -1,0 +1,6 @@
+Manage all aspects of Power BI
+Manage all aspects of the Fabric product
+Manage all aspects of Power Apps
+Manage all aspects of Microsoft Power Automate
+Manage all aspects of SharePoint Advanced Management
+Manage all aspects of the Security and Compliance centers

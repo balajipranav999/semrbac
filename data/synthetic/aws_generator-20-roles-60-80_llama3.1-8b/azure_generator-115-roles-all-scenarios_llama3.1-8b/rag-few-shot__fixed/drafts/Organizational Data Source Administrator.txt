@@ -1,0 +1,10 @@
+Manage all aspects of organizational data in Microsoft 365
+Read all aspects of organizational data in Microsoft 365
+Create and manage application provisioning synchronization jobs and schema.
+Create and manage Microsoft 365 service requests
+Manage all aspects of Office 365 Compliance Manager
+Manage all aspects of Exchange Online
+Manage all aspects of Microsoft Intune
+Read and update all properties of content understanding in Microsoft 365 admin center
+Read analytics reports of content understanding in Microsoft 365 admin center
+Create and manage all settings for Microsoft 365 Copilot
