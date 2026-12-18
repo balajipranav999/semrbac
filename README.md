@@ -26,7 +26,7 @@ On Windows PowerShell, if activation is blocked, run `Set-ExecutionPolicy -Scope
 | Install command | Adds | Enables |
 |---|---|---|
 | `pip install -e .` | numpy, pandas, scipy, scikit-learn | Data loading and evaluation (`semrbac.evaluate`). |
-| `pip install -e ".[embeddings]"` | sentence-transformers, torch (CPU), gensim | The miner, the unmodified-metric baseline and the annotator with Sentence-BERT (the paper's setting), GloVe, FastText or Word2Vec. |
+| `pip install -e ".[embeddings]"` | sentence-transformers, torch (CPU), gensim | The miner and the unmodified-metric baseline with Sentence-BERT (the paper's setting), GloVe, FastText or Word2Vec. |
 | `pip install -e ".[llm]"` | ollama, openai | The LLM baselines (`semrbac.baselines --run llm llm_with_upa`). |
 | `pip install -e ".[generator]"` | `embeddings` and `llm`, plus google-genai, streamlit, pymupdf, fpdf, nltk, matplotlib | The RBAC Role Permission Generator, its web UI (with optional synthetic users), PDF knowledge bases and PDF reports. |
 | `pip install -e ".[demo]"` | streamlit | The demo app (`demo/app.py`). |
@@ -60,8 +60,6 @@ python -m semrbac.baselines --run llm llm_with_upa
 # Evaluate any set of roles
 python -m semrbac.evaluate --roles my_roles.json
 
-# Review an existing role catalogue (Azure; --run aws for AWS)
-python -m semrbac.annotate
 ```
 
 Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-step guide](docs/generator_ui_guide.md) or watch the [5-minute walkthrough video](docs/videos/generator_walkthrough.mp4).
@@ -86,7 +84,6 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 | Baselines: LLM, LLM with UPA | `python -m semrbac.baselines --run llm llm_with_upa` | `outputs/baselines/llm/`, `outputs/baselines/llm_with_upa/` |
 | LLM baseline, from saved answers | `python -m semrbac.baselines --run llm --saved-answers data/synthetic/azure_baselines_llama3.1-8b/llm` | `outputs/baselines/llm_saved_answers/` |
 | Evaluate any roles | `python -m semrbac.evaluate --roles outputs/miner/modified_sbert/roles_standard.json` | next to the roles file (or `--out`) |
-| Review a role catalogue | `python -m semrbac.annotate --run azure` | `outputs/annotate/azure/` |
 | Tests | `python -m pytest` | terminal |
 
 `--run` takes several run names, run one after the other, or `all`; `--list` prints the runs with a one-line description. `run_scenarios.py` runs all 115 Azure roles; without `--only` it runs every PA scenario (about 18 hours on a CPU with `llama3.1:8b`) and resumes if stopped. On a CPU, expect about 30 seconds per role per scenario.
@@ -94,8 +91,8 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 ## Settings and inputs
 
 - **Generator settings** (model, strategy, permissions per role, RAG top-k, match threshold, input files): [semrbac/generator/config.py](semrbac/generator/config.py), or the sidebar of the web UI.
-- **Miner, baselines, annotator**: one JSON file each in [configs/](configs/README.md) (`miner.json`, `baselines.json`, `annotate.json`) holds the named runs of the paper: each run has a one-line `about` and only the settings it changes. Every setting and its default is in the component's `Config` class ([semrbac/miner/config.py](semrbac/miner/config.py), [semrbac/baselines/config.py](semrbac/baselines/config.py), [semrbac/annotate/config.py](semrbac/annotate/config.py)). To try another setting, add a run to the JSON file; a misspelt setting name stops the run. Each run saves every setting it used as `config.json` next to its results.
-- **Your own data**: CSV formats are in [data/README.md](data/README.md) and in the generator's [Inputs](semrbac/generator/README.md#inputs) section. The annotator also takes files directly: `python -m semrbac.annotate --permissions my_perms.csv --roles my_roles.csv --name mycloud`.
+- **Miner and baselines**: one JSON file each in [configs/](configs/README.md) (`miner.json`, `baselines.json`) holds the named runs of the paper: each run has a one-line `about` and only the settings it changes. Every setting and its default is in the component's `Config` class ([semrbac/miner/config.py](semrbac/miner/config.py), [semrbac/baselines/config.py](semrbac/baselines/config.py)). To try another setting, add a run to the JSON file; a misspelt setting name stops the run. Each run saves every setting it used as `config.json` next to its results.
+- **Your own data**: CSV formats are in [data/README.md](data/README.md) and in the generator's [Inputs](semrbac/generator/README.md#inputs) section.
 
 ## Repository contents
 
@@ -112,12 +109,11 @@ Terms (UPA, δ-Approx, cohesion, namespace, ...) are explained in [semrbac/READM
 
 ```
 semrbac/
-├── shared.py          helpers shared by miner, baselines, evaluate, annotate: settings base class, run loading, CSV readers, text embeddings
+├── shared.py          helpers shared by miner, baselines, evaluate: settings base class, run loading, CSV readers, text embeddings
 ├── miner/             semantic role miner: modified.py, modified_no_delta.py, unmodified.py (the three metrics),
 │                      embeddings/ (sbert, glove, fasttext, word2vec), config.py, command line
 ├── baselines/         llm.py: LLM and LLM-with-UPA baselines
 ├── evaluate/          coverage, Jaccard mapping to the ground truth, cohesion (any set of roles)
-├── annotate/          role annotator (scores.py, config.py, command line)
 └── generator/         RBAC Role Permission Generator (scripts, run from the repository root)
     ├── main.py                 command line: generate (PA), validate (PA), assign (UA), build-kb
     ├── app.py                  web UI
@@ -130,7 +126,7 @@ semrbac/
     ├── report_generator.py     PDF report
     ├── run_scenarios.py        every PA scenario in one run
     └── run_ua_scenarios.py     every UA scenario in one run
-configs/    named runs: miner.json, baselines.json, annotate.json
+configs/    named runs: miner.json, baselines.json
 data/       Azure, AWS and generated data, with datasheets and checksums
 tests/      pytest suite
 outputs/    everything the commands write (not in git)
@@ -146,7 +142,6 @@ outputs/    everything the commands write (not in git)
 pip install -e ".[all]"
 python -m pytest
 
-python -m semrbac.annotate --run azure aws
 python -m semrbac.miner --run \
     modified_sbert modified_glove modified_fasttext modified_word2vec \
     unmodified_sbert unmodified_glove unmodified_fasttext unmodified_word2vec \
