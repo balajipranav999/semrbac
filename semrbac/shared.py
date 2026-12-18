@@ -1,14 +1,12 @@
 """
 ================================================================================
-shared.py  -  helpers shared by the miner, the baselines, the evaluation and
-              the annotator (not used by the generator, which
-              has its own generator/utils_data.py)
+shared.py  -  helpers shared by the miner, the baselines and evaluation
+              (not used by the generator, which has its own generator/utils_data.py)
 
 Small shared helpers:
 
   1. Settings      base class of every component's Config; named runs from configs/<component>.json
-  2. CSV readers   role catalogues for the annotator (any platform: Azure, AWS, ...)
-  3. embed_texts   description text -> vectors, for the annotator
+    2. CSV readers   user-role and role-permission data
 
 The miner and the evaluation do NOT load data here: they use
 semrbac.miner.common.load_data and generate_permission_vectors in
@@ -22,10 +20,6 @@ Column names used by the readers:
 
 import json
 import os
-import re
-from typing import Dict, List, Optional
-
-import numpy as np
 import pandas as pd
 
 # --- Repository-relative locations (work from any current directory) ---
@@ -156,7 +150,7 @@ def save_json(path, obj):
 
 
 # =============================================================================
-# 2. ROLE CATALOGUE CSV FILES (annotator)
+# 2. CSV LOADING HELPERS
 # =============================================================================
 
 # Maps the column names in the released CSVs to the names used here.
@@ -179,73 +173,3 @@ def load_permissions(path) -> pd.DataFrame:
     """Role-permission pairs with the permission description."""
     df = pd.read_csv(path).rename(columns=PERMISSION_COLUMNS)
     return df[["Role", "Permission", "description"]]
-
-
-def load_role_descriptions(path) -> Dict[str, str]:
-    """Role -> description. Uses the first two columns, whatever they are called."""
-    if path is None:
-        return {}
-    df = pd.read_csv(path).iloc[:, :2]
-    df.columns = ["Role", "Description"]
-    df = df.dropna()
-    return dict(zip(df["Role"].astype(str).str.strip(), df["Description"].astype(str)))
-
-
-def count_holders(users_file) -> Optional[Dict[str, int]]:
-    """Role -> number of users holding it (None when there is no user file)."""
-    if users_file is None:
-        return None
-    if is_private_users_file(users_file) and not os.path.exists(users_file):
-        print(f"Note: {missing_file_error(users_file)}. Holder counts are left out.")
-        return None
-    return load_users(users_file).groupby("Role")["User"].nunique().to_dict()
-
-
-# =============================================================================
-# 3. EMBEDDINGS FOR THE ANNOTATOR (description text -> vector)
-# =============================================================================
-#   sbert   : sentence-transformers model (e.g. all-MiniLM-L6-v2)
-#   gensim  : pre-trained word vectors (GloVe, FastText, Word2Vec); a text is the
-#             mean of its known word vectors, as in the notebooks
-#   tfidf   : TF-IDF vectors; no download, for tests and quick runs
-# Role and permission texts are embedded in one call, so (for TF-IDF) they share
-# one vocabulary. Heavy libraries are imported only when their backend is used.
-
-_NON_WORD = re.compile(r"[^a-z0-9\s]")
-_MODEL_CACHE: Dict[tuple, object] = {}
-
-
-def _sbert(texts, model_name):
-    from sentence_transformers import SentenceTransformer
-    if ("sbert", model_name) not in _MODEL_CACHE:
-        print(f"  -> Loading SBERT model: {model_name}")
-        _MODEL_CACHE[("sbert", model_name)] = SentenceTransformer(model_name)
-    return np.asarray(_MODEL_CACHE[("sbert", model_name)].encode(list(texts)))
-
-
-def _gensim(texts, model_name):
-    import gensim.downloader as api
-    if ("gensim", model_name) not in _MODEL_CACHE:
-        print(f"  -> Loading gensim model: {model_name} (first run downloads it)")
-        _MODEL_CACHE[("gensim", model_name)] = api.load(model_name)
-    model = _MODEL_CACHE[("gensim", model_name)]
-    rows = []
-    for text in texts:
-        words = _NON_WORD.sub("", str(text).lower()).split()
-        vecs = [model[w] for w in words if w in model]
-        rows.append(np.mean(vecs, axis=0) if vecs else np.zeros(model.vector_size))
-    return np.vstack(rows)
-
-
-def _tfidf(texts, model_name=None):
-    from sklearn.feature_extraction.text import TfidfVectorizer
-    return TfidfVectorizer().fit_transform([str(t) for t in texts]).toarray()
-
-
-_BACKENDS = {"sbert": _sbert, "gensim": _gensim, "tfidf": _tfidf}
-
-
-def embed_texts(texts: List[str], backend: str, model_name: Optional[str] = None) -> np.ndarray:
-    """Embeds texts in one call (so, for TF-IDF, they share one vocabulary)."""
-    check_backend(backend)
-    return _BACKENDS[backend](list(texts), model_name)

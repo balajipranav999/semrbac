@@ -229,8 +229,3 @@ python -m semrbac.baselines --run llm_with_upa --saved-answers data/synthetic/az
 ```
 
 LLM answers can differ between machines and Ollama versions even with the same seed. The non-LLM numbers, and the LLM baselines scored from the saved answers, are exact.
-
-```bash
-# annotations under the mining encoder and a second encoder (all-mpnet-base-v2)
-python -m semrbac.annotate --run azure aws azure_eval aws_eval
-```

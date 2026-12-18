@@ -25,9 +25,9 @@ Summary statistics (computed from the released files):
 - 2,506 distinct actions from 37 IAM service prefixes. Full-access policies include actions of the services they depend on, such as `kms`, `logs` and `iam`.
 - Permissions per policy range from 6 to 1,145 (median 99.5); `AmazonEC2FullAccess` alone has 1,145.
 - 994 actions appear in more than one policy. There are no duplicate rows, and no action has two different descriptions.
-- 102 actions share their description text with another action (51 shared texts). Code that removes duplicates **by description** would drop 51 actions; remove duplicates by action name instead (the miner and annotator already do).
+- 102 actions share their description text with another action (51 shared texts). Code that removes duplicates **by description** would drop 51 actions; remove duplicates by action name instead.
 - 8 of the 10 read-only policies are strict subsets of their full-access pair. The exceptions are `AWSLambda_ReadOnlyAccess` (7 actions not in `AWSLambda_FullAccess`) and `CloudWatchReadOnlyAccess` (33 actions not in `CloudWatchFullAccessV2`).
-- **No user assignments.** The role miner needs users, so it does not run on this dataset. The annotator and the generator (few-shot) can.
+- **No user assignments.** The role miner needs users, so it does not run on this dataset. The generator (few-shot) can.
 
 ## Collection process
 
@@ -43,7 +43,7 @@ Summary statistics (computed from the released files):
 
 ## Uses
 
-- **Intended:** cross-provider comparison of role cohesion and purpose alignment (`semrbac/annotate/`), and LLM role generation and validation on a second catalogue (`python semrbac/generator/run_scenarios.py --platform aws` sets every file, the AWS knowledge base and counts sized for AWS policies; see `docs/results.md`).
+- **Intended:** LLM role generation and validation on a second catalogue (`python semrbac/generator/run_scenarios.py --platform aws` sets every file, the AWS knowledge base and counts sized for AWS policies; see `docs/results.md`).
 - **Not suitable for:** role mining, since there is no user-assignment file.
 
 ## Distribution

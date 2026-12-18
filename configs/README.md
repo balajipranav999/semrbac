@@ -6,7 +6,6 @@ One JSON file per component. Each file holds the named runs of the paper for tha
 |---|---|---|---|
 | [miner.json](miner.json) | `python -m semrbac.miner --run <name>` (and `semrbac.evaluate --run <name>`) | 9: `modified_*` and `unmodified_*` per embedding (sbert, glove, fasttext, word2vec), `modified_sbert_no_delta` | `Config` in [semrbac/miner/config.py](../semrbac/miner/config.py) |
 | [baselines.json](baselines.json) | `python -m semrbac.baselines --run <name>` | 2: `llm`, `llm_with_upa` | `Config` in [semrbac/baselines/config.py](../semrbac/baselines/config.py) |
-| [annotate.json](annotate.json) | `python -m semrbac.annotate --run <name>` | `azure`, `aws` | `Config` in [semrbac/annotate/config.py](../semrbac/annotate/config.py) |
 
 ## Run settings
 

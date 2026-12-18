@@ -17,14 +17,13 @@ python -m pytest                                    # all tests should pass befo
 
 | Item | Location |
 |---|---|
-| Helpers shared by miner, baselines, evaluation and annotator (CSV loading, embeddings for the annotator, the settings base class) | `semrbac/shared.py` |
-| Role annotator (cohesion, purpose alignment, tiers, review flags) | `semrbac/annotate/` |
+| Helpers shared by miner, baselines and evaluation (CSV loading, the settings base class) | `semrbac/shared.py` |
 | The semantic miner and its three metrics | `semrbac/miner/`: `modified.py`, `modified_no_delta.py` and `unmodified.py` match the original `MM_*` and `UM_*` notebooks in `legacy/` (a test checks this) |
 | The LLM baselines | `semrbac/baselines/` |
 | A new selection metric | a new module in `semrbac/miner/`, an entry in `METRICS` in `semrbac/miner/__init__.py`, plus a run in `configs/miner.json` |
 | An evaluation check | `semrbac/evaluate/`, and call it from `report.py` under `"extra"` so every method gets it |
 | The RBAC Role Permission Generator | `semrbac/generator/` |
-| Experiments | one run per result in the component's file in `configs/` (`miner.json`, `baselines.json`, `annotate.json`): a name, a one-line `about`, and the settings that differ from the defaults in the `Config` class |
+| Experiments | one run per result in the component's file in `configs/` (`miner.json`, `baselines.json`): a name, a one-line `about`, and the settings that differ from the defaults in the `Config` class |
 | Documentation | the `README.md` of the folder you change |
 | Reference copies | `legacy/` is read-only |
 

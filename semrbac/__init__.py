@@ -1,5 +1,5 @@
 """
-SemRBAC: semantically-aware role mining, role annotation and role generation.
+SemRBAC: semantically-aware role mining and role generation.
 
     Role mining (miner side):
     semrbac.miner       the semantic role miner: modified, modified_no_delta and
@@ -11,8 +11,7 @@ SemRBAC: semantically-aware role mining, role annotation and role generation.
 
     Other:
     semrbac.baselines   LLM and LLM-with-UPA baselines
-    semrbac.annotate    cohesion, purpose alignment, tiers and flags for a role catalogue
-    semrbac.shared      helpers shared by miner, baselines, evaluate, annotate
+    semrbac.shared      helpers shared by miner, baselines and evaluate
 """
 
 __version__ = "1.0.1"

@@ -8,11 +8,10 @@ This folder holds all SemRBAC code. Each component is a folder with its own guid
 | Role mining | **Semantic role miner** | Mines roles in which meaning decides the permissions that may go together and user data decides the roles that exist. Three metrics (modified, modified without coverage target, unmodified baseline), four embeddings. | `python -m semrbac.miner --run ...` | [miner/README.md](miner/README.md) |
 | Baselines | **Baselines** | LLM and LLM-with-UPA role design, scored like every other method. | `python -m semrbac.baselines --run ...` | [baselines/README.md](baselines/README.md) |
 | Role mining | **Evaluation** | Scores a set of roles. One set of metrics for the miner, its baselines and any other role set. | `python -m semrbac.evaluate --roles ...` | [evaluate/README.md](evaluate/README.md) |
-| Existing catalogues | **Role annotator** | Reviews the roles of an existing catalogue: cohesion, purpose alignment, tiers and review flags. | `python -m semrbac.annotate --run ...` | [annotate/README.md](annotate/README.md) |
 
-`shared.py` is shared by the miner, the baselines, the evaluation and the annotator: it reads the CSVs, turns descriptions into embeddings for the annotator and holds `Settings`, the base class of every `Config`. The generator does not use it; it has its own `generator/utils_data.py`.
+`shared.py` provides CSV and configuration helpers for the miner, baselines and evaluation. The generator does not use its settings helpers; it has its own `generator/utils_data.py`.
 
-In the miner, the baselines and the annotator, `__main__.py` is the command line and `config.py` holds every setting with its default (`Config`). The named runs of the paper are in one JSON file per component in [configs/](../configs/README.md). A run is a name, a one-line `about` and the settings that differ from the defaults; `--run <name>` runs it and `--list` lists them. The generator has its own settings file, `generator/config.py`.
+In the miner and baselines, `__main__.py` is the command line and `config.py` holds every setting with its default (`Config`). The named runs of the paper are in one JSON file per component in [configs/](../configs/README.md). A run is a name, a one-line `about` and the settings that differ from the defaults; `--run <name>` runs it and `--list` lists them. The generator has its own settings file, `generator/config.py`.
 
 The miner, the baselines and `python -m semrbac.evaluate` score roles with the same function (`evaluate/report.py: evaluate_roles`), so their numbers can be compared directly.
 
@@ -39,4 +38,3 @@ The miner, the baselines and `python -m semrbac.evaluate` score roles with the s
 | **Prompting strategies** | `zero-shot` (role name and description only), `few-shot` (+ example roles), `rag` (+ knowledge-base entries), `rag-few-shot` (+ both, the default). |
 | **Namespace** | The generator's shared permission vocabulary: drafts of all roles grouped by meaning, one wording kept per group. Every draft is then replaced by its nearest namespace entry. |
 | **Alignment score** | The generator's main score: generated and real permissions of a role are paired one-to-one by the Hungarian method, and the similarities of the pairs are averaged. |
-| **Cohesion / purpose alignment (annotator)** | The annotator's two scores for an existing role: relatedness of its permissions, and their match with the role description. See [annotate/README.md](annotate/README.md). |

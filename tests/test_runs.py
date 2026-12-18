@@ -6,18 +6,17 @@ from pathlib import Path
 
 import pytest
 
-from semrbac import annotate
 from semrbac.miner import config as miner_config
 from semrbac.baselines import config as baselines_config
 from semrbac.shared import CONFIG_DIR, is_private_users_file
 
-COMPONENTS = {"miner": miner_config, "baselines": baselines_config, "annotate": annotate}
+COMPONENTS = {"miner": miner_config, "baselines": baselines_config}
 ALL_RUNS = [(c, name) for c, module in COMPONENTS.items() for name in module.RUNS]
 
 
 def test_one_config_file_per_component():
     tracked = sorted(p.name for p in Path(CONFIG_DIR).glob("*.json"))
-    assert tracked == ["annotate.json", "baselines.json", "miner.json"]
+    assert tracked == ["baselines.json", "miner.json"]
     for name in tracked:
         raw = json.loads(Path(CONFIG_DIR, name).read_text(encoding="utf-8"))
         assert raw["_about"], name
@@ -28,7 +27,6 @@ def test_one_config_file_per_component():
 def test_paper_runs_are_listed():
     assert len(miner_config.RUNS) == 15
     assert list(baselines_config.RUNS) == ["llm", "llm_with_upa"]
-    assert list(annotate.RUNS) == ["azure", "aws", "azure_eval", "aws_eval", "quickstart_aws_tfidf"]
     for module in COMPONENTS.values():
         assert module.DEFAULT_RUN in module.RUNS
 
@@ -73,10 +71,3 @@ def test_cli_list_and_unknown_run(capsys):
     assert all(name in out for name in miner_config.RUNS)
     with pytest.raises(KeyError):
         miner_main(["--run", "no_such_run"])
-
-
-def test_annotate_own_catalogue(tmp_path):
-    cfg = annotate.own_catalogue(str(annotate.Config().PERMISSIONS_FILE), name="mycloud")
-    assert (cfg.RUN_NAME, cfg.DATASET_NAME, cfg.ROLES_FILE, cfg.USERS_FILE) == ("mycloud", "mycloud", None, None)
-    with pytest.raises(FileNotFoundError):
-        annotate.own_catalogue(str(tmp_path / "missing.csv"))

@@ -25,7 +25,7 @@ Everything SemRBAC reads. Released under [CC BY 4.0](../LICENSE-DATA). Each fold
 | `knowledge_base/graph-api.pdf` | | Microsoft Graph documentation, the source of the earlier knowledge base |
 | `knowledge_base/knowledge_base_chunks.json`, `knowledge_base_embeddings.npy` | one Graph permission | Earlier knowledge base: `name` (e.g. `User.Read.All`), `text`, from the PDF's permissions reference (pages 1-336) |
 
-Used by: annotator (run `azure`), miner, evaluate, generator.
+Used by: miner, evaluate, generator.
 
 ### aws/
 
@@ -36,7 +36,7 @@ Used by: annotator (run `azure`), miner, evaluate, generator.
 | `AWS_Role_Permission_Counts.csv` | one policy | `role`, `count` (number of actions; the generator's `per-role-gt` reads only this) |
 | `knowledge_base/aws_service_actions.csv` | one IAM action of any AWS service (23,884) | `action`, `description`, `service`, `access_level` |
 
-Used by: the annotator (run `aws`) and the generator (`python semrbac/generator/run_scenarios.py --platform aws`, which sets every file, the knowledge base and counts sized for AWS policies). The miner needs user data, so it runs on Azure only.
+Used by: the generator (`python semrbac/generator/run_scenarios.py --platform aws`, which sets every file, the knowledge base and counts sized for AWS policies). The miner needs user data, so it runs on Azure only.
 
 ### synthetic/azure_generator-115-roles-all-scenarios_llama3.1-8b/
 

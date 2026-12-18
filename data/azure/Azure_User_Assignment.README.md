@@ -16,4 +16,4 @@ Save the file as `data/azure/Azure_User_Assignment.csv`. It is listed in `.gitig
 
 ## What needs it
 
-Only the parts that use real users: the role miner (`python -m semrbac.miner`), the scoring of mined roles (`python -m semrbac.evaluate`, `python -m semrbac.baselines`) and the miner tab of the demo. Without the file these stop with a message that points here. The generator still runs and only skips its comparison with real users; the catalogue review (`python -m semrbac.annotate`) leaves out the holder counts. The role and permission data, the synthetic users and all tests do not need it.
+Only the parts that use real users need this file: the role miner (`python -m semrbac.miner`), scoring of mined roles (`python -m semrbac.evaluate`, `python -m semrbac.baselines`) and the miner tab of the demo. Without the file these stop with a message that points here. The generator still runs and only skips its comparison with real users. The role and permission data, synthetic users and most tests do not need it.

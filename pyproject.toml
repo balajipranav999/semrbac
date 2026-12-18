@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "semrbac"
 version = "1.0.1"
-description = "Semantically-aware role mining, role annotation and role generation for RBAC"
+description = "Semantically-aware role mining and role generation for RBAC"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "LICENSE-DATA", "THIRD_PARTY.md"]
@@ -14,7 +14,7 @@ authors = [{ name = "The SemRBAC Authors" }]
 keywords = ["RBAC", "role mining", "access control", "semantic similarity", "large language models"]
 
 # Exact versions, so every install gets the environment the tests were run with.
-# Core: enough for the annotator, evaluation, the tests and install checks.
+# Core: enough for data loading, evaluation, the tests and install checks.
 dependencies = [
     "numpy==2.5.5",
     "pandas==3.1.1",
@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# SBERT, GloVe, FastText and Word2Vec embeddings (miner, annotator, cohesion).
+# SBERT, GloVe, FastText and Word2Vec embeddings (miner, cohesion).
 embeddings = [
     "sentence-transformers==6.0.1",
     "torch==2.14.0",

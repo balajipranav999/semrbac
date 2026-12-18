@@ -5,10 +5,9 @@ SemRBAC demo (Streamlit). Needs no API key and no model download.
     pip install -r demo/requirements.txt
     streamlit run demo/app.py
 
-Three tabs:
-  1. Review a role catalogue  the annotator on Azure, AWS or your own CSV
-  2. Mine roles               modified vs unmodified metric, compared with Azure's own roles
-  3. Generated roles          browse the saved generator runs in data/synthetic/
+Two tabs:
+    1. Mine roles               modified vs unmodified metric, compared with Azure's own roles
+    2. Generated roles          browse the saved generator runs in data/synthetic/
 ================================================================================
 """
 
@@ -23,89 +22,22 @@ REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if REPO_ROOT not in sys.path:
     sys.path.insert(0, REPO_ROOT)
 
-from semrbac import annotate                                                  # noqa: E402
-from semrbac.shared import (DATA_DIR, PERMISSION_COLUMNS, load_permissions,     # noqa: E402
-                          load_role_descriptions)
+from semrbac.shared import DATA_DIR                                            # noqa: E402
 from semrbac.evaluate.report import evaluate_roles, summary_row               # noqa: E402
 from semrbac.miner import embeddings, modified, unmodified                     # noqa: E402
 from semrbac.miner.common import load_data                                    # noqa: E402
 
-DATASETS = {
-    "Azure (115 Entra built-in roles)": (os.path.join(DATA_DIR, "azure", "Azure_Permission_Assignment.csv"),
-                                         os.path.join(DATA_DIR, "azure", "Azure_Roles_Description.csv")),
-    "AWS (20 managed policies)": (os.path.join(DATA_DIR, "aws", "AWS_Permission_Assignment.csv"),
-                                  os.path.join(DATA_DIR, "aws", "AWS_Role_Descriptions.csv")),
-}
-
 st.set_page_config(page_title="SemRBAC demo", layout="wide")
 st.title("SemRBAC demo")
-st.caption("Semantically-aware role mining, role annotation and role generation. "
+st.caption("Semantically-aware role mining and role generation. "
            "This demo uses TF-IDF vectors, so it runs anywhere without a model download; "
            "the full setting uses Sentence-BERT.")
 
-tab_annotate, tab_mine, tab_generated = st.tabs(["1. Review a role catalogue", "2. Mine roles", "3. Generated roles"])
+tab_mine, tab_generated = st.tabs(["1. Mine roles", "2. Generated roles"])
 
 
 # =============================================================================
-# 1. ANNOTATOR
-# =============================================================================
-
-@st.cache_data(show_spinner=False)
-def score_catalogue(permissions: pd.DataFrame, role_text: dict, broad_min: int):
-    config = annotate.Config()
-    config.EMBEDDING_BACKEND, config.EMBEDDING_MODEL = "tfidf", None
-    config.BROAD_MIN_PERMISSIONS = broad_min
-    table, cutoffs = annotate.annotate_catalogue(permissions, role_text, config)
-    return table, annotate.summarise(table, cutoffs)
-
-
-with tab_annotate:
-    st.write("Every role gets a **cohesion** score (do its permissions belong together?), a **purpose "
-             "alignment** score (do they match the role's description?), HIGH/MID/LOW tiers, and flags "
-             "for an auditor to look at.")
-    source = st.radio("Catalogue", list(DATASETS) + ["Upload my own"], horizontal=True)
-    permissions, role_text = None, {}
-    if source == "Upload my own":
-        st.write("Permissions CSV: columns `role`, `permission`, `description` (one row per role-permission pair). "
-                 "Role descriptions CSV (optional): role name, then description.")
-        perm_file = st.file_uploader("Permissions CSV", type="csv")
-        role_file = st.file_uploader("Role descriptions CSV (optional)", type="csv")
-        if perm_file is not None:
-            permissions = pd.read_csv(perm_file).rename(columns=PERMISSION_COLUMNS)
-            missing = {"Role", "Permission", "description"} - set(permissions.columns)
-            if missing:
-                st.error(f"Missing columns: {sorted(missing)}")
-                permissions = None
-            else:
-                permissions = permissions[["Role", "Permission", "description"]].dropna(subset=["Role", "Permission"])
-        if role_file is not None:
-            role_text = load_role_descriptions(role_file)
-    else:
-        perm_path, role_path = DATASETS[source]
-        permissions, role_text = load_permissions(perm_path), load_role_descriptions(role_path)
-
-    broad_min = st.slider("A role counts as 'broad' from this many permissions (with LOW cohesion)", 5, 100, 20)
-    if permissions is not None:
-        with st.spinner("Scoring roles..."):
-            table, summary = score_catalogue(permissions, role_text, broad_min)
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Roles", summary["roles"])
-        c2.metric("Mean cohesion", summary["cohesion"]["mean"])
-        c3.metric("Mean purpose alignment", summary["purpose_alignment"]["mean"])
-        c4.metric("Flagged roles", int((table["flags"] != "").sum()))
-        st.write("Flag counts:", summary["flags"] or "none")
-
-        st.subheader("Roles to review")
-        flagged = table[table["flags"] != ""].sort_values(["cohesion", "purpose_alignment"], na_position="last")
-        st.dataframe(flagged[["role", "permissions", "cohesion", "purpose_alignment", "flags",
-                              "least_aligned_permissions"]], width="stretch", hide_index=True)
-        with st.expander("All roles"):
-            st.dataframe(table, width="stretch", hide_index=True)
-        st.download_button("Download role_scores.csv", table.to_csv(index=False), "role_scores.csv", "text/csv")
-
-
-# =============================================================================
-# 2. MINER: MODIFIED VS UNMODIFIED METRIC, COMPARED WITH AZURE ROLES
+# 1. MINER: MODIFIED VS UNMODIFIED METRIC, COMPARED WITH AZURE ROLES
 # =============================================================================
 
 @st.cache_data(show_spinner=False)
@@ -150,7 +82,7 @@ with tab_mine:
 
 
 # =============================================================================
-# 3. SAVED GENERATOR RUN
+# 2. SAVED GENERATOR RUN
 # =============================================================================
 
 with tab_generated:
