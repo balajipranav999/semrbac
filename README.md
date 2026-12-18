@@ -105,7 +105,6 @@ Results go to `outputs/<component>/`. New to the web UI? Follow the [step-by-ste
 | Semantic role miner | From a UPA with permission descriptions: groups permissions by meaning, then mines roles inside each group (FastMiner, greedy δ-Approx) = PA; each user gets every role whose permissions they all hold = UA. Three selection metrics: modified (proposed), modified without a coverage target, and unmodified (coverage-only baseline); four embeddings: Sentence-BERT, GloVe, FastText, Word2Vec. Scored by coverage, Jaccard overlap with the real roles, and cohesion. | [semrbac/miner/](semrbac/miner/README.md) |
 | Baselines | LLM and LLM-with-UPA role design. All methods are scored against the ground truth, Azure's own roles. | [semrbac/baselines/](semrbac/baselines/README.md) |
 | Evaluation | Coverage, alignment and cohesion for any set of roles. | [semrbac/evaluate/](semrbac/evaluate/README.md) |
-| Role annotator | Flags roles in an existing catalogue that are too broad or off-purpose. | [semrbac/annotate/](semrbac/annotate/README.md) |
 | Data | Azure and AWS role data with permission descriptions, and the saved LLM outputs behind the reported numbers. | [data/](data/README.md) |
 | Configs, demo, original code | The named runs of the paper (one JSON file per component), a demo app, and the original notebooks. | [configs/](configs/README.md), [demo/](demo/README.md), [legacy/](legacy/README.md) |
 
